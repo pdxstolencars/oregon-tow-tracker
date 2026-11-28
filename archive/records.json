@@ -11406,5 +11406,180 @@
         "observed_at": "2026-11-28T17:37:52.116844+00:00"
       }
     ]
+  },
+  "9999891": {
+    "id": "9999891",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9999891",
+    "tr_number": "2026-342782",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************8358",
+    "vin_last4": "8358",
+    "vehicle": "BLACK 2019 HONDA CRV",
+    "towed_at_raw": "11/28/26, 12:54 AM",
+    "towed_by": "PPB",
+    "towed_from": "NW 14TH AVE / NW LOVEJOY ST",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "STORED",
+    "tow_company": "21st Century-N Kerby",
+    "tow_company_address": "8510 N Kerby, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-11-28T00:54:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-11-28T17:48:41.818818+00:00",
+    "last_seen_at": "2026-11-28T17:48:41.818818+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-11-28T17:48:41.818818+00:00"
+      }
+    ]
+  },
+  "9999805": {
+    "id": "9999805",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9999805",
+    "tr_number": "2026-342717",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************9003",
+    "vin_last4": "9003",
+    "vehicle": "BLACK 2008 HONDA CRV",
+    "towed_at_raw": "11/28/26, 12:23 AM",
+    "towed_by": "PPB",
+    "towed_from": "9100 SE POWELL BLVD",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "STORED",
+    "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-11-28T00:23:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-11-28T17:48:41.818818+00:00",
+    "last_seen_at": "2026-11-28T17:48:41.818818+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-11-28T17:48:41.818818+00:00"
+      }
+    ]
+  },
+  "9999668": {
+    "id": "9999668",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9999668",
+    "tr_number": "2026-342655",
+    "license": "CHM2987 - WA",
+    "vin_masked": "*************9829",
+    "vin_last4": "9829",
+    "vehicle": "GRAY 2003 FORD EXPLORER",
+    "towed_at_raw": "11/27/26, 11:33 PM",
+    "towed_by": "PPB",
+    "towed_from": "SB I5 FWY AT / EXIT 297 & SW TERWILLIGER BLVD",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "Please call",
+    "tow_company": "",
+    "tow_company_address": "1700 7th Street , Columbia City , OR",
+    "tow_company_phone": "",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CHM2987",
+    "license_state": "WA",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-11-27T23:33:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-11-28T17:48:41.818818+00:00",
+    "last_seen_at": "2026-11-28T17:48:41.818818+00:00",
+    "status_history": [
+      {
+        "status": "Please call",
+        "observed_at": "2026-11-28T17:48:41.818818+00:00"
+      }
+    ]
+  },
+  "9999616": {
+    "id": "9999616",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9999616",
+    "tr_number": "2026-342678",
+    "license": "986PKR - OR",
+    "vin_masked": "*************9722",
+    "vin_last4": "9722",
+    "vehicle": "SILVER 2008 FORD ESCAPE",
+    "towed_at_raw": "11/27/26, 11:07 PM",
+    "towed_by": "PPB",
+    "towed_from": "SE STARK ST / SE 82ND AVE",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "STORED",
+    "tow_company": "Elite - 5838 SE 111th",
+    "tow_company_address": "5838 SE 111th Ave, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "986PKR",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-11-27T23:07:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-11-28T17:48:41.818818+00:00",
+    "last_seen_at": "2026-11-28T17:48:41.818818+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-11-28T17:48:41.818818+00:00"
+      }
+    ]
+  },
+  "9999588": {
+    "id": "9999588",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9999588",
+    "tr_number": "2026-342669",
+    "license": "714GNP - OR",
+    "vin_masked": "*************9863",
+    "vin_last4": "9863",
+    "vehicle": "SILVER 2006 SUBARU OUTBACK",
+    "towed_at_raw": "11/27/26, 10:55 PM",
+    "towed_by": "PPB",
+    "towed_from": "NE MARTIN LUTHER KING JR BLVD / NE SACRAMENTO ST",
+    "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+    "status": "STORED",
+    "tow_company": "21st Century-N Kerby",
+    "tow_company_address": "8510 N Kerby, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "714GNP",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-11-27T22:55:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-11-28T17:48:41.818818+00:00",
+    "last_seen_at": "2026-11-28T17:48:41.818818+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-11-28T17:48:41.818818+00:00"
+      }
+    ]
   }
 }
