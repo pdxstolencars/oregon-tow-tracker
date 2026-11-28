@@ -66,8 +66,14 @@ def normalize_agency(raw: str) -> str:
 
 def classify_reason(reason: str) -> str:
     text = (reason or "").lower()
-    if re.search(r"\b(?:(?:not(?:\s+reported)?|possible|suspected|unconfirmed)\s+(?:stolen|stln))\b", text):
+    # Do not treat negative wording as evidence of theft.
+    if re.search(r"\bnot\s+(?:reported\s+)?(?:stolen|stln)\b", text):
         return "needs_review"
+    # AutoReturn uses POSSSTLN for suspected/possible stolen vehicles.
+    # Include these in the stolen-related views WITHOUT calling them recovered thefts.
+    if re.search(r"\b(?:possstln|posstln|possstolen)\b|"
+                 r"\b(?:poss(?:ible)?|suspected|unconfirmed)\s+(?:stolen|stln)\b", text):
+        return "possible_stolen"
     if re.search(r"\b(?:stolen|stln)\b|\btheft\s+(?:recovery|recover(?:ed|y))\b|\brecovered\s+theft\b", text):
         return "stolen_recovery"
     if re.search(r"\b(?:ppi|prvt\s*prop|private\s*property)\b", text):
