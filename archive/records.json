@@ -13086,5 +13086,110 @@
         "observed_at": "2026-11-28T19:47:58.069199+00:00"
       }
     ]
+  },
+  "9986637": {
+    "id": "9986637",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9986637",
+    "tr_number": "2026-338431",
+    "license": "224HYC - OR",
+    "vin_masked": "*************2567",
+    "vin_last4": "2567",
+    "vehicle": "BLACK 2016 ACURA ILX",
+    "towed_at_raw": "11/23/26, 1:42 AM",
+    "towed_by": "PPB",
+    "towed_from": "9220 SE HOLGATE BLVD",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "RELEASED",
+    "tow_company": "Northwestern Towing & Recovery",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "224HYC",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-11-23T01:42:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-11-28T19:55:38.895610+00:00",
+    "last_seen_at": "2026-11-28T19:55:38.895610+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-11-28T19:55:38.895610+00:00"
+      }
+    ]
+  },
+  "9986528": {
+    "id": "9986528",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9986528",
+    "tr_number": "2026-338412",
+    "license": "D90128 - OR",
+    "vin_masked": "*************5935",
+    "vin_last4": "5935",
+    "vehicle": "GRAY 2006 MAZDA 5",
+    "towed_at_raw": "11/23/26, 12:47 AM",
+    "towed_by": "PPB",
+    "towed_from": "NE 122ND AVE / NE GLISAN ST",
+    "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+    "status": "STORED",
+    "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "D90128",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-11-23T00:47:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-11-28T19:55:38.895610+00:00",
+    "last_seen_at": "2026-11-28T19:55:38.895610+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-11-28T19:55:38.895610+00:00"
+      }
+    ]
+  },
+  "9986366": {
+    "id": "9986366",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9986366",
+    "tr_number": "2026-338314",
+    "license": "M884176 - OR",
+    "vin_masked": "*************4607",
+    "vin_last4": "4607",
+    "vehicle": "BLACK 2023 KTM OTHER",
+    "towed_at_raw": "11/22/26, 11:34 PM",
+    "towed_by": "PPB",
+    "towed_from": "SE STARK ST / SE 30TH AVE",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "STORED",
+    "tow_company": "Elite - 1550 NW Kearney",
+    "tow_company_address": "1550 NW Kearney St, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "M884176",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-11-22T23:34:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-11-28T19:55:38.895610+00:00",
+    "last_seen_at": "2026-11-28T19:55:38.895610+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-11-28T19:55:38.895610+00:00"
+      }
+    ]
   }
 }
