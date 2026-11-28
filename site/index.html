@@ -16,6 +16,15 @@
     .project-footer-credit { color: var(--txt); font-size: 14px; font-weight: 650; margin-bottom: 9px; }
     .project-footer-credit a { font-weight: 800; }
     .project-footer-note { margin: 0; }
+    .pill.possible_stolen{background:#3d3527;color:#ffe1a0;border-color:#8c784d}
+    #stolenBreakdown{display:block;color:var(--muted);font-size:12px;margin-top:2px}
+    .map-export-panel{margin-top:20px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;padding:17px;background:var(--panel);border:1px solid var(--stroke);border-radius:12px}
+    .map-export-panel>div{flex:1 1 280px}
+    .map-export-panel strong{font-size:15px}
+    .map-export-panel p{margin:4px 0 0;color:var(--muted);font-size:13px}
+    .map-export-panel a{font-size:13px;white-space:nowrap}
+    .map-export-panel button{white-space:normal}
+
   </style>
 </head>
 <body>
@@ -41,7 +50,7 @@
     <section class="search-panel" aria-label="Vehicle search and filters">
       <div class="search-row"><label for="q" class="visually-hidden">Search by license plate, VIN suffix, or vehicle</label><div class="search-field"><span>⌕</span><input id="q" autocomplete="off" placeholder="Search plate, VIN (last four), year, make or model…" /></div><button id="clear" class="secondary">Clear</button></div>
       <div class="filter-row">
-        <label>Reason<select id="reason"><option value="all">All tow reasons</option><option value="stolen_recovery">Stolen recoveries</option><option value="needs_review">Needs review</option><option value="impound">Impound</option><option value="private_property">Private property impound</option><option value="parking">Parking / construction</option><option value="abandoned">Abandoned</option><option value="collision">Collision</option><option value="traffic">Traffic / hazard</option><option value="other">Other</option></select></label>
+        <label>Reason<select id="reason"><option value="all">All tow reasons</option><option value="stolen_related">Stolen-related (both)</option><option value="stolen_recovery">Stolen recoveries</option><option value="possible_stolen">Possible stolen (unconfirmed)</option><option value="needs_review">Needs review</option><option value="impound">Impound</option><option value="private_property">Private property impound</option><option value="parking">Parking / construction</option><option value="abandoned">Abandoned</option><option value="collision">Collision</option><option value="traffic">Traffic / hazard</option><option value="other">Other</option></select></label>
         <label>Agency<select id="agency"><option value="all">All agencies</option><option value="PPB">Portland Police (PPB)</option><option value="MCSO">Multnomah Sheriff (MCSO)</option><option value="TRIMET">TriMet / Transit Police</option><option value="PORT_POLICE">Port of Portland Police</option><option value="PBOT">PBOT</option><option value="OTHER">Other / unknown</option></select></label>
         <label>From<input id="from" type="date"></label><label>To<input id="to" type="date"></label>
         <label>Sort<select id="sort"><option value="newest">Newest first</option><option value="oldest">Oldest first</option></select></label>
@@ -49,15 +58,25 @@
     </section>
     <section class="summary" aria-label="Data counts">
       <div><span id="countAll">0</span><small>Oregon tow records</small></div>
-      <div><span id="countStolen">0</span><small>Explicit stolen recoveries</small></div>
+      <div><span id="countStolen">0</span><small>Stolen-related records</small><small id="stolenBreakdown">0 recovered · 0 possible</small></div>
       <div><span id="countMatches">0</span><small>Matching your filters</small></div>
     </section>
-    <nav class="tabs" aria-label="Views"><button data-tab="all" class="active">All Oregon tows</button><button data-tab="stolen">Stolen recoveries</button><button data-tab="map">Google Maps</button></nav>
+    <nav class="tabs" aria-label="Views"><button data-tab="all" class="active">All Oregon tows</button><button data-tab="stolen">Stolen / possible stolen</button><button data-tab="map">All tow map</button><button data-tab="stolenMap">🚨 Stolen-related map</button></nav>
     <div id="resultsView"><div class="result-heading"><h2 id="resultTitle">Recent tow records</h2><span id="resultDescription"></span></div><div id="records" class="records"></div><div class="pager"><button id="more" class="secondary" hidden>Load more records</button></div></div>
-    <div id="mapView" hidden><div class="result-heading"><h2>Tow pickup locations</h2><span>Maps show the reported “Towed From” location—not the storage lot or original theft location.</span></div><div id="map" class="map-frame" aria-label="Map of tow pickup locations"></div><div id="mapFallback" class="map-fallback"></div></div>
+    <div id="mapView" hidden>
+      <div class="result-heading"><h2 id="mapTitle">Tow pickup locations</h2><span id="mapDescription">Maps show the reported “Towed From” location—not the storage lot or original theft location.</span></div>
+      <div id="map" class="map-frame" aria-label="Map of reported tow pickup locations"></div>
+      <div id="mapFallback" class="map-fallback"></div>
+      <div class="map-export-panel">
+        <div><strong>Want these pins on your own Google map?</strong><p>Export recovered and possible-stolen pickup locations, clearly labeled, then import the CSV into Google My Maps. A Google Maps API key is not required for the export.</p></div>
+        <button id="exportStolenCsv" type="button" class="secondary">Download stolen-related CSV</button>
+        <a href="https://www.google.com/maps/d/" target="_blank" rel="noopener noreferrer">Open Google My Maps ↗</a>
+      </div>
+      <p id="csvStatus" class="fine" role="status" aria-live="polite"></p>
+    </div>
     <footer>
       <div class="project-footer-credit">An independent project of <a href="https://pdxstolencars.org/" target="_blank" rel="noopener noreferrer">PDX Stolen Cars</a> · <a href="https://pdxstolencars.org/" target="_blank" rel="noopener noreferrer">pdxstolencars.org ↗</a></div>
-      <p class="project-footer-note">Not affiliated with AutoReturn, police, or towing agencies. A tow record is not proof of theft, ownership, or criminal conduct. Not every recovered vehicle appears in AutoReturn. <span id="updated"></span></p>
+      <p class="project-footer-note">Not affiliated with AutoReturn, police, or towing agencies. “Possible stolen” indicates suspected theft only, not a confirmed recovery. A tow record is not proof of theft, ownership, or criminal conduct. Not every recovered vehicle appears in AutoReturn. <span id="updated"></span></p>
     </footer>
   </main>
 </div>
