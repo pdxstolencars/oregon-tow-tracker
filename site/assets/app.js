@@ -4,7 +4,7 @@
   const $ = id => document.getElementById(id);
   const state = { records:[], demo:false, tab:'all', limit:30, map:null, mapsRequested:false };
   const label = {
-    stolen_recovery:'Stolen recovery', needs_review:'Review needed', impound:'Impound',
+    stolen_recovery:'Stolen recovery', possible_stolen:'Possible stolen (unconfirmed)', needs_review:'Review needed', impound:'Impound',
     parking:'Parking / construction', private_property:'Private property impound', abandoned:'Abandoned', collision:'Collision',
     traffic:'Traffic / hazard', other:'Other'
   };
@@ -26,7 +26,29 @@
       : rec.towed_at_raw || 'Date unavailable';
   };
   const mapsLink = value => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(value);
-  const mapAnchor = value => value ? `<a href="${html(mapsLink(value))}" target="_blank" rel="noopener noreferrer">Google Maps ↗</a>` : '<span class="muted">Location not supplied</span>';
+  // Used for geocoding only. Never replace the original source 'Towed From' text.
+  // PPB and PBOT serve Portland; other Oregon tows may originate statewide.
+  function mapQuery(r) {
+    const pickup = String(r.towed_from || '').trim();
+    if (!pickup) return '';
+    if (/(?:\bOregon\b|,\s*OR\b)/i.test(pickup)) return pickup;
+    if (/\b(?:Portland|Gresham|Beaverton|Hillsboro|Tigard|Lake Oswego|Milwaukie|Oregon City|Troutdale|Salem|Eugene|Bend|Medford|Ashland|Corvallis|Albany|Newberg|Aurora)\b/i.test(pickup)) return pickup + ', Oregon';
+    const agency = String(r.agency || '').toUpperCase();
+    const towedBy = String(r.towed_by || '').toUpperCase();
+    if (agency === 'PPB' || towedBy.startsWith('PBOT')) return pickup + ', Portland, Oregon';
+    return pickup + ', Oregon';
+  }
+  const mapAnchor = (value, r) => value ? `<a href="${html(mapsLink(r ? mapQuery(r) : value))}" target="_blank" rel="noopener noreferrer">Google Maps ↗</a>` : '<span class="muted">Location not supplied</span>';
+  const isMapTab = () => state.tab === 'map' || state.tab === 'stolenMap';
+  const isStolenRelated = r => r.reason_category === 'stolen_recovery' || r.reason_category === 'possible_stolen';
+  function displayedCategory(r) {
+    // Backward compatibility: older published JSON categorized POSSSTLN as needs_review.
+    // Explicitly negative wording never establishes possible theft.
+    const raw = String(r.reason_raw || '');
+    if (/\bNOT\s+(?:REPORTED\s+)?(?:STOLEN|STLN)\b/i.test(raw)) return 'needs_review';
+    if (/\b(?:POSSSTLN|POSSTLN|POSSSTOLEN)\b|\b(?:POSS(?:IBLE)?|SUSPECTED|UNCONFIRMED)\s+(?:STOLEN|STLN)\b/i.test(raw)) return 'possible_stolen';
+    return r.reason_category;
+  }
   const safeURL = value => {try {const url=new URL(value);return url.protocol === 'https:' && url.hostname === 'search.autoreturn.com' && url.pathname === '/find-vehicle/details' ? url.href : '';} catch{return '';}};
   function vehicleKey(r) {
     // A full VIN is a stronger identifier. Plate+state+model is only a possible match.
@@ -47,9 +69,10 @@
   function activeRecords() {
     const search = $('q').value.trim(), q = norm(search);
     const from = $('from').value, to = $('to').value;
-    const reason = state.tab === 'stolen' ? 'stolen_recovery' : $('reason').value;
+    const reason = (state.tab === 'stolen' || state.tab === 'stolenMap') ? 'stolen_related' : $('reason').value;
     return state.records.filter(r => {
-      if (reason !== 'all' && r.reason_category !== reason) return false;
+      if (reason === 'stolen_related' && !isStolenRelated(r)) return false;
+      if (reason !== 'all' && reason !== 'stolen_related' && r.reason_category !== reason) return false;
       if ($('agency').value !== 'all' && r.agency !== $('agency').value) return false;
       const date = (r.towed_at||'').slice(0,10);
       if (from && (!date || date < from)) return false;
@@ -75,14 +98,23 @@
   function render() {
     const records = activeRecords();
     $('countAll').textContent = state.records.length.toLocaleString();
-    $('countStolen').textContent = state.records.filter(r=>r.reason_category==='stolen_recovery').length.toLocaleString();
+    const confirmed = state.records.filter(r=>r.reason_category==='stolen_recovery').length;
+    const possible = state.records.filter(r=>r.reason_category==='possible_stolen').length;
+    $('countStolen').textContent = (confirmed+possible).toLocaleString();
+    $('stolenBreakdown').textContent = `${confirmed} recovered · ${possible} possible`;
     $('countMatches').textContent = records.length.toLocaleString();
-    $('resultTitle').textContent = state.tab === 'stolen' ? 'Recorded stolen-vehicle recoveries' : 'Recent tow records';
+    $('resultTitle').textContent = state.tab === 'stolen' ? 'Stolen-related tow records (confirmed + possible)' : 'Recent tow records';
     $('resultDescription').textContent = `${records.length.toLocaleString()} matching records · ${$('sort').value === 'oldest' ? 'oldest first' : 'newest first'}`;
     for (const b of document.querySelectorAll('[data-tab]')) b.classList.toggle('active',b.dataset.tab===state.tab);
-    $('resultsView').hidden = state.tab === 'map';
-    $('mapView').hidden = state.tab !== 'map';
-    if (state.tab === 'map') { showMap(records); return; }
+    $('resultsView').hidden = isMapTab();
+    $('mapView').hidden = !isMapTab();
+    if (isMapTab()) {
+      const stolenOnly = state.tab === 'stolenMap';
+      $('mapTitle').textContent = stolenOnly ? 'Stolen-related pickup locations (recovered + possible)' : 'Tow pickup locations';
+      $('mapDescription').textContent = (stolenOnly ? 'Includes POSSIBLE stolen records, distinctly labeled as unconfirmed · ' : '') + 'Pins indicate the reported tow pickup location, NOT where the vehicle was originally stolen. Geocoding may be approximate.';
+      showMap(records);
+      return;
+    }
     $('records').innerHTML = records.length ? records.slice(0,state.limit).map(card).join('') : '<div class="empty">No tow records match these filters. Try another plate, VIN suffix, or date range.</div>';
     $('more').hidden = records.length <= state.limit;
     $('more').textContent = `Load more (${Math.min(records.length-state.limit,30)} next)`;
@@ -102,11 +134,11 @@
     $('detailContent').innerHTML = `<h2 id="detailTitle" class="detail-title">${html(title)}</h2>
       <p class="detail-subtitle">License ${html(plate)} · VIN ${html(maskedVin(r))}</p>
       ${possible ? '<p class="notice demo">Possible history match: grouped by plate, state, and vehicle description. Plates can be reassigned; the source masks VINs. This does not confirm a single vehicle identity.</p>' : ''}
-      <div class="detail-stats"><div><strong>${history.length}</strong><span>Matching tow records</span></div><div><strong>${history.filter(x=>x.reason_category==='stolen_recovery').length}</strong><span>Stolen recoveries listed</span></div><div><strong>${html(r.license_state||'—')}</strong><span>Plate state</span></div></div>
+      <div class="detail-stats"><div><strong>${history.length}</strong><span>Matching tow records</span></div><div><strong>${history.filter(isStolenRelated).length}</strong><span>Stolen-related records (incl. possible)</span></div><div><strong>${html(r.license_state||'—')}</strong><span>Plate state</span></div></div>
       <h3>Recorded tow timeline</h3><div class="timeline">${history.map(x=>`
       <div class="timeline-item"><strong>${html(showDate(x))}</strong> ${pill(x)}<p>${html(x.reason_raw||'Unspecified reason')} · ${html(x.status||'Unknown status')}</p>
         ${vinLastFour(x) ? `<p class="fine">VIN ${html(maskedVin(x))}</p>` : ''}
-        <p>Picked up: ${html(x.towed_from||'Location unavailable')} · ${mapAnchor(x.towed_from)}</p>
+        <p>Picked up: ${html(x.towed_from||'Location unavailable')} · ${mapAnchor(x.towed_from, x)}</p>
         <p>Agency: ${html(agencyLabel[x.agency]||x.towed_by||'Unknown')} · Storage: ${html(x.tow_company||'Unknown')}</p>
         ${x.tow_company_address?`<p>Storage yard: ${html(x.tow_company_address)}</p>`:''}
         ${feeMarkup(x)}
@@ -121,7 +153,7 @@
   function fallbackMap(records, message) {
     $('map').innerHTML = `<div class="map-message"><div style="font-size:40px">⌖</div><strong>Google Maps integration</strong><p>${html(message)}</p></div>`;
     const locations = records.filter(r=>r.towed_from).slice(0,100);
-    $('mapFallback').innerHTML = locations.length ? `<strong>Open tow pickup locations in Google Maps</strong>${locations.map(r=>`<div class="map-link-row">${html(r.vehicle)} · ${html(showDate(r))} · ${mapAnchor(r.towed_from)}</div>`).join('')}` : 'No tow pickup locations available for this selection.';
+    $('mapFallback').innerHTML = locations.length ? `<strong>${state.tab === 'stolenMap' ? 'Recovered / possible stolen' : 'Tow'} locations in Google Maps</strong>${locations.map(r=>`<div class="map-link-row">${html(r.vehicle)} · ${html(label[r.reason_category] || 'Tow')} · ${html(showDate(r))} · ${mapAnchor(r.towed_from, r)}</div>`).join('')}` : 'No tow pickup locations available for this selection.';
   }
   function googleReady(records) {
     const mapEl = $('map');
@@ -141,14 +173,19 @@
     }
     function addPin(position,r){
       const marker=new google.maps.Marker({position,map,title:`${r.vehicle} — ${r.towed_from}`});
-      const info=new google.maps.InfoWindow({content:`<strong>${html(r.vehicle)}</strong><p>${html(showDate(r))}</p><p>${html(r.reason_raw)}</p><p>${html(r.towed_from)}</p>`});
+      const info=new google.maps.InfoWindow({content:`<strong>${html(r.vehicle)}</strong><p>${html(label[r.reason_category] || 'Tow')} · ${html(showDate(r))}</p><p>${html(r.reason_raw)}</p><p>Reported pickup: ${html(r.towed_from)}</p><p>${mapAnchor(r.towed_from, r)}</p>`});
       marker.addListener('click',()=>info.open({anchor:marker,map}));bounds.extend(position);pinCount++;if(pinCount>1)map.fitBounds(bounds);else map.setCenter(position);
     }
     // Geocode conservatively to avoid quota spikes; do not infer stolen location from the yard.
     addressRecords.slice(0,25).forEach((r,i)=>{
-      window.setTimeout(()=>geocoder.geocode({address:r.towed_from},(results,status)=>{
-        if(state.tab !== 'map')return;
-        if(status==='OK'&&results?.[0])addPin(results[0].geometry.location,r);
+      window.setTimeout(()=>geocoder.geocode({address:mapQuery(r)},(results,status)=>{
+        if(!isMapTab() || state.map !== map) return;
+        // Do not accidentally pin a similarly named road in another state.
+        const first = results?.[0];
+        const statePart = first?.address_components?.find(part => part.types?.includes('administrative_area_level_1'));
+        if(status === 'OK' && first && (statePart?.short_name === 'OR' || statePart?.long_name === 'Oregon')) {
+          addPin(first.geometry.location,r);
+        }
       }),i*350);
     });
     $('mapFallback').textContent = `Mapping up to ${Math.min(records.length,100)} records; addresses are limited to 25 per view unless pre-geocoded. Exact pickup addresses may be approximate or incomplete.`;
@@ -163,14 +200,42 @@
     const script=document.createElement('script');
     script.src='https://maps.googleapis.com/maps/api/js?key='+encodeURIComponent(key);
     script.async=true;
-    script.onload=()=>googleReady(activeRecords());
+    script.onload=()=>{ if(isMapTab()) googleReady(activeRecords()); };
     script.onerror=()=>{state.mapsRequested=false;fallbackMap(activeRecords(),'Google Maps could not load. Check your API key and allowed referrers.');};
     document.head.appendChild(script);
+  }
+  function csvCell(value) {
+    let s = String(value ?? '');
+    // Guard against spreadsheet formula injection from untrusted page text.
+    if (/^[\s\uFEFF]*[=+@-]/.test(s)) s = "'" + s;
+    return '"' + s.replace(/"/g, '""') + '"';
+  }
+  function exportStolenCsv() {
+    const rows = state.records.filter(r => isStolenRelated(r) && r.towed_from);
+    if (!rows.length) {
+      $('csvStatus').textContent = 'No recovered or possible stolen records with pickup locations are available to export.';
+      return;
+    }
+    const headings = ['AutoReturn ID','Vehicle','Classification','Plate','Tow Date','Towed By','Reason','Status','Reported Pickup','Map Location','Source URL'];
+    const lines = [headings.map(csvCell).join(',')];
+    for (const r of rows) {
+      const plate = [r.license_plate,r.license_state].filter(Boolean).join(' - ');
+      const data = [r.id,r.vehicle,label[r.reason_category] || 'Tow',plate,showDate(r),r.towed_by,r.reason_raw,r.status,r.towed_from,mapQuery(r),safeURL(r.source_url)];
+      lines.push(data.map(csvCell).join(','));
+    }
+    const csv = '\uFEFF' + lines.join('\r\n') + '\r\n';
+    const url = URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
+    const a = document.createElement('a');
+    a.href=url;a.download='pdx-stolen-cars-recovery-map.csv';a.style.display='none';
+    document.body.append(a);a.click();a.remove();
+    window.setTimeout(()=>URL.revokeObjectURL(url),1000);
+    $('csvStatus').textContent = `${rows.length} recovered or possible stolen location(s) exported, each with its classification. In Google My Maps, import the CSV, choose "Map Location" for positioning and "Vehicle" for titles. Verify the pins before sharing.`;
   }
   function bind() {
     ['q','reason','agency','from','to','sort'].forEach(id=>$(id).addEventListener(id==='q'?'input':'change',()=>{state.limit=30;render();}));
     $('clear').addEventListener('click',()=>{['q','from','to'].forEach(id=>$(id).value='');['reason','agency','sort'].forEach(id=>$(id).selectedIndex=0);state.limit=30;render();});
     $('more').addEventListener('click',()=>{state.limit+=30;render();});
+    $('exportStolenCsv').addEventListener('click',exportStolenCsv);
     document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>{state.tab=b.dataset.tab;state.limit=30;render();}));
     $('records').addEventListener('click',e=>{const b=e.target.closest('[data-history]');if(b)showHistory(b.dataset.history);});
     $('closeDetail').addEventListener('click',closeHistory);
@@ -183,14 +248,14 @@
       const res=await fetch('data/records.json',{cache:'no-store'});
       if(!res.ok)throw new Error(`Data HTTP ${res.status}`);
       const data=await res.json();
-      state.records=Array.isArray(data.records) ? data.records.filter(r=>r.geo_scope==='include') : [];
+      state.records=Array.isArray(data.records) ? data.records.filter(r=>r.geo_scope==='include').map(r=>({ ...r, reason_category: displayedCategory(r) })) : [];
       if(!state.records.length){
         const sample=await fetch('data/demo.json').then(r=>r.json());
         state.records=sample.records;state.demo=true;
         $('notice').classList.add('demo');
         $('notice').textContent='DEMONSTRATION ONLY — all displayed vehicles and towing events are fictional. No live archive records have been published yet.';
       } else {
-        $('notice').textContent='Archive records only. “Stolen recovery” means the original tow reason explicitly used stolen-related wording; no independent theft verification is implied.';
+        $('notice').textContent='Archive records only. “Possible stolen” means the tow agency suspected theft; it is NOT a confirmed stolen recovery. Neither category independently verifies theft or ownership.';
       }
       $('updated').textContent = data.generated_at ? 'Archive built ' + new Date(data.generated_at).toLocaleDateString('en-US') + '.' : '';
     } catch(error) {
