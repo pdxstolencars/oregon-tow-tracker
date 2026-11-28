@@ -1,6 +1,41 @@
 {
-  "generated_at": "2026-11-28T19:55:38.895610+00:00",
+  "generated_at": "2026-11-28T19:57:27.929944+00:00",
   "records": [
+    {
+      "id": "10000858",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10000858",
+      "tr_number": "2026-11-2185",
+      "license": "027NXD - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "BLACK VOLKSWAGEN TIGUAN",
+      "towed_at_raw": "11/28/26, 11:13 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "58 NE Cook St",
+      "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+      "status": "TOW COMPLETED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "027NXD",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-11-28T11:13:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-11-28T19:57:27.929944+00:00",
+      "last_seen_at": "2026-11-28T19:57:27.929944+00:00",
+      "status_history": [
+        {
+          "status": "TOW COMPLETED",
+          "observed_at": "2026-11-28T19:57:27.929944+00:00"
+        }
+      ]
+    },
     {
       "id": "10000788",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10000788",
