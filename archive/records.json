@@ -10799,7 +10799,7 @@
     "license_plate": "068JSA",
     "license_state": "OR",
     "agency": "PPB",
-    "reason_category": "needs_review",
+    "reason_category": "possible_stolen",
     "towed_at": "2026-11-27T17:28:00-08:00",
     "geo_scope": "include",
     "geo_evidence": "oregon_yard_only",
