@@ -10566,5 +10566,145 @@
         "observed_at": "2026-11-28T17:11:59.308297+00:00"
       }
     ]
+  },
+  "9998493": {
+    "id": "9998493",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9998493",
+    "tr_number": "2026-123893",
+    "license": "951PCU - OR",
+    "vin_masked": "*************0655",
+    "vin_last4": "0655",
+    "vehicle": "BLUE 2020 TOYOTA HIGHLANDER",
+    "towed_at_raw": "11/27/26, 3:25 PM",
+    "towed_by": "ODOT",
+    "towed_from": "I-405 N",
+    "reason_raw": "ODOT-HAZ HAZARD (ODOT)",
+    "status": "STORED",
+    "tow_company": "Elite - 1550 NW Kearney",
+    "tow_company_address": "1550 NW Kearney St, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "951PCU",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "traffic",
+    "towed_at": "2026-11-27T15:25:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-11-28T17:17:51.827309+00:00",
+    "last_seen_at": "2026-11-28T17:17:51.827309+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-11-28T17:17:51.827309+00:00"
+      }
+    ]
+  },
+  "9998474": {
+    "id": "9998474",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9998474",
+    "tr_number": "2026-11-2154",
+    "license": "396HKX - OR",
+    "vin_masked": "*************5326",
+    "vin_last4": "5326",
+    "vehicle": "BLACK 2015 TOYOTA CAMRY",
+    "towed_at_raw": "11/27/26, 3:09 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "SE Hawthorne Blvd",
+    "reason_raw": "PRO (48) PROHIBITED TIME ZONE (16.20.205C/PE)",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "396HKX",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-11-27T15:09:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-11-28T17:17:51.827309+00:00",
+    "last_seen_at": "2026-11-28T17:17:51.827309+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-11-28T17:17:51.827309+00:00"
+      }
+    ]
+  },
+  "9998422": {
+    "id": "9998422",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9998422",
+    "tr_number": "P3891255",
+    "license": "302KKA - OR",
+    "vin_masked": "*************8829",
+    "vin_last4": "8829",
+    "vehicle": "WHITE 2010 FORD F150",
+    "towed_at_raw": "11/27/26, 2:00 PM",
+    "towed_by": "PPI",
+    "towed_from": "910 N HARBOR DR",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15039220004",
+    "tow_company": "RIVER CITY RECOVERY",
+    "tow_company_address": "1550 NW KEARNEY ST, PORTLAND, OR",
+    "tow_company_phone": "+15039220004",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "302KKA",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-11-27T14:00:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-11-28T17:17:51.827309+00:00",
+    "last_seen_at": "2026-11-28T17:17:51.827309+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15039220004",
+        "observed_at": "2026-11-28T17:17:51.827309+00:00"
+      }
+    ]
+  },
+  "9998203": {
+    "id": "9998203",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9998203",
+    "tr_number": "2026-11-2146",
+    "license": "EBZ286 - IN",
+    "vin_masked": "*************8461",
+    "vin_last4": "8461",
+    "vehicle": "GRAY 2026 KIA SELTOS",
+    "towed_at_raw": "11/27/26, 12:55 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "NW 17th Ave",
+    "reason_raw": "RES (50) RESERVED ZONE (16.20.280B/PE)",
+    "status": "STORED",
+    "tow_company": "SGTTC-1625 NW Raleigh St",
+    "tow_company_address": "1625 NW Raleigh St, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "EBZ286",
+    "license_state": "IN",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-11-27T12:55:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-11-28T17:17:51.827309+00:00",
+    "last_seen_at": "2026-11-28T17:17:51.827309+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-11-28T17:17:51.827309+00:00"
+      }
+    ]
   }
 }
