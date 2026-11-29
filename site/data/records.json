@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T23:48:18.003140+00:00",
+  "generated_at": "2026-11-29T23:53:31.555023+00:00",
   "records": [
     {
       "id": "10003984",
@@ -16201,6 +16201,251 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-11-29T23:48:18.003140+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9984927",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9984927",
+      "tr_number": "2026-337767",
+      "license": "990REC - OR",
+      "vin_masked": "*************9437",
+      "vin_last4": "9437",
+      "vehicle": "BLACK 2015 SUBARU CROSSTREK",
+      "towed_at_raw": "11/22/26, 10:14 AM",
+      "towed_by": "PPB",
+      "towed_from": "NE 32ND AVE / NE WEIDLER ST",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "990REC",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-22T10:14:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-11-29T23:53:31.555023+00:00",
+      "last_seen_at": "2026-11-29T23:53:31.555023+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-11-29T23:53:31.555023+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9984714",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9984714",
+      "tr_number": "2026-337681",
+      "license": "953JRB - OR",
+      "vin_masked": "*************7177",
+      "vin_last4": "7177",
+      "vehicle": "SILVER 2005 MAZDA TRIBUTE",
+      "towed_at_raw": "11/22/26, 6:57 AM",
+      "towed_by": "PPB",
+      "towed_from": "N LOMBARD ST / N DENVER AVE",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "953JRB",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-11-22T06:57:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-11-29T23:53:31.555023+00:00",
+      "last_seen_at": "2026-11-29T23:53:31.555023+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-11-29T23:53:31.555023+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9984704",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9984704",
+      "tr_number": "2026-337689",
+      "license": "344REK - OR",
+      "vin_masked": "*************2136",
+      "vin_last4": "2136",
+      "vehicle": "GRAY 2020 LEXUS ES",
+      "towed_at_raw": "11/22/26, 6:45 AM",
+      "towed_by": "PPB",
+      "towed_from": "EB I84 FWY EO / NE 82ND AVE",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "344REK",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-22T06:45:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-11-29T23:53:31.555023+00:00",
+      "last_seen_at": "2026-11-29T23:53:31.555023+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-11-29T23:53:31.555023+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9984684",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9984684",
+      "tr_number": "2026-337689",
+      "license": "372RBB - OR",
+      "vin_masked": "*************3714",
+      "vin_last4": "3714",
+      "vehicle": "WHITE 2026 HYUNDAI KONA",
+      "towed_at_raw": "11/22/26, 6:24 AM",
+      "towed_by": "PPB",
+      "towed_from": "EB I84 FWY EO / NE 82ND AVE",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "372RBB",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-22T06:24:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-11-29T23:53:31.555023+00:00",
+      "last_seen_at": "2026-11-29T23:53:31.555023+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-11-29T23:53:31.555023+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9984659",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9984659",
+      "tr_number": "2026-337671",
+      "license": "585NWY - OR",
+      "vin_masked": "*************0867",
+      "vin_last4": "0867",
+      "vehicle": "GRAY 2016 HONDA ODYSSEY",
+      "towed_at_raw": "11/22/26, 6:03 AM",
+      "towed_by": "PPB",
+      "towed_from": "I-205 S",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "STORED",
+      "tow_company": "21st Century-111th Ave",
+      "tow_company_address": "5643 SE 111th Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "585NWY",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-22T06:03:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-11-29T23:53:31.555023+00:00",
+      "last_seen_at": "2026-11-29T23:53:31.555023+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-11-29T23:53:31.555023+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9984634",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9984634",
+      "tr_number": "2026-337674",
+      "license": "YCR934 - OR",
+      "vin_masked": "*************6260",
+      "vin_last4": "6260",
+      "vehicle": "GREEN 2001 GMC SIERRA",
+      "towed_at_raw": "11/22/26, 5:36 AM",
+      "towed_by": "PPB",
+      "towed_from": "SE 73RD AVE / SE MARTINS ST",
+      "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "YCR934",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "stolen_recovery",
+      "towed_at": "2026-11-22T05:36:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-11-29T23:53:31.555023+00:00",
+      "last_seen_at": "2026-11-29T23:53:31.555023+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-11-29T23:53:31.555023+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9984624",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9984624",
+      "tr_number": "2026-337675",
+      "license": "856RCD - OR",
+      "vin_masked": "*************2838",
+      "vin_last4": "2838",
+      "vehicle": "WHITE 2024 TESLA MODEL 3",
+      "towed_at_raw": "11/22/26, 5:24 AM",
+      "towed_by": "PPB",
+      "towed_from": "SE STARK ST / SE 130TH AVE",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "856RCD",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-11-22T05:24:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-11-29T23:53:31.555023+00:00",
+      "last_seen_at": "2026-11-29T23:53:31.555023+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-11-29T23:53:31.555023+00:00"
         }
       ]
     },
