@@ -1,6 +1,146 @@
 {
-  "generated_at": "2026-11-29T16:52:48.506979+00:00",
+  "generated_at": "2026-11-29T16:59:03.595591+00:00",
   "records": [
+    {
+      "id": "10001844",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10001844",
+      "tr_number": "2026-343365",
+      "license": "801QFE - OR",
+      "vin_masked": "*************4041",
+      "vin_last4": "4041",
+      "vehicle": "BLUE 2026 SUBARU CROSSTREK",
+      "towed_at_raw": "11/28/26, 7:15 PM",
+      "towed_by": "PPB",
+      "towed_from": "NB MARQUAM BRG AT / MIDSPAN",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "801QFE",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-28T19:15:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-11-29T16:59:03.595591+00:00",
+      "last_seen_at": "2026-11-29T16:59:03.595591+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-11-29T16:59:03.595591+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10001840",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10001840",
+      "tr_number": "2026-343365",
+      "license": "TB51808 - OR",
+      "vin_masked": "*************4820",
+      "vin_last4": "4820",
+      "vehicle": "RED 2013 SUBARU OUTBACK",
+      "towed_at_raw": "11/28/26, 7:10 PM",
+      "towed_by": "PPB",
+      "towed_from": "NB MARQUAM BRG AT / MIDSPAN",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "STORED",
+      "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "TB51808",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-28T19:10:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-11-29T16:59:03.595591+00:00",
+      "last_seen_at": "2026-11-29T16:59:03.595591+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-11-29T16:59:03.595591+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10001705",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10001705",
+      "tr_number": "2026-343387",
+      "license": "345PEN - OR",
+      "vin_masked": "*************4784",
+      "vin_last4": "4784",
+      "vehicle": "PURPLE 2015 MITSUBISHI MIRAGE",
+      "towed_at_raw": "11/28/26, 6:16 PM",
+      "towed_by": "PPB",
+      "towed_from": "SE 81ST AVE / SE WASHINGTON ST",
+      "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+      "status": "STORED",
+      "tow_company": "Elite - 5838 SE 111th",
+      "tow_company_address": "5838 SE 111th Ave, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "345PEN",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-28T18:16:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-11-29T16:59:03.595591+00:00",
+      "last_seen_at": "2026-11-29T16:59:03.595591+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-11-29T16:59:03.595591+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10001584",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10001584",
+      "tr_number": "P3892723",
+      "license": "761QSL - OR",
+      "vin_masked": "*************5145",
+      "vin_last4": "5145",
+      "vehicle": "BLUE 2017 NISSAN VERSA",
+      "towed_at_raw": "11/28/26, 5:04 PM",
+      "towed_by": "PPI",
+      "towed_from": "10240 NE MORRIS COURT",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15034548300",
+      "tow_company": "EXECUTIVE TOWING",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15034548300",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "761QSL",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-11-28T17:04:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-11-29T16:59:03.595591+00:00",
+      "last_seen_at": "2026-11-29T16:59:03.595591+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15034548300",
+          "observed_at": "2026-11-29T16:59:03.595591+00:00"
+        }
+      ]
+    },
     {
       "id": "10001523",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10001523",
@@ -33,6 +173,41 @@
         {
           "status": "STORED",
           "observed_at": "2026-11-29T16:52:48.506979+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10001581",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10001581",
+      "tr_number": "P3892721",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************7802",
+      "vin_last4": "7802",
+      "vehicle": "RED 1995 NISSAN PATHFINDER",
+      "towed_at_raw": "11/28/26, 3:30 PM",
+      "towed_by": "PPI",
+      "towed_from": "1608 ne 92nd ave",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15039220004",
+      "tow_company": "RIVER CITY RECOVERY",
+      "tow_company_address": "5838 se 111th ave , PORTLAND, OR",
+      "tow_company_phone": "+15039220004",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-11-28T15:30:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-11-29T16:59:03.595591+00:00",
+      "last_seen_at": "2026-11-29T16:59:03.595591+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15039220004",
+          "observed_at": "2026-11-29T16:59:03.595591+00:00"
         }
       ]
     },
