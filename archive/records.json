@@ -13716,5 +13716,145 @@
         "observed_at": "2026-11-29T22:55:49.068972+00:00"
       }
     ]
+  },
+  "10002477": {
+    "id": "10002477",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10002477",
+    "tr_number": "2026-55507",
+    "license": "173QAC - OR",
+    "vin_masked": "*************7864",
+    "vin_last4": "7864",
+    "vehicle": "RED 2021 FORD ESCAPE",
+    "towed_at_raw": "11/28/26, 10:58 PM",
+    "towed_by": "MCSO",
+    "towed_from": "23500 NE SANDY BLVD",
+    "reason_raw": "MCSO-PRVT PRIVATE",
+    "status": "STORED",
+    "tow_company": "SGTTC-1625 NW Raleigh St",
+    "tow_company_address": "1625 NW Raleigh St, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "173QAC",
+    "license_state": "OR",
+    "agency": "MCSO",
+    "reason_category": "other",
+    "towed_at": "2026-11-28T22:58:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-11-29T23:01:11.374421+00:00",
+    "last_seen_at": "2026-11-29T23:01:11.374421+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-11-29T23:01:11.374421+00:00"
+      }
+    ]
+  },
+  "10002456": {
+    "id": "10002456",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10002456",
+    "tr_number": "2026-55507",
+    "license": "HCDS - OR",
+    "vin_masked": "*************0588",
+    "vin_last4": "0588",
+    "vehicle": "GRAY 2023 JEEP WRANGLER",
+    "towed_at_raw": "11/28/26, 10:54 PM",
+    "towed_by": "MCSO",
+    "towed_from": "23500 NE SANDY BLVD",
+    "reason_raw": "MCSO-DUII DUII (MCSO)",
+    "status": "RELEASED",
+    "tow_company": "Northwestern Towing & Recovery",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "HCDS",
+    "license_state": "OR",
+    "agency": "MCSO",
+    "reason_category": "other",
+    "towed_at": "2026-11-28T22:54:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-11-29T23:01:11.374421+00:00",
+    "last_seen_at": "2026-11-29T23:01:11.374421+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-11-29T23:01:11.374421+00:00"
+      }
+    ]
+  },
+  "10002379": {
+    "id": "10002379",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10002379",
+    "tr_number": "2026-343574",
+    "license": "145KZK - OR",
+    "vin_masked": "*************5126",
+    "vin_last4": "5126",
+    "vehicle": "GRAY 2018 CHEVROLET MALIBU",
+    "towed_at_raw": "11/28/26, 10:33 PM",
+    "towed_by": "PPB",
+    "towed_from": "NB I405 FWY AT / NW GLISAN ST",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "STORED",
+    "tow_company": "21st Century-N Kerby",
+    "tow_company_address": "8510 N Kerby, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "145KZK",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-11-28T22:33:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-11-29T23:01:11.374421+00:00",
+    "last_seen_at": "2026-11-29T23:01:11.374421+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-11-29T23:01:11.374421+00:00"
+      }
+    ]
+  },
+  "10002289": {
+    "id": "10002289",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10002289",
+    "tr_number": "2026-343574",
+    "license": "CRZ5373 - WA",
+    "vin_masked": "*************2367",
+    "vin_last4": "2367",
+    "vehicle": "GRAY 2015 FORD MUSTANG",
+    "towed_at_raw": "11/28/26, 10:02 PM",
+    "towed_by": "PPB",
+    "towed_from": "NB I405 FWY AT / NW GLISAN ST",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "STORED",
+    "tow_company": "Elite - 1550 NW Kearney",
+    "tow_company_address": "1550 NW Kearney St, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CRZ5373",
+    "license_state": "WA",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-11-28T22:02:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-11-29T23:01:11.374421+00:00",
+    "last_seen_at": "2026-11-29T23:01:11.374421+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-11-29T23:01:11.374421+00:00"
+      }
+    ]
   }
 }
