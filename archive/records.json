@@ -16516,5 +16516,180 @@
         "observed_at": "2026-11-29T23:53:31.555023+00:00"
       }
     ]
+  },
+  "9984584": {
+    "id": "9984584",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9984584",
+    "tr_number": "P3884918",
+    "license": "395NQR - OR",
+    "vin_masked": "*************1428",
+    "vin_last4": "1428",
+    "vehicle": "BLACK 1999 FORD F250",
+    "towed_at_raw": "11/22/26, 4:41 AM",
+    "towed_by": "PPI",
+    "towed_from": "618-612 se 160th ave",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15032837788",
+    "tow_company": "21ST CENTURY TOWING",
+    "tow_company_address": "5643 se 111th, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "395NQR",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-11-22T04:41:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-11-29T23:58:40.998110+00:00",
+    "last_seen_at": "2026-11-29T23:58:40.998110+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15032837788",
+        "observed_at": "2026-11-29T23:58:40.998110+00:00"
+      }
+    ]
+  },
+  "9984544": {
+    "id": "9984544",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9984544",
+    "tr_number": "2026-337636",
+    "license": "051NJJ - OR",
+    "vin_masked": "*************6750",
+    "vin_last4": "6750",
+    "vehicle": "BLACK 2017 SUBARU OUTBACK",
+    "towed_at_raw": "11/22/26, 4:16 AM",
+    "towed_by": "PPB",
+    "towed_from": "SE 17TH AVE / SE HAROLD ST",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "RELEASED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "051NJJ",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-11-22T04:16:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-11-29T23:58:40.998110+00:00",
+    "last_seen_at": "2026-11-29T23:58:40.998110+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-11-29T23:58:40.998110+00:00"
+      }
+    ]
+  },
+  "9984533": {
+    "id": "9984533",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9984533",
+    "tr_number": "2026-22737",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************8694",
+    "vin_last4": "8694",
+    "vehicle": "WHITE 2017 DODGE DURANGO",
+    "towed_at_raw": "11/22/26, 4:09 AM",
+    "towed_by": "PORT POLICE",
+    "towed_from": "NE Columbia Blvd",
+    "reason_raw": "PORT-HAZ HAZARD (PORT)",
+    "status": "STORED",
+    "tow_company": "NWNTR-10721 NE Simpson St",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PORT_POLICE",
+    "reason_category": "traffic",
+    "towed_at": "2026-11-22T04:09:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-11-29T23:58:40.998110+00:00",
+    "last_seen_at": "2026-11-29T23:58:40.998110+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-11-29T23:58:40.998110+00:00"
+      }
+    ]
+  },
+  "9984416": {
+    "id": "9984416",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9984416",
+    "tr_number": "2026-337586",
+    "license": "768QMM - OR",
+    "vin_masked": "*************9852",
+    "vin_last4": "9852",
+    "vehicle": "GRAY 2013 MERCEDES C CLASS",
+    "towed_at_raw": "11/22/26, 3:13 AM",
+    "towed_by": "PPB",
+    "towed_from": "9808 SE Division St",
+    "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+    "status": "STORED",
+    "tow_company": "21st Century-111th Ave",
+    "tow_company_address": "5643 SE 111th Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "768QMM",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-11-22T03:13:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-11-29T23:58:40.998110+00:00",
+    "last_seen_at": "2026-11-29T23:58:40.998110+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-11-29T23:58:40.998110+00:00"
+      }
+    ]
+  },
+  "9984338": {
+    "id": "9984338",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9984338",
+    "tr_number": "2026-337596",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************5844",
+    "vin_last4": "5844",
+    "vehicle": "GRAY 2018 JEEP CHEROKEE",
+    "towed_at_raw": "11/22/26, 2:38 AM",
+    "towed_by": "PPB",
+    "towed_from": "NW 3RD AVE / NW COUCH ST",
+    "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+    "status": "RELEASED",
+    "tow_company": "Sergeant's Towing Corporation",
+    "tow_company_address": "480 SE Market St, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-11-22T02:38:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-11-29T23:58:40.998110+00:00",
+    "last_seen_at": "2026-11-29T23:58:40.998110+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-11-29T23:58:40.998110+00:00"
+      }
+    ]
   }
 }
