@@ -14836,5 +14836,75 @@
         "observed_at": "2026-11-29T23:23:18.365936+00:00"
       }
     ]
+  },
+  "10003984": {
+    "id": "10003984",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10003984",
+    "tr_number": "2026-11-2272",
+    "license": "D53957F - WA",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "RED DODGE DAKOTA",
+    "towed_at_raw": "11/29/26, 3:16 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "3955 NE Cleveland Ave",
+    "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+    "status": "TOW CANCELLED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "D53957F",
+    "license_state": "WA",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-11-29T15:16:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-11-29T23:25:21.024727+00:00",
+    "last_seen_at": "2026-11-29T23:25:21.024727+00:00",
+    "status_history": [
+      {
+        "status": "TOW CANCELLED",
+        "observed_at": "2026-11-29T23:25:21.024727+00:00"
+      }
+    ]
+  },
+  "10003956": {
+    "id": "10003956",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10003956",
+    "tr_number": "2026-11-2275",
+    "license": "545QVF - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "GRAY CHEVROLET IMPALA",
+    "towed_at_raw": "11/29/26, 2:51 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "NW 22nd Ave",
+    "reason_raw": "FH (1) FIRE HYDRANT (16.20.130C130C/PE)",
+    "status": "TOW COMPLETED",
+    "tow_company": "Sergeant's Towing Corporation",
+    "tow_company_address": "480 SE Market St, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "545QVF",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "parking",
+    "towed_at": "2026-11-29T14:51:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-11-29T23:25:21.024727+00:00",
+    "last_seen_at": "2026-11-29T23:25:21.024727+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-11-29T23:25:21.024727+00:00"
+      }
+    ]
   }
 }
