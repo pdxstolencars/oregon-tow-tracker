@@ -55,7 +55,7 @@
     <section class="search-panel" aria-label="Vehicle search and filters">
       <div class="search-row"><label for="q" class="visually-hidden">Search by license plate, VIN suffix, vehicle, pickup address, street name, or street number</label><div class="search-field"><span>⌕</span><input id="q" autocomplete="off" placeholder="Search plate, VIN last 4, vehicle, pickup street or address…" /></div><button id="clear" class="secondary">Clear</button></div>
       <div class="filter-row">
-        <label>Reason<select id="reason"><option value="all">All tow reasons</option><option value="stolen_related">Stolen-related (both)</option><option value="stolen_recovery">Stolen recoveries</option><option value="possible_stolen">Possible stolen (unconfirmed)</option><option value="needs_review">Needs review</option><option value="impound">Impound</option><option value="private_property">Private property impound</option><option value="parking">Parking / construction</option><option value="abandoned">Abandoned</option><option value="collision">Collision</option><option value="traffic">Traffic / hazard</option><option value="other">Other</option></select></label>
+        <label>Reason<select id="reason"><option value="all">All tow reasons</option><option value="stolen_related">Stolen-related (both)</option><option value="stolen_recovery">Stolen recoveries</option><option value="possible_stolen">Possible stolen (unconfirmed)</option><option value="evidence_hold">Evidence / investigative hold</option><option value="needs_review">Needs review</option><option value="impound">Impound</option><option value="private_property">Private property impound</option><option value="parking">Parking / construction</option><option value="abandoned">Abandoned</option><option value="collision">Collision</option><option value="traffic">Traffic / hazard</option><option value="other">Other</option></select></label>
         <label>Agency<select id="agency"><option value="all">All agencies</option><option value="PPB">Portland Police (PPB)</option><option value="MCSO">Multnomah Sheriff (MCSO)</option><option value="TRIMET">TriMet / Transit Police</option><option value="PORT_POLICE">Port of Portland Police</option><option value="PBOT">PBOT</option><option value="OTHER">Other / unknown</option></select></label>
         <label>From<input id="from" type="date"></label><label>To<input id="to" type="date"></label>
         <label>Sort<select id="sort"><option value="newest">Newest first</option><option value="oldest">Oldest first</option></select></label>
@@ -86,6 +86,6 @@
   </main>
 </div>
 <div id="detailModal" class="modal" hidden><div class="modal-backdrop" data-close="true"></div><section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="detailTitle"><div class="modal-top"><span class="eyebrow" id="detailTitle">VEHICLE TOW HISTORY</span><button id="closeDetail" class="close" aria-label="Close vehicle history">×</button></div><div id="detailContent"></div></section></div>
-<script src="config.js"></script><script src="assets/app.js?v=details-d09e382ec06e" defer></script>
+<script src="config.js"></script><script src="assets/app.js?v=evidence-filter-20261129" defer></script>
 </body>
 </html>
