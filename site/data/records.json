@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T15:24:40.571788+00:00",
+  "generated_at": "2026-11-30T15:30:00.072677+00:00",
   "records": [
     {
       "id": "10005624",
@@ -22571,6 +22571,146 @@
         {
           "status": "STORED",
           "observed_at": "2026-11-30T15:24:40.571788+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9977760",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9977760",
+      "tr_number": "2026-335644",
+      "license": "CXD0904 - WA",
+      "vin_masked": "*************6049",
+      "vin_last4": "6049",
+      "vehicle": "GRAY 2010 VOLKSWAGEN JETTA",
+      "towed_at_raw": "11/20/26, 3:20 AM",
+      "towed_by": "PPB",
+      "towed_from": "ST JOHNS BRG / NW BRIDGE AVE",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "STORED",
+      "tow_company": "21st Century-N Kerby",
+      "tow_company_address": "8510 N Kerby, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CXD0904",
+      "license_state": "WA",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-11-20T03:20:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-11-30T15:30:00.072677+00:00",
+      "last_seen_at": "2026-11-30T15:30:00.072677+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-11-30T15:30:00.072677+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9977742",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9977742",
+      "tr_number": "2026-54149",
+      "license": "492KRL - OR",
+      "vin_masked": "*************3913",
+      "vin_last4": "3913",
+      "vehicle": "WHITE 2011 CHRYSLER 300",
+      "towed_at_raw": "11/20/26, 3:10 AM",
+      "towed_by": "MCSO",
+      "towed_from": "NE FAIRVIEW PKWY / I84 FWY",
+      "reason_raw": "MCSO-INS INSURANCE (MCSO)",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "492KRL",
+      "license_state": "OR",
+      "agency": "MCSO",
+      "reason_category": "other",
+      "towed_at": "2026-11-20T03:10:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-11-30T15:30:00.072677+00:00",
+      "last_seen_at": "2026-11-30T15:30:00.072677+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-11-30T15:30:00.072677+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9977659",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9977659",
+      "tr_number": "2026-42053",
+      "license": "863NPN - OR",
+      "vin_masked": "*************3720",
+      "vin_last4": "3720",
+      "vehicle": "GREEN 2001 DODGE RAM",
+      "towed_at_raw": "11/20/26, 2:31 AM",
+      "towed_by": "PBOT-ABAN",
+      "towed_from": "24 NE Morris St",
+      "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "863NPN",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "abandoned",
+      "towed_at": "2026-11-20T02:31:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-11-30T15:30:00.072677+00:00",
+      "last_seen_at": "2026-11-30T15:30:00.072677+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-11-30T15:30:00.072677+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9977453",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9977453",
+      "tr_number": "2026-335579",
+      "license": "PDUH - OR",
+      "vin_masked": "*************2949",
+      "vin_last4": "2949",
+      "vehicle": "SILVER 2018 NISSAN LEAF",
+      "towed_at_raw": "11/20/26, 1:17 AM",
+      "towed_by": "PPB",
+      "towed_from": "2622 SE YAMHILL ST",
+      "reason_raw": "BLK (PPB) BLOCKING",
+      "status": "RELEASED",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "PDUH",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-11-20T01:17:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-11-30T15:30:00.072677+00:00",
+      "last_seen_at": "2026-11-30T15:30:00.072677+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-11-30T15:30:00.072677+00:00"
         }
       ]
     }
