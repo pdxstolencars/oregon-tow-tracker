@@ -80,6 +80,14 @@
       if (!q) return true;
       const searchFields = [r.license_plate, r.license_state, r.vehicle, r.towed_by, r.reason_raw, r.tr_number, r.id].map(norm);
       if (searchFields.some(s => s.includes(q))) return true;
+      // Search the ORIGINAL reported pickup address (not the tow yard).
+      // Direct matches handle a street number, street name, or complete address.
+      // Separate terms also match addresses with omitted directions or punctuation:
+      // e.g. "7354 86th" matches "7354 SE 86TH AVE".
+      const pickup = norm(r.towed_from);
+      if (pickup && pickup.includes(q)) return true;
+      const addressTerms = search.split(/[\s,/#-]+/).map(norm).filter(Boolean);
+      if (pickup && addressTerms.length > 1 && addressTerms.every(term => pickup.includes(term))) return true;
       // A full VIN is only a POSSIBLE suffix match if source reveals last four.
       if (r.vin && norm(r.vin).includes(q)) return true;
       if (r.vin_last4 && q.length >= 4 && (q === norm(r.vin_last4) || q.slice(-4) === norm(r.vin_last4))) return true;
@@ -115,7 +123,7 @@
       showMap(records);
       return;
     }
-    $('records').innerHTML = records.length ? records.slice(0,state.limit).map(card).join('') : '<div class="empty">No tow records match these filters. Try another plate, VIN suffix, or date range.</div>';
+    $('records').innerHTML = records.length ? records.slice(0,state.limit).map(card).join('') : '<div class="empty">No tow records match these filters. Try another plate, VIN suffix, pickup street/number, or date range.</div>';
     $('more').hidden = records.length <= state.limit;
     $('more').textContent = `Load more (${Math.min(records.length-state.limit,30)} next)`;
   }
