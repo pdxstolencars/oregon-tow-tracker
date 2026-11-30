@@ -16971,5 +16971,180 @@
         "observed_at": "2026-11-30T00:06:21.734385+00:00"
       }
     ]
+  },
+  "9983878": {
+    "id": "9983878",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9983878",
+    "tr_number": "2026-337481",
+    "license": "1AMR46V - ID",
+    "vin_masked": "*************5945",
+    "vin_last4": "5945",
+    "vehicle": "WHITE 2010 CHRYSLER 300",
+    "towed_at_raw": "11/21/26, 11:50 PM",
+    "towed_by": "PPB",
+    "towed_from": "125 NW 4TH AVE",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "STORED",
+    "tow_company": "21st Century-N Kerby",
+    "tow_company_address": "8510 N Kerby, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "1AMR46V",
+    "license_state": "ID",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-11-21T23:50:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-11-30T00:11:35.075354+00:00",
+    "last_seen_at": "2026-11-30T00:11:35.075354+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-11-30T00:11:35.075354+00:00"
+      }
+    ]
+  },
+  "9983786": {
+    "id": "9983786",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9983786",
+    "tr_number": "2026-337404",
+    "license": "ZDZ205 - OR",
+    "vin_masked": "*************2779",
+    "vin_last4": "2779",
+    "vehicle": "BLUE 2002 TOYOTA HIGHLANDER",
+    "towed_at_raw": "11/21/26, 11:25 PM",
+    "towed_by": "PPB",
+    "towed_from": "7435 SE 52ND AVE",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "RELEASED",
+    "tow_company": "Elite - 5838 SE 111th",
+    "tow_company_address": "5838 SE 111th Ave, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "ZDZ205",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-11-21T23:25:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-11-30T00:11:35.075354+00:00",
+    "last_seen_at": "2026-11-30T00:11:35.075354+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-11-30T00:11:35.075354+00:00"
+      }
+    ]
+  },
+  "9983773": {
+    "id": "9983773",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9983773",
+    "tr_number": "2026-337404",
+    "license": "523JPM - OR",
+    "vin_masked": "*************5577",
+    "vin_last4": "5577",
+    "vehicle": "GREEN 2017 SUBARU FORESTER",
+    "towed_at_raw": "11/21/26, 11:21 PM",
+    "towed_by": "PPB",
+    "towed_from": "7321 SE 52ND AVE",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "RELEASED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "523JPM",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-11-21T23:21:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-11-30T00:11:35.075354+00:00",
+    "last_seen_at": "2026-11-30T00:11:35.075354+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-11-30T00:11:35.075354+00:00"
+      }
+    ]
+  },
+  "9983603": {
+    "id": "9983603",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9983603",
+    "tr_number": "2026-54405",
+    "license": "BZY0268 - WA",
+    "vin_masked": "*************0080",
+    "vin_last4": "0080",
+    "vehicle": "BLACK 2007 SUZUKI OTHER",
+    "towed_at_raw": "11/21/26, 10:24 PM",
+    "towed_by": "MCSO",
+    "towed_from": "NE 223RD AVE / NE SANDY BLVD",
+    "reason_raw": "MCSO-PRVT PRIVATE",
+    "status": "STORED",
+    "tow_company": "NWNTR-10721 NE Simpson St",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "BZY0268",
+    "license_state": "WA",
+    "agency": "MCSO",
+    "reason_category": "other",
+    "towed_at": "2026-11-21T22:24:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-11-30T00:11:35.075354+00:00",
+    "last_seen_at": "2026-11-30T00:11:35.075354+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-11-30T00:11:35.075354+00:00"
+      }
+    ]
+  },
+  "9983565": {
+    "id": "9983565",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9983565",
+    "tr_number": "2026-337394",
+    "license": "UO00605 - OR",
+    "vin_masked": "*************6612",
+    "vin_last4": "6612",
+    "vehicle": "GRAY 2005 ACURA TL",
+    "towed_at_raw": "11/21/26, 10:14 PM",
+    "towed_by": "PPB",
+    "towed_from": "400 W BURNSIDE ST",
+    "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+    "status": "STORED",
+    "tow_company": "Elite - 1550 NW Kearney",
+    "tow_company_address": "1550 NW Kearney St, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "UO00605",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-11-21T22:14:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-11-30T00:11:35.075354+00:00",
+    "last_seen_at": "2026-11-30T00:11:35.075354+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-11-30T00:11:35.075354+00:00"
+      }
+    ]
   }
 }
