@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T15:00:57.556072+00:00",
+  "generated_at": "2026-11-30T15:06:14.937703+00:00",
   "records": [
     {
       "id": "10005624",
@@ -22221,6 +22221,181 @@
         {
           "status": "STORED",
           "observed_at": "2026-11-30T15:00:57.556072+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9978414",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9978414",
+      "tr_number": "2026-121291",
+      "license": "419QAA - OR",
+      "vin_masked": "*************1621",
+      "vin_last4": "1621",
+      "vehicle": "GREEN 1997 SUBARU LEGACY",
+      "towed_at_raw": "11/20/26, 9:20 AM",
+      "towed_by": "ODOT",
+      "towed_from": "I-5 S",
+      "reason_raw": "ODOT-HAZ HAZARD (ODOT)",
+      "status": "STORED",
+      "tow_company": "SGTTC-1625 NW Raleigh St",
+      "tow_company_address": "1625 NW Raleigh St, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "419QAA",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "traffic",
+      "towed_at": "2026-11-20T09:20:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-11-30T15:06:14.937703+00:00",
+      "last_seen_at": "2026-11-30T15:06:14.937703+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-11-30T15:06:14.937703+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9978369",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9978369",
+      "tr_number": "2026-11-1704",
+      "license": "D14839G - WA",
+      "vin_masked": "*************4506",
+      "vin_last4": "4506",
+      "vehicle": "WHITE 1998 CHEVROLET ASTRO VAN",
+      "towed_at_raw": "11/20/26, 9:04 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "NE 28th Ave",
+      "reason_raw": "FREE (88) FREE PASSAGE (16.20.120E/PE)",
+      "status": "STORED",
+      "tow_company": "SPEED14333 NE Whitaker Way",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "D14839G",
+      "license_state": "WA",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-11-20T09:04:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-11-30T15:06:14.937703+00:00",
+      "last_seen_at": "2026-11-30T15:06:14.937703+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-11-30T15:06:14.937703+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9978338",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9978338",
+      "tr_number": "2026-11-1706",
+      "license": "NSK986 - MN",
+      "vin_masked": "*************4208",
+      "vin_last4": "4208",
+      "vehicle": "GRAY 2015 HONDA CRV",
+      "towed_at_raw": "11/20/26, 8:53 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "3423 SW 14th Ave",
+      "reason_raw": "NPA (35) NO PARKING ANYTIME (16.20.210/PE)",
+      "status": "RELEASED",
+      "tow_company": "Sergeant's Towing Corporation",
+      "tow_company_address": "480 SE Market St, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NSK986",
+      "license_state": "MN",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-11-20T08:53:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-11-30T15:06:14.937703+00:00",
+      "last_seen_at": "2026-11-30T15:06:14.937703+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-11-30T15:06:14.937703+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9978330",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9978330",
+      "tr_number": "2026-02273",
+      "license": "E302250 - OR",
+      "vin_masked": "*************4348",
+      "vin_last4": "4348",
+      "vehicle": "BLACK 2025 FORD EXPLORER",
+      "towed_at_raw": "11/20/26, 8:47 AM",
+      "towed_by": "AGENCY TOW",
+      "towed_from": "Professional Auto Body & Paint",
+      "reason_raw": "BRKDWN/RECOV/ACCDNT FLEET-BRKDWN/RECOV/ACCDNT",
+      "status": "Please call",
+      "tow_company": "",
+      "tow_company_address": "1999 E Powell Blvd, Gresham, OR",
+      "tow_company_phone": "",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "E302250",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "other",
+      "towed_at": "2026-11-20T08:47:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-11-30T15:06:14.937703+00:00",
+      "last_seen_at": "2026-11-30T15:06:14.937703+00:00",
+      "status_history": [
+        {
+          "status": "Please call",
+          "observed_at": "2026-11-30T15:06:14.937703+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9978252",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9978252",
+      "tr_number": "2026-11-1701",
+      "license": "8VRJ663 - CA",
+      "vin_masked": "*************0891",
+      "vin_last4": "0891",
+      "vehicle": "RED 2015 LEXUS IS",
+      "towed_at_raw": "11/20/26, 8:13 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "NW Everett St",
+      "reason_raw": "NPA (35) NO PARKING ANYTIME (16.20.210/PE)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "8VRJ663",
+      "license_state": "CA",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-11-20T08:13:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-11-30T15:06:14.937703+00:00",
+      "last_seen_at": "2026-11-30T15:06:14.937703+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-11-30T15:06:14.937703+00:00"
         }
       ]
     }
