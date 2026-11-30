@@ -24496,5 +24496,180 @@
         "observed_at": "2026-11-30T17:19:03.993294+00:00"
       }
     ]
+  },
+  "10006020": {
+    "id": "10006020",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10006020",
+    "tr_number": "2026-23220",
+    "license": "180PEM - OR",
+    "vin_masked": "*************2929",
+    "vin_last4": "2929",
+    "vehicle": "WHITE 2023 TESLA MODEL Y",
+    "towed_at_raw": "11/30/26, 9:12 AM",
+    "towed_by": "PORT POLICE",
+    "towed_from": "NE Airport Way",
+    "reason_raw": "PORT-COURTESY PORT COURTESY",
+    "status": "TOW COMPLETED",
+    "tow_company": "Speed's Towing",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "180PEM",
+    "license_state": "OR",
+    "agency": "PORT_POLICE",
+    "reason_category": "other",
+    "towed_at": "2026-11-30T09:12:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-11-30T17:21:32.260687+00:00",
+    "last_seen_at": "2026-11-30T17:21:32.260687+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-11-30T17:21:32.260687+00:00"
+      }
+    ]
+  },
+  "10006004": {
+    "id": "10006004",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10006004",
+    "tr_number": "2026-55640",
+    "license": "012MZV - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "GRAY MAZDA",
+    "towed_at_raw": "11/30/26, 9:06 AM",
+    "towed_by": "MCSO",
+    "towed_from": "WB I84 FWY AT / MP26",
+    "reason_raw": "MCSO-OTHER OTHER (MCSO)",
+    "status": "TOW COMPLETED",
+    "tow_company": "Northwestern Towing & Recovery",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "012MZV",
+    "license_state": "OR",
+    "agency": "MCSO",
+    "reason_category": "other",
+    "towed_at": "2026-11-30T09:06:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-11-30T17:21:32.260687+00:00",
+    "last_seen_at": "2026-11-30T17:21:32.260687+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-11-30T17:21:32.260687+00:00"
+      }
+    ]
+  },
+  "10006001": {
+    "id": "10006001",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10006001",
+    "tr_number": "2026-344705",
+    "license": "BUV6297 - WA",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "GREEN SUBARU",
+    "towed_at_raw": "11/30/26, 9:05 AM",
+    "towed_by": "PPB",
+    "towed_from": "N CECELIA ST / N MACRUM AVE",
+    "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+    "status": "TOW COMPLETED",
+    "tow_company": "Newhouse & Hutchins Towing and Recovery",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "BUV6297",
+    "license_state": "WA",
+    "agency": "PPB",
+    "reason_category": "stolen_recovery",
+    "towed_at": "2026-11-30T09:05:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-11-30T17:21:32.260687+00:00",
+    "last_seen_at": "2026-11-30T17:21:32.260687+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-11-30T17:21:32.260687+00:00"
+      }
+    ]
+  },
+  "10005987": {
+    "id": "10005987",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10005987",
+    "tr_number": "2026-17290",
+    "license": "SFEM22 - FL",
+    "vin_masked": "*************1602",
+    "vin_last4": "1602",
+    "vehicle": "BLACK 2026 CHEVROLET TRAX",
+    "towed_at_raw": "11/30/26, 9:00 AM",
+    "towed_by": "STREETCAR",
+    "towed_from": "SW Taylor St",
+    "reason_raw": "STREETCAR STREETCAR RIGHT OF WAY",
+    "status": "STORED",
+    "tow_company": "21st Century-N Kerby",
+    "tow_company_address": "8510 N Kerby, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "SFEM22",
+    "license_state": "FL",
+    "agency": "OTHER",
+    "reason_category": "other",
+    "towed_at": "2026-11-30T09:00:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-11-30T17:21:32.260687+00:00",
+    "last_seen_at": "2026-11-30T17:21:32.260687+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-11-30T17:21:32.260687+00:00"
+      }
+    ]
+  },
+  "10005931": {
+    "id": "10005931",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10005931",
+    "tr_number": "2026-49902",
+    "license": "833CPV - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "BLUE VOLKSWAGEN",
+    "towed_at_raw": "11/30/26, 8:40 AM",
+    "towed_by": "PBOT-ABAN",
+    "towed_from": "2208 SE Ankeny St",
+    "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+    "status": "TOW COMPLETED",
+    "tow_company": "Sergeant's Towing Corporation",
+    "tow_company_address": "480 SE Market St, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "833CPV",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "abandoned",
+    "towed_at": "2026-11-30T08:40:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-11-30T17:21:32.260687+00:00",
+    "last_seen_at": "2026-11-30T17:21:32.260687+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-11-30T17:21:32.260687+00:00"
+      }
+    ]
   }
 }
