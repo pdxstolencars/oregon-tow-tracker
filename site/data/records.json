@@ -1,6 +1,41 @@
 {
-  "generated_at": "2026-11-30T14:15:00.827239+00:00",
+  "generated_at": "2026-11-30T14:23:51.710591+00:00",
   "records": [
+    {
+      "id": "10005143",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10005143",
+      "tr_number": "2026-344485",
+      "license": "590MKB - OR",
+      "vin_masked": "*************8159",
+      "vin_last4": "8159",
+      "vehicle": "BLACK 2017 NISSAN LEAF",
+      "towed_at_raw": "11/30/26, 12:59 AM",
+      "towed_by": "PPB",
+      "towed_from": "4810 NE SANDY BLVD",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "STORED",
+      "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "590MKB",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-30T00:59:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-11-30T14:23:51.710591+00:00",
+      "last_seen_at": "2026-11-30T14:23:51.710591+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-11-30T14:23:51.710591+00:00"
+        }
+      ]
+    },
     {
       "id": "10004855",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10004855",
@@ -33,6 +68,111 @@
         {
           "status": "STORED",
           "observed_at": "2026-11-30T14:15:00.827239+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10004962",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10004962",
+      "tr_number": "2026-344444",
+      "license": "165JCS - OR",
+      "vin_masked": "*************0164",
+      "vin_last4": "0164",
+      "vehicle": "WHITE 2008 NISSAN 350Z",
+      "towed_at_raw": "11/29/26, 11:40 PM",
+      "towed_by": "PPB",
+      "towed_from": "WB SUNSET HWY AT / EXIT 72 & ZOO",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "STORED",
+      "tow_company": "21st Century-N Kerby",
+      "tow_company_address": "8510 N Kerby, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "165JCS",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-29T23:40:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-11-30T14:23:51.710591+00:00",
+      "last_seen_at": "2026-11-30T14:23:51.710591+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-11-30T14:23:51.710591+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10004957",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10004957",
+      "tr_number": "2026-11-2304",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************6816",
+      "vin_last4": "6816",
+      "vehicle": "SILVER 2017 SUBARU WRX",
+      "towed_at_raw": "11/29/26, 11:38 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "15416 SE Stark St",
+      "reason_raw": "ILPK-HR (23) HANDICAP RAMP (16.20.130D/PE)",
+      "status": "STORED",
+      "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-11-29T23:38:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-11-30T14:23:51.710591+00:00",
+      "last_seen_at": "2026-11-30T14:23:51.710591+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-11-30T14:23:51.710591+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10004870",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10004870",
+      "tr_number": "2026-344401",
+      "license": "221RAE - OR",
+      "vin_masked": "*************5517",
+      "vin_last4": "5517",
+      "vehicle": "BLUE 2011 TOYOTA RAV4",
+      "towed_at_raw": "11/29/26, 10:57 PM",
+      "towed_by": "PPB",
+      "towed_from": "4341 NE HALSEY ST",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "221RAE",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-29T22:57:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-11-30T14:23:51.710591+00:00",
+      "last_seen_at": "2026-11-30T14:23:51.710591+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-11-30T14:23:51.710591+00:00"
         }
       ]
     },
