@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T03:21:15.172289+00:00",
+  "generated_at": "2026-11-30T03:50:46.205395+00:00",
   "records": [
     {
       "id": "10004383",
@@ -19001,6 +19001,76 @@
         {
           "status": "Please call +15039220004",
           "observed_at": "2026-11-30T00:46:37.844146+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9981652",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9981652",
+      "tr_number": "2026-336765",
+      "license": "D54628H - WA",
+      "vin_masked": "*************5706",
+      "vin_last4": "5706",
+      "vehicle": "RED 1996 FORD F150",
+      "towed_at_raw": "11/21/26, 5:31 AM",
+      "towed_by": "PPB",
+      "towed_from": "NB I5 FWY SO / EXIT 303 & N KILLINGSWORTH ST",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "D54628H",
+      "license_state": "WA",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-21T05:31:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-11-30T03:50:46.205395+00:00",
+      "last_seen_at": "2026-11-30T03:50:46.205395+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-11-30T03:50:46.205395+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9981487",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9981487",
+      "tr_number": "2026-336713",
+      "license": "103QUH - OR",
+      "vin_masked": "*************3545",
+      "vin_last4": "3545",
+      "vehicle": "WHITE 2013 NISSAN LEAF",
+      "towed_at_raw": "11/21/26, 3:44 AM",
+      "towed_by": "PPB",
+      "towed_from": "NE 162ND AVE / E BURNSIDE ST",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "STORED",
+      "tow_company": "SGTTC-1625 NW Raleigh St",
+      "tow_company_address": "1625 NW Raleigh St, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "103QUH",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-11-21T03:44:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-11-30T03:50:46.205395+00:00",
+      "last_seen_at": "2026-11-30T03:50:46.205395+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-11-30T03:50:46.205395+00:00"
         }
       ]
     },
