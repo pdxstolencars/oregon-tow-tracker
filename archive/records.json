@@ -21591,5 +21591,75 @@
         "observed_at": "2026-11-30T14:29:20.637649+00:00"
       }
     ]
+  },
+  "10005624": {
+    "id": "10005624",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10005624",
+    "tr_number": "2026-344636",
+    "license": "NOPLTS - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "SILVER TOYOTA",
+    "towed_at_raw": "11/30/26, 6:24 AM",
+    "towed_by": "PPB",
+    "towed_from": "SE 122ND AVE / SE STARK ST",
+    "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+    "status": "TOW COMPLETED",
+    "tow_company": "Newhouse & Hutchins Towing and Recovery",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NOPLTS",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-11-30T06:24:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-11-30T14:31:29.538215+00:00",
+    "last_seen_at": "2026-11-30T14:31:29.538215+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-11-30T14:31:29.538215+00:00"
+      }
+    ]
+  },
+  "10005557": {
+    "id": "10005557",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10005557",
+    "tr_number": "2026-344610",
+    "license": "740QNJ - OR",
+    "vin_masked": "*************5806",
+    "vin_last4": "5806",
+    "vehicle": "BROWN 2006 CHRYSLER 300",
+    "towed_at_raw": "11/30/26, 5:38 AM",
+    "towed_by": "PPB",
+    "towed_from": "16222 SE STARK ST",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "STORED",
+    "tow_company": "NWNTR-10721 NE Simpson St",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "740QNJ",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-11-30T05:38:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-11-30T14:31:29.538215+00:00",
+    "last_seen_at": "2026-11-30T14:31:29.538215+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-11-30T14:31:29.538215+00:00"
+      }
+    ]
   }
 }
