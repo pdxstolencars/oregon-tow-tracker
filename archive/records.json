@@ -22396,5 +22396,180 @@
         "observed_at": "2026-11-30T15:06:14.937703+00:00"
       }
     ]
+  },
+  "9978068": {
+    "id": "9978068",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9978068",
+    "tr_number": "2026-335764",
+    "license": "635PMC - OR",
+    "vin_masked": "*************1253",
+    "vin_last4": "1253",
+    "vehicle": "WHITE 2010 VOLKSWAGEN JETTA",
+    "towed_at_raw": "11/20/26, 6:51 AM",
+    "towed_by": "PPB",
+    "towed_from": "EB SUNSET HWY EO / CANYON TUNNEL",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "STORED",
+    "tow_company": "21st Century-N Kerby",
+    "tow_company_address": "8510 N Kerby, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "635PMC",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-11-20T06:51:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-11-30T15:24:40.571788+00:00",
+    "last_seen_at": "2026-11-30T15:24:40.571788+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-11-30T15:24:40.571788+00:00"
+      }
+    ]
+  },
+  "9977981": {
+    "id": "9977981",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9977981",
+    "tr_number": "2026-335719",
+    "license": "530QPG - OR",
+    "vin_masked": "*************6992",
+    "vin_last4": "6992",
+    "vehicle": "WHITE 2017 HONDA CIVIC",
+    "towed_at_raw": "11/20/26, 6:04 AM",
+    "towed_by": "PPB",
+    "towed_from": "N PITTSBURG AVE / N CRAWFORD ST",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "Please call",
+    "tow_company": "N PITTSBURG AVE / N CRAWFORD ST, Portland, OR",
+    "tow_company_address": "",
+    "tow_company_phone": "",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "530QPG",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-11-20T06:04:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_agency_only",
+    "first_seen_at": "2026-11-30T15:24:40.571788+00:00",
+    "last_seen_at": "2026-11-30T15:24:40.571788+00:00",
+    "status_history": [
+      {
+        "status": "Please call",
+        "observed_at": "2026-11-30T15:24:40.571788+00:00"
+      }
+    ]
+  },
+  "9977955": {
+    "id": "9977955",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9977955",
+    "tr_number": "2026-335735",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************0172",
+    "vin_last4": "0172",
+    "vehicle": "GREEN 2022 KAWASAKI OTHER",
+    "towed_at_raw": "11/20/26, 5:42 AM",
+    "towed_by": "PPB",
+    "towed_from": "NW 6TH AVE / NW FLANDERS ST",
+    "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+    "status": "RELEASED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PPB",
+    "reason_category": "stolen_recovery",
+    "towed_at": "2026-11-20T05:42:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-11-30T15:24:40.571788+00:00",
+    "last_seen_at": "2026-11-30T15:24:40.571788+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-11-30T15:24:40.571788+00:00"
+      }
+    ]
+  },
+  "9977840": {
+    "id": "9977840",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9977840",
+    "tr_number": "P3881742",
+    "license": "584JWR - OR",
+    "vin_masked": "*************8446",
+    "vin_last4": "8446",
+    "vehicle": "GRAY 2005 HONDA CRV",
+    "towed_at_raw": "11/20/26, 4:01 AM",
+    "towed_by": "PPI",
+    "towed_from": "110 N Tomahawk Island Dr",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15034548300",
+    "tow_company": "EXECUTIVE TOWING",
+    "tow_company_address": "14330 Ne Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15034548300",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "584JWR",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-11-20T04:01:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-11-30T15:24:40.571788+00:00",
+    "last_seen_at": "2026-11-30T15:24:40.571788+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15034548300",
+        "observed_at": "2026-11-30T15:24:40.571788+00:00"
+      }
+    ]
+  },
+  "9977774": {
+    "id": "9977774",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9977774",
+    "tr_number": "2026-54148",
+    "license": "598NUC - OR",
+    "vin_masked": "*************8327",
+    "vin_last4": "8327",
+    "vehicle": "WHITE 2015 KIA RIO",
+    "towed_at_raw": "11/20/26, 3:24 AM",
+    "towed_by": "MCSO",
+    "towed_from": "23415 NE GLISAN ST",
+    "reason_raw": "MCSO-HAZ HAZARD (MCSO)",
+    "status": "STORED",
+    "tow_company": "NWNTR-10721 NE Simpson St",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "598NUC",
+    "license_state": "OR",
+    "agency": "MCSO",
+    "reason_category": "traffic",
+    "towed_at": "2026-11-20T03:24:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-11-30T15:24:40.571788+00:00",
+    "last_seen_at": "2026-11-30T15:24:40.571788+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-11-30T15:24:40.571788+00:00"
+      }
+    ]
   }
 }
