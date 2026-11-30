@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T00:22:45.708195+00:00",
+  "generated_at": "2026-11-30T00:28:51.520287+00:00",
   "records": [
     {
       "id": "10003984",
@@ -17986,6 +17986,111 @@
         {
           "status": "STORED",
           "observed_at": "2026-11-30T00:22:45.708195+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9982688",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9982688",
+      "tr_number": "P3883922",
+      "license": "567FTS - OR",
+      "vin_masked": "*************0344",
+      "vin_last4": "0344",
+      "vehicle": "BLUE 2011 SUBARU FORESTER",
+      "towed_at_raw": "11/21/26, 3:47 PM",
+      "towed_by": "PPI",
+      "towed_from": "1055 N HARBOUR SKY",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15037245305",
+      "tow_company": "RIVERCITY RECOVERY",
+      "tow_company_address": "1551 NW KEARNEY ST, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "567FTS",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-11-21T15:47:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-11-30T00:28:51.520287+00:00",
+      "last_seen_at": "2026-11-30T00:28:51.520287+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15037245305",
+          "observed_at": "2026-11-30T00:28:51.520287+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9982602",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9982602",
+      "tr_number": "P3883888",
+      "license": "CHC6903 - OR",
+      "vin_masked": "*************9038",
+      "vin_last4": "9038",
+      "vehicle": "GRAY 2013 DODGE CHARGER",
+      "towed_at_raw": "11/21/26, 3:28 PM",
+      "towed_by": "PPI",
+      "towed_from": "3611 SE 28th Ave",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15034548300",
+      "tow_company": "EXECUTIVE TOWING",
+      "tow_company_address": "14330 Ne Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15034548300",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CHC6903",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-11-21T15:28:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-11-30T00:28:51.520287+00:00",
+      "last_seen_at": "2026-11-30T00:28:51.520287+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15034548300",
+          "observed_at": "2026-11-30T00:28:51.520287+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9982538",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9982538",
+      "tr_number": "2026-11-1801",
+      "license": "231QMU - OR",
+      "vin_masked": "*************3588",
+      "vin_last4": "3588",
+      "vehicle": "BLACK 1997 DODGE RAM",
+      "towed_at_raw": "11/21/26, 2:57 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "3737 SE Caruthers St",
+      "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "231QMU",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-11-21T14:57:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-11-30T00:28:51.520287+00:00",
+      "last_seen_at": "2026-11-30T00:28:51.520287+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-11-30T00:28:51.520287+00:00"
         }
       ]
     },
