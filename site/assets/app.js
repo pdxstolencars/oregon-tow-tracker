@@ -161,7 +161,9 @@
   function fallbackMap(records, message) {
     $('map').innerHTML = `<div class="map-message"><div style="font-size:40px">⌖</div><strong>Google Maps integration</strong><p>${html(message)}</p></div>`;
     const locations = records.filter(r=>r.towed_from).slice(0,100);
-    $('mapFallback').innerHTML = locations.length ? `<strong>${state.tab === 'stolenMap' ? 'Recovered / possible stolen' : 'Tow'} locations in Google Maps</strong>${locations.map(r=>`<div class="map-link-row">${html(r.vehicle)} · ${html(label[r.reason_category] || 'Tow')} · ${html(showDate(r))} · ${mapAnchor(r.towed_from, r)}</div>`).join('')}` : 'No tow pickup locations available for this selection.';
+    $('mapFallback').innerHTML = locations.length ? `<strong>${state.tab === 'stolenMap' ? 'Recovered / possible stolen' : 'Tow'} locations in Google Maps</strong>
+      <p class="map-link-help">Select a vehicle to view its full tow details and available history. Select Google Maps to open its reported pickup location.</p>
+      ${locations.map(r=>`<div class="map-link-row"><button type="button" class="map-vehicle-button" data-history="${html(r.id)}" aria-label="View tow details for ${html(r.vehicle || 'Unknown vehicle')}">${html(r.vehicle || 'Unknown vehicle')}</button> · ${html(label[r.reason_category] || 'Tow')} · ${html(showDate(r))} · ${mapAnchor(r.towed_from, r)}</div>`).join('')}` : 'No tow pickup locations available for this selection.';
   }
   function googleReady(records) {
     const mapEl = $('map');
@@ -181,7 +183,7 @@
     }
     function addPin(position,r){
       const marker=new google.maps.Marker({position,map,title:`${r.vehicle} — ${r.towed_from}`});
-      const info=new google.maps.InfoWindow({content:`<strong>${html(r.vehicle)}</strong><p>${html(label[r.reason_category] || 'Tow')} · ${html(showDate(r))}</p><p>${html(r.reason_raw)}</p><p>Reported pickup: ${html(r.towed_from)}</p><p>${mapAnchor(r.towed_from, r)}</p>`});
+      const info=new google.maps.InfoWindow({content:`<strong>${html(r.vehicle || 'Unknown vehicle')}</strong><p>${html(label[r.reason_category] || 'Tow')} · ${html(showDate(r))}</p><p>${html(r.reason_raw)}</p><p>Reported pickup: ${html(r.towed_from)}</p><p><button type="button" class="map-vehicle-button" data-history="${html(r.id)}">View vehicle details &amp; tow history →</button></p><p>${mapAnchor(r.towed_from, r)}</p>`});
       marker.addListener('click',()=>info.open({anchor:marker,map}));bounds.extend(position);pinCount++;if(pinCount>1)map.fitBounds(bounds);else map.setCenter(position);
     }
     // Geocode conservatively to avoid quota spikes; do not infer stolen location from the yard.
@@ -245,7 +247,12 @@
     $('more').addEventListener('click',()=>{state.limit+=30;render();});
     $('exportStolenCsv').addEventListener('click',exportStolenCsv);
     document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>{state.tab=b.dataset.tab;state.limit=30;render();}));
-    $('records').addEventListener('click',e=>{const b=e.target.closest('[data-history]');if(b)showHistory(b.dataset.history);});
+    // Shared delegated handler: cards, map list rows, and Google Maps info windows
+    // all open the exact same existing tow-history dialog.
+    document.addEventListener('click',e=>{
+      const b=e.target.closest('[data-history]');
+      if(b) showHistory(b.dataset.history);
+    });
     $('closeDetail').addEventListener('click',closeHistory);
     $('detailModal').addEventListener('click',e=>{if(e.target.dataset.close)closeHistory();});
     window.addEventListener('keydown',e=>{if(e.key==='Escape')closeHistory();});
