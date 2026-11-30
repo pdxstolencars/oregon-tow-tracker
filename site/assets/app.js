@@ -41,6 +41,8 @@
   const mapAnchor = (value, r) => value ? `<a href="${html(mapsLink(r ? mapQuery(r) : value))}" target="_blank" rel="noopener noreferrer">Google Maps ↗</a>` : '<span class="muted">Location not supplied</span>';
   const isMapTab = () => state.tab === 'map' || state.tab === 'stolenMap';
   const isStolenRelated = r => r.reason_category === 'stolen_recovery' || r.reason_category === 'possible_stolen';
+  // Evidence is a Reason dropdown filter, not a separate classification: keep stolen counts unchanged.
+  const isEvidenceTow = r => /\bEVID(?:ENCE)?\b|\b(?:INVESTIGATIVE|INVESTIGATION)\s+HOLD\b/i.test([r.reason_raw || '', r.status || ''].join(' '));
   function displayedCategory(r) {
     // Backward compatibility: older published JSON categorized POSSSTLN as needs_review.
     // Explicitly negative wording never establishes possible theft.
@@ -72,7 +74,8 @@
     const reason = (state.tab === 'stolen' || state.tab === 'stolenMap') ? 'stolen_related' : $('reason').value;
     return state.records.filter(r => {
       if (reason === 'stolen_related' && !isStolenRelated(r)) return false;
-      if (reason !== 'all' && reason !== 'stolen_related' && r.reason_category !== reason) return false;
+      if (reason === 'evidence_hold' && !isEvidenceTow(r)) return false;
+      if (reason !== 'all' && reason !== 'stolen_related' && reason !== 'evidence_hold' && r.reason_category !== reason) return false;
       if ($('agency').value !== 'all' && r.agency !== $('agency').value) return false;
       const date = (r.towed_at||'').slice(0,10);
       if (from && (!date || date < from)) return false;
