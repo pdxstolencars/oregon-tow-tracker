@@ -23481,5 +23481,75 @@
         "observed_at": "2026-11-30T16:30:27.561964+00:00"
       }
     ]
+  },
+  "10005894": {
+    "id": "10005894",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10005894",
+    "tr_number": "2026-124833",
+    "license": "594QHR - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "WHITE MAZDA 3",
+    "towed_at_raw": "11/30/26, 8:24 AM",
+    "towed_by": "ODOT",
+    "towed_from": "SE Tacoma St",
+    "reason_raw": "ODOT-HAZ HAZARD (ODOT)",
+    "status": "TOW COMPLETED",
+    "tow_company": "Speed's Towing",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "594QHR",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "traffic",
+    "towed_at": "2026-11-30T08:24:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-11-30T16:35:23.873777+00:00",
+    "last_seen_at": "2026-11-30T16:35:23.873777+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-11-30T16:35:23.873777+00:00"
+      }
+    ]
+  },
+  "10005675": {
+    "id": "10005675",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10005675",
+    "tr_number": "2026-344644",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************5310",
+    "vin_last4": "5310",
+    "vehicle": "WHITE 2010 CHEVROLET MALIBU",
+    "towed_at_raw": "11/30/26, 6:54 AM",
+    "towed_by": "PPB",
+    "towed_from": "NW BROADWAY / NW IRVING ST",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "STORED",
+    "tow_company": "SGTTC-1625 NW Raleigh St",
+    "tow_company_address": "1625 NW Raleigh St, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-11-30T06:54:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-11-30T16:35:23.873777+00:00",
+    "last_seen_at": "2026-11-30T16:35:23.873777+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-11-30T16:35:23.873777+00:00"
+      }
+    ]
   }
 }
