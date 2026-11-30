@@ -25,6 +25,11 @@
     .map-export-panel a{font-size:13px;white-space:nowrap}
     .map-export-panel button{white-space:normal}
 
+    /* Keep the two map actions distinct: site details vs external Google Maps. */
+    .map-vehicle-button{appearance:none;background:none;border:0;padding:0;margin:0;color:#87c5ff;font:inherit;font-weight:700;line-height:inherit;text-align:left;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+    .map-vehicle-button:hover{color:#c4e3ff}
+    .map-vehicle-button:focus-visible{outline:2px solid #87c5ff;outline-offset:3px;border-radius:2px}
+    .map-link-help{margin:7px 0 12px;font-size:13px;color:var(--muted)}
   </style>
 </head>
 <body>
@@ -81,6 +86,6 @@
   </main>
 </div>
 <div id="detailModal" class="modal" hidden><div class="modal-backdrop" data-close="true"></div><section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="detailTitle"><div class="modal-top"><span class="eyebrow" id="detailTitle">VEHICLE TOW HISTORY</span><button id="closeDetail" class="close" aria-label="Close vehicle history">×</button></div><div id="detailContent"></div></section></div>
-<script src="config.js"></script><script src="assets/app.js" defer></script>
+<script src="config.js"></script><script src="assets/app.js?v=details-d09e382ec06e" defer></script>
 </body>
 </html>
