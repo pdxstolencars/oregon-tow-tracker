@@ -25966,5 +25966,145 @@
         "observed_at": "2026-12-01T02:36:15.820211+00:00"
       }
     ]
+  },
+  "10007565": {
+    "id": "10007565",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10007565",
+    "tr_number": "2026-55742",
+    "license": "759MSF - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "RED HYUNDAI",
+    "towed_at_raw": "11/30/26, 6:56 PM",
+    "towed_by": "MCSO",
+    "towed_from": "W HISTORIC COLUMBIA RIVER HWY / NW 257TH AVE",
+    "reason_raw": "MCSO-PRVT PRIVATE",
+    "status": "TOW COMPLETED",
+    "tow_company": "Northwestern Towing & Recovery",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "759MSF",
+    "license_state": "OR",
+    "agency": "MCSO",
+    "reason_category": "other",
+    "towed_at": "2026-11-30T18:56:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-01T03:26:52.282819+00:00",
+    "last_seen_at": "2026-12-01T03:26:52.282819+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-01T03:26:52.282819+00:00"
+      }
+    ]
+  },
+  "10007526": {
+    "id": "10007526",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10007526",
+    "tr_number": "P3895450",
+    "license": "193GYF - OR",
+    "vin_masked": "*************8241",
+    "vin_last4": "8241",
+    "vehicle": "SILVER 2005 NISSAN ALTIMA",
+    "towed_at_raw": "11/30/26, 4:20 PM",
+    "towed_by": "PPI",
+    "towed_from": "650 se 162nd",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15032837788",
+    "tow_company": "21ST CENTURY TOWING",
+    "tow_company_address": "8510 N Kerby Ave, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "193GYF",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-11-30T16:20:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-01T03:26:52.282819+00:00",
+    "last_seen_at": "2026-12-01T03:26:52.282819+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15032837788",
+        "observed_at": "2026-12-01T03:26:52.282819+00:00"
+      }
+    ]
+  },
+  "10007525": {
+    "id": "10007525",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10007525",
+    "tr_number": "2026-49662",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************4397",
+    "vin_last4": "4397",
+    "vehicle": "GRAY 1981 MERCEDES 300D",
+    "towed_at_raw": "11/30/26, 6:39 PM",
+    "towed_by": "PBOT-ABAN",
+    "towed_from": "534 SE 37th Ave",
+    "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+    "status": "TOW COMPLETED",
+    "tow_company": "Speed's Towing",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PBOT",
+    "reason_category": "abandoned",
+    "towed_at": "2026-11-30T18:39:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-01T03:26:52.282819+00:00",
+    "last_seen_at": "2026-12-01T03:26:52.282819+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-01T03:26:52.282819+00:00"
+      }
+    ]
+  },
+  "10007515": {
+    "id": "10007515",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10007515",
+    "tr_number": "P3895447",
+    "license": "VAX637 - OR",
+    "vin_masked": "*************6439",
+    "vin_last4": "6439",
+    "vehicle": "WHITE 1996 BUICK CENTURY",
+    "towed_at_raw": "11/30/26, 5:49 PM",
+    "towed_by": "PPI",
+    "towed_from": "650 se 162nd Ave",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15032837788",
+    "tow_company": "21ST CENTURY TOWING",
+    "tow_company_address": "8510 N Kerby Ave, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "VAX637",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-11-30T17:49:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-01T03:26:52.282819+00:00",
+    "last_seen_at": "2026-12-01T03:26:52.282819+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15032837788",
+        "observed_at": "2026-12-01T03:26:52.282819+00:00"
+      }
+    ]
   }
 }
