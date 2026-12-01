@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T04:10:30.018379+00:00",
+  "generated_at": "2026-12-01T04:15:58.507367+00:00",
   "records": [
     {
       "id": "10007565",
@@ -29046,6 +29046,146 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-01T04:10:30.018379+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9974210",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9974210",
+      "tr_number": "P3879906",
+      "license": "CFY9149 - WA",
+      "vin_masked": "*************0790",
+      "vin_last4": "0790",
+      "vehicle": "GRAY 2014 KIA SOUL",
+      "towed_at_raw": "11/19/26, 4:23 AM",
+      "towed_by": "PPI",
+      "towed_from": "12530 SE Powell Ct",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15039220004",
+      "tow_company": "RIVER CITY RECOVERY",
+      "tow_company_address": "5838 SE 111TH AVE, PORTLAND, OR",
+      "tow_company_phone": "+15039220004",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CFY9149",
+      "license_state": "WA",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-11-19T04:23:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-01T04:15:58.507367+00:00",
+      "last_seen_at": "2026-12-01T04:15:58.507367+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15039220004",
+          "observed_at": "2026-12-01T04:15:58.507367+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9974173",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9974173",
+      "tr_number": "P3879889",
+      "license": "968QMT - OR",
+      "vin_masked": "*************5805",
+      "vin_last4": "5805",
+      "vehicle": "BLUE 2006 ACURA RL",
+      "towed_at_raw": "11/19/26, 4:23 AM",
+      "towed_by": "PPI",
+      "towed_from": "16000 Se Alder",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "5643 Se 111th , Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "968QMT",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-11-19T04:23:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-01T04:15:58.507367+00:00",
+      "last_seen_at": "2026-12-01T04:15:58.507367+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-01T04:15:58.507367+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9974163",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9974163",
+      "tr_number": "2026-334723",
+      "license": "013QNF - OR",
+      "vin_masked": "*************1836",
+      "vin_last4": "1836",
+      "vehicle": "BLACK 2023 NISSAN ROGUE",
+      "towed_at_raw": "11/19/26, 4:11 AM",
+      "towed_by": "PPB",
+      "towed_from": "SE 111TH AVE / SE HOLGATE BLVD",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "013QNF",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-11-19T04:11:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-01T04:15:58.507367+00:00",
+      "last_seen_at": "2026-12-01T04:15:58.507367+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-01T04:15:58.507367+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9974146",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9974146",
+      "tr_number": "2026-334723",
+      "license": "UO23172 - OR",
+      "vin_masked": "*************6360",
+      "vin_last4": "6360",
+      "vehicle": "BLACK 2013 DODGE CHALLENGER",
+      "towed_at_raw": "11/19/26, 3:59 AM",
+      "towed_by": "PPB",
+      "towed_from": "SE 111TH AVE / SE HOLGATE BLVD",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "UO23172",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-19T03:59:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-01T04:15:58.507367+00:00",
+      "last_seen_at": "2026-12-01T04:15:58.507367+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-01T04:15:58.507367+00:00"
         }
       ]
     }
