@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T17:35:36.908325+00:00",
+  "generated_at": "2026-12-02T17:43:05.594900+00:00",
   "records": [
     {
       "id": "10013149",
@@ -38986,6 +38986,76 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-02T17:35:36.908325+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9967192",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9967192",
+      "tr_number": "2026-332824",
+      "license": "CCC9616 - WA",
+      "vin_masked": "*************7734",
+      "vin_last4": "7734",
+      "vehicle": "WHITE 2005 MAZDA 6",
+      "towed_at_raw": "11/17/26, 4:53 AM",
+      "towed_by": "PPB",
+      "towed_from": "SE 16th Ave",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "STORED",
+      "tow_company": "SPEED14333 NE Whitaker Way",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CCC9616",
+      "license_state": "WA",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-11-17T04:53:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-02T17:43:05.594900+00:00",
+      "last_seen_at": "2026-12-02T17:43:05.594900+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-02T17:43:05.594900+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9967176",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9967176",
+      "tr_number": "P3876347",
+      "license": "BFS7299 - WA",
+      "vin_masked": "*************9484",
+      "vin_last4": "9484",
+      "vehicle": "SILVER 2006 TOYOTA COROLLA",
+      "towed_at_raw": "11/17/26, 4:35 AM",
+      "towed_by": "PPI",
+      "towed_from": "13801 Se Stark",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "5643 Se 111th , Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "BFS7299",
+      "license_state": "WA",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-11-17T04:35:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-02T17:43:05.594900+00:00",
+      "last_seen_at": "2026-12-02T17:43:05.594900+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-02T17:43:05.594900+00:00"
         }
       ]
     }
