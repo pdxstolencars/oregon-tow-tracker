@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T04:35:44.891405+00:00",
+  "generated_at": "2026-12-02T04:42:56.668244+00:00",
   "records": [
     {
       "id": "10011177",
@@ -35066,6 +35066,41 @@
         {
           "status": "Please call +15032837788",
           "observed_at": "2026-12-02T04:09:54.948343+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9970751",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9970751",
+      "tr_number": "P3878171",
+      "license": "517PRU - OR",
+      "vin_masked": "*************2542",
+      "vin_last4": "2542",
+      "vehicle": "BLUE 2009 FORD FUSION",
+      "towed_at_raw": "11/18/26, 4:36 AM",
+      "towed_by": "PPI",
+      "towed_from": "16000 Se Alder",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "5643 Se 111th , Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "517PRU",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-11-18T04:36:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-02T04:42:56.668244+00:00",
+      "last_seen_at": "2026-12-02T04:42:56.668244+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-02T04:42:56.668244+00:00"
         }
       ]
     }
