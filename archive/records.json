@@ -35661,5 +35661,75 @@
         "observed_at": "2026-12-02T14:46:29.291264+00:00"
       }
     ]
+  },
+  "10012559": {
+    "id": "10012559",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10012559",
+    "tr_number": "2026-346587",
+    "license": "612QHT - OR",
+    "vin_masked": "*************6176",
+    "vin_last4": "6176",
+    "vehicle": "GRAY 2023 ACURA INTEGRA",
+    "towed_at_raw": "12/2/26, 4:57 AM",
+    "towed_by": "PPB",
+    "towed_from": "NE 45TH AVE / NE HALSEY ST",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "STORED",
+    "tow_company": "21st Century-NE Marx",
+    "tow_company_address": "11237 NE Marx Pl, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "612QHT",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-12-02T04:57:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-02T14:51:02.226283+00:00",
+    "last_seen_at": "2026-12-02T14:51:02.226283+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-02T14:51:02.226283+00:00"
+      }
+    ]
+  },
+  "10012557": {
+    "id": "10012557",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10012557",
+    "tr_number": "2026-346565",
+    "license": "SB51769 - OR",
+    "vin_masked": "*************1281",
+    "vin_last4": "1281",
+    "vehicle": "RED 2008 VOLKSWAGEN JETTA",
+    "towed_at_raw": "12/2/26, 4:54 AM",
+    "towed_by": "PPB",
+    "towed_from": "3750 S River Pkwy",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "STORED",
+    "tow_company": "Elite - 1550 NW Kearney",
+    "tow_company_address": "1550 NW Kearney St, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "SB51769",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-12-02T04:54:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-02T14:51:02.226283+00:00",
+    "last_seen_at": "2026-12-02T14:51:02.226283+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-02T14:51:02.226283+00:00"
+      }
+    ]
   }
 }
