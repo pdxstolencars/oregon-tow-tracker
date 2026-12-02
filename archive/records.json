@@ -38846,5 +38846,145 @@
         "observed_at": "2026-12-02T17:28:45.530530+00:00"
       }
     ]
+  },
+  "9967675": {
+    "id": "9967675",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9967675",
+    "tr_number": "2026-11-1370",
+    "license": "858NQS - OR",
+    "vin_masked": "*************1638",
+    "vin_last4": "1638",
+    "vehicle": "BLACK 2002 HONDA ACCORD",
+    "towed_at_raw": "11/17/26, 8:40 AM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "6055 NE Glisan St",
+    "reason_raw": "PRO (48) PROHIBITED TIME ZONE (16.20.205C/PE)",
+    "status": "RELEASED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "858NQS",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-11-17T08:40:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-02T17:35:36.908325+00:00",
+    "last_seen_at": "2026-12-02T17:35:36.908325+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-02T17:35:36.908325+00:00"
+      }
+    ]
+  },
+  "9967674": {
+    "id": "9967674",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9967674",
+    "tr_number": "2026-11-1367",
+    "license": "007QKR - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "BLACK KIA NIRO",
+    "towed_at_raw": "11/17/26, 8:40 AM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "1925 NW 24th Pl",
+    "reason_raw": "RES (50) RESERVED ZONE (16.20.280B/PE)",
+    "status": "TOW CANCELLED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "007QKR",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-11-17T08:40:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-02T17:35:36.908325+00:00",
+    "last_seen_at": "2026-12-02T17:35:36.908325+00:00",
+    "status_history": [
+      {
+        "status": "TOW CANCELLED",
+        "observed_at": "2026-12-02T17:35:36.908325+00:00"
+      }
+    ]
+  },
+  "9967664": {
+    "id": "9967664",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9967664",
+    "tr_number": "2026-11-1371",
+    "license": "716EEM - OR",
+    "vin_masked": "*************3153",
+    "vin_last4": "3153",
+    "vehicle": "RED 2009 TOYOTA CAMRY",
+    "towed_at_raw": "11/17/26, 8:34 AM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "1939 SW Morrison St",
+    "reason_raw": "RES (50) RESERVED ZONE (16.20.280B/PE)",
+    "status": "RELEASED",
+    "tow_company": "Sergeant's Towing Corporation",
+    "tow_company_address": "480 SE Market St, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "716EEM",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-11-17T08:34:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-02T17:35:36.908325+00:00",
+    "last_seen_at": "2026-12-02T17:35:36.908325+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-02T17:35:36.908325+00:00"
+      }
+    ]
+  },
+  "9967383": {
+    "id": "9967383",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9967383",
+    "tr_number": "2026-332882",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************1222",
+    "vin_last4": "1222",
+    "vehicle": "BLACK 2016 DODGE CHARGER",
+    "towed_at_raw": "11/17/26, 6:49 AM",
+    "towed_by": "PPB",
+    "towed_from": "SE 88TH AVE / SE TAYLOR ST",
+    "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PPB",
+    "reason_category": "stolen_recovery",
+    "towed_at": "2026-11-17T06:49:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-02T17:35:36.908325+00:00",
+    "last_seen_at": "2026-12-02T17:35:36.908325+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-02T17:35:36.908325+00:00"
+      }
+    ]
   }
 }
