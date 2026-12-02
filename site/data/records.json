@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T15:13:32.210895+00:00",
+  "generated_at": "2026-12-02T15:22:10.789490+00:00",
   "records": [
     {
       "id": "10012559",
@@ -36081,6 +36081,181 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-02T15:13:32.210895+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9969585",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9969585",
+      "tr_number": "2026-333570",
+      "license": "527PFS - OR",
+      "vin_masked": "*************0691",
+      "vin_last4": "0691",
+      "vehicle": "WHITE 2016 TOYOTA RAV4",
+      "towed_at_raw": "11/17/26, 8:07 PM",
+      "towed_by": "PPB",
+      "towed_from": "NE LOMBARD ST / NE 82ND AVE",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "527PFS",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-17T20:07:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-02T15:22:10.789490+00:00",
+      "last_seen_at": "2026-12-02T15:22:10.789490+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-02T15:22:10.789490+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9969535",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9969535",
+      "tr_number": "2026-120235",
+      "license": "TB42916 - OR",
+      "vin_masked": "*************0887",
+      "vin_last4": "0887",
+      "vehicle": "WHITE 2006 FORD FOCUS",
+      "towed_at_raw": "11/17/26, 7:51 PM",
+      "towed_by": "ODOT",
+      "towed_from": "I-5 S",
+      "reason_raw": "ODOT-PRVT PRIVATE NON-PREFERENCE",
+      "status": "SOLD",
+      "tow_company": "Sergeant's Towing Corporation",
+      "tow_company_address": "480 SE Market St, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "TB42916",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "other",
+      "towed_at": "2026-11-17T19:51:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-02T15:22:10.789490+00:00",
+      "last_seen_at": "2026-12-02T15:22:10.789490+00:00",
+      "status_history": [
+        {
+          "status": "SOLD",
+          "observed_at": "2026-12-02T15:22:10.789490+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9969485",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9969485",
+      "tr_number": "2026-333548",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************0744",
+      "vin_last4": "0744",
+      "vehicle": "SILVER 2013 SUBARU OTHER",
+      "towed_at_raw": "11/17/26, 7:25 PM",
+      "towed_by": "PPB",
+      "towed_from": "SE 122ND AVE / SE STARK ST",
+      "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+      "status": "STORED",
+      "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-17T19:25:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-02T15:22:10.789490+00:00",
+      "last_seen_at": "2026-12-02T15:22:10.789490+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-02T15:22:10.789490+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9969478",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9969478",
+      "tr_number": "2026-333510",
+      "license": "357NEZ - OR",
+      "vin_masked": "*************6680",
+      "vin_last4": "6680",
+      "vehicle": "WHITE 2018 TOYOTA RAV4",
+      "towed_at_raw": "11/17/26, 7:22 PM",
+      "towed_by": "PPB",
+      "towed_from": "NW CORNELL RD / NW MILLER RD",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "357NEZ",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-17T19:22:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-02T15:22:10.789490+00:00",
+      "last_seen_at": "2026-12-02T15:22:10.789490+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-02T15:22:10.789490+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9969430",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9969430",
+      "tr_number": "2026-11-1452",
+      "license": "891KAG - OR",
+      "vin_masked": "*************2368",
+      "vin_last4": "2368",
+      "vehicle": "GRAY 2017 HYUNDAI TUCSON",
+      "towed_at_raw": "11/17/26, 7:01 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "721 SW Oak St",
+      "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "891KAG",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-11-17T19:01:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-02T15:22:10.789490+00:00",
+      "last_seen_at": "2026-12-02T15:22:10.789490+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-02T15:22:10.789490+00:00"
         }
       ]
     }
