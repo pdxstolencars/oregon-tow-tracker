@@ -1,6 +1,76 @@
 {
-  "generated_at": "2026-12-02T04:55:01.125485+00:00",
+  "generated_at": "2026-12-02T13:50:45.351905+00:00",
   "records": [
+    {
+      "id": "10011414",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10011414",
+      "tr_number": "2026-12-0087",
+      "license": "396MLJ - OR",
+      "vin_masked": "*************5195",
+      "vin_last4": "5195",
+      "vehicle": "BLUE 2020 CHEVROLET BOLT EV",
+      "towed_at_raw": "12/1/26, 9:14 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "2114 NE Rodney Ave",
+      "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "396MLJ",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-12-01T21:14:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-02T13:50:45.351905+00:00",
+      "last_seen_at": "2026-12-02T13:50:45.351905+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-02T13:50:45.351905+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10011300",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10011300",
+      "tr_number": "2026-346290",
+      "license": "OTHER - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "SILVER DODGE",
+      "towed_at_raw": "12/1/26, 8:37 PM",
+      "towed_by": "PPB",
+      "towed_from": "1148 SW 58TH AVE",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "TOW COMPLETED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "OTHER",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-12-01T20:37:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-02T13:50:45.351905+00:00",
+      "last_seen_at": "2026-12-02T13:50:45.351905+00:00",
+      "status_history": [
+        {
+          "status": "TOW COMPLETED",
+          "observed_at": "2026-12-02T13:50:45.351905+00:00"
+        }
+      ]
+    },
     {
       "id": "10011177",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10011177",
