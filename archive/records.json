@@ -35556,5 +35556,110 @@
         "observed_at": "2026-12-02T14:26:48.542413+00:00"
       }
     ]
+  },
+  "10012462": {
+    "id": "10012462",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10012462",
+    "tr_number": "2026-23314",
+    "license": "484NVL - OR",
+    "vin_masked": "*************6198",
+    "vin_last4": "6198",
+    "vehicle": "BLACK 2006 JEEP GRAND CHER",
+    "towed_at_raw": "12/2/26, 3:51 AM",
+    "towed_by": "PORT POLICE",
+    "towed_from": "I-205 N",
+    "reason_raw": "PORT-RCVD RECOVERED STOLEN (PORT)",
+    "status": "STORED",
+    "tow_company": "NWNTR-10721 NE Simpson St",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "484NVL",
+    "license_state": "OR",
+    "agency": "PORT_POLICE",
+    "reason_category": "stolen_recovery",
+    "towed_at": "2026-12-02T03:51:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-02T14:46:29.291264+00:00",
+    "last_seen_at": "2026-12-02T14:46:29.291264+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-02T14:46:29.291264+00:00"
+      }
+    ]
+  },
+  "10012362": {
+    "id": "10012362",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10012362",
+    "tr_number": "2026-346537",
+    "license": "768PCZ - OR",
+    "vin_masked": "*************6940",
+    "vin_last4": "6940",
+    "vehicle": "WHITE 2000 MERCURY MOUNTAINEER",
+    "towed_at_raw": "12/2/26, 2:54 AM",
+    "towed_by": "PPB",
+    "towed_from": "SE 122ND AVE / SE MARKET ST",
+    "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+    "status": "STORED",
+    "tow_company": "SPEED14333 NE Whitaker Way",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "768PCZ",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-02T02:54:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-02T14:46:29.291264+00:00",
+    "last_seen_at": "2026-12-02T14:46:29.291264+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-02T14:46:29.291264+00:00"
+      }
+    ]
+  },
+  "10012187": {
+    "id": "10012187",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10012187",
+    "tr_number": "2026-56030",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************5960",
+    "vin_last4": "5960",
+    "vehicle": "RED 1996 TOYOTA COROLLA",
+    "towed_at_raw": "12/2/26, 1:12 AM",
+    "towed_by": "MCSO",
+    "towed_from": "N BROADWAY / N FLINT AVE",
+    "reason_raw": "MCSO-DWS/INS DWS/INSURANCE",
+    "status": "STORED",
+    "tow_company": "SPEED14333 NE Whitaker Way",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "MCSO",
+    "reason_category": "other",
+    "towed_at": "2026-12-02T01:12:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-02T14:46:29.291264+00:00",
+    "last_seen_at": "2026-12-02T14:46:29.291264+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-02T14:46:29.291264+00:00"
+      }
+    ]
   }
 }
