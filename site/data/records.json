@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T15:08:14.151593+00:00",
+  "generated_at": "2026-12-02T15:13:32.210895+00:00",
   "records": [
     {
       "id": "10012559",
@@ -35906,6 +35906,181 @@
         {
           "status": "TOW CANCELLED",
           "observed_at": "2026-12-02T15:08:14.151593+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9969796",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9969796",
+      "tr_number": "264-07170",
+      "license": "P012233485 - UT",
+      "vin_masked": "*************2732",
+      "vin_last4": "2732",
+      "vehicle": "GRAY 2011 KIA OPTIMA",
+      "towed_at_raw": "11/17/26, 10:32 PM",
+      "towed_by": "DPS",
+      "towed_from": "I-15 N",
+      "reason_raw": "UHPCRASH Crash",
+      "status": "STORED",
+      "tow_company": "Tango Auto & Towing 3",
+      "tow_company_address": "6551 W 2100 S, West Valley City, OR",
+      "tow_company_phone": "+18018796210",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "P012233485",
+      "license_state": "UT",
+      "agency": "OTHER",
+      "reason_category": "collision",
+      "towed_at": "2026-11-17T22:32:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-02T15:13:32.210895+00:00",
+      "last_seen_at": "2026-12-02T15:13:32.210895+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-02T15:13:32.210895+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9969906",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9969906",
+      "tr_number": "2026-11-1459",
+      "license": "TB28172 - OR",
+      "vin_masked": "*************1088",
+      "vin_last4": "1088",
+      "vehicle": "GRAY 2024 LEXUS GX",
+      "towed_at_raw": "11/17/26, 10:17 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "1531 SE 37th Ave",
+      "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+      "status": "RELEASED",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "TB28172",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-11-17T22:17:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-02T15:13:32.210895+00:00",
+      "last_seen_at": "2026-12-02T15:13:32.210895+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-02T15:13:32.210895+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9969827",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9969827",
+      "tr_number": "2026-22467",
+      "license": "725QVE - OR",
+      "vin_masked": "*************0580",
+      "vin_last4": "0580",
+      "vehicle": "GRAY 2015 KIA OPTIMA",
+      "towed_at_raw": "11/17/26, 9:44 PM",
+      "towed_by": "PORT POLICE",
+      "towed_from": "7000 NE Airport Way",
+      "reason_raw": "PORT-NPA NO PARKING ANYTIME",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "725QVE",
+      "license_state": "OR",
+      "agency": "PORT_POLICE",
+      "reason_category": "parking",
+      "towed_at": "2026-11-17T21:44:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-02T15:13:32.210895+00:00",
+      "last_seen_at": "2026-12-02T15:13:32.210895+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-02T15:13:32.210895+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9969786",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9969786",
+      "tr_number": "2026-11-1460",
+      "license": "AKTL84 - NM",
+      "vin_masked": "*************3193",
+      "vin_last4": "3193",
+      "vehicle": "GRAY 2018 SUBARU OUTBACK",
+      "towed_at_raw": "11/17/26, 9:28 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "514 NE 24th Ave",
+      "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "AKTL84",
+      "license_state": "NM",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-11-17T21:28:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-02T15:13:32.210895+00:00",
+      "last_seen_at": "2026-12-02T15:13:32.210895+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-02T15:13:32.210895+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9969702",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9969702",
+      "tr_number": "2026-53705",
+      "license": "301QWY - OR",
+      "vin_masked": "*************7679",
+      "vin_last4": "7679",
+      "vehicle": "OTHER 2006 DODGE CHARGER",
+      "towed_at_raw": "11/17/26, 8:57 PM",
+      "towed_by": "MCSO",
+      "towed_from": "7912 NE MARTIN LUTHER KING JR BLVD",
+      "reason_raw": "MCSO-INS INSURANCE (MCSO)",
+      "status": "RELEASED",
+      "tow_company": "21st Century-N Kerby",
+      "tow_company_address": "8510 N Kerby, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "301QWY",
+      "license_state": "OR",
+      "agency": "MCSO",
+      "reason_category": "other",
+      "towed_at": "2026-11-17T20:57:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-02T15:13:32.210895+00:00",
+      "last_seen_at": "2026-12-02T15:13:32.210895+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-02T15:13:32.210895+00:00"
         }
       ]
     }
