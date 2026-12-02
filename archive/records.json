@@ -35731,5 +35731,180 @@
         "observed_at": "2026-12-02T14:51:02.226283+00:00"
       }
     ]
+  },
+  "9970304": {
+    "id": "9970304",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9970304",
+    "tr_number": "2026-333727",
+    "license": "TB39594 - OR",
+    "vin_masked": "*************7071",
+    "vin_last4": "7071",
+    "vehicle": "WHITE 2015 BMW 4 SERIES",
+    "towed_at_raw": "11/18/26, 12:53 AM",
+    "towed_by": "PPB",
+    "towed_from": "14907 SE POWELL BLVD",
+    "reason_raw": "EVID EVIDENCE (PPB)",
+    "status": "STORED - Under investigative hold",
+    "tow_company": "Rivergate (RVS)",
+    "tow_company_address": "7027 NW Saint Helens Rd, Portland, OR",
+    "tow_company_phone": "+15038230044",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "TB39594",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-11-18T00:53:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-02T15:08:14.151593+00:00",
+    "last_seen_at": "2026-12-02T15:08:14.151593+00:00",
+    "status_history": [
+      {
+        "status": "STORED - Under investigative hold",
+        "observed_at": "2026-12-02T15:08:14.151593+00:00"
+      }
+    ]
+  },
+  "9970203": {
+    "id": "9970203",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9970203",
+    "tr_number": "2026-11-1464",
+    "license": "567GPB - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "GRAY TOYOTA RAV4",
+    "towed_at_raw": "11/18/26, 12:13 AM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "801 SW 4th Ave",
+    "reason_raw": "LOAD (29) LOADING ZONE (16.20.220B/PE)",
+    "status": "TOW CANCELLED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "567GPB",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-11-18T00:13:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-02T15:08:14.151593+00:00",
+    "last_seen_at": "2026-12-02T15:08:14.151593+00:00",
+    "status_history": [
+      {
+        "status": "TOW CANCELLED",
+        "observed_at": "2026-12-02T15:08:14.151593+00:00"
+      }
+    ]
+  },
+  "9970119": {
+    "id": "9970119",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9970119",
+    "tr_number": "2026-333739",
+    "license": "E302250 - OR",
+    "vin_masked": "*************4348",
+    "vin_last4": "4348",
+    "vehicle": "BLACK 2025 FORD EXPLORER",
+    "towed_at_raw": "11/17/26, 11:39 PM",
+    "towed_by": "AGENCY TOW",
+    "towed_from": "13800 BLOCK SE BUSH ST",
+    "reason_raw": "BRKDWN/RECOV/ACCDNT-MULTCO MULTCO-BRKDWN/RECOV/ACCDNT",
+    "status": "Please call +15037245305",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "E302250",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "other",
+    "towed_at": "2026-11-17T23:39:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-02T15:08:14.151593+00:00",
+    "last_seen_at": "2026-12-02T15:08:14.151593+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15037245305",
+        "observed_at": "2026-12-02T15:08:14.151593+00:00"
+      }
+    ]
+  },
+  "9970072": {
+    "id": "9970072",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9970072",
+    "tr_number": "2026-11-1464",
+    "license": "SB19198 - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "WHITE NISSAN SENTRA",
+    "towed_at_raw": "11/17/26, 11:24 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "801 SW 4th Ave",
+    "reason_raw": "LOAD (29) LOADING ZONE (16.20.220B/PE)",
+    "status": "TOW CANCELLED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "SB19198",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-11-17T23:24:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-02T15:08:14.151593+00:00",
+    "last_seen_at": "2026-12-02T15:08:14.151593+00:00",
+    "status_history": [
+      {
+        "status": "TOW CANCELLED",
+        "observed_at": "2026-12-02T15:08:14.151593+00:00"
+      }
+    ]
+  },
+  "9970071": {
+    "id": "9970071",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9970071",
+    "tr_number": "2026-11-1464",
+    "license": "CTR4455 - WA",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "BLACK JEEP WRANGLER",
+    "towed_at_raw": "11/17/26, 11:24 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "801 SW 4th Ave",
+    "reason_raw": "LOAD (29) LOADING ZONE (16.20.220B/PE)",
+    "status": "TOW CANCELLED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CTR4455",
+    "license_state": "WA",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-11-17T23:24:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-02T15:08:14.151593+00:00",
+    "last_seen_at": "2026-12-02T15:08:14.151593+00:00",
+    "status_history": [
+      {
+        "status": "TOW CANCELLED",
+        "observed_at": "2026-12-02T15:08:14.151593+00:00"
+      }
+    ]
   }
 }
