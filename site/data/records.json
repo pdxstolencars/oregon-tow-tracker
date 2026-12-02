@@ -1,6 +1,216 @@
 {
-  "generated_at": "2026-12-02T19:08:06.358105+00:00",
+  "generated_at": "2026-12-02T19:19:48.372623+00:00",
   "records": [
+    {
+      "id": "10013565",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10013565",
+      "tr_number": "2026-17304",
+      "license": "842NTP - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "WHITE MAZDA CX-5",
+      "towed_at_raw": "12/2/26, 11:14 AM",
+      "towed_by": "STREETCAR",
+      "towed_from": "3425 S Bond Ave",
+      "reason_raw": "STREETCAR STREETCAR RIGHT OF WAY",
+      "status": "TOW COMPLETED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "842NTP",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "other",
+      "towed_at": "2026-12-02T11:14:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-02T19:19:48.372623+00:00",
+      "last_seen_at": "2026-12-02T19:19:48.372623+00:00",
+      "status_history": [
+        {
+          "status": "TOW COMPLETED",
+          "observed_at": "2026-12-02T19:19:48.372623+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10013550",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10013550",
+      "tr_number": "2026-12-0104",
+      "license": "810RBC - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "RED FORD RANGER",
+      "towed_at_raw": "12/2/26, 11:10 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "1337 SE 48th Ave",
+      "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+      "status": "TOW COMPLETED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "810RBC",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-12-02T11:10:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-02T19:19:48.372623+00:00",
+      "last_seen_at": "2026-12-02T19:19:48.372623+00:00",
+      "status_history": [
+        {
+          "status": "TOW COMPLETED",
+          "observed_at": "2026-12-02T19:19:48.372623+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10013523",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10013523",
+      "tr_number": "2026-346768",
+      "license": "TB49701 - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "BLUE BMW",
+      "towed_at_raw": "12/2/26, 11:03 AM",
+      "towed_by": "PPB",
+      "towed_from": "2156 NW IRVING ST",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "TOW COMPLETED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "TB49701",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-12-02T11:03:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-02T19:19:48.372623+00:00",
+      "last_seen_at": "2026-12-02T19:19:48.372623+00:00",
+      "status_history": [
+        {
+          "status": "TOW COMPLETED",
+          "observed_at": "2026-12-02T19:19:48.372623+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10013459",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10013459",
+      "tr_number": "2026-50772",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************3790",
+      "vin_last4": "3790",
+      "vehicle": "WHITE 2019 TOYOTA TACOMA",
+      "towed_at_raw": "12/2/26, 10:43 AM",
+      "towed_by": "PBOT-ABAN",
+      "towed_from": "S Iowa St",
+      "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+      "status": "STORED",
+      "tow_company": "SGTTC-9537 N Columbia",
+      "tow_company_address": "9537 N Columbia Blvd, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PBOT",
+      "reason_category": "abandoned",
+      "towed_at": "2026-12-02T10:43:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-02T19:19:48.372623+00:00",
+      "last_seen_at": "2026-12-02T19:19:48.372623+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-02T19:19:48.372623+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10013419",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10013419",
+      "tr_number": "2026-12-0107",
+      "license": "363ODL - CO",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "RED DODGE DURANGO",
+      "towed_at_raw": "12/2/26, 10:32 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "605 SE 34th Ave",
+      "reason_raw": "ILPK-HR (23) HANDICAP RAMP (16.20.130D/PE)",
+      "status": "TOW COMPLETED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "363ODL",
+      "license_state": "CO",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-12-02T10:32:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-02T19:19:48.372623+00:00",
+      "last_seen_at": "2026-12-02T19:19:48.372623+00:00",
+      "status_history": [
+        {
+          "status": "TOW COMPLETED",
+          "observed_at": "2026-12-02T19:19:48.372623+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10013417",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10013417",
+      "tr_number": "2026-49900",
+      "license": "952DPP - OR",
+      "vin_masked": "*************3820",
+      "vin_last4": "3820",
+      "vehicle": "GRAY 2008 MAZDA 3",
+      "towed_at_raw": "12/2/26, 10:31 AM",
+      "towed_by": "PBOT-ABAN",
+      "towed_from": "2425 SW Nebraska St",
+      "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+      "status": "STORED",
+      "tow_company": "Elite - 5838 SE 111th",
+      "tow_company_address": "5838 SE 111th Ave, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "952DPP",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "abandoned",
+      "towed_at": "2026-12-02T10:31:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-02T19:19:48.372623+00:00",
+      "last_seen_at": "2026-12-02T19:19:48.372623+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-02T19:19:48.372623+00:00"
+        }
+      ]
+    },
     {
       "id": "10013393",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10013393",
@@ -72,6 +282,41 @@
       ]
     },
     {
+      "id": "10013509",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10013509",
+      "tr_number": "P3898869",
+      "license": "38060M4 - CA",
+      "vin_masked": "*************5963",
+      "vin_last4": "5963",
+      "vehicle": "WHITE 2026 RAM 1500",
+      "towed_at_raw": "12/2/26, 10:06 AM",
+      "towed_by": "PPI",
+      "towed_from": "1436 sw park ave",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "8510 N Kerby Ave, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "38060M4",
+      "license_state": "CA",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-12-02T10:06:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-02T19:19:48.372623+00:00",
+      "last_seen_at": "2026-12-02T19:19:48.372623+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-02T19:19:48.372623+00:00"
+        }
+      ]
+    },
+    {
       "id": "10013324",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10013324",
       "tr_number": "P3898780",
@@ -138,6 +383,41 @@
         {
           "status": "TOW COMPLETED",
           "observed_at": "2026-12-02T18:28:27.326271+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10013544",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10013544",
+      "tr_number": "P3898887",
+      "license": "D30670 - OR",
+      "vin_masked": "*************0518",
+      "vin_last4": "0518",
+      "vehicle": "GRAY 2006 VOLVO XC70",
+      "towed_at_raw": "12/2/26, 9:42 AM",
+      "towed_by": "PPI",
+      "towed_from": "1055 N Anchor Way, Portland, OR, 97217",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15039220004",
+      "tow_company": "RIVER CITY RECOVERY",
+      "tow_company_address": "Kearney - PDX 8 MILES - 1550 NW Kearney St, Portla, PORTLAND, OR",
+      "tow_company_phone": "+15039220004",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "D30670",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-12-02T09:42:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-02T19:19:48.372623+00:00",
+      "last_seen_at": "2026-12-02T19:19:48.372623+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15039220004",
+          "observed_at": "2026-12-02T19:19:48.372623+00:00"
         }
       ]
     },
@@ -383,6 +663,41 @@
         {
           "status": "STORED",
           "observed_at": "2026-12-02T17:28:45.530530+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10013498",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10013498",
+      "tr_number": "P3898865",
+      "license": "CSR5156 - WA",
+      "vin_masked": "*************1619",
+      "vin_last4": "1619",
+      "vehicle": "WHITE 1996 TOYOTA AVALON",
+      "towed_at_raw": "12/2/26, 8:29 AM",
+      "towed_by": "PPI",
+      "towed_from": "1441 NE 2ND AVE",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032811948",
+      "tow_company": "SERGEANTS TOWING INC",
+      "tow_company_address": "9537 N COLUMBIA BLVD, PORTLAND-, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CSR5156",
+      "license_state": "WA",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-12-02T08:29:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-02T19:19:48.372623+00:00",
+      "last_seen_at": "2026-12-02T19:19:48.372623+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032811948",
+          "observed_at": "2026-12-02T19:19:48.372623+00:00"
         }
       ]
     },
