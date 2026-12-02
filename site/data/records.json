@@ -1,6 +1,111 @@
 {
-  "generated_at": "2026-12-02T13:50:45.351905+00:00",
+  "generated_at": "2026-12-02T14:21:31.034993+00:00",
   "records": [
+    {
+      "id": "10011798",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10011798",
+      "tr_number": "2026-23297",
+      "license": "310RFS - OR",
+      "vin_masked": "*************9612",
+      "vin_last4": "9612",
+      "vehicle": "SILVER 2018 SUBARU IMPREZA",
+      "towed_at_raw": "12/1/26, 11:24 PM",
+      "towed_by": "PORT POLICE",
+      "towed_from": "7416 NE Airport Way",
+      "reason_raw": "PORT-OTHER OTHER (PORT)",
+      "status": "Please call",
+      "tow_company": "",
+      "tow_company_address": "6611 Scism Rd NE, Silverton, OR",
+      "tow_company_phone": "",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "310RFS",
+      "license_state": "OR",
+      "agency": "PORT_POLICE",
+      "reason_category": "other",
+      "towed_at": "2026-12-01T23:24:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-02T14:21:31.034993+00:00",
+      "last_seen_at": "2026-12-02T14:21:31.034993+00:00",
+      "status_history": [
+        {
+          "status": "Please call",
+          "observed_at": "2026-12-02T14:21:31.034993+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10011736",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10011736",
+      "tr_number": "2026-346420",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************2785",
+      "vin_last4": "2785",
+      "vehicle": "GRAY 2010 MERCEDES C CLASS",
+      "towed_at_raw": "12/1/26, 11:03 PM",
+      "towed_by": "PPB",
+      "towed_from": "NB I205 FWY SO / SE STARK ST EXIT",
+      "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+      "status": "STORED",
+      "tow_company": "21st Century-N Kerby",
+      "tow_company_address": "8510 N Kerby, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-12-01T23:03:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-02T14:21:31.034993+00:00",
+      "last_seen_at": "2026-12-02T14:21:31.034993+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-02T14:21:31.034993+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10011717",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10011717",
+      "tr_number": "2026-346422",
+      "license": "544JQK - OR",
+      "vin_masked": "*************6120",
+      "vin_last4": "6120",
+      "vehicle": "BLACK 2012 CHRYSLER 300",
+      "towed_at_raw": "12/1/26, 10:57 PM",
+      "towed_by": "PPB",
+      "towed_from": "NE SANDY BLVD / NE 131ST PL",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "STORED",
+      "tow_company": "SPEED14333 NE Whitaker Way",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "544JQK",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-12-01T22:57:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-02T14:21:31.034993+00:00",
+      "last_seen_at": "2026-12-02T14:21:31.034993+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-02T14:21:31.034993+00:00"
+        }
+      ]
+    },
     {
       "id": "10011414",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10011414",
