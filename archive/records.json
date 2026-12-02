@@ -39056,5 +39056,40 @@
         "observed_at": "2026-12-02T17:43:05.594900+00:00"
       }
     ]
+  },
+  "9967031": {
+    "id": "9967031",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9967031",
+    "tr_number": "2026-332784",
+    "license": "492MGY - OR",
+    "vin_masked": "*************2124",
+    "vin_last4": "2124",
+    "vehicle": "GRAY 2020 KIA SOUL",
+    "towed_at_raw": "11/17/26, 3:05 AM",
+    "towed_by": "PPB",
+    "towed_from": "SE 112TH AVE / SE DIVISION ST",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "RELEASED",
+    "tow_company": "Northwestern Towing & Recovery",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "492MGY",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-11-17T03:05:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-02T18:24:25.139452+00:00",
+    "last_seen_at": "2026-12-02T18:24:25.139452+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-02T18:24:25.139452+00:00"
+      }
+    ]
   }
 }
