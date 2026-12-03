@@ -46931,5 +46931,75 @@
         "observed_at": "2026-12-03T17:47:01.331941+00:00"
       }
     ]
+  },
+  "9962974": {
+    "id": "9962974",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9962974",
+    "tr_number": "P3874122",
+    "license": "798HCX - OR",
+    "vin_masked": "*************0585",
+    "vin_last4": "0585",
+    "vehicle": "BLUE 2006 CHEVROLET SILVERADO",
+    "towed_at_raw": "11/15/26, 10:08 PM",
+    "towed_by": "PPI",
+    "towed_from": "2975 NE Sandy Blvd, Portland, OR 97232, USA",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15032533030",
+    "tow_company": "NORTHWESTERN TOWING",
+    "tow_company_address": "10721 NE Simpson st , Portland, OR",
+    "tow_company_phone": "+15032533030",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "798HCX",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-11-15T22:08:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-03T18:27:26.764969+00:00",
+    "last_seen_at": "2026-12-03T18:27:26.764969+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15032533030",
+        "observed_at": "2026-12-03T18:27:26.764969+00:00"
+      }
+    ]
+  },
+  "9962889": {
+    "id": "9962889",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9962889",
+    "tr_number": "2026-11-1246",
+    "license": "899KEP - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "WHITE GMC SAFARI",
+    "towed_at_raw": "11/15/26, 9:43 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "122 NE 160th Ave",
+    "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+    "status": "DROPPED",
+    "tow_company": "Speed's Towing",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "899KEP",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-11-15T21:43:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-03T18:27:26.764969+00:00",
+    "last_seen_at": "2026-12-03T18:27:26.764969+00:00",
+    "status_history": [
+      {
+        "status": "DROPPED",
+        "observed_at": "2026-12-03T18:27:26.764969+00:00"
+      }
+    ]
   }
 }
