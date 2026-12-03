@@ -43956,5 +43956,40 @@
         "observed_at": "2026-12-03T14:18:33.099066+00:00"
       }
     ]
+  },
+  "10015849": {
+    "id": "10015849",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10015849",
+    "tr_number": "2026-56252",
+    "license": "QLR12280E - WA",
+    "vin_masked": "*************7503",
+    "vin_last4": "7503",
+    "vehicle": "BLACK 2007 CADILLAC DTS",
+    "towed_at_raw": "12/3/26, 1:12 AM",
+    "towed_by": "MCSO-ABAN",
+    "towed_from": "3536 NE Maywood Pl",
+    "reason_raw": "MCSO-ABAN ABANDONED (MCSO)",
+    "status": "STORED",
+    "tow_company": "SPEED14333 NE Whitaker Way",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "QLR12280E",
+    "license_state": "WA",
+    "agency": "MCSO",
+    "reason_category": "abandoned",
+    "towed_at": "2026-12-03T01:12:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-03T14:23:45.944429+00:00",
+    "last_seen_at": "2026-12-03T14:23:45.944429+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-03T14:23:45.944429+00:00"
+      }
+    ]
   }
 }
