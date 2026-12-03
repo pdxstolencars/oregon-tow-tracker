@@ -44096,5 +44096,145 @@
         "observed_at": "2026-12-03T14:41:21.583115+00:00"
       }
     ]
+  },
+  "10016454": {
+    "id": "10016454",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10016454",
+    "tr_number": "2026-347550",
+    "license": "919RAF - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "WHITE JEEP",
+    "towed_at_raw": "12/3/26, 6:08 AM",
+    "towed_by": "PPB",
+    "towed_from": "SE 130TH AVE / SE BUSH ST",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "TOW COMPLETED",
+    "tow_company": "Northwestern Towing & Recovery",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "919RAF",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-12-03T06:08:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-03T14:54:02.428500+00:00",
+    "last_seen_at": "2026-12-03T14:54:02.428500+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-03T14:54:02.428500+00:00"
+      }
+    ]
+  },
+  "10016416": {
+    "id": "10016416",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10016416",
+    "tr_number": "2026-347554",
+    "license": "266QTX - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "WHITE BUICK",
+    "towed_at_raw": "12/3/26, 5:43 AM",
+    "towed_by": "PPB",
+    "towed_from": "SE 52ND AVE / SE DIVISION ST",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "TOW COMPLETED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "266QTX",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-03T05:43:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-03T14:54:02.428500+00:00",
+    "last_seen_at": "2026-12-03T14:54:02.428500+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-03T14:54:02.428500+00:00"
+      }
+    ]
+  },
+  "10016407": {
+    "id": "10016407",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10016407",
+    "tr_number": "2026-347555",
+    "license": "243QBY - OR",
+    "vin_masked": "*************1078",
+    "vin_last4": "1078",
+    "vehicle": "SILVER 2007 TOYOTA HIGHLANDER",
+    "towed_at_raw": "12/3/26, 5:39 AM",
+    "towed_by": "PPB",
+    "towed_from": "4985 N WILLIAMS AVE",
+    "reason_raw": "BLK (PPB) BLOCKING",
+    "status": "STORED",
+    "tow_company": "Elite - 1550 NW Kearney",
+    "tow_company_address": "1550 NW Kearney St, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "243QBY",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-12-03T05:39:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-03T14:54:02.428500+00:00",
+    "last_seen_at": "2026-12-03T14:54:02.428500+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-03T14:54:02.428500+00:00"
+      }
+    ]
+  },
+  "10016322": {
+    "id": "10016322",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10016322",
+    "tr_number": "P3900441",
+    "license": "747RFA - OR",
+    "vin_masked": "*************0323",
+    "vin_last4": "0323",
+    "vehicle": "SILVER 2026 HONDA PILOT",
+    "towed_at_raw": "12/3/26, 4:46 AM",
+    "towed_by": "PPI",
+    "towed_from": "16033 Se Stark",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15032837788",
+    "tow_company": "21ST CENTURY TOWING",
+    "tow_company_address": "5643 Se 111th , Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "747RFA",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-12-03T04:46:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-03T14:54:02.428500+00:00",
+    "last_seen_at": "2026-12-03T14:54:02.428500+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15032837788",
+        "observed_at": "2026-12-03T14:54:02.428500+00:00"
+      }
+    ]
   }
 }
