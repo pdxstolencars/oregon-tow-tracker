@@ -1,6 +1,76 @@
 {
-  "generated_at": "2026-12-03T15:38:04.725616+00:00",
+  "generated_at": "2026-12-03T16:00:13.989351+00:00",
   "records": [
+    {
+      "id": "10016701",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10016701",
+      "tr_number": "2026-56310",
+      "license": "876GJW - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "GRAY TOYOTA",
+      "towed_at_raw": "12/3/26, 7:57 AM",
+      "towed_by": "MCSO",
+      "towed_from": "NE GLISAN ST / NE 223RD AVE",
+      "reason_raw": "MCSO-PRVT PRIVATE",
+      "status": "TOW COMPLETED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "876GJW",
+      "license_state": "OR",
+      "agency": "MCSO",
+      "reason_category": "other",
+      "towed_at": "2026-12-03T07:57:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-03T16:00:13.989351+00:00",
+      "last_seen_at": "2026-12-03T16:00:13.989351+00:00",
+      "status_history": [
+        {
+          "status": "TOW COMPLETED",
+          "observed_at": "2026-12-03T16:00:13.989351+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10016645",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10016645",
+      "tr_number": "2026-347575",
+      "license": "677PHF - OR",
+      "vin_masked": "*************2421",
+      "vin_last4": "2421",
+      "vehicle": "WHITE 2003 GMC SONOMA",
+      "towed_at_raw": "12/3/26, 7:37 AM",
+      "towed_by": "PPB",
+      "towed_from": "I-84 E",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "STORED",
+      "tow_company": "Elite - 1550 NW Kearney",
+      "tow_company_address": "1550 NW Kearney St, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "677PHF",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-12-03T07:37:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-03T16:00:13.989351+00:00",
+      "last_seen_at": "2026-12-03T16:00:13.989351+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-03T16:00:13.989351+00:00"
+        }
+      ]
+    },
     {
       "id": "10016454",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10016454",
