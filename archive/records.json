@@ -42346,5 +42346,110 @@
         "observed_at": "2026-12-03T02:21:18.063576+00:00"
       }
     ]
+  },
+  "10014609": {
+    "id": "10014609",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10014609",
+    "tr_number": "2026-125981",
+    "license": "348KVX - OR",
+    "vin_masked": "*************9863",
+    "vin_last4": "9863",
+    "vehicle": "SILVER 2016 MAZDA 3",
+    "towed_at_raw": "12/2/26, 6:06 PM",
+    "towed_by": "ODOT",
+    "towed_from": "I-5 N",
+    "reason_raw": "ODOT-PRVT PRIVATE NON-PREFERENCE",
+    "status": "STORED",
+    "tow_company": "SGTTC-1625 NW Raleigh St",
+    "tow_company_address": "1625 NW Raleigh St, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "348KVX",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "other",
+    "towed_at": "2026-12-02T18:06:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-03T02:24:02.886104+00:00",
+    "last_seen_at": "2026-12-03T02:24:02.886104+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-03T02:24:02.886104+00:00"
+      }
+    ]
+  },
+  "10014604": {
+    "id": "10014604",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10014604",
+    "tr_number": "2026-56180",
+    "license": "950NNM - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "OTHER SUBARU",
+    "towed_at_raw": "12/2/26, 6:04 PM",
+    "towed_by": "MCSO",
+    "towed_from": "33300 E BELL RD",
+    "reason_raw": "MCSO-HAZ HAZARD (MCSO)",
+    "status": "TOW COMPLETED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "950NNM",
+    "license_state": "OR",
+    "agency": "MCSO",
+    "reason_category": "traffic",
+    "towed_at": "2026-12-02T18:04:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-03T02:24:02.886104+00:00",
+    "last_seen_at": "2026-12-03T02:24:02.886104+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-03T02:24:02.886104+00:00"
+      }
+    ]
+  },
+  "10014567": {
+    "id": "10014567",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10014567",
+    "tr_number": "2026-347106",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************1389",
+    "vin_last4": "1389",
+    "vehicle": "WHITE 2000 SUZUKI SWIFT",
+    "towed_at_raw": "12/2/26, 5:47 PM",
+    "towed_by": "PPB",
+    "towed_from": "NE 42ND AVE / NE WEIDLER ST",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "STORED",
+    "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-02T17:47:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-03T02:24:02.886104+00:00",
+    "last_seen_at": "2026-12-03T02:24:02.886104+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-03T02:24:02.886104+00:00"
+      }
+    ]
   }
 }
