@@ -43991,5 +43991,110 @@
         "observed_at": "2026-12-03T14:23:45.944429+00:00"
       }
     ]
+  },
+  "10016194": {
+    "id": "10016194",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10016194",
+    "tr_number": "P3900376",
+    "license": "CWW9467 - WA",
+    "vin_masked": "*************4036",
+    "vin_last4": "4036",
+    "vehicle": "BLACK 2018 NISSAN ROGUE",
+    "towed_at_raw": "12/3/26, 3:33 AM",
+    "towed_by": "PPI",
+    "towed_from": "12550 SE POWELL",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15039220004",
+    "tow_company": "RIVER CITY RECOVERY",
+    "tow_company_address": "5838 SE 111TH AVE, PORTLAND, OR",
+    "tow_company_phone": "+15039220004",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CWW9467",
+    "license_state": "WA",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-12-03T03:33:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-03T14:41:21.583115+00:00",
+    "last_seen_at": "2026-12-03T14:41:21.583115+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15039220004",
+        "observed_at": "2026-12-03T14:41:21.583115+00:00"
+      }
+    ]
+  },
+  "10016163": {
+    "id": "10016163",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10016163",
+    "tr_number": "2026-347481",
+    "license": "CJR0965 - WA",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "BLUE VOLKSWAGEN",
+    "towed_at_raw": "12/3/26, 3:19 AM",
+    "towed_by": "PPB",
+    "towed_from": "SB I205 FWY TO / NE AIRPORT WAY EXIT",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "TOW COMPLETED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CJR0965",
+    "license_state": "WA",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-03T03:19:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-03T14:41:21.583115+00:00",
+    "last_seen_at": "2026-12-03T14:41:21.583115+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-03T14:41:21.583115+00:00"
+      }
+    ]
+  },
+  "10016046": {
+    "id": "10016046",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10016046",
+    "tr_number": "2026-347468",
+    "license": "YGR163 - OR",
+    "vin_masked": "*************5107",
+    "vin_last4": "5107",
+    "vehicle": "BLUE 2000 CHRYSLER GRAND VOYAGER",
+    "towed_at_raw": "12/3/26, 2:29 AM",
+    "towed_by": "PPB",
+    "towed_from": "3445 N WILLIAMS AVE",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "STORED",
+    "tow_company": "NWNTR-10721 NE Simpson St",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "YGR163",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-12-03T02:29:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-03T14:41:21.583115+00:00",
+    "last_seen_at": "2026-12-03T14:41:21.583115+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-03T14:41:21.583115+00:00"
+      }
+    ]
   }
 }
