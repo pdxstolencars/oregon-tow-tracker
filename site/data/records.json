@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T14:54:02.428500+00:00",
+  "generated_at": "2026-12-03T15:00:55.068570+00:00",
   "records": [
     {
       "id": "10016454",
@@ -142,6 +142,41 @@
       ]
     },
     {
+      "id": "10016254",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10016254",
+      "tr_number": "P3900408",
+      "license": "139PEL - OR",
+      "vin_masked": "*************7011",
+      "vin_last4": "7011",
+      "vehicle": "GRAY 2019 TOYOTA RAV4",
+      "towed_at_raw": "12/3/26, 4:02 AM",
+      "towed_by": "REPO",
+      "towed_from": "7325 N WILLIAMS AVE, PORTLAND, OR, 97211",
+      "reason_raw": "REPO REPOSESSION",
+      "status": "Please call 800-227-5151",
+      "tow_company": "",
+      "tow_company_address": "",
+      "tow_company_phone": "",
+      "record_type": "repossession",
+      "repossessed_by": "Chase auto",
+      "repossessed_by_phone": "800-227-5151",
+      "license_plate": "139PEL",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "other",
+      "towed_at": "2026-12-03T04:02:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "pickup_address_or",
+      "first_seen_at": "2026-12-03T15:00:55.068570+00:00",
+      "last_seen_at": "2026-12-03T15:00:55.068570+00:00",
+      "status_history": [
+        {
+          "status": "Please call 800-227-5151",
+          "observed_at": "2026-12-03T15:00:55.068570+00:00"
+        }
+      ]
+    },
+    {
       "id": "10016194",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10016194",
       "tr_number": "P3900376",
@@ -247,6 +282,41 @@
       ]
     },
     {
+      "id": "10015853",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10015853",
+      "tr_number": "P3900130",
+      "license": "SB70926 - OR",
+      "vin_masked": "*************6798",
+      "vin_last4": "6798",
+      "vehicle": "RED 2015 VOLKSWAGEN JETTA",
+      "towed_at_raw": "12/3/26, 1:12 AM",
+      "towed_by": "REPO",
+      "towed_from": "1599 NW LOVEJOY ST, PORTLAND, OR, 97209",
+      "reason_raw": "REPO REPOSESSION",
+      "status": "Please call 800-321-9637",
+      "tow_company": "",
+      "tow_company_address": "",
+      "tow_company_phone": "",
+      "record_type": "repossession",
+      "repossessed_by": "Exeter",
+      "repossessed_by_phone": "800-321-9637",
+      "license_plate": "SB70926",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "other",
+      "towed_at": "2026-12-03T01:12:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "pickup_address_or",
+      "first_seen_at": "2026-12-03T15:00:55.068570+00:00",
+      "last_seen_at": "2026-12-03T15:00:55.068570+00:00",
+      "status_history": [
+        {
+          "status": "Please call 800-321-9637",
+          "observed_at": "2026-12-03T15:00:55.068570+00:00"
+        }
+      ]
+    },
+    {
       "id": "10015849",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10015849",
       "tr_number": "2026-56252",
@@ -278,6 +348,41 @@
         {
           "status": "STORED",
           "observed_at": "2026-12-03T14:23:45.944429+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10015716",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10015716",
+      "tr_number": "P3900021",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************6095",
+      "vin_last4": "6095",
+      "vehicle": "BLACK 2023 NISSAN OTHER",
+      "towed_at_raw": "12/3/26, 12:24 AM",
+      "towed_by": "REPO",
+      "towed_from": "2703 SW BERTHA BLVD, PORTLAND, OR, 97239",
+      "reason_raw": "REPO REPOSESSION",
+      "status": "Please call 971-353-5753",
+      "tow_company": "",
+      "tow_company_address": "",
+      "tow_company_phone": "",
+      "record_type": "repossession",
+      "repossessed_by": "Nissan motor",
+      "repossessed_by_phone": "971-353-5753",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "OTHER",
+      "reason_category": "other",
+      "towed_at": "2026-12-03T00:24:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "pickup_address_or",
+      "first_seen_at": "2026-12-03T15:00:55.068570+00:00",
+      "last_seen_at": "2026-12-03T15:00:55.068570+00:00",
+      "status_history": [
+        {
+          "status": "Please call 971-353-5753",
+          "observed_at": "2026-12-03T15:00:55.068570+00:00"
         }
       ]
     },
@@ -11863,6 +11968,41 @@
         {
           "status": "STORED",
           "observed_at": "2026-11-28T17:30:01.596825+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9999159",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9999159",
+      "tr_number": "P3891597",
+      "license": "181NSY - OR",
+      "vin_masked": "*************6258",
+      "vin_last4": "6258",
+      "vehicle": "BLACK 2016 TOYOTA HIGHLANDER",
+      "towed_at_raw": "11/27/26, 8:10 PM",
+      "towed_by": "REPO",
+      "towed_from": "3939 S BOND AVE, APT 109, PORTLAND, OR, 97239",
+      "reason_raw": "REPO REPOSESSION",
+      "status": "Please call 180-036-5111",
+      "tow_company": "",
+      "tow_company_address": "",
+      "tow_company_phone": "",
+      "record_type": "repossession",
+      "repossessed_by": "Oregon Community CU",
+      "repossessed_by_phone": "180-036-5111",
+      "license_plate": "181NSY",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "other",
+      "towed_at": "2026-11-27T20:10:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "pickup_address_or",
+      "first_seen_at": "2026-12-03T15:00:55.068570+00:00",
+      "last_seen_at": "2026-12-03T15:00:55.068570+00:00",
+      "status_history": [
+        {
+          "status": "Please call 180-036-5111",
+          "observed_at": "2026-12-03T15:00:55.068570+00:00"
         }
       ]
     },
