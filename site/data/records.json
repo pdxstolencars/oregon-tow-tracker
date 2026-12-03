@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T18:27:26.764969+00:00",
+  "generated_at": "2026-12-03T18:54:33.458447+00:00",
   "records": [
     {
       "id": "10016986",
@@ -46966,6 +46966,181 @@
         {
           "status": "DROPPED",
           "observed_at": "2026-12-03T18:27:26.764969+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9962828",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9962828",
+      "tr_number": "2026-331590",
+      "license": "724JWA - OR",
+      "vin_masked": "*************7028",
+      "vin_last4": "7028",
+      "vehicle": "WHITE 1999 FORD OTHER",
+      "towed_at_raw": "11/15/26, 9:19 PM",
+      "towed_by": "PPB",
+      "towed_from": "SW PATTON RD / SW HILLSIDE DR",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "Please call",
+      "tow_company": "",
+      "tow_company_address": "6195 SW 112thave , Portland, OR",
+      "tow_company_phone": "",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "724JWA",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-15T21:19:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-03T18:54:33.458447+00:00",
+      "last_seen_at": "2026-12-03T18:54:33.458447+00:00",
+      "status_history": [
+        {
+          "status": "Please call",
+          "observed_at": "2026-12-03T18:54:33.458447+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9962760",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9962760",
+      "tr_number": "P3874012",
+      "license": "CB92200 - OR",
+      "vin_masked": "*************7008",
+      "vin_last4": "7008",
+      "vehicle": "GRAY SUBARU LEGACY",
+      "towed_at_raw": "11/15/26, 8:47 PM",
+      "towed_by": "PPI",
+      "towed_from": "3902 ne sandy blvd",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032811948",
+      "tow_company": "SERGEANTS TOWING INC",
+      "tow_company_address": "1625 NW RALEIGH ST, PORTLAND-, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CB92200",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-11-15T20:47:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-03T18:54:33.458447+00:00",
+      "last_seen_at": "2026-12-03T18:54:33.458447+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032811948",
+          "observed_at": "2026-12-03T18:54:33.458447+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9962722",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9962722",
+      "tr_number": "2026-331544",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************5498",
+      "vin_last4": "5498",
+      "vehicle": "BLACK 2003 JEEP LIBERTY",
+      "towed_at_raw": "11/15/26, 8:30 PM",
+      "towed_by": "PPB",
+      "towed_from": "6729 SE POWELL BLVD",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-11-15T20:30:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-03T18:54:33.458447+00:00",
+      "last_seen_at": "2026-12-03T18:54:33.458447+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-03T18:54:33.458447+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9962706",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9962706",
+      "tr_number": "2026-11-1244",
+      "license": "NO PLATE - --",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "BLUE KIA FORTE",
+      "towed_at_raw": "11/15/26, 8:23 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "SW 4th Ave",
+      "reason_raw": "YEL (63) YELLOW CURB (16.20.120G/PE)",
+      "status": "TOW CANCELLED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-11-15T20:23:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-03T18:54:33.458447+00:00",
+      "last_seen_at": "2026-12-03T18:54:33.458447+00:00",
+      "status_history": [
+        {
+          "status": "TOW CANCELLED",
+          "observed_at": "2026-12-03T18:54:33.458447+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9962550",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9962550",
+      "tr_number": "2026-331551",
+      "license": "960DEK - OR",
+      "vin_masked": "*************4805",
+      "vin_last4": "4805",
+      "vehicle": "BLACK 2007 DODGE NITRO",
+      "towed_at_raw": "11/15/26, 7:17 PM",
+      "towed_by": "PPB",
+      "towed_from": "NW EVERETT ST / NW 5TH AVE",
+      "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+      "status": "STORED",
+      "tow_company": "21st Century-N Kerby",
+      "tow_company_address": "8510 N Kerby, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "960DEK",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-15T19:17:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-03T18:54:33.458447+00:00",
+      "last_seen_at": "2026-12-03T18:54:33.458447+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-03T18:54:33.458447+00:00"
         }
       ]
     },
