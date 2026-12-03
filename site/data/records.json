@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T16:00:13.989351+00:00",
+  "generated_at": "2026-12-03T16:08:21.450292+00:00",
   "records": [
     {
       "id": "10016701",
@@ -45710,6 +45710,41 @@
       ]
     },
     {
+      "id": "9964122",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9964122",
+      "tr_number": "2026-11-1261",
+      "license": "827KNV - OR",
+      "vin_masked": "*************8978",
+      "vin_last4": "8978",
+      "vehicle": "SILVER 2018 TOYOTA RAV4",
+      "towed_at_raw": "11/16/26, 8:12 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "1819 NW Everett St",
+      "reason_raw": "PRO (48) PROHIBITED TIME ZONE (16.20.205C/PE)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "827KNV",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-11-16T08:12:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-03T16:08:21.450292+00:00",
+      "last_seen_at": "2026-12-03T16:08:21.450292+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-03T16:08:21.450292+00:00"
+        }
+      ]
+    },
+    {
       "id": "9964232",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9964232",
       "tr_number": "P3874777",
@@ -45745,6 +45780,76 @@
       ]
     },
     {
+      "id": "9964099",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9964099",
+      "tr_number": "2026-11-1257",
+      "license": "997NQM - OR",
+      "vin_masked": "*************7366",
+      "vin_last4": "7366",
+      "vehicle": "BLUE 2016 MITSUBISHI OUTLANDER SPORT",
+      "towed_at_raw": "11/16/26, 8:04 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "SW 20th Ave",
+      "reason_raw": "RES (50) RESERVED ZONE (16.20.280B/PE)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "997NQM",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-11-16T08:04:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-03T16:08:21.450292+00:00",
+      "last_seen_at": "2026-12-03T16:08:21.450292+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-03T16:08:21.450292+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9964075",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9964075",
+      "tr_number": "2026-331909",
+      "license": "SWHALE - OR",
+      "vin_masked": "*************4292",
+      "vin_last4": "4292",
+      "vehicle": "ORANGE 2021 KIA NIRO",
+      "towed_at_raw": "11/16/26, 7:57 AM",
+      "towed_by": "PPB",
+      "towed_from": "NE BROADWAY / NE 1ST AVE",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "Speed's Towing",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "SWHALE",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-16T07:57:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-03T16:08:21.450292+00:00",
+      "last_seen_at": "2026-12-03T16:08:21.450292+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-03T16:08:21.450292+00:00"
+        }
+      ]
+    },
+    {
       "id": "9964380",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9964380",
       "tr_number": "P3874827",
@@ -45776,6 +45881,216 @@
         {
           "status": "Please call +15032335189",
           "observed_at": "2026-12-03T15:38:04.725616+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9963992",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9963992",
+      "tr_number": "2026-11-1251",
+      "license": "AFY2412 - WA",
+      "vin_masked": "*************9361",
+      "vin_last4": "9361",
+      "vehicle": "SILVER 2004 HONDA PILOT",
+      "towed_at_raw": "11/16/26, 7:55 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "1040 SE Morrison St",
+      "reason_raw": "PRO (48) PROHIBITED TIME ZONE (16.20.205C/PE)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "AFY2412",
+      "license_state": "WA",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-11-16T07:55:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-03T16:08:21.450292+00:00",
+      "last_seen_at": "2026-12-03T16:08:21.450292+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-03T16:08:21.450292+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9964039",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9964039",
+      "tr_number": "2026-331910",
+      "license": "BZ22145 - OR",
+      "vin_masked": "*************3906",
+      "vin_last4": "3906",
+      "vehicle": "RED 2015 MAZDA CX-5",
+      "towed_at_raw": "11/16/26, 7:45 AM",
+      "towed_by": "PPB",
+      "towed_from": "SE 60TH AVE / SE BELMONT ST",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "BZ22145",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-16T07:45:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-03T16:08:21.450292+00:00",
+      "last_seen_at": "2026-12-03T16:08:21.450292+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-03T16:08:21.450292+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9964030",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9964030",
+      "tr_number": "2026-11-1252",
+      "license": "CA43057 - OR",
+      "vin_masked": "*************5715",
+      "vin_last4": "5715",
+      "vehicle": "WHITE 2013 MAZDA 3",
+      "towed_at_raw": "11/16/26, 7:42 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "SW 17th Ave",
+      "reason_raw": "RES (50) RESERVED ZONE (16.20.280B/PE)",
+      "status": "RELEASED",
+      "tow_company": "Sergeant's Towing Corporation",
+      "tow_company_address": "480 SE Market St, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CA43057",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-11-16T07:42:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-03T16:08:21.450292+00:00",
+      "last_seen_at": "2026-12-03T16:08:21.450292+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-03T16:08:21.450292+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9963999",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9963999",
+      "tr_number": "2026-331909",
+      "license": "CSS4206 - WA",
+      "vin_masked": "*************7698",
+      "vin_last4": "7698",
+      "vehicle": "BLACK 2023 NISSAN SENTRA",
+      "towed_at_raw": "11/16/26, 7:29 AM",
+      "towed_by": "PPB",
+      "towed_from": "NE BROADWAY / NE 1ST AVE",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CSS4206",
+      "license_state": "WA",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-11-16T07:29:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-03T16:08:21.450292+00:00",
+      "last_seen_at": "2026-12-03T16:08:21.450292+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-03T16:08:21.450292+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9963966",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9963966",
+      "tr_number": "2026-331910",
+      "license": "736KTS - OR",
+      "vin_masked": "*************3903",
+      "vin_last4": "3903",
+      "vehicle": "BLACK 2016 KIA SOUL",
+      "towed_at_raw": "11/16/26, 7:15 AM",
+      "towed_by": "PPB",
+      "towed_from": "SE 60TH AVE / SE BELMONT ST",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "Speed's Towing",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "736KTS",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-16T07:15:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-03T16:08:21.450292+00:00",
+      "last_seen_at": "2026-12-03T16:08:21.450292+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-03T16:08:21.450292+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9963823",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9963823",
+      "tr_number": "P3874631",
+      "license": "2CNP50P - ID",
+      "vin_masked": "*************8354",
+      "vin_last4": "8354",
+      "vehicle": "GREEN 1997 FORD TAURUS",
+      "towed_at_raw": "11/16/26, 5:36 AM",
+      "towed_by": "PPI",
+      "towed_from": "302 SE 105th Ave",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15039220004",
+      "tow_company": "RIVER CITY RECOVERY",
+      "tow_company_address": "5838 se 111th ave , PORTLAND, OR",
+      "tow_company_phone": "+15039220004",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "2CNP50P",
+      "license_state": "ID",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-11-16T05:36:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-03T16:08:21.450292+00:00",
+      "last_seen_at": "2026-12-03T16:08:21.450292+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15039220004",
+          "observed_at": "2026-12-03T16:08:21.450292+00:00"
         }
       ]
     }
