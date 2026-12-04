@@ -50886,5 +50886,40 @@
         "observed_at": "2026-12-04T15:15:38.246549+00:00"
       }
     ]
+  },
+  "10020425": {
+    "id": "10020425",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10020425",
+    "tr_number": "2026-348577",
+    "license": "040PMK - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "OTHER MERCEDES",
+    "towed_at_raw": "12/4/26, 7:24 AM",
+    "towed_by": "PPB",
+    "towed_from": "NE ALBERTA ST / NE MARTIN LUTHER KING JR BLVD",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "TOW COMPLETED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "040PMK",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-04T07:24:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-04T16:14:01.740211+00:00",
+    "last_seen_at": "2026-12-04T16:14:01.740211+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-04T16:14:01.740211+00:00"
+      }
+    ]
   }
 }
