@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T18:34:12.533821+00:00",
+  "generated_at": "2026-12-04T18:41:02.585678+00:00",
   "records": [
     {
       "id": "10020830",
@@ -51481,6 +51481,146 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-04T18:34:12.533821+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9961152",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9961152",
+      "tr_number": "2026-53153",
+      "license": "371BFB - OR",
+      "vin_masked": "*************3347",
+      "vin_last4": "3347",
+      "vehicle": "BLACK 1997 TOYOTA TACOMA",
+      "towed_at_raw": "11/15/26, 3:53 AM",
+      "towed_by": "MCSO",
+      "towed_from": "31005 E HISTORIC COLUMBIA RIVER HWY",
+      "reason_raw": "MCSO-DUII DUII (MCSO)",
+      "status": "SOLD",
+      "tow_company": "21st Century-111th Ave",
+      "tow_company_address": "5643 SE 111th Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "371BFB",
+      "license_state": "OR",
+      "agency": "MCSO",
+      "reason_category": "other",
+      "towed_at": "2026-11-15T03:53:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-04T18:41:02.585678+00:00",
+      "last_seen_at": "2026-12-04T18:41:02.585678+00:00",
+      "status_history": [
+        {
+          "status": "SOLD",
+          "observed_at": "2026-12-04T18:41:02.585678+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9961018",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9961018",
+      "tr_number": "2026-331032",
+      "license": "TB33903 - OR",
+      "vin_masked": "*************3194",
+      "vin_last4": "3194",
+      "vehicle": "RED 2009 SCION TC",
+      "towed_at_raw": "11/15/26, 2:50 AM",
+      "towed_by": "PPB",
+      "towed_from": "14018 SE DIVISION ST",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "STORED",
+      "tow_company": "21st Century-N Kerby",
+      "tow_company_address": "8510 N Kerby, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "TB33903",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-15T02:50:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-04T18:41:02.585678+00:00",
+      "last_seen_at": "2026-12-04T18:41:02.585678+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-04T18:41:02.585678+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9960931",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9960931",
+      "tr_number": "2026-330996",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************1791",
+      "vin_last4": "1791",
+      "vehicle": "GOLD 2005 CHEVROLET MALIBU",
+      "towed_at_raw": "11/15/26, 2:18 AM",
+      "towed_by": "PPB",
+      "towed_from": "NE AIRPORT WAY / NE 166TH AVE",
+      "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-15T02:18:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-04T18:41:02.585678+00:00",
+      "last_seen_at": "2026-12-04T18:41:02.585678+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-04T18:41:02.585678+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9960898",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9960898",
+      "tr_number": "2026-330972",
+      "license": "297EKN - OR",
+      "vin_masked": "*************2210",
+      "vin_last4": "2210",
+      "vehicle": "BLACK 2009 TOYOTA RAV4",
+      "towed_at_raw": "11/15/26, 2:04 AM",
+      "towed_by": "PPB",
+      "towed_from": "SW NAITO PKWY / SW COLUMBIA ST",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "Sergeant's Towing Corporation",
+      "tow_company_address": "480 SE Market St, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "297EKN",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-15T02:04:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-04T18:41:02.585678+00:00",
+      "last_seen_at": "2026-12-04T18:41:02.585678+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-04T18:41:02.585678+00:00"
         }
       ]
     },
