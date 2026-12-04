@@ -52076,5 +52076,110 @@
         "observed_at": "2026-12-04T19:51:36.779576+00:00"
       }
     ]
+  },
+  "10021199": {
+    "id": "10021199",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10021199",
+    "tr_number": "2026-12-0211",
+    "license": "158QEV - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "BLACK CHEVROLET TAHOE",
+    "towed_at_raw": "12/4/26, 12:36 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "NE 6th Ave",
+    "reason_raw": "EXOT EXCESSIVE OVERTIME (PE)",
+    "status": "TOW COMPLETED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "158QEV",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-12-04T12:36:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-04T20:40:20.932566+00:00",
+    "last_seen_at": "2026-12-04T20:40:20.932566+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-04T20:40:20.932566+00:00"
+      }
+    ]
+  },
+  "10021172": {
+    "id": "10021172",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10021172",
+    "tr_number": "2026-126601",
+    "license": "348QHN - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "RED BMW",
+    "towed_at_raw": "12/4/26, 12:27 PM",
+    "towed_by": "ODOT",
+    "towed_from": "NE Lombard St",
+    "reason_raw": "ODOT-HAZ HAZARD (ODOT)",
+    "status": "TOW COMPLETED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "348QHN",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "traffic",
+    "towed_at": "2026-12-04T12:27:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-04T20:40:20.932566+00:00",
+    "last_seen_at": "2026-12-04T20:40:20.932566+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-04T20:40:20.932566+00:00"
+      }
+    ]
+  },
+  "10021140": {
+    "id": "10021140",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10021140",
+    "tr_number": "P3902759",
+    "license": "CUR7707 - WA",
+    "vin_masked": "*************6654",
+    "vin_last4": "6654",
+    "vehicle": "BLACK 2025 TOYOTA CAMRY",
+    "towed_at_raw": "12/4/26, 12:14 PM",
+    "towed_by": "PPI",
+    "towed_from": "2073 SW PARK AVE",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15032811948",
+    "tow_company": "SERGEANTS TOWING INC",
+    "tow_company_address": "1625 NW RALEIGH ST, PORTLAND-, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CUR7707",
+    "license_state": "WA",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-12-04T12:14:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-04T20:40:20.932566+00:00",
+    "last_seen_at": "2026-12-04T20:40:20.932566+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15032811948",
+        "observed_at": "2026-12-04T20:40:20.932566+00:00"
+      }
+    ]
   }
 }
