@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T16:14:01.740211+00:00",
+  "generated_at": "2026-12-04T16:32:52.484524+00:00",
   "records": [
     {
       "id": "10020425",
@@ -50886,6 +50886,251 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-04T15:15:38.246549+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9961851",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9961851",
+      "tr_number": "2026-11-1181",
+      "license": "CKT7710 - WA",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "SILVER FORD ESCAPE",
+      "towed_at_raw": "11/15/26, 12:00 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "2035 NE Glisan St",
+      "reason_raw": "ILPK-HR (23) HANDICAP RAMP (16.20.130D/PE)",
+      "status": "TOW CANCELLED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CKT7710",
+      "license_state": "WA",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-11-15T12:00:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-04T16:32:52.484524+00:00",
+      "last_seen_at": "2026-12-04T16:32:52.484524+00:00",
+      "status_history": [
+        {
+          "status": "TOW CANCELLED",
+          "observed_at": "2026-12-04T16:32:52.484524+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9961809",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9961809",
+      "tr_number": "2026-330984",
+      "license": "470LRN - OR",
+      "vin_masked": "*************1252",
+      "vin_last4": "1252",
+      "vehicle": "WHITE 2018 CHEVROLET MALIBU",
+      "towed_at_raw": "11/15/26, 11:30 AM",
+      "towed_by": "PPB",
+      "towed_from": "11 SE 20TH AVE",
+      "reason_raw": "EVID EVIDENCE (PPB)",
+      "status": "STORED - Under investigative hold",
+      "tow_company": "Rivergate (RVS)",
+      "tow_company_address": "7027 NW Saint Helens Rd, Portland, OR",
+      "tow_company_phone": "+15038230044",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "470LRN",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-15T11:30:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-04T16:32:52.484524+00:00",
+      "last_seen_at": "2026-12-04T16:32:52.484524+00:00",
+      "status_history": [
+        {
+          "status": "STORED - Under investigative hold",
+          "observed_at": "2026-12-04T16:32:52.484524+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9961805",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9961805",
+      "tr_number": "2026-11-1178",
+      "license": "975PDT - OR",
+      "vin_masked": "*************2444",
+      "vin_last4": "2444",
+      "vehicle": "BLACK 2010 INFINITI G37",
+      "towed_at_raw": "11/15/26, 11:28 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "147 NW 19th Ave",
+      "reason_raw": "PRO (48) PROHIBITED TIME ZONE (16.20.205C/PE)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "975PDT",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-11-15T11:28:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-04T16:32:52.484524+00:00",
+      "last_seen_at": "2026-12-04T16:32:52.484524+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-04T16:32:52.484524+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9961804",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9961804",
+      "tr_number": "2026-11-1185",
+      "license": "545QJW - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "SILVER TOYOTA RAV4",
+      "towed_at_raw": "11/15/26, 11:28 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "333 NE 146th Ave",
+      "reason_raw": "ILPK-HR (23) HANDICAP RAMP (16.20.130D/PE)",
+      "status": "TOW CANCELLED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "545QJW",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-11-15T11:28:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-04T16:32:52.484524+00:00",
+      "last_seen_at": "2026-12-04T16:32:52.484524+00:00",
+      "status_history": [
+        {
+          "status": "TOW CANCELLED",
+          "observed_at": "2026-12-04T16:32:52.484524+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9961787",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9961787",
+      "tr_number": "P3873615",
+      "license": "D1J619 - OR",
+      "vin_masked": "*************5166",
+      "vin_last4": "5166",
+      "vehicle": "WHITE 2026 MERCEDES GLA-CLASS",
+      "towed_at_raw": "11/15/26, 11:19 AM",
+      "towed_by": "PPI",
+      "towed_from": "1988 NW Savier St",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15034548300",
+      "tow_company": "EXECUTIVE TOWING",
+      "tow_company_address": "14330 Ne Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15034548300",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "D1J619",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-11-15T11:19:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-04T16:32:52.484524+00:00",
+      "last_seen_at": "2026-12-04T16:32:52.484524+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15034548300",
+          "observed_at": "2026-12-04T16:32:52.484524+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9961754",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9961754",
+      "tr_number": "2026-330622",
+      "license": "9Q9353 - OR",
+      "vin_masked": "*************6343",
+      "vin_last4": "6343",
+      "vehicle": "WHITE 2000 SUBARU LEGACY",
+      "towed_at_raw": "11/15/26, 10:57 AM",
+      "towed_by": "PPB",
+      "towed_from": "2900–3134 NE Columbia Ct",
+      "reason_raw": "POSSSTLN POSSIBLE STOLEN",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "9Q9353",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "possible_stolen",
+      "towed_at": "2026-11-15T10:57:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-04T16:32:52.484524+00:00",
+      "last_seen_at": "2026-12-04T16:32:52.484524+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-04T16:32:52.484524+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9961633",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9961633",
+      "tr_number": "P3873556",
+      "license": "SL55082 - OR",
+      "vin_masked": "*************3207",
+      "vin_last4": "3207",
+      "vehicle": "GREEN 2001 TOYOTA SEQUOIA",
+      "towed_at_raw": "11/15/26, 8:50 AM",
+      "towed_by": "PPI",
+      "towed_from": "5410 S Macadam Ave",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15039220004",
+      "tow_company": "RIVER CITY RECOVERY",
+      "tow_company_address": "Kearney - PDX 8 MILES - 1550 NW Kearney St, Portla, PORTLAND, OR",
+      "tow_company_phone": "+15039220004",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "SL55082",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-11-15T08:50:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-04T16:32:52.484524+00:00",
+      "last_seen_at": "2026-12-04T16:32:52.484524+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15039220004",
+          "observed_at": "2026-12-04T16:32:52.484524+00:00"
         }
       ]
     },
