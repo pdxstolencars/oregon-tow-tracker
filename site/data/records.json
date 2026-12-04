@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T18:41:02.585678+00:00",
+  "generated_at": "2026-12-04T18:47:30.744437+00:00",
   "records": [
     {
       "id": "10020830",
@@ -51621,6 +51621,146 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-04T18:41:02.585678+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9960785",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9960785",
+      "tr_number": "2026-330981",
+      "license": "213QGH - OR",
+      "vin_masked": "*************4437",
+      "vin_last4": "4437",
+      "vehicle": "GRAY 2021 JEEP RENEGADE",
+      "towed_at_raw": "11/15/26, 1:25 AM",
+      "towed_by": "PPB",
+      "towed_from": "SB I5 FWY AT / N RUSSELL ST",
+      "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "213QGH",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-15T01:25:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-04T18:47:30.744437+00:00",
+      "last_seen_at": "2026-12-04T18:47:30.744437+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-04T18:47:30.744437+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9960731",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9960731",
+      "tr_number": "2026-330911",
+      "license": "462QFE - OR",
+      "vin_masked": "*************8262",
+      "vin_last4": "8262",
+      "vehicle": "RED 2016 TOYOTA CAMRY",
+      "towed_at_raw": "11/15/26, 1:06 AM",
+      "towed_by": "PPB",
+      "towed_from": "NE WEIDLER ST / NE 9TH AVE",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "21st Century-N Kerby",
+      "tow_company_address": "8510 N Kerby, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "462QFE",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-15T01:06:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-04T18:47:30.744437+00:00",
+      "last_seen_at": "2026-12-04T18:47:30.744437+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-04T18:47:30.744437+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9960637",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9960637",
+      "tr_number": "2026-330938",
+      "license": "TB54520 - OR",
+      "vin_masked": "*************1046",
+      "vin_last4": "1046",
+      "vehicle": "RED 2019 SUBARU LEGACY",
+      "towed_at_raw": "11/15/26, 12:33 AM",
+      "towed_by": "PPB",
+      "towed_from": "SB I5 FWY AT / EXIT 302A & NE BROADWAY",
+      "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "TB54520",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "stolen_recovery",
+      "towed_at": "2026-11-15T00:33:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-04T18:47:30.744437+00:00",
+      "last_seen_at": "2026-12-04T18:47:30.744437+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-04T18:47:30.744437+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9960633",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9960633",
+      "tr_number": "2026-330962",
+      "license": "BLN9758 - WA",
+      "vin_masked": "*************1355",
+      "vin_last4": "1355",
+      "vehicle": "WHITE 2018 HYUNDAI ELANTRA",
+      "towed_at_raw": "11/15/26, 12:31 AM",
+      "towed_by": "PPB",
+      "towed_from": "NE AIRPORT WAY / I205 FWY",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "BLN9758",
+      "license_state": "WA",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-11-15T00:31:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-04T18:47:30.744437+00:00",
+      "last_seen_at": "2026-12-04T18:47:30.744437+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-04T18:47:30.744437+00:00"
         }
       ]
     },
