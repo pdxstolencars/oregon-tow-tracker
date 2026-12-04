@@ -49906,5 +49906,145 @@
         "observed_at": "2026-12-04T14:41:56.162626+00:00"
       }
     ]
+  },
+  "10020012": {
+    "id": "10020012",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10020012",
+    "tr_number": "2026-348497",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************2877",
+    "vin_last4": "2877",
+    "vehicle": "WHITE 2015 DODGE JOURNEY",
+    "towed_at_raw": "12/4/26, 3:42 AM",
+    "towed_by": "PPB",
+    "towed_from": "2206 SE 122ND AVE",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "STORED",
+    "tow_company": "Elite - 5838 SE 111th",
+    "tow_company_address": "5838 SE 111th Ave, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-12-04T03:42:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-04T14:49:12.930566+00:00",
+    "last_seen_at": "2026-12-04T14:49:12.930566+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-04T14:49:12.930566+00:00"
+      }
+    ]
+  },
+  "10019873": {
+    "id": "10019873",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10019873",
+    "tr_number": "2026-348475",
+    "license": "740QPS - OR",
+    "vin_masked": "*************9454",
+    "vin_last4": "9454",
+    "vehicle": "GRAY 2023 NISSAN ROGUE",
+    "towed_at_raw": "12/4/26, 2:30 AM",
+    "towed_by": "PPB",
+    "towed_from": "9018 SE Division St",
+    "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+    "status": "STORED",
+    "tow_company": "21st Century-111th Ave",
+    "tow_company_address": "5643 SE 111th Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "740QPS",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-04T02:30:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-04T14:49:12.930566+00:00",
+    "last_seen_at": "2026-12-04T14:49:12.930566+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-04T14:49:12.930566+00:00"
+      }
+    ]
+  },
+  "10019861": {
+    "id": "10019861",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10019861",
+    "tr_number": "P3902205",
+    "license": "380PBP - OR",
+    "vin_masked": "*************5255",
+    "vin_last4": "5255",
+    "vehicle": "SILVER 2007 NISSAN ALTIMA",
+    "towed_at_raw": "12/4/26, 2:23 AM",
+    "towed_by": "PPI",
+    "towed_from": "618 se 160th ave",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15032847788",
+    "tow_company": "21ST CENTURY TOWING",
+    "tow_company_address": "5643 se 111th ave, Portland , OR",
+    "tow_company_phone": "+15032847788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "380PBP",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-12-04T02:23:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-04T14:49:12.930566+00:00",
+    "last_seen_at": "2026-12-04T14:49:12.930566+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15032847788",
+        "observed_at": "2026-12-04T14:49:12.930566+00:00"
+      }
+    ]
+  },
+  "10019836": {
+    "id": "10019836",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10019836",
+    "tr_number": "2026-56465",
+    "license": "YUS599 - OR",
+    "vin_masked": "*************5983",
+    "vin_last4": "5983",
+    "vehicle": "GRAY 2003 ACURA TL",
+    "towed_at_raw": "12/4/26, 2:16 AM",
+    "towed_by": "MCSO",
+    "towed_from": "SE 182ND AVE / SE DIVISION ST",
+    "reason_raw": "MCSO-DUII DUII (MCSO)",
+    "status": "STORED",
+    "tow_company": "NWNTR-10721 NE Simpson St",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "YUS599",
+    "license_state": "OR",
+    "agency": "MCSO",
+    "reason_category": "other",
+    "towed_at": "2026-12-04T02:16:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-04T14:49:12.930566+00:00",
+    "last_seen_at": "2026-12-04T14:49:12.930566+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-04T14:49:12.930566+00:00"
+      }
+    ]
   }
 }
