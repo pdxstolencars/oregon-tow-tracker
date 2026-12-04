@@ -1,6 +1,76 @@
 {
-  "generated_at": "2026-12-04T04:50:57.122211+00:00",
+  "generated_at": "2026-12-04T14:19:39.934084+00:00",
   "records": [
+    {
+      "id": "10018921",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10018921",
+      "tr_number": "2026-49403",
+      "license": "221KZS - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "RED 2000 HONDA CIVIC",
+      "towed_at_raw": "12/3/26, 9:14 PM",
+      "towed_by": "PBOT-ABAN",
+      "towed_from": "2509 NE Weidler St",
+      "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+      "status": "STORED",
+      "tow_company": "SPEED14333 NE Whitaker Way",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "221KZS",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "abandoned",
+      "towed_at": "2026-12-03T21:14:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-04T14:19:39.934084+00:00",
+      "last_seen_at": "2026-12-04T14:19:39.934084+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-04T14:19:39.934084+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10018868",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10018868",
+      "tr_number": "2026-348079",
+      "license": "333YYL - WA",
+      "vin_masked": "*************1029",
+      "vin_last4": "1029",
+      "vehicle": "BLACK 1994 LAND ROVER DISCOVERY",
+      "towed_at_raw": "12/3/26, 8:59 PM",
+      "towed_by": "PPB",
+      "towed_from": "NE SAN RAFAEL ST / NE 122ND AVE",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "STORED",
+      "tow_company": "21st Century-NE Marx",
+      "tow_company_address": "11237 NE Marx Pl, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "333YYL",
+      "license_state": "WA",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-12-03T20:59:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-04T14:19:39.934084+00:00",
+      "last_seen_at": "2026-12-04T14:19:39.934084+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-04T14:19:39.934084+00:00"
+        }
+      ]
+    },
     {
       "id": "10018757",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10018757",
