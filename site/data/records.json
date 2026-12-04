@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T18:47:30.744437+00:00",
+  "generated_at": "2026-12-04T18:52:52.364279+00:00",
   "records": [
     {
       "id": "10020830",
@@ -51796,6 +51796,111 @@
         {
           "status": "Please call +15032837788",
           "observed_at": "2026-12-03T17:16:29.022542+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9960501",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9960501",
+      "tr_number": "2026-330874",
+      "license": "129KQG - OR",
+      "vin_masked": "*************6400",
+      "vin_last4": "6400",
+      "vehicle": "SILVER 2008 MITSUBISHI LANCER",
+      "towed_at_raw": "11/14/26, 11:48 PM",
+      "towed_by": "PPB",
+      "towed_from": "NE GLISAN ST / I84 FWY & GLISAN ST RAMP",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "129KQG",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-14T23:48:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-04T18:52:52.364279+00:00",
+      "last_seen_at": "2026-12-04T18:52:52.364279+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-04T18:52:52.364279+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9960499",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9960499",
+      "tr_number": "2026-11-1173",
+      "license": "078REX - OR",
+      "vin_masked": "*************6295",
+      "vin_last4": "6295",
+      "vehicle": "SILVER 2023 TOYOTA OTHER",
+      "towed_at_raw": "11/14/26, 11:47 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "1470 NW Glisan St",
+      "reason_raw": "FH (1) FIRE HYDRANT (16.20.130C130C/PE)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "078REX",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-11-14T23:47:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-04T18:52:52.364279+00:00",
+      "last_seen_at": "2026-12-04T18:52:52.364279+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-04T18:52:52.364279+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9960405",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9960405",
+      "tr_number": "2026-11-1175",
+      "license": "BZ15560 - OR",
+      "vin_masked": "*************3328",
+      "vin_last4": "3328",
+      "vehicle": "GRAY 2025 LEXUS OTHER",
+      "towed_at_raw": "11/14/26, 11:16 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "3 NW 13th Ave",
+      "reason_raw": "PRO (48) PROHIBITED TIME ZONE (16.20.205C/PE)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "BZ15560",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-11-14T23:16:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-04T18:52:52.364279+00:00",
+      "last_seen_at": "2026-12-04T18:52:52.364279+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-04T18:52:52.364279+00:00"
         }
       ]
     }
