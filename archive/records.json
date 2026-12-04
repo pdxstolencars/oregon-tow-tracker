@@ -51411,5 +51411,110 @@
         "observed_at": "2026-12-04T18:22:32.478406+00:00"
       }
     ]
+  },
+  "9961439": {
+    "id": "9961439",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9961439",
+    "tr_number": "2026-331091",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************9406",
+    "vin_last4": "9406",
+    "vehicle": "BLACK 2015 GMC SIERRA",
+    "towed_at_raw": "11/15/26, 7:15 AM",
+    "towed_by": "PPB",
+    "towed_from": "SB I405 FWY TO / SB I5 FWY",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "RELEASED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-11-15T07:15:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-04T18:34:12.533821+00:00",
+    "last_seen_at": "2026-12-04T18:34:12.533821+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-04T18:34:12.533821+00:00"
+      }
+    ]
+  },
+  "9961423": {
+    "id": "9961423",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9961423",
+    "tr_number": "2026-331091",
+    "license": "396NCS - OR",
+    "vin_masked": "*************2796",
+    "vin_last4": "2796",
+    "vehicle": "OTHER 2017 MERCEDES CLA-CLASS",
+    "towed_at_raw": "11/15/26, 7:02 AM",
+    "towed_by": "PPB",
+    "towed_from": "SB I405 FWY TO / SB I5 FWY",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "STORED",
+    "tow_company": "21st Century-N Kerby",
+    "tow_company_address": "8510 N Kerby, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "396NCS",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-11-15T07:02:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-04T18:34:12.533821+00:00",
+    "last_seen_at": "2026-12-04T18:34:12.533821+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-04T18:34:12.533821+00:00"
+      }
+    ]
+  },
+  "9961226": {
+    "id": "9961226",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9961226",
+    "tr_number": "2026-53158",
+    "license": "028MEF - OR",
+    "vin_masked": "*************9351",
+    "vin_last4": "9351",
+    "vehicle": "BLACK 2002 SUBARU LEGACY",
+    "towed_at_raw": "11/15/26, 4:41 AM",
+    "towed_by": "MCSO",
+    "towed_from": "EB I84 FWY AT / NE FAIRVIEW PKWY",
+    "reason_raw": "MCSO-DUII DUII (MCSO)",
+    "status": "RELEASED",
+    "tow_company": "SGTTC-1625 NW Raleigh St",
+    "tow_company_address": "1625 NW Raleigh St, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "028MEF",
+    "license_state": "OR",
+    "agency": "MCSO",
+    "reason_category": "other",
+    "towed_at": "2026-11-15T04:41:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-04T18:34:12.533821+00:00",
+    "last_seen_at": "2026-12-04T18:34:12.533821+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-04T18:34:12.533821+00:00"
+      }
+    ]
   }
 }
