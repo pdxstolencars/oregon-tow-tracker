@@ -52986,5 +52986,180 @@
         "observed_at": "2026-12-04T22:42:03.467862+00:00"
       }
     ]
+  },
+  "10021651": {
+    "id": "10021651",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10021651",
+    "tr_number": "2026-348852",
+    "license": "NO PLATE - WA",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "BLACK ACURA",
+    "towed_at_raw": "12/4/26, 3:38 PM",
+    "towed_by": "PPB",
+    "towed_from": "12175 N PORTLAND RD",
+    "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+    "status": "TOW COMPLETED",
+    "tow_company": "Speed's Towing",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE",
+    "license_state": "WA",
+    "agency": "PPB",
+    "reason_category": "stolen_recovery",
+    "towed_at": "2026-12-04T15:38:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-04T23:51:25.471102+00:00",
+    "last_seen_at": "2026-12-04T23:51:25.471102+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-04T23:51:25.471102+00:00"
+      }
+    ]
+  },
+  "10021609": {
+    "id": "10021609",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10021609",
+    "tr_number": "2026-348822",
+    "license": "449ALD - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "WHITE CHEVROLET",
+    "towed_at_raw": "12/4/26, 3:21 PM",
+    "towed_by": "PPB",
+    "towed_from": "6232 SE 158TH AVE",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "TOW COMPLETED",
+    "tow_company": "Northwestern Towing & Recovery",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "449ALD",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-12-04T15:21:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-04T23:51:25.471102+00:00",
+    "last_seen_at": "2026-12-04T23:51:25.471102+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-04T23:51:25.471102+00:00"
+      }
+    ]
+  },
+  "10021606": {
+    "id": "10021606",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10021606",
+    "tr_number": "2026-51827",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************0705",
+    "vin_last4": "0705",
+    "vehicle": "BLUE 1994 JEEP GRAND CHER",
+    "towed_at_raw": "12/4/26, 3:21 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "2015 NE Halsey St",
+    "reason_raw": "FREE (88) FREE PASSAGE (16.20.120E/PE)",
+    "status": "STORED",
+    "tow_company": "NWNTR-10721 NE Simpson St",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-12-04T15:21:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-04T23:51:25.471102+00:00",
+    "last_seen_at": "2026-12-04T23:51:25.471102+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-04T23:51:25.471102+00:00"
+      }
+    ]
+  },
+  "10021574": {
+    "id": "10021574",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10021574",
+    "tr_number": "2026-12-0331",
+    "license": "NO PLATE - --",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "BLUE CHEVROLET MALIBU",
+    "towed_at_raw": "12/4/26, 3:11 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "NW Davis St",
+    "reason_raw": "NO-VIN-OR-PLATE NO VIN/No Plate (16.30.220.F)",
+    "status": "TOW COMPLETED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-12-04T15:11:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-04T23:51:25.471102+00:00",
+    "last_seen_at": "2026-12-04T23:51:25.471102+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-04T23:51:25.471102+00:00"
+      }
+    ]
+  },
+  "10021565": {
+    "id": "10021565",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10021565",
+    "tr_number": "2026-12-0333",
+    "license": "CTR0488 - WA",
+    "vin_masked": "*************3187",
+    "vin_last4": "3187",
+    "vehicle": "GRAY 2025 HONDA CIVIC",
+    "towed_at_raw": "12/4/26, 3:06 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "NW 20th Ave",
+    "reason_raw": "NPA (35) NO PARKING ANYTIME (16.20.210/PE)",
+    "status": "STORED",
+    "tow_company": "SGTTC-1625 NW Raleigh St",
+    "tow_company_address": "1625 NW Raleigh St, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CTR0488",
+    "license_state": "WA",
+    "agency": "PBOT",
+    "reason_category": "parking",
+    "towed_at": "2026-12-04T15:06:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-04T23:51:25.471102+00:00",
+    "last_seen_at": "2026-12-04T23:51:25.471102+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-04T23:51:25.471102+00:00"
+      }
+    ]
   }
 }
