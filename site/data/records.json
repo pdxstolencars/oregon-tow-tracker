@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T00:02:08.708391+00:00",
+  "generated_at": "2026-12-05T00:09:15.339806+00:00",
   "records": [
     {
       "id": "10021651",
@@ -53476,6 +53476,181 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-05T00:02:08.708391+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9959265",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9959265",
+      "tr_number": "2026-11-1134",
+      "license": "WW38878 - OR",
+      "vin_masked": "*************7464",
+      "vin_last4": "7464",
+      "vehicle": "BLACK 2005 HONDA CRV",
+      "towed_at_raw": "11/14/26, 4:30 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "1531 SE 37th Ave",
+      "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "WW38878",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-11-14T16:30:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-05T00:09:15.339806+00:00",
+      "last_seen_at": "2026-12-05T00:09:15.339806+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-05T00:09:15.339806+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9959173",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9959173",
+      "tr_number": "2026-11-1137",
+      "license": "802PXR - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "RED TOYOTA COROLLA",
+      "towed_at_raw": "11/14/26, 3:27 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "SW 9th Ave",
+      "reason_raw": "FH (1) FIRE HYDRANT (16.20.130C130C/PE)",
+      "status": "TOW CANCELLED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "802PXR",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-11-14T15:27:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-05T00:09:15.339806+00:00",
+      "last_seen_at": "2026-12-05T00:09:15.339806+00:00",
+      "status_history": [
+        {
+          "status": "TOW CANCELLED",
+          "observed_at": "2026-12-05T00:09:15.339806+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9959080",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9959080",
+      "tr_number": "2026-330503",
+      "license": "GW41230 - OR",
+      "vin_masked": "*************1983",
+      "vin_last4": "1983",
+      "vehicle": "BLUE 2026 SUBARU FORESTER",
+      "towed_at_raw": "11/14/26, 2:30 PM",
+      "towed_by": "PPB",
+      "towed_from": "4225 NE TILLAMOOK ST",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "GW41230",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-11-14T14:30:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-05T00:09:15.339806+00:00",
+      "last_seen_at": "2026-12-05T00:09:15.339806+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-05T00:09:15.339806+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9959026",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9959026",
+      "tr_number": "2026-8585",
+      "license": "NO PLATE -",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "WHITE 2026",
+      "towed_at_raw": "11/14/26, 1:59 PM",
+      "towed_by": "AGENCY TOW",
+      "towed_from": "2923 SE Sherman St",
+      "reason_raw": "BRKDWN/RECOV/ACCDNT FLEET-BRKDWN/RECOV/ACCDNT",
+      "status": "Please call",
+      "tow_company": "",
+      "tow_company_address": "2835 N Kerby Ave, Portland, OR",
+      "tow_company_phone": "",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE -",
+      "license_state": "",
+      "agency": "OTHER",
+      "reason_category": "other",
+      "towed_at": "2026-11-14T13:59:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-05T00:09:15.339806+00:00",
+      "last_seen_at": "2026-12-05T00:09:15.339806+00:00",
+      "status_history": [
+        {
+          "status": "Please call",
+          "observed_at": "2026-12-05T00:09:15.339806+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9958980",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9958980",
+      "tr_number": "2026-330405",
+      "license": "225DAK - OR",
+      "vin_masked": "*************3107",
+      "vin_last4": "3107",
+      "vehicle": "BLUE 2007 TOYOTA COROLLA",
+      "towed_at_raw": "11/14/26, 1:22 PM",
+      "towed_by": "PPB",
+      "towed_from": "1535 N WILLIAMS AVE",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "225DAK",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-11-14T13:22:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-05T00:09:15.339806+00:00",
+      "last_seen_at": "2026-12-05T00:09:15.339806+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-05T00:09:15.339806+00:00"
         }
       ]
     }
