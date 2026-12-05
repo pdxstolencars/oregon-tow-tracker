@@ -55051,5 +55051,145 @@
         "observed_at": "2026-12-05T17:37:37.110440+00:00"
       }
     ]
+  },
+  "10023614": {
+    "id": "10023614",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10023614",
+    "tr_number": "2026-349503",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************1325",
+    "vin_last4": "1325",
+    "vehicle": "SILVER 2019 DODGE GRAND CARAVAN",
+    "towed_at_raw": "12/5/26, 2:08 AM",
+    "towed_by": "PPB",
+    "towed_from": "123 W Burnside St",
+    "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+    "status": "STORED",
+    "tow_company": "Elite - 1550 NW Kearney",
+    "tow_company_address": "1550 NW Kearney St, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-05T02:08:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-05T17:47:18.865741+00:00",
+    "last_seen_at": "2026-12-05T17:47:18.865741+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-05T17:47:18.865741+00:00"
+      }
+    ]
+  },
+  "10023592": {
+    "id": "10023592",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10023592",
+    "tr_number": "2026-349417",
+    "license": "247QWF - OR",
+    "vin_masked": "*************4203",
+    "vin_last4": "4203",
+    "vehicle": "RED 2015 NISSAN ALTIMA",
+    "towed_at_raw": "12/5/26, 1:59 AM",
+    "towed_by": "PPB",
+    "towed_from": "SW 16TH PL / SW BARBUR BLVD",
+    "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+    "status": "STORED",
+    "tow_company": "21st Century-N Kerby",
+    "tow_company_address": "8510 N Kerby, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "247QWF",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-05T01:59:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-05T17:47:18.865741+00:00",
+    "last_seen_at": "2026-12-05T17:47:18.865741+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-05T17:47:18.865741+00:00"
+      }
+    ]
+  },
+  "10023471": {
+    "id": "10023471",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10023471",
+    "tr_number": "2026-349432",
+    "license": "004PMB - OR",
+    "vin_masked": "*************1759",
+    "vin_last4": "1759",
+    "vehicle": "GRAY 2009 NISSAN ALTIMA",
+    "towed_at_raw": "12/5/26, 1:22 AM",
+    "towed_by": "PPB",
+    "towed_from": "NE 109TH AVE / NE FREMONT ST",
+    "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+    "status": "STORED",
+    "tow_company": "21st Century-N Kerby",
+    "tow_company_address": "8510 N Kerby, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "004PMB",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-05T01:22:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-05T17:47:18.865741+00:00",
+    "last_seen_at": "2026-12-05T17:47:18.865741+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-05T17:47:18.865741+00:00"
+      }
+    ]
+  },
+  "10023399": {
+    "id": "10023399",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10023399",
+    "tr_number": "2026-349404",
+    "license": "CB17794 - OR",
+    "vin_masked": "*************3964",
+    "vin_last4": "3964",
+    "vehicle": "WHITE 2019 JEEP CHEROKEE",
+    "towed_at_raw": "12/5/26, 1:01 AM",
+    "towed_by": "PPB",
+    "towed_from": "EB I84 FWY TO / NE 33RD AVE EXIT",
+    "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CB17794",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-05T01:01:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-05T17:47:18.865741+00:00",
+    "last_seen_at": "2026-12-05T17:47:18.865741+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-05T17:47:18.865741+00:00"
+      }
+    ]
   }
 }
