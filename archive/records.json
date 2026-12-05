@@ -55436,5 +55436,75 @@
         "observed_at": "2026-12-05T18:27:04.500385+00:00"
       }
     ]
+  },
+  "10024428": {
+    "id": "10024428",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10024428",
+    "tr_number": "2026-12-0391",
+    "license": "161JNX - OR",
+    "vin_masked": "*************8726",
+    "vin_last4": "8726",
+    "vehicle": "GRAY 2010 MAZDA 3",
+    "towed_at_raw": "12/5/26, 10:24 AM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "NW Overton St",
+    "reason_raw": "RES (50) RESERVED ZONE (16.20.280B/PE)",
+    "status": "STORED",
+    "tow_company": "Elite - 1550 NW Kearney",
+    "tow_company_address": "1550 NW Kearney St, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "161JNX",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-12-05T10:24:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-05T18:30:16.030435+00:00",
+    "last_seen_at": "2026-12-05T18:30:16.030435+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-05T18:30:16.030435+00:00"
+      }
+    ]
+  },
+  "10024344": {
+    "id": "10024344",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10024344",
+    "tr_number": "P3904246",
+    "license": "SVZ9567 - VA",
+    "vin_masked": "*************0261",
+    "vin_last4": "0261",
+    "vehicle": "BLACK 2025 LEXUS OTHER",
+    "towed_at_raw": "12/5/26, 9:40 AM",
+    "towed_by": "PPI",
+    "towed_from": "730 SE 9th Ave",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15034548300",
+    "tow_company": "EXECUTIVE TOWING",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15034548300",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "SVZ9567",
+    "license_state": "VA",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-12-05T09:40:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-05T18:30:16.030435+00:00",
+    "last_seen_at": "2026-12-05T18:30:16.030435+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15034548300",
+        "observed_at": "2026-12-05T18:30:16.030435+00:00"
+      }
+    ]
   }
 }
