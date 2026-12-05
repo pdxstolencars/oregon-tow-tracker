@@ -54666,5 +54666,145 @@
         "observed_at": "2026-12-05T17:22:12.370744+00:00"
       }
     ]
+  },
+  "10022914": {
+    "id": "10022914",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10022914",
+    "tr_number": "2026-12-0379",
+    "license": "8RPB934 - CA",
+    "vin_masked": "*************7236",
+    "vin_last4": "7236",
+    "vehicle": "BLACK 2014 SCION XB",
+    "towed_at_raw": "12/4/26, 10:44 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "SE Belmont St",
+    "reason_raw": "NPA (35) NO PARKING ANYTIME (16.20.210/PE)",
+    "status": "STORED",
+    "tow_company": "21st Century-N Kerby",
+    "tow_company_address": "8510 N Kerby, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "8RPB934",
+    "license_state": "CA",
+    "agency": "PBOT",
+    "reason_category": "parking",
+    "towed_at": "2026-12-04T22:44:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-05T17:27:31.288320+00:00",
+    "last_seen_at": "2026-12-05T17:27:31.288320+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-05T17:27:31.288320+00:00"
+      }
+    ]
+  },
+  "10022782": {
+    "id": "10022782",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10022782",
+    "tr_number": "2026-12-0373",
+    "license": "CB67552 - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "BLACK DODGE GRAND CARAVAN",
+    "towed_at_raw": "12/4/26, 10:10 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "NE Grand Ave",
+    "reason_raw": "EDGE (20) EDGE LINE (16.20.120F/PE)",
+    "status": "TOW CANCELLED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CB67552",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-12-04T22:10:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-05T17:27:31.288320+00:00",
+    "last_seen_at": "2026-12-05T17:27:31.288320+00:00",
+    "status_history": [
+      {
+        "status": "TOW CANCELLED",
+        "observed_at": "2026-12-05T17:27:31.288320+00:00"
+      }
+    ]
+  },
+  "10022767": {
+    "id": "10022767",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10022767",
+    "tr_number": "P3903411",
+    "license": "8XNK827 - CA",
+    "vin_masked": "*************9334",
+    "vin_last4": "9334",
+    "vehicle": "SILVER 2017 SUBARU FORESTER",
+    "towed_at_raw": "12/4/26, 8:30 PM",
+    "towed_by": "PPI",
+    "towed_from": "875 NE 27TH AVE",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15039220004",
+    "tow_company": "RIVER CITY RECOVERY",
+    "tow_company_address": "1550 NW KEARNEY ST, PORTLAND, OR",
+    "tow_company_phone": "+15039220004",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "8XNK827",
+    "license_state": "CA",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-12-04T20:30:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-05T17:27:31.288320+00:00",
+    "last_seen_at": "2026-12-05T17:27:31.288320+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15039220004",
+        "observed_at": "2026-12-05T17:27:31.288320+00:00"
+      }
+    ]
+  },
+  "10022760": {
+    "id": "10022760",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10022760",
+    "tr_number": "2026-12-0372",
+    "license": "PTRY - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "GRAY HONDA CRV",
+    "towed_at_raw": "12/4/26, 10:05 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "2075 NW Glisan St",
+    "reason_raw": "BUS (10) BUS ZONE (16.20.230/PE)",
+    "status": "TOW CANCELLED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "PTRY",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-12-04T22:05:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-05T17:27:31.288320+00:00",
+    "last_seen_at": "2026-12-05T17:27:31.288320+00:00",
+    "status_history": [
+      {
+        "status": "TOW CANCELLED",
+        "observed_at": "2026-12-05T17:27:31.288320+00:00"
+      }
+    ]
   }
 }
