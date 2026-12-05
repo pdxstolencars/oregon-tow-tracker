@@ -55506,5 +55506,110 @@
         "observed_at": "2026-12-05T18:30:16.030435+00:00"
       }
     ]
+  },
+  "10024463": {
+    "id": "10024463",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10024463",
+    "tr_number": "2026-12-0398",
+    "license": "CWJ3676 - AZ",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "BLACK KIA K4",
+    "towed_at_raw": "12/5/26, 10:50 AM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "NW Glisan St",
+    "reason_raw": "NPA (35) NO PARKING ANYTIME (16.20.210/PE)",
+    "status": "TOW CANCELLED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CWJ3676",
+    "license_state": "AZ",
+    "agency": "PBOT",
+    "reason_category": "parking",
+    "towed_at": "2026-12-05T10:50:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-05T19:21:03.413431+00:00",
+    "last_seen_at": "2026-12-05T19:21:03.413431+00:00",
+    "status_history": [
+      {
+        "status": "TOW CANCELLED",
+        "observed_at": "2026-12-05T19:21:03.413431+00:00"
+      }
+    ]
+  },
+  "10024456": {
+    "id": "10024456",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10024456",
+    "tr_number": "2026-12-0387",
+    "license": "964QAH - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "BLUE NISSAN SENTRA",
+    "towed_at_raw": "12/5/26, 10:43 AM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "NW 4th Ave",
+    "reason_raw": "RES (50) RESERVED ZONE (16.20.280B/PE)",
+    "status": "TOW COMPLETED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "964QAH",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-12-05T10:43:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-05T19:21:03.413431+00:00",
+    "last_seen_at": "2026-12-05T19:21:03.413431+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-05T19:21:03.413431+00:00"
+      }
+    ]
+  },
+  "10024452": {
+    "id": "10024452",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10024452",
+    "tr_number": "2026-12-0388",
+    "license": "621RDQ - OR",
+    "vin_masked": "*************6385",
+    "vin_last4": "6385",
+    "vehicle": "GRAY 2016 SUBARU IMPREZA",
+    "towed_at_raw": "12/5/26, 10:42 AM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "NW Raleigh St",
+    "reason_raw": "RES (50) RESERVED ZONE (16.20.280B/PE)",
+    "status": "STORED",
+    "tow_company": "Elite - 1550 NW Kearney",
+    "tow_company_address": "1550 NW Kearney St, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "621RDQ",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-12-05T10:42:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-05T19:21:03.413431+00:00",
+    "last_seen_at": "2026-12-05T19:21:03.413431+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-05T19:21:03.413431+00:00"
+      }
+    ]
   }
 }
