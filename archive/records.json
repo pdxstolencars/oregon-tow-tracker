@@ -54071,5 +54071,145 @@
         "observed_at": "2026-12-05T00:47:17.374900+00:00"
       }
     ]
+  },
+  "10022058": {
+    "id": "10022058",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10022058",
+    "tr_number": "2026-12-0341",
+    "license": "198MSW - OR",
+    "vin_masked": "*************7090",
+    "vin_last4": "7090",
+    "vehicle": "SILVER 2003 SUBARU FORESTER",
+    "towed_at_raw": "12/4/26, 6:21 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "616 SE 35th Ave",
+    "reason_raw": "ILPK-NPIB (59) NO PARKING IN BLOCK (16.20.205B/PE)",
+    "status": "STORED",
+    "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "198MSW",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "parking",
+    "towed_at": "2026-12-04T18:21:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-05T17:09:20.047943+00:00",
+    "last_seen_at": "2026-12-05T17:09:20.047943+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-05T17:09:20.047943+00:00"
+      }
+    ]
+  },
+  "10022023": {
+    "id": "10022023",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10022023",
+    "tr_number": "2026-12-0361",
+    "license": "975QCF - OR",
+    "vin_masked": "*************2271",
+    "vin_last4": "2271",
+    "vehicle": "RED 2025 KIA CARNIVAL",
+    "towed_at_raw": "12/4/26, 6:10 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "198 SW 5th Ave",
+    "reason_raw": "ILPK-AL (101) NO PARKING - AUX LANE (16.50.200/PE)",
+    "status": "RELEASED",
+    "tow_company": "Sergeant's Towing Corporation",
+    "tow_company_address": "480 SE Market St, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "975QCF",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "parking",
+    "towed_at": "2026-12-04T18:10:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-05T17:09:20.047943+00:00",
+    "last_seen_at": "2026-12-05T17:09:20.047943+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-05T17:09:20.047943+00:00"
+      }
+    ]
+  },
+  "10021902": {
+    "id": "10021902",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10021902",
+    "tr_number": "2026-12-0344",
+    "license": "780RDM - OR",
+    "vin_masked": "*************3706",
+    "vin_last4": "3706",
+    "vehicle": "BLACK 2014 HONDA ACCORD",
+    "towed_at_raw": "12/4/26, 5:20 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "SW 12th Ave",
+    "reason_raw": "FH (1) FIRE HYDRANT (16.20.130C130C/PE)",
+    "status": "STORED",
+    "tow_company": "21st Century-N Kerby",
+    "tow_company_address": "8510 N Kerby, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "780RDM",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "parking",
+    "towed_at": "2026-12-04T17:20:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-05T17:09:20.047943+00:00",
+    "last_seen_at": "2026-12-05T17:09:20.047943+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-05T17:09:20.047943+00:00"
+      }
+    ]
+  },
+  "10021835": {
+    "id": "10021835",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10021835",
+    "tr_number": "2026-348917",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************3421",
+    "vin_last4": "3421",
+    "vehicle": "TAN 1984 CHEVROLET OTHER",
+    "towed_at_raw": "12/4/26, 4:55 PM",
+    "towed_by": "PPB",
+    "towed_from": "SE DIVISION PL / SE 6TH AVE",
+    "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+    "status": "STORED",
+    "tow_company": "NWNTR-10721 NE Simpson St",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-04T16:55:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-05T17:09:20.047943+00:00",
+    "last_seen_at": "2026-12-05T17:09:20.047943+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-05T17:09:20.047943+00:00"
+      }
+    ]
   }
 }
