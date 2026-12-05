@@ -55401,5 +55401,40 @@
         "observed_at": "2026-12-05T17:57:25.809699+00:00"
       }
     ]
+  },
+  "10024160": {
+    "id": "10024160",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10024160",
+    "tr_number": "2026-349641",
+    "license": "668PRT - OR",
+    "vin_masked": "*************2604",
+    "vin_last4": "2604",
+    "vehicle": "WHITE 2000 SUBARU LEGACY",
+    "towed_at_raw": "12/5/26, 7:16 AM",
+    "towed_by": "PPB",
+    "towed_from": "N VANCOUVER AVE / N SUMNER ST",
+    "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+    "status": "STORED",
+    "tow_company": "21st Century-N Kerby",
+    "tow_company_address": "8510 N Kerby, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "668PRT",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "stolen_recovery",
+    "towed_at": "2026-12-05T07:16:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-05T18:27:04.500385+00:00",
+    "last_seen_at": "2026-12-05T18:27:04.500385+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-05T18:27:04.500385+00:00"
+      }
+    ]
   }
 }
