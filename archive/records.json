@@ -58096,5 +58096,75 @@
         "observed_at": "2026-12-06T20:39:53.015346+00:00"
       }
     ]
+  },
+  "9957053": {
+    "id": "9957053",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9957053",
+    "tr_number": "2026-329903",
+    "license": "668FZM - OR",
+    "vin_masked": "*************6397",
+    "vin_last4": "6397",
+    "vehicle": "GRAY 2006 HONDA ACCORD",
+    "towed_at_raw": "11/13/26, 10:05 PM",
+    "towed_by": "PPB",
+    "towed_from": "12124 NE GLISAN ST",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "STORED",
+    "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "668FZM",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-11-13T22:05:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-06T20:49:47.041042+00:00",
+    "last_seen_at": "2026-12-06T20:49:47.041042+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-06T20:49:47.041042+00:00"
+      }
+    ]
+  },
+  "9956973": {
+    "id": "9956973",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9956973",
+    "tr_number": "2026-329728",
+    "license": "999JNL - OR",
+    "vin_masked": "*************6207",
+    "vin_last4": "6207",
+    "vehicle": "GRAY 2012 KIA SOUL",
+    "towed_at_raw": "11/13/26, 9:44 PM",
+    "towed_by": "PPB",
+    "towed_from": "SB I205 FWY SO / NE GLISAN ST",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "999JNL",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-11-13T21:44:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-06T20:49:47.041042+00:00",
+    "last_seen_at": "2026-12-06T20:49:47.041042+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-06T20:49:47.041042+00:00"
+      }
+    ]
   }
 }
