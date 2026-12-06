@@ -55611,5 +55611,75 @@
         "observed_at": "2026-12-05T19:21:03.413431+00:00"
       }
     ]
+  },
+  "10024695": {
+    "id": "10024695",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10024695",
+    "tr_number": "2026-349818",
+    "license": "595CFC - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "GRAY GMC",
+    "towed_at_raw": "12/5/26, 1:11 PM",
+    "towed_by": "PPB",
+    "towed_from": "SW 16TH AVE / SW MORRISON ST",
+    "reason_raw": "EVID EVIDENCE (PPB)",
+    "status": "TOW COMPLETED - Under investigative hold",
+    "tow_company": "Portland PB",
+    "tow_company_address": "1120 SW Fifth Ave, Suite 1331 , Portland, OR",
+    "tow_company_phone": "+19999999999",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "595CFC",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-05T13:11:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-06T00:12:25.645869+00:00",
+    "last_seen_at": "2026-12-06T00:12:25.645869+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED - Under investigative hold",
+        "observed_at": "2026-12-06T00:12:25.645869+00:00"
+      }
+    ]
+  },
+  "10024511": {
+    "id": "10024511",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10024511",
+    "tr_number": "2026-12-0404",
+    "license": "827FMW - OR",
+    "vin_masked": "*************0244",
+    "vin_last4": "0244",
+    "vehicle": "SILVER 2012 TOYOTA 4 RUNNER",
+    "towed_at_raw": "12/5/26, 11:22 AM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "1830 NW Riverscape St",
+    "reason_raw": "ILPK-HR (23) HANDICAP RAMP (16.20.130D/PE)",
+    "status": "STORED",
+    "tow_company": "Elite - 1550 NW Kearney",
+    "tow_company_address": "1550 NW Kearney St, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "827FMW",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-12-05T11:22:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-06T00:12:25.645869+00:00",
+    "last_seen_at": "2026-12-06T00:12:25.645869+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-06T00:12:25.645869+00:00"
+      }
+    ]
   }
 }
