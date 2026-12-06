@@ -57116,5 +57116,40 @@
         "observed_at": "2026-12-06T19:43:04.168851+00:00"
       }
     ]
+  },
+  "9958528": {
+    "id": "9958528",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9958528",
+    "tr_number": "P3872226",
+    "license": "449MXJ - OR",
+    "vin_masked": "*************6944",
+    "vin_last4": "6944",
+    "vehicle": "GRAY 2012 BMW 3 SERIES",
+    "towed_at_raw": "11/14/26, 8:10 AM",
+    "towed_by": "PPI",
+    "towed_from": "5100 S MACADAM AVE",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15039220004",
+    "tow_company": "RIVER CITY RECOVERY",
+    "tow_company_address": "Kearney - PDX 8 MILES - 1550 NW Kearney St, Portla, PORTLAND, OR",
+    "tow_company_phone": "+15039220004",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "449MXJ",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-11-14T08:10:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-06T19:49:40.500463+00:00",
+    "last_seen_at": "2026-12-06T19:49:40.500463+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15039220004",
+        "observed_at": "2026-12-06T19:49:40.500463+00:00"
+      }
+    ]
   }
 }
