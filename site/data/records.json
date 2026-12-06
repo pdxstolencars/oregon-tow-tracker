@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T21:06:38.144696+00:00",
+  "generated_at": "2026-12-06T21:32:22.248478+00:00",
   "records": [
     {
       "id": "10027573",
@@ -58691,6 +58691,146 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-06T21:06:38.144696+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9956059",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9956059",
+      "tr_number": "2026-11-1052",
+      "license": "599QPX - OR",
+      "vin_masked": "*************4618",
+      "vin_last4": "4618",
+      "vehicle": "GREEN 1996 CHEVROLET GMT-400",
+      "towed_at_raw": "11/13/26, 4:20 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "SE Duke St",
+      "reason_raw": "NPA (35) NO PARKING ANYTIME (16.20.210/PE)",
+      "status": "STORED",
+      "tow_company": "21st Century-111th Ave",
+      "tow_company_address": "5643 SE 111th Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "599QPX",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-11-13T16:20:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-06T21:32:22.248478+00:00",
+      "last_seen_at": "2026-12-06T21:32:22.248478+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-06T21:32:22.248478+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9955975",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9955975",
+      "tr_number": "P3870864",
+      "license": "CPR2696 - WA",
+      "vin_masked": "*************5037",
+      "vin_last4": "5037",
+      "vehicle": "WHITE 2026 HONDA PASSPORT",
+      "towed_at_raw": "11/13/26, 3:43 PM",
+      "towed_by": "PPI",
+      "towed_from": "221 SW Alder St",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15034548300",
+      "tow_company": "EXECUTIVE TOWING",
+      "tow_company_address": "14330 Ne Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15034548300",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CPR2696",
+      "license_state": "WA",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-11-13T15:43:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-06T21:32:22.248478+00:00",
+      "last_seen_at": "2026-12-06T21:32:22.248478+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15034548300",
+          "observed_at": "2026-12-06T21:32:22.248478+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9955947",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9955947",
+      "tr_number": "2026-11-1050",
+      "license": "DL2311B - OR",
+      "vin_masked": "*************6758",
+      "vin_last4": "6758",
+      "vehicle": "GRAY 2016 AUDI A3",
+      "towed_at_raw": "11/13/26, 3:31 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "NE 133rd Ave",
+      "reason_raw": "FREE (88) FREE PASSAGE (16.20.120E/PE)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "DL2311B",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-11-13T15:31:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-06T21:32:22.248478+00:00",
+      "last_seen_at": "2026-12-06T21:32:22.248478+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-06T21:32:22.248478+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9955853",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9955853",
+      "tr_number": "2026-42266",
+      "license": "560PTP - OR",
+      "vin_masked": "*************7827",
+      "vin_last4": "7827",
+      "vehicle": "BLUE 2000 CHEVROLET BLAZER",
+      "towed_at_raw": "11/13/26, 2:45 PM",
+      "towed_by": "PBOT-ABAN",
+      "towed_from": "3939 NE Hancock St",
+      "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+      "status": "STORED",
+      "tow_company": "SPEED14333 NE Whitaker Way",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "560PTP",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "abandoned",
+      "towed_at": "2026-11-13T14:45:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-06T21:32:22.248478+00:00",
+      "last_seen_at": "2026-12-06T21:32:22.248478+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-06T21:32:22.248478+00:00"
         }
       ]
     }
