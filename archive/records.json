@@ -57011,5 +57011,110 @@
         "observed_at": "2026-12-06T18:25:08.769424+00:00"
       }
     ]
+  },
+  "10027501": {
+    "id": "10027501",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10027501",
+    "tr_number": "P3905775",
+    "license": "SL40190 - OR",
+    "vin_masked": "*************0595",
+    "vin_last4": "0595",
+    "vehicle": "BLUE 2000 CHEVROLET S-10 PICK-UP",
+    "towed_at_raw": "12/6/26, 11:18 AM",
+    "towed_by": "PPI",
+    "towed_from": "6007 NE GLISAN ST",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15039220004",
+    "tow_company": "RIVER CITY RECOVERY",
+    "tow_company_address": "5838 SE 111TH AVE, PORTLAND, OR",
+    "tow_company_phone": "+15039220004",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "SL40190",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-12-06T11:18:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-06T19:43:04.168851+00:00",
+    "last_seen_at": "2026-12-06T19:43:04.168851+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15039220004",
+        "observed_at": "2026-12-06T19:43:04.168851+00:00"
+      }
+    ]
+  },
+  "10027484": {
+    "id": "10027484",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10027484",
+    "tr_number": "2026-350708",
+    "license": "380MDV - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "OTHER FORD",
+    "towed_at_raw": "12/6/26, 11:25 AM",
+    "towed_by": "PPB",
+    "towed_from": "4716 NE 95TH AVE",
+    "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+    "status": "TOW COMPLETED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "380MDV",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "stolen_recovery",
+    "towed_at": "2026-12-06T11:25:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-06T19:43:04.168851+00:00",
+    "last_seen_at": "2026-12-06T19:43:04.168851+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-06T19:43:04.168851+00:00"
+      }
+    ]
+  },
+  "10027480": {
+    "id": "10027480",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10027480",
+    "tr_number": "2026-12-0464",
+    "license": "269QXK - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "GRAY MINI COOPER",
+    "towed_at_raw": "12/6/26, 11:15 AM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "NW 19th Ave",
+    "reason_raw": "COMP (77) COMPLIANCE REQUIRED (16.10.050/PE)",
+    "status": "TOW COMPLETED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "269QXK",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-12-06T11:15:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-06T19:43:04.168851+00:00",
+    "last_seen_at": "2026-12-06T19:43:04.168851+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-06T19:43:04.168851+00:00"
+      }
+    ]
   }
 }
