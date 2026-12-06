@@ -1,6 +1,111 @@
 {
-  "generated_at": "2026-12-06T16:48:33.370621+00:00",
+  "generated_at": "2026-12-06T16:53:48.406603+00:00",
   "records": [
+    {
+      "id": "10026843",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10026843",
+      "tr_number": "2026-350491",
+      "license": "ZKF268 - OR",
+      "vin_masked": "*************2813",
+      "vin_last4": "2813",
+      "vehicle": "BLUE 2003 CHEVROLET SUBURBAN",
+      "towed_at_raw": "12/6/26, 3:24 AM",
+      "towed_by": "PPB",
+      "towed_from": "SB I405 FWY TO / SB I5 FWY",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "STORED",
+      "tow_company": "21st Century-N Kerby",
+      "tow_company_address": "8510 N Kerby, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "ZKF268",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-12-06T03:24:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-06T16:53:48.406603+00:00",
+      "last_seen_at": "2026-12-06T16:53:48.406603+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-06T16:53:48.406603+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10026773",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10026773",
+      "tr_number": "2026-350508",
+      "license": "029QNJ - OR",
+      "vin_masked": "*************9841",
+      "vin_last4": "9841",
+      "vehicle": "BLACK 2003 TOYOTA SEQUOIA",
+      "towed_at_raw": "12/6/26, 2:55 AM",
+      "towed_by": "PPB",
+      "towed_from": "NE 108TH AVE / NE KLICKITAT ST",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "STORED",
+      "tow_company": "21st Century-NE Marx",
+      "tow_company_address": "11237 NE Marx Pl, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "029QNJ",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-12-06T02:55:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-06T16:53:48.406603+00:00",
+      "last_seen_at": "2026-12-06T16:53:48.406603+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-06T16:53:48.406603+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10026712",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10026712",
+      "tr_number": "P3905423",
+      "license": "277RHC - OR",
+      "vin_masked": "*************3622",
+      "vin_last4": "3622",
+      "vehicle": "WHITE 2020 SUBARU IMPREZA",
+      "towed_at_raw": "12/6/26, 2:29 AM",
+      "towed_by": "PPI",
+      "towed_from": "10506 E Burnside",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032811948",
+      "tow_company": "SERGEANTS TOWING INC",
+      "tow_company_address": "1625 NW RALEIGH ST, PORTLAND-, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "277RHC",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-12-06T02:29:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-06T16:53:48.406603+00:00",
+      "last_seen_at": "2026-12-06T16:53:48.406603+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032811948",
+          "observed_at": "2026-12-06T16:53:48.406603+00:00"
+        }
+      ]
+    },
     {
       "id": "10026531",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10026531",
