@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T20:55:45.469156+00:00",
+  "generated_at": "2026-12-06T21:06:38.144696+00:00",
   "records": [
     {
       "id": "10027573",
@@ -58481,6 +58481,216 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-06T20:55:45.469156+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9956336",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9956336",
+      "tr_number": "2026-329578",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************4029",
+      "vin_last4": "4029",
+      "vehicle": "BLACK 2015 LEXUS IS",
+      "towed_at_raw": "11/13/26, 6:09 PM",
+      "towed_by": "PPB",
+      "towed_from": "4301–4399 SE Cesar E Chavez Blvd",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "Please call",
+      "tow_company": "",
+      "tow_company_address": "5523 SE 28th Ave, PORTLAND, OR",
+      "tow_company_phone": "",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-13T18:09:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-06T21:06:38.144696+00:00",
+      "last_seen_at": "2026-12-06T21:06:38.144696+00:00",
+      "status_history": [
+        {
+          "status": "Please call",
+          "observed_at": "2026-12-06T21:06:38.144696+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9956326",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9956326",
+      "tr_number": "2026-PPR2265",
+      "license": "WFQ531 - OR",
+      "vin_masked": "*************0579",
+      "vin_last4": "0579",
+      "vehicle": "PURPLE 1997 CHRYSLER SEBRING",
+      "towed_at_raw": "11/13/26, 6:04 PM",
+      "towed_by": "PARKS REC",
+      "towed_from": "2321 SE Nehalem St",
+      "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+      "status": "STORED",
+      "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "WFQ531",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "abandoned",
+      "towed_at": "2026-11-13T18:04:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-06T21:06:38.144696+00:00",
+      "last_seen_at": "2026-12-06T21:06:38.144696+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-06T21:06:38.144696+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9956321",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9956321",
+      "tr_number": "2026-329598",
+      "license": "B98196L - WA",
+      "vin_masked": "*************2367",
+      "vin_last4": "2367",
+      "vehicle": "WHITE 2008 GMC SAVANA",
+      "towed_at_raw": "11/13/26, 6:03 PM",
+      "towed_by": "PPB",
+      "towed_from": "NE 157TH AVE / NE GLISAN ST",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "STORED",
+      "tow_company": "Elite - 5838 SE 111th",
+      "tow_company_address": "5838 SE 111th Ave, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "B98196L",
+      "license_state": "WA",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-11-13T18:03:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-06T21:06:38.144696+00:00",
+      "last_seen_at": "2026-12-06T21:06:38.144696+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-06T21:06:38.144696+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9956303",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9956303",
+      "tr_number": "P3870974",
+      "license": "YYS999 - OR",
+      "vin_masked": "*************2523",
+      "vin_last4": "2523",
+      "vehicle": "WHITE 2002 TOYOTA CAMRY",
+      "towed_at_raw": "11/13/26, 5:56 PM",
+      "towed_by": "PPI",
+      "towed_from": "10728 NE BEECH ST",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032811948",
+      "tow_company": "SERGEANTS TOWING INC",
+      "tow_company_address": "1625 NW RALEIGH ST, PORTLAND-, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "YYS999",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-11-13T17:56:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-06T21:06:38.144696+00:00",
+      "last_seen_at": "2026-12-06T21:06:38.144696+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032811948",
+          "observed_at": "2026-12-06T21:06:38.144696+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9956282",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9956282",
+      "tr_number": "2026-329647",
+      "license": "795QGC - OR",
+      "vin_masked": "*************2902",
+      "vin_last4": "2902",
+      "vehicle": "GREEN 2000 HONDA CRV",
+      "towed_at_raw": "11/13/26, 5:51 PM",
+      "towed_by": "PPB",
+      "towed_from": "E BURNSIDE ST / SE 122ND AVE",
+      "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+      "status": "STORED",
+      "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "795QGC",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-13T17:51:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-06T21:06:38.144696+00:00",
+      "last_seen_at": "2026-12-06T21:06:38.144696+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-06T21:06:38.144696+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9956263",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9956263",
+      "tr_number": "2026-11-1061",
+      "license": "864MHM - OR",
+      "vin_masked": "*************2442",
+      "vin_last4": "2442",
+      "vehicle": "BLACK 2020 LEXUS IS",
+      "towed_at_raw": "11/13/26, 5:42 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "SW 10th Ave",
+      "reason_raw": "NPA (35) NO PARKING ANYTIME (16.20.210/PE)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "864MHM",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-11-13T17:42:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-06T21:06:38.144696+00:00",
+      "last_seen_at": "2026-12-06T21:06:38.144696+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-06T21:06:38.144696+00:00"
         }
       ]
     }
