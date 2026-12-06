@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T20:18:30.127070+00:00",
+  "generated_at": "2026-12-06T20:36:22.710113+00:00",
   "records": [
     {
       "id": "10027484",
@@ -57816,6 +57816,111 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-06T20:18:30.127070+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9957245",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9957245",
+      "tr_number": "2026-329923",
+      "license": "380GUR - OR",
+      "vin_masked": "*************6987",
+      "vin_last4": "6987",
+      "vehicle": "PURPLE 2007 ACURA MDX",
+      "towed_at_raw": "11/13/26, 11:00 PM",
+      "towed_by": "PPB",
+      "towed_from": "NE 27TH AVE / NE BRYANT ST",
+      "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+      "status": "RELEASED",
+      "tow_company": "21st Century-N Kerby",
+      "tow_company_address": "8510 N Kerby, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "380GUR",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-13T23:00:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-06T20:36:22.710113+00:00",
+      "last_seen_at": "2026-12-06T20:36:22.710113+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-06T20:36:22.710113+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9957244",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9957244",
+      "tr_number": "2026-329936",
+      "license": "TB42916 - OR",
+      "vin_masked": "*************0887",
+      "vin_last4": "0887",
+      "vehicle": "WHITE 2006 FORD FOCUS",
+      "towed_at_raw": "11/13/26, 11:00 PM",
+      "towed_by": "PPB",
+      "towed_from": "NW 3rd Ave",
+      "reason_raw": "NPA (PPB) NO PARKING ANYTIME (16.20.210/PPB)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "TB42916",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "parking",
+      "towed_at": "2026-11-13T23:00:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-06T20:36:22.710113+00:00",
+      "last_seen_at": "2026-12-06T20:36:22.710113+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-06T20:36:22.710113+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9957243",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9957243",
+      "tr_number": "2026-329936",
+      "license": "575PUF - OR",
+      "vin_masked": "*************3796",
+      "vin_last4": "3796",
+      "vehicle": "WHITE 2002 PONTIAC GRAND PRIX",
+      "towed_at_raw": "11/13/26, 11:00 PM",
+      "towed_by": "PPB",
+      "towed_from": "NW 3RD AVE / NW COUCH ST",
+      "reason_raw": "NPA (PPB) NO PARKING ANYTIME (16.20.210/PPB)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "575PUF",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "parking",
+      "towed_at": "2026-11-13T23:00:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-06T20:36:22.710113+00:00",
+      "last_seen_at": "2026-12-06T20:36:22.710113+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-06T20:36:22.710113+00:00"
         }
       ]
     }
