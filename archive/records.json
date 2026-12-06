@@ -56836,5 +56836,75 @@
         "observed_at": "2026-12-06T16:53:48.406603+00:00"
       }
     ]
+  },
+  "10026975": {
+    "id": "10026975",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10026975",
+    "tr_number": "2026-350536",
+    "license": "416DXD - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "GOLD TOYOTA",
+    "towed_at_raw": "12/6/26, 4:47 AM",
+    "towed_by": "PPB",
+    "towed_from": "350 W BURNSIDE ST",
+    "reason_raw": "EVID EVIDENCE (PPB)",
+    "status": "TOW COMPLETED - Under investigative hold",
+    "tow_company": "Portland PB",
+    "tow_company_address": "1120 SW Fifth Ave, Suite 1331 , Portland, OR",
+    "tow_company_phone": "+19999999999",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "416DXD",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-06T04:47:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-06T16:59:13.296154+00:00",
+    "last_seen_at": "2026-12-06T16:59:13.296154+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED - Under investigative hold",
+        "observed_at": "2026-12-06T16:59:13.296154+00:00"
+      }
+    ]
+  },
+  "10026937": {
+    "id": "10026937",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10026937",
+    "tr_number": "2026-350496",
+    "license": "M839699 - OR",
+    "vin_masked": "*************3315",
+    "vin_last4": "3315",
+    "vehicle": "WHITE 2006 YAMAHA OTHER",
+    "towed_at_raw": "12/6/26, 4:24 AM",
+    "towed_by": "PPB",
+    "towed_from": "SB I5 FWY AT / SW HAINES ST",
+    "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+    "status": "STORED",
+    "tow_company": "21st Century-N Kerby",
+    "tow_company_address": "8510 N Kerby, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "M839699",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-06T04:24:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-06T16:59:13.296154+00:00",
+    "last_seen_at": "2026-12-06T16:59:13.296154+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-06T16:59:13.296154+00:00"
+      }
+    ]
   }
 }
