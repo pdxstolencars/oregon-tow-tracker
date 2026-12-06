@@ -56906,5 +56906,40 @@
         "observed_at": "2026-12-06T16:59:13.296154+00:00"
       }
     ]
+  },
+  "10027339": {
+    "id": "10027339",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10027339",
+    "tr_number": "P3905707",
+    "license": "089NBH - OR",
+    "vin_masked": "*************5403",
+    "vin_last4": "5403",
+    "vehicle": "RED 2015 RAM 1500",
+    "towed_at_raw": "12/6/26, 9:35 AM",
+    "towed_by": "PPI",
+    "towed_from": "2211 NW FRONT AVE",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15034548300",
+    "tow_company": "EXECUTIVE TOWING",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15034548300",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "089NBH",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-12-06T09:35:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-06T17:39:40.235941+00:00",
+    "last_seen_at": "2026-12-06T17:39:40.235941+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15034548300",
+        "observed_at": "2026-12-06T17:39:40.235941+00:00"
+      }
+    ]
   }
 }
