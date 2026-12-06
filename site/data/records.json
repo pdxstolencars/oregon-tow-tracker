@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T19:55:03.565007+00:00",
+  "generated_at": "2026-12-06T20:05:03.922112+00:00",
   "records": [
     {
       "id": "10027484",
@@ -57501,6 +57501,76 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-06T19:55:03.565007+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9958014",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9958014",
+      "tr_number": "2026-330127",
+      "license": "125EQS - OR",
+      "vin_masked": "*************3124",
+      "vin_last4": "3124",
+      "vehicle": "WHITE 2004 FORD F150",
+      "towed_at_raw": "11/14/26, 3:21 AM",
+      "towed_by": "PPB",
+      "towed_from": "NE 47TH AVE / NE GLISAN ST",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "Please call",
+      "tow_company": "",
+      "tow_company_address": "4600 NE HANCOCK ST, PORTLAND, OR",
+      "tow_company_phone": "",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "125EQS",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-14T03:21:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-06T20:05:03.922112+00:00",
+      "last_seen_at": "2026-12-06T20:05:03.922112+00:00",
+      "status_history": [
+        {
+          "status": "Please call",
+          "observed_at": "2026-12-06T20:05:03.922112+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9957875",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9957875",
+      "tr_number": "2026-11-1102",
+      "license": "CAZ6858 - WA",
+      "vin_masked": "*************2188",
+      "vin_last4": "2188",
+      "vehicle": "RED 2009 FORD ESCAPE",
+      "towed_at_raw": "11/14/26, 2:15 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "SW Market St",
+      "reason_raw": "FH (1) FIRE HYDRANT (16.20.130C130C/PE)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CAZ6858",
+      "license_state": "WA",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-11-14T02:15:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-06T20:05:03.922112+00:00",
+      "last_seen_at": "2026-12-06T20:05:03.922112+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-06T20:05:03.922112+00:00"
         }
       ]
     }
