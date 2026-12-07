@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T15:31:15.697927+00:00",
+  "generated_at": "2026-12-07T15:45:08.989113+00:00",
   "records": [
     {
       "id": "10029478",
@@ -63661,6 +63661,111 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-07T15:31:15.697927+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9950849",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9950849",
+      "tr_number": "2026-52703",
+      "license": "NOPLT1 - OR",
+      "vin_masked": "*************8087",
+      "vin_last4": "8087",
+      "vehicle": "SILVER 2012 FORD FOCUS",
+      "towed_at_raw": "11/12/26, 5:16 AM",
+      "towed_by": "MCSO",
+      "towed_from": "EB I84 FWY TO / EXIT 17 & TROUTDALE",
+      "reason_raw": "MCSO-PRVT PRIVATE",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NOPLT1",
+      "license_state": "OR",
+      "agency": "MCSO",
+      "reason_category": "other",
+      "towed_at": "2026-11-12T05:16:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-07T15:45:08.989113+00:00",
+      "last_seen_at": "2026-12-07T15:45:08.989113+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-07T15:45:08.989113+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9950814",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9950814",
+      "tr_number": "P3868274",
+      "license": "665PNC - OR",
+      "vin_masked": "*************1841",
+      "vin_last4": "1841",
+      "vehicle": "BLACK 2017 HONDA CIVIC",
+      "towed_at_raw": "11/12/26, 4:58 AM",
+      "towed_by": "PPI",
+      "towed_from": "13801 Se Stark",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "11237 Ne Marx Pl. , Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "665PNC",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-11-12T04:58:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-07T15:45:08.989113+00:00",
+      "last_seen_at": "2026-12-07T15:45:08.989113+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-07T15:45:08.989113+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9950807",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9950807",
+      "tr_number": "2026-328169",
+      "license": "552QRK - OR",
+      "vin_masked": "*************7334",
+      "vin_last4": "7334",
+      "vehicle": "WHITE 2021 TOYOTA CAMRY",
+      "towed_at_raw": "11/12/26, 4:57 AM",
+      "towed_by": "PPB",
+      "towed_from": "S MACADAM AVE / SELLWOOD BRG",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "552QRK",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-12T04:57:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-07T15:45:08.989113+00:00",
+      "last_seen_at": "2026-12-07T15:45:08.989113+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-07T15:45:08.989113+00:00"
         }
       ]
     }
