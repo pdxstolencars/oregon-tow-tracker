@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T15:26:55.657511+00:00",
+  "generated_at": "2026-12-07T15:31:15.697927+00:00",
   "records": [
     {
       "id": "10029478",
@@ -63521,6 +63521,146 @@
         {
           "status": "Please call +15032837788",
           "observed_at": "2026-12-07T15:26:55.657511+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9951260",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9951260",
+      "tr_number": "2026-11-0901",
+      "license": "053QAJ - OR",
+      "vin_masked": "*************9359",
+      "vin_last4": "9359",
+      "vehicle": "SILVER 2007 TOYOTA CAMRY",
+      "towed_at_raw": "11/12/26, 8:35 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "SW 17th Ave",
+      "reason_raw": "RES (50) RESERVED ZONE (16.20.280B/PE)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "053QAJ",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-11-12T08:35:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-07T15:31:15.697927+00:00",
+      "last_seen_at": "2026-12-07T15:31:15.697927+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-07T15:31:15.697927+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9951251",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9951251",
+      "tr_number": "2026-11-0902",
+      "license": "NO PLATE - --",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "GREEN SUBARU CROSSTREK",
+      "towed_at_raw": "11/12/26, 8:31 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "NW 20th Ave",
+      "reason_raw": "LOAD (29) LOADING ZONE (16.20.220B/PE)",
+      "status": "TOW CANCELLED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-11-12T08:31:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-07T15:31:15.697927+00:00",
+      "last_seen_at": "2026-12-07T15:31:15.697927+00:00",
+      "status_history": [
+        {
+          "status": "TOW CANCELLED",
+          "observed_at": "2026-12-07T15:31:15.697927+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9951142",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9951142",
+      "tr_number": "2026-118175",
+      "license": "127LAH - OR",
+      "vin_masked": "*************7461",
+      "vin_last4": "7461",
+      "vehicle": "BLUE 2019 CHEVROLET SILVERADO",
+      "towed_at_raw": "11/12/26, 7:55 AM",
+      "towed_by": "ODOT",
+      "towed_from": "I-5 N",
+      "reason_raw": "ODOT-PRVT PRIVATE NON-PREFERENCE",
+      "status": "Please call",
+      "tow_company": "",
+      "tow_company_address": "1179 N JANTZEN AVE, PORTLAND, OR",
+      "tow_company_phone": "",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "127LAH",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "other",
+      "towed_at": "2026-11-12T07:55:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-07T15:31:15.697927+00:00",
+      "last_seen_at": "2026-12-07T15:31:15.697927+00:00",
+      "status_history": [
+        {
+          "status": "Please call",
+          "observed_at": "2026-12-07T15:31:15.697927+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9951112",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9951112",
+      "tr_number": "2026-11-0845",
+      "license": "PDXGRL - OR",
+      "vin_masked": "*************3442",
+      "vin_last4": "3442",
+      "vehicle": "GRAY 2013 JEEP COMPASS",
+      "towed_at_raw": "11/12/26, 7:42 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "3303 SW 1st Ave",
+      "reason_raw": "XWALK (38) OVER CROSSWALK (16.20.130Q/PE)",
+      "status": "RELEASED",
+      "tow_company": "Sergeant's Towing Corporation",
+      "tow_company_address": "480 SE Market St, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "PDXGRL",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-11-12T07:42:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-07T15:31:15.697927+00:00",
+      "last_seen_at": "2026-12-07T15:31:15.697927+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-07T15:31:15.697927+00:00"
         }
       ]
     }
