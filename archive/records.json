@@ -60896,5 +60896,145 @@
         "observed_at": "2026-12-07T04:11:52.188585+00:00"
       }
     ]
+  },
+  "9952883": {
+    "id": "9952883",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9952883",
+    "tr_number": "2026-118382",
+    "license": "971QNZ - OR",
+    "vin_masked": "*************4353",
+    "vin_last4": "4353",
+    "vehicle": "BLACK 2025 MERCEDES GLC-CLASS",
+    "towed_at_raw": "11/12/26, 6:46 PM",
+    "towed_by": "ODOT",
+    "towed_from": "I-405 S",
+    "reason_raw": "ODOT-PRVT PRIVATE NON-PREFERENCE",
+    "status": "RELEASED",
+    "tow_company": "Newhouse & Hutchins Towing and Recovery",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "971QNZ",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "other",
+    "towed_at": "2026-11-12T18:46:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-07T04:47:34.487924+00:00",
+    "last_seen_at": "2026-12-07T04:47:34.487924+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-07T04:47:34.487924+00:00"
+      }
+    ]
+  },
+  "9952800": {
+    "id": "9952800",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9952800",
+    "tr_number": "2026-118382",
+    "license": "968QRN - OR",
+    "vin_masked": "*************0296",
+    "vin_last4": "0296",
+    "vehicle": "WHITE 2017 FORD ESCAPE",
+    "towed_at_raw": "11/12/26, 6:17 PM",
+    "towed_by": "ODOT",
+    "towed_from": "I-405 S",
+    "reason_raw": "ODOT-PRVT PRIVATE NON-PREFERENCE",
+    "status": "STORED",
+    "tow_company": "NWNTR-10721 NE Simpson St",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "968QRN",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "other",
+    "towed_at": "2026-11-12T18:17:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-07T04:47:34.487924+00:00",
+    "last_seen_at": "2026-12-07T04:47:34.487924+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-07T04:47:34.487924+00:00"
+      }
+    ]
+  },
+  "9952762": {
+    "id": "9952762",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9952762",
+    "tr_number": "2026-11-0980",
+    "license": "CU77119 - OR",
+    "vin_masked": "*************5638",
+    "vin_last4": "5638",
+    "vehicle": "WHITE 2017 SUBARU IMPREZA",
+    "towed_at_raw": "11/12/26, 6:04 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "2080 SW Park Ave",
+    "reason_raw": "FH (1) FIRE HYDRANT (16.20.130C130C/PE)",
+    "status": "RELEASED",
+    "tow_company": "Sergeant's Towing Corporation",
+    "tow_company_address": "480 SE Market St, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CU77119",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "parking",
+    "towed_at": "2026-11-12T18:04:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-07T04:47:34.487924+00:00",
+    "last_seen_at": "2026-12-07T04:47:34.487924+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-07T04:47:34.487924+00:00"
+      }
+    ]
+  },
+  "9952745": {
+    "id": "9952745",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9952745",
+    "tr_number": "2026-11-0970",
+    "license": "392XLX - WA",
+    "vin_masked": "*************7015",
+    "vin_last4": "7015",
+    "vehicle": "SILVER 2001 HONDA CRV",
+    "towed_at_raw": "11/12/26, 5:57 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "926 SW Clifton St",
+    "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+    "status": "RELEASED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "392XLX",
+    "license_state": "WA",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-11-12T17:57:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-07T04:47:34.487924+00:00",
+    "last_seen_at": "2026-12-07T04:47:34.487924+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-07T04:47:34.487924+00:00"
+      }
+    ]
   }
 }
