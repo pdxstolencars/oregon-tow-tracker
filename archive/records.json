@@ -60686,5 +60686,180 @@
         "observed_at": "2026-12-07T03:54:00.595926+00:00"
       }
     ]
+  },
+  "9953643": {
+    "id": "9953643",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9953643",
+    "tr_number": "2026-328971",
+    "license": "CWK1051 - WA",
+    "vin_masked": "*************9522",
+    "vin_last4": "9522",
+    "vehicle": "SILVER 2026 NISSAN ALTIMA",
+    "towed_at_raw": "11/12/26, 11:11 PM",
+    "towed_by": "PPB",
+    "towed_from": "EB SUNSET HWY EO / CANYON TUNNEL",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CWK1051",
+    "license_state": "WA",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-11-12T23:11:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-07T03:59:53.726746+00:00",
+    "last_seen_at": "2026-12-07T03:59:53.726746+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-07T03:59:53.726746+00:00"
+      }
+    ]
+  },
+  "9953628": {
+    "id": "9953628",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9953628",
+    "tr_number": "2026-328966",
+    "license": "359NWT - OR",
+    "vin_masked": "*************8861",
+    "vin_last4": "8861",
+    "vehicle": "SILVER 2008 KIA SPECTRA",
+    "towed_at_raw": "11/12/26, 11:07 PM",
+    "towed_by": "PPB",
+    "towed_from": "3707 SE 76TH AVE",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "STORED",
+    "tow_company": "21st Century-N Kerby",
+    "tow_company_address": "8510 N Kerby, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "359NWT",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-11-12T23:07:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-07T03:59:53.726746+00:00",
+    "last_seen_at": "2026-12-07T03:59:53.726746+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-07T03:59:53.726746+00:00"
+      }
+    ]
+  },
+  "9953500": {
+    "id": "9953500",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9953500",
+    "tr_number": "2026-52883",
+    "license": "CU90815 - OR",
+    "vin_masked": "*************2813",
+    "vin_last4": "2813",
+    "vehicle": "BLACK 2002 LEXUS LS",
+    "towed_at_raw": "11/12/26, 10:26 PM",
+    "towed_by": "MCSO",
+    "towed_from": "SE LINCOLN ST / SE 124TH AVE",
+    "reason_raw": "MCSO-RCVD RECOVERED STOLEN (MCSO)",
+    "status": "RELEASED",
+    "tow_company": "Newhouse & Hutchins Towing and Recovery",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CU90815",
+    "license_state": "OR",
+    "agency": "MCSO",
+    "reason_category": "stolen_recovery",
+    "towed_at": "2026-11-12T22:26:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-07T03:59:53.726746+00:00",
+    "last_seen_at": "2026-12-07T03:59:53.726746+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-07T03:59:53.726746+00:00"
+      }
+    ]
+  },
+  "9953381": {
+    "id": "9953381",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9953381",
+    "tr_number": "2026-328856",
+    "license": "203KJP - OR",
+    "vin_masked": "*************1578",
+    "vin_last4": "1578",
+    "vehicle": "GRAY 2017 HONDA CIVIC",
+    "towed_at_raw": "11/12/26, 9:45 PM",
+    "towed_by": "PPB",
+    "towed_from": "SW BERTHA BLVD / SW 13TH AVE",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "203KJP",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-11-12T21:45:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-07T03:59:53.726746+00:00",
+    "last_seen_at": "2026-12-07T03:59:53.726746+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-07T03:59:53.726746+00:00"
+      }
+    ]
+  },
+  "9953379": {
+    "id": "9953379",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9953379",
+    "tr_number": "2026-328856",
+    "license": "871JDE - OR",
+    "vin_masked": "*************2138",
+    "vin_last4": "2138",
+    "vehicle": "GRAY 2014 TOYOTA YARIS",
+    "towed_at_raw": "11/12/26, 9:45 PM",
+    "towed_by": "PPB",
+    "towed_from": "SW BERTHA BLVD / SW 13TH AVE",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "871JDE",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-11-12T21:45:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-07T03:59:53.726746+00:00",
+    "last_seen_at": "2026-12-07T03:59:53.726746+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-07T03:59:53.726746+00:00"
+      }
+    ]
   }
 }
