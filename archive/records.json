@@ -64641,5 +64641,75 @@
         "observed_at": "2026-12-07T17:54:34.674706+00:00"
       }
     ]
+  },
+  "9949222": {
+    "id": "9949222",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9949222",
+    "tr_number": "P3867206",
+    "license": "333LCF - OR",
+    "vin_masked": "*************8385",
+    "vin_last4": "8385",
+    "vehicle": "BLACK 2003 HONDA PILOT",
+    "towed_at_raw": "11/11/26, 5:27 PM",
+    "towed_by": "PPI",
+    "towed_from": "3538 Lafayette court",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15032837788",
+    "tow_company": "21ST CENTURY TOWING",
+    "tow_company_address": "8510 N Kerby Ave, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "333LCF",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-11-11T17:27:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-07T18:01:38.008980+00:00",
+    "last_seen_at": "2026-12-07T18:01:38.008980+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15032837788",
+        "observed_at": "2026-12-07T18:01:38.008980+00:00"
+      }
+    ]
+  },
+  "9948961": {
+    "id": "9948961",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9948961",
+    "tr_number": "2026-327575",
+    "license": "404RFR - OR",
+    "vin_masked": "*************9936",
+    "vin_last4": "9936",
+    "vehicle": "WHITE 2024 NISSAN SENTRA",
+    "towed_at_raw": "11/11/26, 3:38 PM",
+    "towed_by": "PPB",
+    "towed_from": "SE 139TH AVE / SE STARK ST",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "RELEASED",
+    "tow_company": "Newhouse & Hutchins Towing and Recovery",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "404RFR",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-11-11T15:38:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-07T18:01:38.008980+00:00",
+    "last_seen_at": "2026-12-07T18:01:38.008980+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-07T18:01:38.008980+00:00"
+      }
+    ]
   }
 }
