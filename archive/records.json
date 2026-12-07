@@ -60021,5 +60021,40 @@
         "observed_at": "2026-12-07T02:18:24.250525+00:00"
       }
     ]
+  },
+  "10028134": {
+    "id": "10028134",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10028134",
+    "tr_number": "2026-12-0506",
+    "license": "BZ02607 - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "BLUE FORD FUSION",
+    "towed_at_raw": "12/6/26, 5:58 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "4821 NE Rodney Ave",
+    "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+    "status": "TOW CANCELLED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "BZ02607",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-12-06T17:58:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-07T02:29:27.354912+00:00",
+    "last_seen_at": "2026-12-07T02:29:27.354912+00:00",
+    "status_history": [
+      {
+        "status": "TOW CANCELLED",
+        "observed_at": "2026-12-07T02:29:27.354912+00:00"
+      }
+    ]
   }
 }
