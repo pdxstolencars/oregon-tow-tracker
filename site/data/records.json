@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T03:36:16.649865+00:00",
+  "generated_at": "2026-12-07T03:54:00.595926+00:00",
   "records": [
     {
       "id": "10028291",
@@ -60476,6 +60476,216 @@
         {
           "status": "STORED",
           "observed_at": "2026-12-07T03:36:16.649865+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9953962",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9953962",
+      "tr_number": "2026-329051",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************6506",
+      "vin_last4": "6506",
+      "vehicle": "RED 2014 CHEVROLET CRUZE",
+      "towed_at_raw": "11/13/26, 12:56 AM",
+      "towed_by": "PPB",
+      "towed_from": "3656 NE RODNEY AVE",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "STORED",
+      "tow_company": "21st Century-N Kerby",
+      "tow_company_address": "8510 N Kerby, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-11-13T00:56:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-07T03:54:00.595926+00:00",
+      "last_seen_at": "2026-12-07T03:54:00.595926+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-07T03:54:00.595926+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9953951",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9953951",
+      "tr_number": "2026-48109",
+      "license": "344PFT - OR",
+      "vin_masked": "*************9689",
+      "vin_last4": "9689",
+      "vehicle": "GOLD 1999 TOYOTA CAMRY",
+      "towed_at_raw": "11/13/26, 12:54 AM",
+      "towed_by": "PBOT-ABAN",
+      "towed_from": "5621 NE 48th Ave",
+      "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+      "status": "STORED",
+      "tow_company": "SPEED14333 NE Whitaker Way",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "344PFT",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "abandoned",
+      "towed_at": "2026-11-13T00:54:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-07T03:54:00.595926+00:00",
+      "last_seen_at": "2026-12-07T03:54:00.595926+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-07T03:54:00.595926+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9953843",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9953843",
+      "tr_number": "2026-328982",
+      "license": "092AQK - OR",
+      "vin_masked": "*************2146",
+      "vin_last4": "2146",
+      "vehicle": "TAN 1998 CHEVROLET MALIBU",
+      "towed_at_raw": "11/13/26, 12:21 AM",
+      "towed_by": "PPB",
+      "towed_from": "E BURNSIDE ST / NE 68TH AVE",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "092AQK",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-11-13T00:21:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-07T03:54:00.595926+00:00",
+      "last_seen_at": "2026-12-07T03:54:00.595926+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-07T03:54:00.595926+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9953782",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9953782",
+      "tr_number": "2026-11-0989",
+      "license": "114NWH - OR",
+      "vin_masked": "*************4413",
+      "vin_last4": "4413",
+      "vehicle": "BLUE 2016 SUBARU WRX",
+      "towed_at_raw": "11/13/26, 12:03 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "528 SW Jackson St",
+      "reason_raw": "TA (68) NO STOPPING OR PARKING (16.20.213/PE)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "114NWH",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-11-13T00:03:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-07T03:54:00.595926+00:00",
+      "last_seen_at": "2026-12-07T03:54:00.595926+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-07T03:54:00.595926+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9953705",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9953705",
+      "tr_number": "2026-328986",
+      "license": "748PDA - OR",
+      "vin_masked": "*************8417",
+      "vin_last4": "8417",
+      "vehicle": "GRAY 2015 HONDA CIVIC",
+      "towed_at_raw": "11/12/26, 11:31 PM",
+      "towed_by": "PPB",
+      "towed_from": "16327 Northeast Airport Way",
+      "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Speed's Towing",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "748PDA",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "stolen_recovery",
+      "towed_at": "2026-11-12T23:31:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-07T03:54:00.595926+00:00",
+      "last_seen_at": "2026-12-07T03:54:00.595926+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-07T03:54:00.595926+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9953679",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9953679",
+      "tr_number": "2026-22156",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************5828",
+      "vin_last4": "5828",
+      "vehicle": "SILVER 2005 VOLVO XC70",
+      "towed_at_raw": "11/12/26, 11:20 PM",
+      "towed_by": "PORT POLICE",
+      "towed_from": "SEE MAP",
+      "reason_raw": "PORT-OTHER OTHER (PORT)",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PORT_POLICE",
+      "reason_category": "other",
+      "towed_at": "2026-11-12T23:20:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-07T03:54:00.595926+00:00",
+      "last_seen_at": "2026-12-07T03:54:00.595926+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-07T03:54:00.595926+00:00"
         }
       ]
     }
