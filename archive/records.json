@@ -61456,5 +61456,110 @@
         "observed_at": "2026-12-07T14:11:22.467892+00:00"
       }
     ]
+  },
+  "10029034": {
+    "id": "10029034",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10029034",
+    "tr_number": "2026-351304",
+    "license": "080MLR - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "BLACK BMW",
+    "towed_at_raw": "12/7/26, 1:21 AM",
+    "towed_by": "PPB",
+    "towed_from": "SE STARK ST / SE 102ND AVE",
+    "reason_raw": "OTHER (PPB) OTHER (PPB)",
+    "status": "TOW COMPLETED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "080MLR",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-07T01:21:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-07T14:16:45.857025+00:00",
+    "last_seen_at": "2026-12-07T14:16:45.857025+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-07T14:16:45.857025+00:00"
+      }
+    ]
+  },
+  "10028981": {
+    "id": "10028981",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10028981",
+    "tr_number": "2026-12-0523",
+    "license": "437PQG - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "BLACK DODGE CHARGER",
+    "towed_at_raw": "12/7/26, 12:55 AM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "375 NE Shaver St",
+    "reason_raw": "NPA (35) NO PARKING ANYTIME (16.20.210/PE)",
+    "status": "TOW COMPLETED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "437PQG",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "parking",
+    "towed_at": "2026-12-07T00:55:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-07T14:16:45.857025+00:00",
+    "last_seen_at": "2026-12-07T14:16:45.857025+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-07T14:16:45.857025+00:00"
+      }
+    ]
+  },
+  "10028904": {
+    "id": "10028904",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10028904",
+    "tr_number": "2026-351262",
+    "license": "767MXZ - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "GRAY TOYOTA",
+    "towed_at_raw": "12/7/26, 12:14 AM",
+    "towed_by": "PPB",
+    "towed_from": "SB I5 FWY AT / SW CAPITOL HWY",
+    "reason_raw": "OTHER (PPB) OTHER (PPB)",
+    "status": "TOW COMPLETED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "767MXZ",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-07T00:14:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-07T14:16:45.857025+00:00",
+    "last_seen_at": "2026-12-07T14:16:45.857025+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-07T14:16:45.857025+00:00"
+      }
+    ]
   }
 }
