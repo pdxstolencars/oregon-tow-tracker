@@ -1,6 +1,146 @@
 {
-  "generated_at": "2026-12-07T17:40:27.942296+00:00",
+  "generated_at": "2026-12-07T17:42:41.460683+00:00",
   "records": [
+    {
+      "id": "10030043",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10030043",
+      "tr_number": "2026-351510",
+      "license": "A9836482 - WA",
+      "vin_masked": "*************9148",
+      "vin_last4": "9148",
+      "vehicle": "WHITE 2027 TOYOTA CAMRY",
+      "towed_at_raw": "12/7/26, 9:40 AM",
+      "towed_by": "PPB",
+      "towed_from": "SB I205 BRG AT / MIDSPAN",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "A9836482",
+      "license_state": "WA",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-12-07T09:40:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-07T17:42:41.460683+00:00",
+      "last_seen_at": "2026-12-07T17:42:41.460683+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-07T17:42:41.460683+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10030034",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10030034",
+      "tr_number": "2026-48731",
+      "license": "C29564U - WA",
+      "vin_masked": "*************1348",
+      "vin_last4": "1348",
+      "vehicle": "WHITE 1991 CHEVROLET OTHER",
+      "towed_at_raw": "12/7/26, 9:37 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "985 SW 20th Ave",
+      "reason_raw": "RES (50) RESERVED ZONE (16.20.280B/PE)",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "C29564U",
+      "license_state": "WA",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-12-07T09:37:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-07T17:42:41.460683+00:00",
+      "last_seen_at": "2026-12-07T17:42:41.460683+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-07T17:42:41.460683+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10029997",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10029997",
+      "tr_number": "2026-12-0533",
+      "license": "W1NDAY - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "WHITE MERCEDES C CLASS",
+      "towed_at_raw": "12/7/26, 9:29 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "NW Savier St",
+      "reason_raw": "NPA (35) NO PARKING ANYTIME (16.20.210/PE)",
+      "status": "TOW COMPLETED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "W1NDAY",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-12-07T09:29:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-07T17:42:41.460683+00:00",
+      "last_seen_at": "2026-12-07T17:42:41.460683+00:00",
+      "status_history": [
+        {
+          "status": "TOW COMPLETED",
+          "observed_at": "2026-12-07T17:42:41.460683+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10029973",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10029973",
+      "tr_number": "2026-51699",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************6651",
+      "vin_last4": "6651",
+      "vehicle": "BLACK 2008 MERCEDES E CLASS",
+      "towed_at_raw": "12/7/26, 9:18 AM",
+      "towed_by": "PBOT-ABAN",
+      "towed_from": "2128 SE Belmont St",
+      "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+      "status": "STORED",
+      "tow_company": "SGTTC-12175 N Portland Rd",
+      "tow_company_address": "12175 North Portland Rd, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PBOT",
+      "reason_category": "abandoned",
+      "towed_at": "2026-12-07T09:18:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-07T17:42:41.460683+00:00",
+      "last_seen_at": "2026-12-07T17:42:41.460683+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-07T17:42:41.460683+00:00"
+        }
+      ]
+    },
     {
       "id": "10029877",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10029877",
@@ -33,6 +173,41 @@
         {
           "status": "TOW COMPLETED",
           "observed_at": "2026-12-07T17:07:23.461625+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10029941",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10029941",
+      "tr_number": "P3906896",
+      "license": "566QSM - OR",
+      "vin_masked": "*************3791",
+      "vin_last4": "3791",
+      "vehicle": "BLACK 2005 HONDA ODYSSEY",
+      "towed_at_raw": "12/7/26, 8:40 AM",
+      "towed_by": "PPI",
+      "towed_from": "8652 n Swift way",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "8510 N Kerby Ave , Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "566QSM",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-12-07T08:40:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-07T17:42:41.460683+00:00",
+      "last_seen_at": "2026-12-07T17:42:41.460683+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-07T17:42:41.460683+00:00"
         }
       ]
     },
