@@ -60371,5 +60371,110 @@
         "observed_at": "2026-12-07T03:29:49.760268+00:00"
       }
     ]
+  },
+  "9954110": {
+    "id": "9954110",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9954110",
+    "tr_number": "2026-329075",
+    "license": "419PZX - OR",
+    "vin_masked": "*************8785",
+    "vin_last4": "8785",
+    "vehicle": "GREEN 1999 TOYOTA TACOMA",
+    "towed_at_raw": "11/13/26, 1:46 AM",
+    "towed_by": "PPB",
+    "towed_from": "WB SUNSET HWY AT / SW ZOO RD",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "STORED",
+    "tow_company": "Elite - 1550 NW Kearney",
+    "tow_company_address": "1550 NW Kearney St, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "419PZX",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-11-13T01:46:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-07T03:36:16.649865+00:00",
+    "last_seen_at": "2026-12-07T03:36:16.649865+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-07T03:36:16.649865+00:00"
+      }
+    ]
+  },
+  "9954002": {
+    "id": "9954002",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9954002",
+    "tr_number": "2026-47495",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************1847",
+    "vin_last4": "1847",
+    "vehicle": "BLACK 2011 JEEP GRAND CHER",
+    "towed_at_raw": "11/13/26, 1:08 AM",
+    "towed_by": "PBOT-ABAN",
+    "towed_from": "5815 NE 52nd Ave",
+    "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+    "status": "STORED",
+    "tow_company": "SGTTC-9537 N Columbia",
+    "tow_company_address": "9537 N Columbia Blvd, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PBOT",
+    "reason_category": "abandoned",
+    "towed_at": "2026-11-13T01:08:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-07T03:36:16.649865+00:00",
+    "last_seen_at": "2026-12-07T03:36:16.649865+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-07T03:36:16.649865+00:00"
+      }
+    ]
+  },
+  "9953971": {
+    "id": "9953971",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9953971",
+    "tr_number": "2026-11-0989",
+    "license": "CLW3572 - WA",
+    "vin_masked": "*************3976",
+    "vin_last4": "3976",
+    "vehicle": "WHITE 2004 CHEVROLET AVALANCHE",
+    "towed_at_raw": "11/13/26, 12:59 AM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "528 SW Jackson St",
+    "reason_raw": "TA (68) NO STOPPING OR PARKING (16.20.213/PE)",
+    "status": "STORED",
+    "tow_company": "21st Century-N Kerby",
+    "tow_company_address": "8510 N Kerby, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CLW3572",
+    "license_state": "WA",
+    "agency": "PBOT",
+    "reason_category": "parking",
+    "towed_at": "2026-11-13T00:59:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-07T03:36:16.649865+00:00",
+    "last_seen_at": "2026-12-07T03:36:16.649865+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-07T03:36:16.649865+00:00"
+      }
+    ]
   }
 }
