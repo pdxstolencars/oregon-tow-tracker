@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T02:03:33.784467+00:00",
+  "generated_at": "2026-12-07T02:18:24.250525+00:00",
   "records": [
     {
       "id": "10028039",
@@ -59776,6 +59776,251 @@
         {
           "status": "Please call +15032335189",
           "observed_at": "2026-12-07T02:03:33.784467+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9955119",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9955119",
+      "tr_number": "2026-11-1004",
+      "license": "586NHX - OR",
+      "vin_masked": "*************1273",
+      "vin_last4": "1273",
+      "vehicle": "SILVER 2005 FORD ESCAPE",
+      "towed_at_raw": "11/13/26, 9:52 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "NE 148th Ave",
+      "reason_raw": "BIKE (67) BIKE LANE (16.20.130U/PE)",
+      "status": "STORED",
+      "tow_company": "21st Century-NE Marx",
+      "tow_company_address": "11237 NE Marx Pl, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "586NHX",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-11-13T09:52:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-07T02:18:24.250525+00:00",
+      "last_seen_at": "2026-12-07T02:18:24.250525+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-07T02:18:24.250525+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9955115",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9955115",
+      "tr_number": "P3870436",
+      "license": "CEF5673 - WA",
+      "vin_masked": "*************6084",
+      "vin_last4": "6084",
+      "vehicle": "BLUE 1992 HONDA CIVIC",
+      "towed_at_raw": "11/13/26, 9:49 AM",
+      "towed_by": "PPI",
+      "towed_from": "10535 e burnside",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +13607022559",
+      "tow_company": "21 CENTURY",
+      "tow_company_address": "8510 n Kerby ave, Portland , OR",
+      "tow_company_phone": "+13607022559",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CEF5673",
+      "license_state": "WA",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-11-13T09:49:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-07T02:18:24.250525+00:00",
+      "last_seen_at": "2026-12-07T02:18:24.250525+00:00",
+      "status_history": [
+        {
+          "status": "Please call +13607022559",
+          "observed_at": "2026-12-07T02:18:24.250525+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9955015",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9955015",
+      "tr_number": "2026-118607",
+      "license": "040QWP - OR",
+      "vin_masked": "*************9624",
+      "vin_last4": "9624",
+      "vehicle": "BLACK 2026 HONDA CRV",
+      "towed_at_raw": "11/13/26, 9:15 AM",
+      "towed_by": "ODOT",
+      "towed_from": "9603 SE Woodstock Blvd",
+      "reason_raw": "ODOT-PRVT PRIVATE NON-PREFERENCE",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "040QWP",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "other",
+      "towed_at": "2026-11-13T09:15:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-07T02:18:24.250525+00:00",
+      "last_seen_at": "2026-12-07T02:18:24.250525+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-07T02:18:24.250525+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9954986",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9954986",
+      "tr_number": "2026-329210",
+      "license": "053NKW - OR",
+      "vin_masked": "*************0939",
+      "vin_last4": "0939",
+      "vehicle": "RED 2005 ACURA TSX",
+      "towed_at_raw": "11/13/26, 9:06 AM",
+      "towed_by": "PPB",
+      "towed_from": "SW 49TH AVE / SW CAPITOL HWY",
+      "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "053NKW",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-13T09:06:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-07T02:18:24.250525+00:00",
+      "last_seen_at": "2026-12-07T02:18:24.250525+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-07T02:18:24.250525+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9955018",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9955018",
+      "tr_number": "P3870390",
+      "license": "387QFB - OR",
+      "vin_masked": "*************0308",
+      "vin_last4": "0308",
+      "vehicle": "RED 2016 NISSAN FRONTIER",
+      "towed_at_raw": "11/13/26, 9:03 AM",
+      "towed_by": "PPI",
+      "towed_from": "3220 N WILLIAMS AVE",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032811948",
+      "tow_company": "SERGEANTS TOWING INC",
+      "tow_company_address": "1625 NW RALEIGH ST, PORTLAND-, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "387QFB",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-11-13T09:03:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-07T02:18:24.250525+00:00",
+      "last_seen_at": "2026-12-07T02:18:24.250525+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032811948",
+          "observed_at": "2026-12-07T02:18:24.250525+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9954932",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9954932",
+      "tr_number": "2026-48411",
+      "license": "JENF99 - FL",
+      "vin_masked": "*************5916",
+      "vin_last4": "5916",
+      "vehicle": "RED 2014 FORD MUSTANG",
+      "towed_at_raw": "11/13/26, 8:40 AM",
+      "towed_by": "PBOT-ABAN",
+      "towed_from": "715 NE 20th Ave",
+      "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+      "status": "STORED",
+      "tow_company": "SGTTC-9537 N Columbia",
+      "tow_company_address": "9537 N Columbia Blvd, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "JENF99",
+      "license_state": "FL",
+      "agency": "PBOT",
+      "reason_category": "abandoned",
+      "towed_at": "2026-11-13T08:40:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-07T02:18:24.250525+00:00",
+      "last_seen_at": "2026-12-07T02:18:24.250525+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-07T02:18:24.250525+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9954903",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9954903",
+      "tr_number": "2026-11-1001",
+      "license": "VVW6657 - TX",
+      "vin_masked": "*************0370",
+      "vin_last4": "0370",
+      "vehicle": "WHITE 2025 CHEVROLET TRAX",
+      "towed_at_raw": "11/13/26, 8:28 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "217 NE 146th Ave",
+      "reason_raw": "FH (1) FIRE HYDRANT (16.20.130C130C/PE)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "VVW6657",
+      "license_state": "TX",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-11-13T08:28:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-07T02:18:24.250525+00:00",
+      "last_seen_at": "2026-12-07T02:18:24.250525+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-07T02:18:24.250525+00:00"
         }
       ]
     }
