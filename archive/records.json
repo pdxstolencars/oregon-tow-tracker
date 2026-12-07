@@ -60056,5 +60056,110 @@
         "observed_at": "2026-12-07T02:29:27.354912+00:00"
       }
     ]
+  },
+  "9954883": {
+    "id": "9954883",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9954883",
+    "tr_number": "2026-11-1010",
+    "license": "S455BE - UT",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "WHITE HYUNDAI KONA",
+    "towed_at_raw": "11/13/26, 8:21 AM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "SW Alder St",
+    "reason_raw": "RES (50) RESERVED ZONE (16.20.280B/PE)",
+    "status": "TOW CANCELLED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "S455BE",
+    "license_state": "UT",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-11-13T08:21:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-07T02:38:48.988813+00:00",
+    "last_seen_at": "2026-12-07T02:38:48.988813+00:00",
+    "status_history": [
+      {
+        "status": "TOW CANCELLED",
+        "observed_at": "2026-12-07T02:38:48.988813+00:00"
+      }
+    ]
+  },
+  "9954836": {
+    "id": "9954836",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9954836",
+    "tr_number": "P3870301",
+    "license": "0C7681 - OR",
+    "vin_masked": "*************2336",
+    "vin_last4": "2336",
+    "vehicle": "BLUE 2024 TOYOTA TUNDRA",
+    "towed_at_raw": "11/13/26, 7:14 AM",
+    "towed_by": "PPI",
+    "towed_from": "5100 S Macadam Ave",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15039220004",
+    "tow_company": "RIVER CITY RECOVERY",
+    "tow_company_address": "Kearney - PDX 8 MILES - 1550 NW Kearney St, Portla, PORTLAND, OR",
+    "tow_company_phone": "+15039220004",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "0C7681",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-11-13T07:14:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-07T02:38:48.988813+00:00",
+    "last_seen_at": "2026-12-07T02:38:48.988813+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15039220004",
+        "observed_at": "2026-12-07T02:38:48.988813+00:00"
+      }
+    ]
+  },
+  "9954736": {
+    "id": "9954736",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9954736",
+    "tr_number": "2026-11-1002",
+    "license": "237XGA - KY",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "BLACK VOLKSWAGEN",
+    "towed_at_raw": "11/13/26, 7:27 AM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "SE Morrison St",
+    "reason_raw": "PRO (48) PROHIBITED TIME ZONE (16.20.205C/PE)",
+    "status": "TOW CANCELLED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "237XGA",
+    "license_state": "KY",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-11-13T07:27:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-07T02:38:48.988813+00:00",
+    "last_seen_at": "2026-12-07T02:38:48.988813+00:00",
+    "status_history": [
+      {
+        "status": "TOW CANCELLED",
+        "observed_at": "2026-12-07T02:38:48.988813+00:00"
+      }
+    ]
   }
 }
