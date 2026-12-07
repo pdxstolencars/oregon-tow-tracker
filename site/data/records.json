@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T17:15:11.063056+00:00",
+  "generated_at": "2026-12-07T17:24:28.921902+00:00",
   "records": [
     {
       "id": "10029877",
@@ -63976,6 +63976,181 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-07T17:15:11.063056+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9950120",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9950120",
+      "tr_number": "P3867785",
+      "license": "484NXP - OR",
+      "vin_masked": "*************2782",
+      "vin_last4": "2782",
+      "vehicle": "BLUE 2002 SUBARU LEGACY",
+      "towed_at_raw": "11/11/26, 11:31 PM",
+      "towed_by": "PPI",
+      "towed_from": "255 Sw Harrison",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "8510 N Kerby Ave, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "484NXP",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-11-11T23:31:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-07T17:24:28.921902+00:00",
+      "last_seen_at": "2026-12-07T17:24:28.921902+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-07T17:24:28.921902+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9950087",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9950087",
+      "tr_number": "2026-52678",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************9673",
+      "vin_last4": "9673",
+      "vehicle": "RED 2005 HARLEY - DAVIDSON OTHER",
+      "towed_at_raw": "11/11/26, 11:19 PM",
+      "towed_by": "MCSO",
+      "towed_from": "NE 102ND AVE / NE BEECH ST",
+      "reason_raw": "MCSO-PRIS PROP PRISON PROPERTY",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "MCSO",
+      "reason_category": "other",
+      "towed_at": "2026-11-11T23:19:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-07T17:24:28.921902+00:00",
+      "last_seen_at": "2026-12-07T17:24:28.921902+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-07T17:24:28.921902+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9950060",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9950060",
+      "tr_number": "2026-52675",
+      "license": "939QSM - OR",
+      "vin_masked": "*************9337",
+      "vin_last4": "9337",
+      "vehicle": "SILVER 2012 MERCEDES C CLASS",
+      "towed_at_raw": "11/11/26, 11:10 PM",
+      "towed_by": "MCSO",
+      "towed_from": "NE 162nd Ave",
+      "reason_raw": "MCSO-DWS DWS",
+      "status": "RELEASED",
+      "tow_company": "21st Century-NE Marx",
+      "tow_company_address": "11237 NE Marx Pl, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "939QSM",
+      "license_state": "OR",
+      "agency": "MCSO",
+      "reason_category": "other",
+      "towed_at": "2026-11-11T23:10:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-07T17:24:28.921902+00:00",
+      "last_seen_at": "2026-12-07T17:24:28.921902+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-07T17:24:28.921902+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9949990",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9949990",
+      "tr_number": "2026-327853",
+      "license": "617ASR - OR",
+      "vin_masked": "*************9006",
+      "vin_last4": "9006",
+      "vehicle": "BLUE 1996 CHEVROLET CORVETTE",
+      "towed_at_raw": "11/11/26, 10:46 PM",
+      "towed_by": "PPB",
+      "towed_from": "2130 SE 113TH AVE",
+      "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "617ASR",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "stolen_recovery",
+      "towed_at": "2026-11-11T22:46:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-07T17:24:28.921902+00:00",
+      "last_seen_at": "2026-12-07T17:24:28.921902+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-07T17:24:28.921902+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9949968",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9949968",
+      "tr_number": "P3867674",
+      "license": "876MKK - OR",
+      "vin_masked": "*************6166",
+      "vin_last4": "6166",
+      "vehicle": "RED 2003 HUMMER H2",
+      "towed_at_raw": "11/11/26, 10:32 PM",
+      "towed_by": "PPI",
+      "towed_from": "12800 NE Sandy Blvd",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15034548300",
+      "tow_company": "EXECUTIVE TOWING",
+      "tow_company_address": "14330 Ne Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15034548300",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "876MKK",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-11-11T22:32:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-07T17:24:28.921902+00:00",
+      "last_seen_at": "2026-12-07T17:24:28.921902+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15034548300",
+          "observed_at": "2026-12-07T17:24:28.921902+00:00"
         }
       ]
     }
