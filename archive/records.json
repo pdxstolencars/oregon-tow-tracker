@@ -64466,5 +64466,180 @@
         "observed_at": "2026-12-07T17:42:41.460683+00:00"
       }
     ]
+  },
+  "9949522": {
+    "id": "9949522",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9949522",
+    "tr_number": "P3867373",
+    "license": "BMM5613 - WA",
+    "vin_masked": "*************3623",
+    "vin_last4": "3623",
+    "vehicle": "SILVER 2011 VOLKSWAGEN JETTA",
+    "towed_at_raw": "11/11/26, 6:53 PM",
+    "towed_by": "PPI",
+    "towed_from": "13116 se Powell blvd",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15032837788",
+    "tow_company": "21ST CENTURY TOWING",
+    "tow_company_address": "8510 N Kerby Ave, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "BMM5613",
+    "license_state": "WA",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-11-11T18:53:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-07T17:54:34.674706+00:00",
+    "last_seen_at": "2026-12-07T17:54:34.674706+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15032837788",
+        "observed_at": "2026-12-07T17:54:34.674706+00:00"
+      }
+    ]
+  },
+  "9949388": {
+    "id": "9949388",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9949388",
+    "tr_number": "P3867298",
+    "license": "734RDG - OR",
+    "vin_masked": "*************8573",
+    "vin_last4": "8573",
+    "vehicle": "BLACK 2016 HONDA CIVIC",
+    "towed_at_raw": "11/11/26, 6:20 PM",
+    "towed_by": "PPI",
+    "towed_from": "13116 se Powell blvd",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15032837788",
+    "tow_company": "21ST CENTURY TOWING",
+    "tow_company_address": "8510 N Kerby Ave, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "734RDG",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-11-11T18:20:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-07T17:54:34.674706+00:00",
+    "last_seen_at": "2026-12-07T17:54:34.674706+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15032837788",
+        "observed_at": "2026-12-07T17:54:34.674706+00:00"
+      }
+    ]
+  },
+  "9949380": {
+    "id": "9949380",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9949380",
+    "tr_number": "2026-327764",
+    "license": "BRG3671 - WA",
+    "vin_masked": "*************3237",
+    "vin_last4": "3237",
+    "vehicle": "WHITE 2020 GMC TERRAIN",
+    "towed_at_raw": "11/11/26, 7:01 PM",
+    "towed_by": "PPB",
+    "towed_from": "NW EVERETT ST / NW 8TH AVE",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "BRG3671",
+    "license_state": "WA",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-11-11T19:01:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-07T17:54:34.674706+00:00",
+    "last_seen_at": "2026-12-07T17:54:34.674706+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-07T17:54:34.674706+00:00"
+      }
+    ]
+  },
+  "9949274": {
+    "id": "9949274",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9949274",
+    "tr_number": "P3867231",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************1066",
+    "vin_last4": "1066",
+    "vehicle": "RED 1993 DODGE DAKOTA",
+    "towed_at_raw": "11/11/26, 6:10 PM",
+    "towed_by": "PPI",
+    "towed_from": "13865 SE STARK ST",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15032837788",
+    "tow_company": "21ST CENTURY TOWING",
+    "tow_company_address": "8510 N Kerby Ave, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-11-11T18:10:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-07T17:54:34.674706+00:00",
+    "last_seen_at": "2026-12-07T17:54:34.674706+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15032837788",
+        "observed_at": "2026-12-07T17:54:34.674706+00:00"
+      }
+    ]
+  },
+  "9949247": {
+    "id": "9949247",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9949247",
+    "tr_number": "2026-327512",
+    "license": "AQD8296 - WA",
+    "vin_masked": "*************2537",
+    "vin_last4": "2537",
+    "vehicle": "WHITE 1985 CHEVROLET OTHER",
+    "towed_at_raw": "11/11/26, 5:59 PM",
+    "towed_by": "PPB",
+    "towed_from": "EB I84 FWY WO / EXIT 3 & NE 58TH AVE",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "STORED",
+    "tow_company": "NWNTR-10721 NE Simpson St",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "AQD8296",
+    "license_state": "WA",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-11-11T17:59:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-07T17:54:34.674706+00:00",
+    "last_seen_at": "2026-12-07T17:54:34.674706+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-07T17:54:34.674706+00:00"
+      }
+    ]
   }
 }
