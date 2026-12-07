@@ -60161,5 +60161,180 @@
         "observed_at": "2026-12-07T02:38:48.988813+00:00"
       }
     ]
+  },
+  "9954473": {
+    "id": "9954473",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9954473",
+    "tr_number": "2026-329157",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************1791",
+    "vin_last4": "1791",
+    "vehicle": "TAN 2005 CHEVROLET MALIBU",
+    "towed_at_raw": "11/13/26, 5:03 AM",
+    "towed_by": "PPB",
+    "towed_from": "NE 105TH AVE / NE KILLINGSWORTH ST",
+    "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+    "status": "RELEASED",
+    "tow_company": "Northwestern Towing & Recovery",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-11-13T05:03:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-07T02:55:33.722972+00:00",
+    "last_seen_at": "2026-12-07T02:55:33.722972+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-07T02:55:33.722972+00:00"
+      }
+    ]
+  },
+  "9954422": {
+    "id": "9954422",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9954422",
+    "tr_number": "2026-329123",
+    "license": "408LKE - OR",
+    "vin_masked": "*************9408",
+    "vin_last4": "9408",
+    "vehicle": "WHITE 2012 MAZDA 6",
+    "towed_at_raw": "11/13/26, 4:22 AM",
+    "towed_by": "PPB",
+    "towed_from": "4527 NE BEECH ST",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "SOLD",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "408LKE",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-11-13T04:22:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-07T02:55:33.722972+00:00",
+    "last_seen_at": "2026-12-07T02:55:33.722972+00:00",
+    "status_history": [
+      {
+        "status": "SOLD",
+        "observed_at": "2026-12-07T02:55:33.722972+00:00"
+      }
+    ]
+  },
+  "9954408": {
+    "id": "9954408",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9954408",
+    "tr_number": "2026-329123",
+    "license": "9S5505 - OR",
+    "vin_masked": "*************0642",
+    "vin_last4": "0642",
+    "vehicle": "BLACK 2025 FORD MUSTANG",
+    "towed_at_raw": "11/13/26, 4:17 AM",
+    "towed_by": "PPB",
+    "towed_from": "4527 NE BEECH ST",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "RELEASED",
+    "tow_company": "Newhouse & Hutchins Towing and Recovery",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "9S5505",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-11-13T04:17:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-07T02:55:33.722972+00:00",
+    "last_seen_at": "2026-12-07T02:55:33.722972+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-07T02:55:33.722972+00:00"
+      }
+    ]
+  },
+  "9954344": {
+    "id": "9954344",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9954344",
+    "tr_number": "2026-52916",
+    "license": "NOPLT - OR",
+    "vin_masked": "*************3326",
+    "vin_last4": "3326",
+    "vehicle": "SILVER 2012 CHRYSLER 300",
+    "towed_at_raw": "11/13/26, 3:31 AM",
+    "towed_by": "MCSO",
+    "towed_from": "SE 14TH ALY / SE COUNTRY CLUB AVE",
+    "reason_raw": "MCSO-INS INSURANCE (MCSO)",
+    "status": "RELEASED",
+    "tow_company": "Northwestern Towing & Recovery",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NOPLT",
+    "license_state": "OR",
+    "agency": "MCSO",
+    "reason_category": "other",
+    "towed_at": "2026-11-13T03:31:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-07T02:55:33.722972+00:00",
+    "last_seen_at": "2026-12-07T02:55:33.722972+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-07T02:55:33.722972+00:00"
+      }
+    ]
+  },
+  "9954310": {
+    "id": "9954310",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9954310",
+    "tr_number": "P3870041",
+    "license": "184U35 - NV",
+    "vin_masked": "*************8848",
+    "vin_last4": "8848",
+    "vehicle": "GRAY 2022 SUBARU CROSSTREK",
+    "towed_at_raw": "11/13/26, 3:11 AM",
+    "towed_by": "PPI",
+    "towed_from": "915 NE 122nd Ave",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15032811948",
+    "tow_company": "SERGEANTS TOWING INC",
+    "tow_company_address": "1625 NW RALEIGH ST, PORTLAND-, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "184U35",
+    "license_state": "NV",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-11-13T03:11:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-07T02:55:33.722972+00:00",
+    "last_seen_at": "2026-12-07T02:55:33.722972+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15032811948",
+        "observed_at": "2026-12-07T02:55:33.722972+00:00"
+      }
+    ]
   }
 }
