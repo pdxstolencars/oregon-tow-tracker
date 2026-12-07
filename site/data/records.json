@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T03:59:53.726746+00:00",
+  "generated_at": "2026-12-07T04:11:52.188585+00:00",
   "records": [
     {
       "id": "10028291",
@@ -60861,6 +60861,41 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-07T03:59:53.726746+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9953260",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9953260",
+      "tr_number": "2026-328876",
+      "license": "TB39461 - OR",
+      "vin_masked": "*************1426",
+      "vin_last4": "1426",
+      "vehicle": "GRAY 2021 VOLKSWAGEN ATLAS CROSS SPORT",
+      "towed_at_raw": "11/12/26, 9:07 PM",
+      "towed_by": "PPB",
+      "towed_from": "SE 122ND AVE / E BURNSIDE ST",
+      "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "TB39461",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-12T21:07:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-07T04:11:52.188585+00:00",
+      "last_seen_at": "2026-12-07T04:11:52.188585+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-07T04:11:52.188585+00:00"
         }
       ]
     }
