@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T17:24:28.921902+00:00",
+  "generated_at": "2026-12-07T17:40:27.942296+00:00",
   "records": [
     {
       "id": "10029877",
@@ -64151,6 +64151,146 @@
         {
           "status": "Please call +15034548300",
           "observed_at": "2026-12-07T17:24:28.921902+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9949924",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9949924",
+      "tr_number": "2026-327896",
+      "license": "CYH4314 - WA",
+      "vin_masked": "*************9972",
+      "vin_last4": "9972",
+      "vehicle": "BLACK 2026 TOYOTA CAMRY",
+      "towed_at_raw": "11/11/26, 10:25 PM",
+      "towed_by": "PPB",
+      "towed_from": "1815 N WILLIS BLVD",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CYH4314",
+      "license_state": "WA",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-11-11T22:25:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-07T17:40:27.942296+00:00",
+      "last_seen_at": "2026-12-07T17:40:27.942296+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-07T17:40:27.942296+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9949876",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9949876",
+      "tr_number": "2026-327954",
+      "license": "966RGC - OR",
+      "vin_masked": "*************5522",
+      "vin_last4": "5522",
+      "vehicle": "BLACK 2016 JEEP CHEROKEE",
+      "towed_at_raw": "11/11/26, 10:09 PM",
+      "towed_by": "PPB",
+      "towed_from": "SB I205 FWY AT / EXIT 22 & EB I84 FWY",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "966RGC",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-11T22:09:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-07T17:40:27.942296+00:00",
+      "last_seen_at": "2026-12-07T17:40:27.942296+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-07T17:40:27.942296+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9949872",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9949872",
+      "tr_number": "2026-52668",
+      "license": "357HNY - OR",
+      "vin_masked": "*************0727",
+      "vin_last4": "0727",
+      "vehicle": "SILVER 2004 GMC ENVOY",
+      "towed_at_raw": "11/11/26, 10:08 PM",
+      "towed_by": "MCSO",
+      "towed_from": "2338 NE 122ND AVE",
+      "reason_raw": "MCSO-INS INSURANCE (MCSO)",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "357HNY",
+      "license_state": "OR",
+      "agency": "MCSO",
+      "reason_category": "other",
+      "towed_at": "2026-11-11T22:08:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-07T17:40:27.942296+00:00",
+      "last_seen_at": "2026-12-07T17:40:27.942296+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-07T17:40:27.942296+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9949626",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9949626",
+      "tr_number": "2026-327815",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************0248",
+      "vin_last4": "0248",
+      "vehicle": "BLACK 2014 MERCEDES S CLASS",
+      "towed_at_raw": "11/11/26, 8:35 PM",
+      "towed_by": "PPB",
+      "towed_from": "NE 102ND AVE / NE PRESCOTT ST",
+      "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-11T20:35:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-07T17:40:27.942296+00:00",
+      "last_seen_at": "2026-12-07T17:40:27.942296+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-07T17:40:27.942296+00:00"
         }
       ]
     }
