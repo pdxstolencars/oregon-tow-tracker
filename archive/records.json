@@ -63836,5 +63836,145 @@
         "observed_at": "2026-12-07T17:07:23.461625+00:00"
       }
     ]
+  },
+  "9950583": {
+    "id": "9950583",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9950583",
+    "tr_number": "2026-328106",
+    "license": "661QMA - OR",
+    "vin_masked": "*************8059",
+    "vin_last4": "8059",
+    "vehicle": "SILVER 2014 LEXUS RX 350",
+    "towed_at_raw": "11/12/26, 2:43 AM",
+    "towed_by": "PPB",
+    "towed_from": "SE 112TH AVE / SE BROOKSIDE DR",
+    "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+    "status": "RELEASED",
+    "tow_company": "Speed's Towing",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "661QMA",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "stolen_recovery",
+    "towed_at": "2026-11-12T02:43:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-07T17:15:11.063056+00:00",
+    "last_seen_at": "2026-12-07T17:15:11.063056+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-07T17:15:11.063056+00:00"
+      }
+    ]
+  },
+  "9950549": {
+    "id": "9950549",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9950549",
+    "tr_number": "2026-328123",
+    "license": "TMP53BSL - TX",
+    "vin_masked": "*************5349",
+    "vin_last4": "5349",
+    "vehicle": "SILVER 2025 TOYOTA CAMRY",
+    "towed_at_raw": "11/12/26, 2:24 AM",
+    "towed_by": "PPB",
+    "towed_from": "NE 82ND AVE / NE MULTNOMAH ST",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "TMP53BSL",
+    "license_state": "TX",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-11-12T02:24:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-07T17:15:11.063056+00:00",
+    "last_seen_at": "2026-12-07T17:15:11.063056+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-07T17:15:11.063056+00:00"
+      }
+    ]
+  },
+  "9950531": {
+    "id": "9950531",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9950531",
+    "tr_number": "2026-328110",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************2504",
+    "vin_last4": "2504",
+    "vehicle": "BLACK 2005 FORD FOCUS",
+    "towed_at_raw": "11/12/26, 2:15 AM",
+    "towed_by": "PPB",
+    "towed_from": "N KERBY AVE / N LOMBARD ST",
+    "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+    "status": "STORED",
+    "tow_company": "21st Century-N Kerby",
+    "tow_company_address": "8510 N Kerby, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-11-12T02:15:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-07T17:15:11.063056+00:00",
+    "last_seen_at": "2026-12-07T17:15:11.063056+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-07T17:15:11.063056+00:00"
+      }
+    ]
+  },
+  "9950401": {
+    "id": "9950401",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9950401",
+    "tr_number": "2026-327922",
+    "license": "CWC6549 - WA",
+    "vin_masked": "*************9096",
+    "vin_last4": "9096",
+    "vehicle": "WHITE 2004 KIA AMANTI",
+    "towed_at_raw": "11/12/26, 1:12 AM",
+    "towed_by": "PPB",
+    "towed_from": "5527 N MOORE AVE",
+    "reason_raw": "NPA (PPB) NO PARKING ANYTIME (16.20.210/PPB)",
+    "status": "RELEASED",
+    "tow_company": "Northwestern Towing & Recovery",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CWC6549",
+    "license_state": "WA",
+    "agency": "PPB",
+    "reason_category": "parking",
+    "towed_at": "2026-11-12T01:12:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-07T17:15:11.063056+00:00",
+    "last_seen_at": "2026-12-07T17:15:11.063056+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-07T17:15:11.063056+00:00"
+      }
+    ]
   }
 }
