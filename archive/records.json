@@ -67406,5 +67406,75 @@
         "observed_at": "2026-12-08T02:46:15.499178+00:00"
       }
     ]
+  },
+  "9946997": {
+    "id": "9946997",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9946997",
+    "tr_number": "P3866084",
+    "license": "825PZW - OR",
+    "vin_masked": "*************1274",
+    "vin_last4": "1274",
+    "vehicle": "BLACK 2024 KIA FORTE",
+    "towed_at_raw": "11/11/26, 12:47 AM",
+    "towed_by": "PPI",
+    "towed_from": "15298 ne sandy",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15032837788",
+    "tow_company": "21ST CENTURY TOWING",
+    "tow_company_address": "11237 ne marx pl, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "825PZW",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-11-11T00:47:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-08T02:51:24.019061+00:00",
+    "last_seen_at": "2026-12-08T02:51:24.019061+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15032837788",
+        "observed_at": "2026-12-08T02:51:24.019061+00:00"
+      }
+    ]
+  },
+  "9946792": {
+    "id": "9946792",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9946792",
+    "tr_number": "2026-11-0899",
+    "license": "713NUE - OR",
+    "vin_masked": "*************5706",
+    "vin_last4": "5706",
+    "vehicle": "SILVER 2007 TOYOTA HIGHLANDER",
+    "towed_at_raw": "11/11/26, 12:04 AM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "2725 NW Raleigh St",
+    "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "713NUE",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-11-11T00:04:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-08T02:51:24.019061+00:00",
+    "last_seen_at": "2026-12-08T02:51:24.019061+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-08T02:51:24.019061+00:00"
+      }
+    ]
   }
 }
