@@ -67301,5 +67301,110 @@
         "observed_at": "2026-12-08T02:35:26.853764+00:00"
       }
     ]
+  },
+  "9947392": {
+    "id": "9947392",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9947392",
+    "tr_number": "2026-327118",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************2332",
+    "vin_last4": "2332",
+    "vehicle": "BLACK 2008 AUDI Q7",
+    "towed_at_raw": "11/11/26, 4:28 AM",
+    "towed_by": "PPB",
+    "towed_from": "SE CARUTHERS CT / SE 139TH AVE",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "STORED",
+    "tow_company": "Elite - 5838 SE 111th",
+    "tow_company_address": "5838 SE 111th Ave, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-11-11T04:28:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-08T02:46:15.499178+00:00",
+    "last_seen_at": "2026-12-08T02:46:15.499178+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-08T02:46:15.499178+00:00"
+      }
+    ]
+  },
+  "9947285": {
+    "id": "9947285",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9947285",
+    "tr_number": "2026-327082",
+    "license": "SB97579 - OR",
+    "vin_masked": "*************0266",
+    "vin_last4": "0266",
+    "vehicle": "RED 2020 RAM 3500",
+    "towed_at_raw": "11/11/26, 3:17 AM",
+    "towed_by": "PPB",
+    "towed_from": "N UNION CT / N MARTIN LUTHER KING JR BLVD",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "RELEASED",
+    "tow_company": "Elite - 1550 NW Kearney",
+    "tow_company_address": "1550 NW Kearney St, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "SB97579",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-11-11T03:17:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-08T02:46:15.499178+00:00",
+    "last_seen_at": "2026-12-08T02:46:15.499178+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-08T02:46:15.499178+00:00"
+      }
+    ]
+  },
+  "9947198": {
+    "id": "9947198",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9947198",
+    "tr_number": "2026-52513",
+    "license": "NOPLT - OR",
+    "vin_masked": "*************0231",
+    "vin_last4": "0231",
+    "vehicle": "SILVER 2002 NISSAN FRONTIER",
+    "towed_at_raw": "11/11/26, 2:28 AM",
+    "towed_by": "MCSO",
+    "towed_from": "SE 182ND AVE / W POWELL BLVD",
+    "reason_raw": "MCSO-INS INSURANCE (MCSO)",
+    "status": "STORED",
+    "tow_company": "NWNTR-10721 NE Simpson St",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NOPLT",
+    "license_state": "OR",
+    "agency": "MCSO",
+    "reason_category": "other",
+    "towed_at": "2026-11-11T02:28:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-08T02:46:15.499178+00:00",
+    "last_seen_at": "2026-12-08T02:46:15.499178+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-08T02:46:15.499178+00:00"
+      }
+    ]
   }
 }
