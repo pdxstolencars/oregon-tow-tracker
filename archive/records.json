@@ -66951,5 +66951,180 @@
         "observed_at": "2026-12-08T02:24:47.423812+00:00"
       }
     ]
+  },
+  "9948123": {
+    "id": "9948123",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9948123",
+    "tr_number": "2026-327265",
+    "license": "CAV8500 - WA",
+    "vin_masked": "*************5046",
+    "vin_last4": "5046",
+    "vehicle": "BLACK 2012 TOYOTA CAMRY",
+    "towed_at_raw": "11/11/26, 10:24 AM",
+    "towed_by": "PPB",
+    "towed_from": "2546 SE 87th Ave",
+    "reason_raw": "BLK (PPB) BLOCKING",
+    "status": "RELEASED",
+    "tow_company": "Speed's Towing",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CAV8500",
+    "license_state": "WA",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-11-11T10:24:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-08T02:30:02.177911+00:00",
+    "last_seen_at": "2026-12-08T02:30:02.177911+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-08T02:30:02.177911+00:00"
+      }
+    ]
+  },
+  "9948056": {
+    "id": "9948056",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9948056",
+    "tr_number": "P3866735",
+    "license": "029PJN - OR",
+    "vin_masked": "*************7547",
+    "vin_last4": "7547",
+    "vehicle": "WHITE 2007 HONDA ACCORD",
+    "towed_at_raw": "11/11/26, 10:03 AM",
+    "towed_by": "PPI",
+    "towed_from": "730 Se 9th Ave",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15034548300",
+    "tow_company": "EXECUTIVE TOWING",
+    "tow_company_address": "14330 Ne Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15034548300",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "029PJN",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-11-11T10:03:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-08T02:30:02.177911+00:00",
+    "last_seen_at": "2026-12-08T02:30:02.177911+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15034548300",
+        "observed_at": "2026-12-08T02:30:02.177911+00:00"
+      }
+    ]
+  },
+  "9948042": {
+    "id": "9948042",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9948042",
+    "tr_number": "2026-327236",
+    "license": "619QYC - OR",
+    "vin_masked": "*************4628",
+    "vin_last4": "4628",
+    "vehicle": "BLUE 2026 FORD MAVERICK",
+    "towed_at_raw": "11/11/26, 10:00 AM",
+    "towed_by": "PPB",
+    "towed_from": "1816 NE 108TH AVE",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "RELEASED",
+    "tow_company": "Northwestern Towing & Recovery",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "619QYC",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-11-11T10:00:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-08T02:30:02.177911+00:00",
+    "last_seen_at": "2026-12-08T02:30:02.177911+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-08T02:30:02.177911+00:00"
+      }
+    ]
+  },
+  "9948022": {
+    "id": "9948022",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9948022",
+    "tr_number": "2026-50507",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************5920",
+    "vin_last4": "5920",
+    "vehicle": "SILVER 2001 VOLKSWAGEN PASSAT",
+    "towed_at_raw": "11/11/26, 9:53 AM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "SE 86th Ct",
+    "reason_raw": "NO-VIN-OR-PLATE NO VIN/No Plate (16.30.220.F)",
+    "status": "STORED",
+    "tow_company": "21st Century-111th Ave",
+    "tow_company_address": "5643 SE 111th Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-11-11T09:53:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-08T02:30:02.177911+00:00",
+    "last_seen_at": "2026-12-08T02:30:02.177911+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-08T02:30:02.177911+00:00"
+      }
+    ]
+  },
+  "9947917": {
+    "id": "9947917",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9947917",
+    "tr_number": "2026-327228",
+    "license": "612PCU - OR",
+    "vin_masked": "*************2961",
+    "vin_last4": "2961",
+    "vehicle": "BLACK 2006 MAZDA TRIBUTE",
+    "towed_at_raw": "11/11/26, 9:16 AM",
+    "towed_by": "PPB",
+    "towed_from": "NE 113TH AVE / NE GLISAN ST",
+    "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+    "status": "RELEASED",
+    "tow_company": "Newhouse & Hutchins Towing and Recovery",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "612PCU",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-11-11T09:16:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-08T02:30:02.177911+00:00",
+    "last_seen_at": "2026-12-08T02:30:02.177911+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-08T02:30:02.177911+00:00"
+      }
+    ]
   }
 }
