@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T03:56:07.827435+00:00",
+  "generated_at": "2026-12-08T04:02:47.958714+00:00",
   "records": [
     {
       "id": "10031692",
@@ -68281,6 +68281,286 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-08T03:56:07.827435+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9945872",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9945872",
+      "tr_number": "2026-48907",
+      "license": "PAY840 - MN",
+      "vin_masked": "*************8288",
+      "vin_last4": "8288",
+      "vehicle": "GREEN 2006 SUBARU IMPREZA",
+      "towed_at_raw": "11/10/26, 6:43 PM",
+      "towed_by": "PBOT-ABAN",
+      "towed_from": "12915 NE San Rafael St",
+      "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+      "status": "STORED",
+      "tow_company": "SPEED14333 NE Whitaker Way",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "PAY840",
+      "license_state": "MN",
+      "agency": "PBOT",
+      "reason_category": "abandoned",
+      "towed_at": "2026-11-10T18:43:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-08T04:02:47.958714+00:00",
+      "last_seen_at": "2026-12-08T04:02:47.958714+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-08T04:02:47.958714+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9945855",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9945855",
+      "tr_number": "2026-326761",
+      "license": "NOPLATE12 - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "WHITE FORD",
+      "towed_at_raw": "11/10/26, 6:37 PM",
+      "towed_by": "PPB",
+      "towed_from": "W BURNSIDE RD / SW FISCHER LN",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "TOW CANCELLED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NOPLATE12",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-10T18:37:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-08T04:02:47.958714+00:00",
+      "last_seen_at": "2026-12-08T04:02:47.958714+00:00",
+      "status_history": [
+        {
+          "status": "TOW CANCELLED",
+          "observed_at": "2026-12-08T04:02:47.958714+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9945838",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9945838",
+      "tr_number": "2026-326621",
+      "license": "CSW7060 - WA",
+      "vin_masked": "*************6805",
+      "vin_last4": "6805",
+      "vehicle": "WHITE 2001 BMW 3 SERIES",
+      "towed_at_raw": "11/10/26, 6:31 PM",
+      "towed_by": "PPB",
+      "towed_from": "12445 N STARLIGHT AVE",
+      "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CSW7060",
+      "license_state": "WA",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-10T18:31:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-08T04:02:47.958714+00:00",
+      "last_seen_at": "2026-12-08T04:02:47.958714+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-08T04:02:47.958714+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9945646",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9945646",
+      "tr_number": "264-06942",
+      "license": "Z400UR - UT",
+      "vin_masked": "*************8402",
+      "vin_last4": "8402",
+      "vehicle": "WHITE 2012 SUBARU FORESTER",
+      "towed_at_raw": "11/10/26, 6:10 PM",
+      "towed_by": "DPS",
+      "towed_from": "W 1300 S",
+      "reason_raw": "UHPCRASH Crash",
+      "status": "STORED",
+      "tow_company": "Tango Auto & Towing 3",
+      "tow_company_address": "6551 W 2100 S, West Valley City, OR",
+      "tow_company_phone": "+18018796210",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "Z400UR",
+      "license_state": "UT",
+      "agency": "OTHER",
+      "reason_category": "collision",
+      "towed_at": "2026-11-10T18:10:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-08T04:02:47.958714+00:00",
+      "last_seen_at": "2026-12-08T04:02:47.958714+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-08T04:02:47.958714+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9945620",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9945620",
+      "tr_number": "2026-47124",
+      "license": "876LTK - OR",
+      "vin_masked": "*************0203",
+      "vin_last4": "0203",
+      "vehicle": "RED 1987 VOLVO OTHER",
+      "towed_at_raw": "11/10/26, 5:01 PM",
+      "towed_by": "PBOT-ABAN",
+      "towed_from": "2424 SE Taylor St",
+      "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+      "status": "STORED",
+      "tow_company": "Elite - 5838 SE 111th",
+      "tow_company_address": "5838 SE 111th Ave, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "876LTK",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "abandoned",
+      "towed_at": "2026-11-10T17:01:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-08T04:02:47.958714+00:00",
+      "last_seen_at": "2026-12-08T04:02:47.958714+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-08T04:02:47.958714+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9945611",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9945611",
+      "tr_number": "2026-326675",
+      "license": "BYX4964 - WA",
+      "vin_masked": "*************7380",
+      "vin_last4": "7380",
+      "vehicle": "WHITE 1999 HONDA ACCORD",
+      "towed_at_raw": "11/10/26, 4:59 PM",
+      "towed_by": "PPB",
+      "towed_from": "4315 SE MCLOUGHLIN BLVD",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "BYX4964",
+      "license_state": "WA",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-10T16:59:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-08T04:02:47.958714+00:00",
+      "last_seen_at": "2026-12-08T04:02:47.958714+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-08T04:02:47.958714+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9945603",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9945603",
+      "tr_number": "2026-117670",
+      "license": "CXV3596 - WA",
+      "vin_masked": "*************1084",
+      "vin_last4": "1084",
+      "vehicle": "WHITE 2002 TOYOTA CAMRY",
+      "towed_at_raw": "11/10/26, 4:57 PM",
+      "towed_by": "ODOT",
+      "towed_from": "NW Kittridge Ave",
+      "reason_raw": "ODOT-PRVT PRIVATE NON-PREFERENCE",
+      "status": "STORED",
+      "tow_company": "Elite - 1550 NW Kearney",
+      "tow_company_address": "1550 NW Kearney St, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CXV3596",
+      "license_state": "WA",
+      "agency": "OTHER",
+      "reason_category": "other",
+      "towed_at": "2026-11-10T16:57:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-08T04:02:47.958714+00:00",
+      "last_seen_at": "2026-12-08T04:02:47.958714+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-08T04:02:47.958714+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9945555",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9945555",
+      "tr_number": "2026-117649",
+      "license": "AIT6769 - WA",
+      "vin_masked": "*************5018",
+      "vin_last4": "5018",
+      "vehicle": "GOLD 2007 LEXUS RX",
+      "towed_at_raw": "11/10/26, 4:34 PM",
+      "towed_by": "ODOT",
+      "towed_from": "I-205 N",
+      "reason_raw": "ODOT-PRVT PRIVATE NON-PREFERENCE",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "AIT6769",
+      "license_state": "WA",
+      "agency": "OTHER",
+      "reason_category": "other",
+      "towed_at": "2026-11-10T16:34:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-08T04:02:47.958714+00:00",
+      "last_seen_at": "2026-12-08T04:02:47.958714+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-08T04:02:47.958714+00:00"
         }
       ]
     }
