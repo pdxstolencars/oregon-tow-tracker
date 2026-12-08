@@ -74056,5 +74056,75 @@
         "observed_at": "2026-12-08T22:10:04.787405+00:00"
       }
     ]
+  },
+  "10034790": {
+    "id": "10034790",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10034790",
+    "tr_number": "2026-51119",
+    "license": "BJM9929 - TX",
+    "vin_masked": "*************3213",
+    "vin_last4": "3213",
+    "vehicle": "BLACK 2012 MITSUBISHI GALANT",
+    "towed_at_raw": "12/8/26, 2:27 PM",
+    "towed_by": "PBOT-ABAN",
+    "towed_from": "7414 N Hudson St",
+    "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+    "status": "TOW COMPLETED",
+    "tow_company": "Sergeant's Towing Corporation",
+    "tow_company_address": "480 SE Market St, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "BJM9929",
+    "license_state": "TX",
+    "agency": "PBOT",
+    "reason_category": "abandoned",
+    "towed_at": "2026-12-08T14:27:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-08T22:36:52.183455+00:00",
+    "last_seen_at": "2026-12-08T22:36:52.183455+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-08T22:36:52.183455+00:00"
+      }
+    ]
+  },
+  "10034774": {
+    "id": "10034774",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10034774",
+    "tr_number": "2026-12-0648",
+    "license": "567QJL - OR",
+    "vin_masked": "*************7993",
+    "vin_last4": "7993",
+    "vehicle": "RED 2011 HONDA CRV",
+    "towed_at_raw": "12/8/26, 2:23 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "900 SE Salmon St",
+    "reason_raw": "NPA (35) NO PARKING ANYTIME (16.20.210/PE)",
+    "status": "STORED",
+    "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "567QJL",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "parking",
+    "towed_at": "2026-12-08T14:23:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-08T22:36:52.183455+00:00",
+    "last_seen_at": "2026-12-08T22:36:52.183455+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-08T22:36:52.183455+00:00"
+      }
+    ]
   }
 }
