@@ -1,6 +1,41 @@
 {
-  "generated_at": "2026-12-08T00:08:31.267652+00:00",
+  "generated_at": "2026-12-08T00:11:53.012485+00:00",
   "records": [
+    {
+      "id": "10031283",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10031283",
+      "tr_number": "P3907367",
+      "license": "731PGZ - OR",
+      "vin_masked": "*************7243",
+      "vin_last4": "7243",
+      "vehicle": "SILVER 2010 FORD FUSION",
+      "towed_at_raw": "12/7/26, 4:04 PM",
+      "towed_by": "PPI",
+      "towed_from": "12109 NE GLISAN STREET",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "5643 se 111th, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "731PGZ",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-12-07T16:04:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-08T00:11:53.012485+00:00",
+      "last_seen_at": "2026-12-08T00:11:53.012485+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-08T00:11:53.012485+00:00"
+        }
+      ]
+    },
     {
       "id": "10031110",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10031110",
