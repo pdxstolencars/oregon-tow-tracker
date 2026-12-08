@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T22:36:52.183455+00:00",
+  "generated_at": "2026-12-08T23:17:44.500644+00:00",
   "records": [
     {
       "id": "10034790",
@@ -74126,6 +74126,251 @@
         {
           "status": "STORED",
           "observed_at": "2026-12-08T17:28:02.240229+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9941610",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9941610",
+      "tr_number": "P3863274",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************5841",
+      "vin_last4": "5841",
+      "vehicle": "BLACK 2019 CHEVROLET EQUINOX",
+      "towed_at_raw": "11/9/26, 1:04 PM",
+      "towed_by": "PPI",
+      "towed_from": "8623 SW 30th Ave",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "8510 N Kerby Ave, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-11-09T13:04:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-08T23:17:44.500644+00:00",
+      "last_seen_at": "2026-12-08T23:17:44.500644+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-08T23:17:44.500644+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9941605",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9941605",
+      "tr_number": "2026-51195",
+      "license": "506QSR - OR",
+      "vin_masked": "*************2549",
+      "vin_last4": "2549",
+      "vehicle": "WHITE 2004 SUBARU LEGACY",
+      "towed_at_raw": "11/9/26, 1:04 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "2007 SE Grand Ave",
+      "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "506QSR",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "abandoned",
+      "towed_at": "2026-11-09T13:04:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-08T23:17:44.500644+00:00",
+      "last_seen_at": "2026-12-08T23:17:44.500644+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-08T23:17:44.500644+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9941576",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9941576",
+      "tr_number": "2026-02937",
+      "license": "E262995 - OR",
+      "vin_masked": "*************0221",
+      "vin_last4": "0221",
+      "vehicle": "WHITE 2015 CHEVROLET COLORADO",
+      "towed_at_raw": "11/9/26, 12:51 PM",
+      "towed_by": "AGENCY TOW",
+      "towed_from": "BUICK GMC OF BEAVERTON",
+      "reason_raw": "BRKDWN/RECOV/ACCDNT FLEET-BRKDWN/RECOV/ACCDNT",
+      "status": "Please call",
+      "tow_company": "",
+      "tow_company_address": "1221 SW 1st Ave, Portland, OR",
+      "tow_company_phone": "",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "E262995",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "other",
+      "towed_at": "2026-11-09T12:51:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-08T23:17:44.500644+00:00",
+      "last_seen_at": "2026-12-08T23:17:44.500644+00:00",
+      "status_history": [
+        {
+          "status": "Please call",
+          "observed_at": "2026-12-08T23:17:44.500644+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9941556",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9941556",
+      "tr_number": "2026-325349",
+      "license": "M629289 - OR",
+      "vin_masked": "*************1252",
+      "vin_last4": "1252",
+      "vehicle": "PURPLE 2007 SUZUKI 250",
+      "towed_at_raw": "11/9/26, 12:45 PM",
+      "towed_by": "PPB",
+      "towed_from": "4045 NE MARTIN LUTHER KING JR BLVD",
+      "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+      "status": "STORED",
+      "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "M629289",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "stolen_recovery",
+      "towed_at": "2026-11-09T12:45:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-08T23:17:44.500644+00:00",
+      "last_seen_at": "2026-12-08T23:17:44.500644+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-08T23:17:44.500644+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9941550",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9941550",
+      "tr_number": "2026-325391",
+      "license": "C02202D - WA",
+      "vin_masked": "*************4136",
+      "vin_last4": "4136",
+      "vehicle": "BROWN 2000 CHEVROLET SILVERADO",
+      "towed_at_raw": "11/9/26, 12:44 PM",
+      "towed_by": "PPB",
+      "towed_from": "17221 SE FRANCIS ST",
+      "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "C02202D",
+      "license_state": "WA",
+      "agency": "PPB",
+      "reason_category": "stolen_recovery",
+      "towed_at": "2026-11-09T12:44:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-08T23:17:44.500644+00:00",
+      "last_seen_at": "2026-12-08T23:17:44.500644+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-08T23:17:44.500644+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9941450",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9941450",
+      "tr_number": "2026-325458",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************0474",
+      "vin_last4": "0474",
+      "vehicle": "TAN 1999 SUZUKI VITARA",
+      "towed_at_raw": "11/9/26, 11:57 AM",
+      "towed_by": "PPB",
+      "towed_from": "SE BELMONT ST / SE 37TH AVE",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "STORED",
+      "tow_company": "Elite - 1550 NW Kearney",
+      "tow_company_address": "1550 NW Kearney St, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-11-09T11:57:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-08T23:17:44.500644+00:00",
+      "last_seen_at": "2026-12-08T23:17:44.500644+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-08T23:17:44.500644+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9941378",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9941378",
+      "tr_number": "P3863177",
+      "license": "335QXJ - OR",
+      "vin_masked": "*************8580",
+      "vin_last4": "8580",
+      "vehicle": "BLUE 2008 HONDA CIVIC",
+      "towed_at_raw": "11/9/26, 11:01 AM",
+      "towed_by": "PPI",
+      "towed_from": "8130 se mill st",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "8510 N Kerby Ave, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "335QXJ",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-11-09T11:01:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-08T23:17:44.500644+00:00",
+      "last_seen_at": "2026-12-08T23:17:44.500644+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-08T23:17:44.500644+00:00"
         }
       ]
     }
