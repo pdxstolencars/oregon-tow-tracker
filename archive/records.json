@@ -67126,5 +67126,180 @@
         "observed_at": "2026-12-08T02:30:02.177911+00:00"
       }
     ]
+  },
+  "9947567": {
+    "id": "9947567",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9947567",
+    "tr_number": "2026-49853",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************9307",
+    "vin_last4": "9307",
+    "vehicle": "WHITE 2014 HYUNDAI AZERA",
+    "towed_at_raw": "11/11/26, 6:41 AM",
+    "towed_by": "PBOT-ABAN",
+    "towed_from": "8736 NE Couch St",
+    "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+    "status": "STORED",
+    "tow_company": "SGTTC-9537 N Columbia",
+    "tow_company_address": "9537 N Columbia Blvd, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PBOT",
+    "reason_category": "abandoned",
+    "towed_at": "2026-11-11T06:41:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-08T02:35:26.853764+00:00",
+    "last_seen_at": "2026-12-08T02:35:26.853764+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-08T02:35:26.853764+00:00"
+      }
+    ]
+  },
+  "9947565": {
+    "id": "9947565",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9947565",
+    "tr_number": "2026-47111",
+    "license": "143BQN - OR",
+    "vin_masked": "*************9791",
+    "vin_last4": "9791",
+    "vehicle": "WHITE 2005 SCION XA",
+    "towed_at_raw": "11/11/26, 6:40 AM",
+    "towed_by": "PBOT-ABAN",
+    "towed_from": "2427 SE 45th Ave",
+    "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+    "status": "RELEASED",
+    "tow_company": "Sergeant's Towing Corporation",
+    "tow_company_address": "480 SE Market St, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "143BQN",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "abandoned",
+    "towed_at": "2026-11-11T06:40:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-08T02:35:26.853764+00:00",
+    "last_seen_at": "2026-12-08T02:35:26.853764+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-08T02:35:26.853764+00:00"
+      }
+    ]
+  },
+  "9947507": {
+    "id": "9947507",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9947507",
+    "tr_number": "2026-327162",
+    "license": "150JTC - OR",
+    "vin_masked": "*************4816",
+    "vin_last4": "4816",
+    "vehicle": "BLACK 2005 TOYOTA OTHER",
+    "towed_at_raw": "11/11/26, 6:02 AM",
+    "towed_by": "PPB",
+    "towed_from": "NB I5 FWY AT / MP297 & TERWILLIGER BLVD",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "SOLD",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "150JTC",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-11-11T06:02:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-08T02:35:26.853764+00:00",
+    "last_seen_at": "2026-12-08T02:35:26.853764+00:00",
+    "status_history": [
+      {
+        "status": "SOLD",
+        "observed_at": "2026-12-08T02:35:26.853764+00:00"
+      }
+    ]
+  },
+  "9947476": {
+    "id": "9947476",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9947476",
+    "tr_number": "2026-327149",
+    "license": "474MAR - OR",
+    "vin_masked": "*************5241",
+    "vin_last4": "5241",
+    "vehicle": "BLACK 2013 DODGE DART",
+    "towed_at_raw": "11/11/26, 5:41 AM",
+    "towed_by": "PPB",
+    "towed_from": "N BEECH ST / N MICHIGAN AVE",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "STORED",
+    "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "474MAR",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-11-11T05:41:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-08T02:35:26.853764+00:00",
+    "last_seen_at": "2026-12-08T02:35:26.853764+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-08T02:35:26.853764+00:00"
+      }
+    ]
+  },
+  "9947442": {
+    "id": "9947442",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9947442",
+    "tr_number": "P3866408",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************2730",
+    "vin_last4": "2730",
+    "vehicle": "SILVER 2022 VOLKSWAGEN TIGUAN",
+    "towed_at_raw": "11/11/26, 5:10 AM",
+    "towed_by": "PPI",
+    "towed_from": "1604 e. Burnside",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15032837788",
+    "tow_company": "21ST CENTURY TOWING",
+    "tow_company_address": "11237 Ne Marx Pl. , Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-11-11T05:10:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-08T02:35:26.853764+00:00",
+    "last_seen_at": "2026-12-08T02:35:26.853764+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15032837788",
+        "observed_at": "2026-12-08T02:35:26.853764+00:00"
+      }
+    ]
   }
 }
