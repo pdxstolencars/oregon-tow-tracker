@@ -71746,5 +71746,40 @@
         "observed_at": "2026-12-08T15:32:41.164331+00:00"
       }
     ]
+  },
+  "10033358": {
+    "id": "10033358",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10033358",
+    "tr_number": "2026-127598",
+    "license": "044JBT - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "GREEN MINI COOPER",
+    "towed_at_raw": "12/8/26, 7:28 AM",
+    "towed_by": "ODOT",
+    "towed_from": "I-405 N",
+    "reason_raw": "ODOT-PRVT PRIVATE NON-PREFERENCE",
+    "status": "TOW COMPLETED",
+    "tow_company": "Sergeant's Towing Corporation",
+    "tow_company_address": "480 SE Market St, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "044JBT",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "other",
+    "towed_at": "2026-12-08T07:28:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-08T15:46:36.900899+00:00",
+    "last_seen_at": "2026-12-08T15:46:36.900899+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-08T15:46:36.900899+00:00"
+      }
+    ]
   }
 }
