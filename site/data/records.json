@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:18:15.219382+00:00",
+  "generated_at": "2026-12-08T02:24:47.423812+00:00",
   "records": [
     {
       "id": "10031559",
@@ -66706,6 +66706,251 @@
         {
           "status": "STORED",
           "observed_at": "2026-12-07T18:07:59.648642+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9948442",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9948442",
+      "tr_number": "P3866858",
+      "license": "JAZZ1 - CO",
+      "vin_masked": "*************5751",
+      "vin_last4": "5751",
+      "vehicle": "BLACK 2021 TOYOTA RAV4",
+      "towed_at_raw": "11/11/26, 11:39 AM",
+      "towed_by": "PPI",
+      "towed_from": "730 SW 16th Ave",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15034548300",
+      "tow_company": "EXECUTIVE TOWING",
+      "tow_company_address": "14330 Ne Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15034548300",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "JAZZ1",
+      "license_state": "CO",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-11-11T11:39:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-08T02:24:47.423812+00:00",
+      "last_seen_at": "2026-12-08T02:24:47.423812+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15034548300",
+          "observed_at": "2026-12-08T02:24:47.423812+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9948497",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9948497",
+      "tr_number": "P3866888",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************5111",
+      "vin_last4": "5111",
+      "vehicle": "WHITE 2016 DODGE GRAND CARAVAN",
+      "towed_at_raw": "11/11/26, 11:30 AM",
+      "towed_by": "PPI",
+      "towed_from": "303 se 126th ave",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "11237 ne Marx place, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-11-11T11:30:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-08T02:24:47.423812+00:00",
+      "last_seen_at": "2026-12-08T02:24:47.423812+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-08T02:24:47.423812+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9948394",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9948394",
+      "tr_number": "2026-327309",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************2185",
+      "vin_last4": "2185",
+      "vehicle": "SILVER 2017 HYUNDAI TUCSON",
+      "towed_at_raw": "11/11/26, 11:24 AM",
+      "towed_by": "PPB",
+      "towed_from": "6263 N Cecelia St",
+      "reason_raw": "POSSSTLN POSSIBLE STOLEN",
+      "status": "RELEASED",
+      "tow_company": "Sergeant's Towing Corporation",
+      "tow_company_address": "480 SE Market St, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "possible_stolen",
+      "towed_at": "2026-11-11T11:24:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-08T02:24:47.423812+00:00",
+      "last_seen_at": "2026-12-08T02:24:47.423812+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-08T02:24:47.423812+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9948389",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9948389",
+      "tr_number": "P3866828",
+      "license": "9MNY082 - CA",
+      "vin_masked": "*************8282",
+      "vin_last4": "8282",
+      "vehicle": "SILVER 2009 TOYOTA CAMRY",
+      "towed_at_raw": "11/11/26, 11:20 AM",
+      "towed_by": "PPI",
+      "towed_from": "1225 NE 2nd Ave",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15034548300",
+      "tow_company": "EXECUTIVE TOWING",
+      "tow_company_address": "14330 Ne Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15034548300",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "9MNY082",
+      "license_state": "CA",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-11-11T11:20:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-08T02:24:47.423812+00:00",
+      "last_seen_at": "2026-12-08T02:24:47.423812+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15034548300",
+          "observed_at": "2026-12-08T02:24:47.423812+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9948195",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9948195",
+      "tr_number": "P3866778",
+      "license": "965MCS - OR",
+      "vin_masked": "*************0911",
+      "vin_last4": "0911",
+      "vehicle": "BLUE 2017 FIAT 500",
+      "towed_at_raw": "11/11/26, 10:40 AM",
+      "towed_by": "PPI",
+      "towed_from": "2170 NW Raleigh St",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "8510 n kerby, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "965MCS",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-11-11T10:40:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-08T02:24:47.423812+00:00",
+      "last_seen_at": "2026-12-08T02:24:47.423812+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-08T02:24:47.423812+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9948384",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9948384",
+      "tr_number": "P3866826",
+      "license": "056LXE - OR",
+      "vin_masked": "*************6380",
+      "vin_last4": "6380",
+      "vehicle": "BLUE 2013 SUBARU BRZ",
+      "towed_at_raw": "11/11/26, 10:33 AM",
+      "towed_by": "PPI",
+      "towed_from": "36ne 147th",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "11237 ne Marx place, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "056LXE",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-11-11T10:33:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-08T02:24:47.423812+00:00",
+      "last_seen_at": "2026-12-08T02:24:47.423812+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-08T02:24:47.423812+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9948397",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9948397",
+      "tr_number": "P3866834",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************7192",
+      "vin_last4": "7192",
+      "vehicle": "WHITE 2006 ACURA TL",
+      "towed_at_raw": "11/11/26, 10:24 AM",
+      "towed_by": "PPI",
+      "towed_from": "4110 ne 122nd",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "11237 ne Marx place, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-11-11T10:24:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-08T02:24:47.423812+00:00",
+      "last_seen_at": "2026-12-08T02:24:47.423812+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-08T02:24:47.423812+00:00"
         }
       ]
     }
