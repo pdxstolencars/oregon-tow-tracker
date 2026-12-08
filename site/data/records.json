@@ -1,6 +1,41 @@
 {
-  "generated_at": "2026-12-08T02:51:24.019061+00:00",
+  "generated_at": "2026-12-08T03:21:57.560162+00:00",
   "records": [
+    {
+      "id": "10031692",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10031692",
+      "tr_number": "2026-351938",
+      "license": "382LCG - OR",
+      "vin_masked": "*************7080",
+      "vin_last4": "7080",
+      "vehicle": "WHITE 2007 SATURN ION",
+      "towed_at_raw": "12/7/26, 6:58 PM",
+      "towed_by": "PPB",
+      "towed_from": "NE SHAVER ST / NE 10TH AVE",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "STORED",
+      "tow_company": "21st Century-N Kerby",
+      "tow_company_address": "8510 N Kerby, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "382LCG",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-12-07T18:58:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-08T03:21:57.560162+00:00",
+      "last_seen_at": "2026-12-08T03:21:57.560162+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-08T03:21:57.560162+00:00"
+        }
+      ]
+    },
     {
       "id": "10031559",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10031559",
