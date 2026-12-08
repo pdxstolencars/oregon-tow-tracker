@@ -71291,5 +71291,145 @@
         "observed_at": "2026-12-08T15:02:49.752261+00:00"
       }
     ]
+  },
+  "9943778": {
+    "id": "9943778",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9943778",
+    "tr_number": "2026-326186",
+    "license": "458PNU - OR",
+    "vin_masked": "*************4891",
+    "vin_last4": "4891",
+    "vehicle": "SILVER 2005 TOYOTA CAMRY",
+    "towed_at_raw": "11/10/26, 5:27 AM",
+    "towed_by": "PPB",
+    "towed_from": "EB HWY 30 AT / MP6",
+    "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+    "status": "RELEASED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "458PNU",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-11-10T05:27:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-08T15:08:01.856306+00:00",
+    "last_seen_at": "2026-12-08T15:08:01.856306+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-08T15:08:01.856306+00:00"
+      }
+    ]
+  },
+  "9943719": {
+    "id": "9943719",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9943719",
+    "tr_number": "2026-52299",
+    "license": "XFL980 - OR",
+    "vin_masked": "*************1217",
+    "vin_last4": "1217",
+    "vehicle": "SILVER 1993 CHEVROLET OTHER",
+    "towed_at_raw": "11/10/26, 4:39 AM",
+    "towed_by": "MCSO",
+    "towed_from": "SE JENNE RD / SE CIRCLE AVE",
+    "reason_raw": "MCSO-HAZ HAZARD (MCSO)",
+    "status": "STORED",
+    "tow_company": "NWNTR-10721 NE Simpson St",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "XFL980",
+    "license_state": "OR",
+    "agency": "MCSO",
+    "reason_category": "traffic",
+    "towed_at": "2026-11-10T04:39:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-08T15:08:01.856306+00:00",
+    "last_seen_at": "2026-12-08T15:08:01.856306+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-08T15:08:01.856306+00:00"
+      }
+    ]
+  },
+  "9943715": {
+    "id": "9943715",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9943715",
+    "tr_number": "2026-326170",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************3353",
+    "vin_last4": "3353",
+    "vehicle": "SILVER 2007 TOYOTA COROLLA",
+    "towed_at_raw": "11/10/26, 4:34 AM",
+    "towed_by": "PPB",
+    "towed_from": "SW 4TH AVE / SW WASHINGTON ST",
+    "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+    "status": "STORED",
+    "tow_company": "21st Century-N Kerby",
+    "tow_company_address": "8510 N Kerby, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-11-10T04:34:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-08T15:08:01.856306+00:00",
+    "last_seen_at": "2026-12-08T15:08:01.856306+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-08T15:08:01.856306+00:00"
+      }
+    ]
+  },
+  "9943625": {
+    "id": "9943625",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9943625",
+    "tr_number": "2026-326144",
+    "license": "251QWX - OR",
+    "vin_masked": "*************2845",
+    "vin_last4": "2845",
+    "vehicle": "GRAY 2013 HYUNDAI ELANTRA",
+    "towed_at_raw": "11/10/26, 3:34 AM",
+    "towed_by": "PPB",
+    "towed_from": "N MARINE DR / N MARTIN LUTHER KING JR BLVD",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "SOLD",
+    "tow_company": "Newhouse & Hutchins Towing and Recovery",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "251QWX",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-11-10T03:34:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-08T15:08:01.856306+00:00",
+    "last_seen_at": "2026-12-08T15:08:01.856306+00:00",
+    "status_history": [
+      {
+        "status": "SOLD",
+        "observed_at": "2026-12-08T15:08:01.856306+00:00"
+      }
+    ]
   }
 }
