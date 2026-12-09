@@ -1,6 +1,181 @@
 {
-  "generated_at": "2026-12-09T00:53:40.988606+00:00",
+  "generated_at": "2026-12-09T01:36:11.714440+00:00",
   "records": [
+    {
+      "id": "10035294",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10035294",
+      "tr_number": "2026-352837",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************2332",
+      "vin_last4": "2332",
+      "vehicle": "GRAY 2007 LAND ROVER RANGE ROVER",
+      "towed_at_raw": "12/8/26, 5:24 PM",
+      "towed_by": "CCRV",
+      "towed_from": "N NEWARK ST / N NEWMAN AVE",
+      "reason_raw": "CCRV ORS-133.033CCRV- COMMUNITY CARETAKING",
+      "status": "STORED",
+      "tow_company": "SPEED14333 NE Whitaker Way",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "OTHER",
+      "reason_category": "other",
+      "towed_at": "2026-12-08T17:24:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-09T01:36:11.714440+00:00",
+      "last_seen_at": "2026-12-09T01:36:11.714440+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-09T01:36:11.714440+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10035288",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10035288",
+      "tr_number": "2026-57158",
+      "license": "XXXXX - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "OTHER FORD",
+      "towed_at_raw": "12/8/26, 5:22 PM",
+      "towed_by": "MCSO",
+      "towed_from": "12700 SE 82nd Ave",
+      "reason_raw": "MCSO-OTHER OTHER (MCSO)",
+      "status": "TOW COMPLETED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "XXXXX",
+      "license_state": "OR",
+      "agency": "MCSO",
+      "reason_category": "other",
+      "towed_at": "2026-12-08T17:22:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-09T01:36:11.714440+00:00",
+      "last_seen_at": "2026-12-09T01:36:11.714440+00:00",
+      "status_history": [
+        {
+          "status": "TOW COMPLETED",
+          "observed_at": "2026-12-09T01:36:11.714440+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10035262",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10035262",
+      "tr_number": "2026-12-0588",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************8889",
+      "vin_last4": "8889",
+      "vehicle": "BLACK 2012 CHRYSLER 200",
+      "towed_at_raw": "12/8/26, 5:11 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "418 Southeast Main Street",
+      "reason_raw": "EXOT EXCESSIVE OVERTIME (PE)",
+      "status": "STORED",
+      "tow_company": "Elite - 1550 NW Kearney",
+      "tow_company_address": "1550 NW Kearney St, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-12-08T17:11:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-09T01:36:11.714440+00:00",
+      "last_seen_at": "2026-12-09T01:36:11.714440+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-09T01:36:11.714440+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10035283",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10035283",
+      "tr_number": "P3909306",
+      "license": "YYW756 - OR",
+      "vin_masked": "*************7493",
+      "vin_last4": "7493",
+      "vehicle": "WHITE 2002 FORD EXPLORER",
+      "towed_at_raw": "12/8/26, 4:26 PM",
+      "towed_by": "PPI",
+      "towed_from": "6105 NE MLK BLVD",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15039220004",
+      "tow_company": "RIVER CITY RECOVERY",
+      "tow_company_address": "5838 SE 111TH AVE, PORTLAND, OR",
+      "tow_company_phone": "+15039220004",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "YYW756",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-12-08T16:26:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-09T01:36:11.714440+00:00",
+      "last_seen_at": "2026-12-09T01:36:11.714440+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15039220004",
+          "observed_at": "2026-12-09T01:36:11.714440+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10035114",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10035114",
+      "tr_number": "2026-44397",
+      "license": "CAC7775 - WA",
+      "vin_masked": "*************2317",
+      "vin_last4": "2317",
+      "vehicle": "WHITE 2007 DODGE OTHER",
+      "towed_at_raw": "12/8/26, 4:20 PM",
+      "towed_by": "PBOT-ABAN",
+      "towed_from": "N Seneca St",
+      "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+      "status": "STORED",
+      "tow_company": "SGTTC-9537 N Columbia",
+      "tow_company_address": "9537 N Columbia Blvd, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CAC7775",
+      "license_state": "WA",
+      "agency": "PBOT",
+      "reason_category": "abandoned",
+      "towed_at": "2026-12-08T16:20:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-09T01:36:11.714440+00:00",
+      "last_seen_at": "2026-12-09T01:36:11.714440+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-09T01:36:11.714440+00:00"
+        }
+      ]
+    },
     {
       "id": "10035019",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10035019",
@@ -103,6 +278,41 @@
         {
           "status": "TOW COMPLETED",
           "observed_at": "2026-12-09T00:07:39.611203+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10035076",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10035076",
+      "tr_number": "P3909246",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************0351",
+      "vin_last4": "0351",
+      "vehicle": "BLUE 2012 TOYOTA CAMRY",
+      "towed_at_raw": "12/8/26, 3:14 PM",
+      "towed_by": "PPI",
+      "towed_from": "15139 se Powell blvd",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "8510 N Kerby Ave, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-12-08T15:14:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-09T01:36:11.714440+00:00",
+      "last_seen_at": "2026-12-09T01:36:11.714440+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-09T01:36:11.714440+00:00"
         }
       ]
     },
