@@ -1,6 +1,41 @@
 {
-  "generated_at": "2026-12-09T02:29:47.389429+00:00",
+  "generated_at": "2026-12-09T02:32:36.316566+00:00",
   "records": [
+    {
+      "id": "10035435",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10035435",
+      "tr_number": "P3909371",
+      "license": "937QWC - OR",
+      "vin_masked": "*************0085",
+      "vin_last4": "0085",
+      "vehicle": "GRAY 2011 TOYOTA PRIUS",
+      "towed_at_raw": "12/8/26, 5:51 PM",
+      "towed_by": "PPI",
+      "towed_from": "74 se 148th ave",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "8510 N Kerby Ave, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "937QWC",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-12-08T17:51:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-09T02:32:36.316566+00:00",
+      "last_seen_at": "2026-12-09T02:32:36.316566+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-09T02:32:36.316566+00:00"
+        }
+      ]
+    },
     {
       "id": "10035294",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10035294",
