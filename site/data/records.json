@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T00:22:17.697360+00:00",
+  "generated_at": "2026-12-09T00:38:09.009695+00:00",
   "records": [
     {
       "id": "10035019",
@@ -75561,6 +75561,181 @@
         {
           "status": "TOW CANCELLED",
           "observed_at": "2026-12-09T00:22:17.697360+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9940326",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9940326",
+      "tr_number": "2026-325092",
+      "license": "A2156225 - OR",
+      "vin_masked": "*************7554",
+      "vin_last4": "7554",
+      "vehicle": "SILVER 2005 INFINITI QX56",
+      "towed_at_raw": "11/9/26, 3:47 AM",
+      "towed_by": "PPB",
+      "towed_from": "405 NE COLUMBIA BLVD",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "A2156225",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-09T03:47:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-09T00:38:09.009695+00:00",
+      "last_seen_at": "2026-12-09T00:38:09.009695+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-09T00:38:09.009695+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9940246",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9940246",
+      "tr_number": "2026-325128",
+      "license": "VYL009 - OR",
+      "vin_masked": "*************3402",
+      "vin_last4": "3402",
+      "vehicle": "GOLD 1997 CHEVROLET ASTRO VAN",
+      "towed_at_raw": "11/9/26, 2:52 AM",
+      "towed_by": "PPB",
+      "towed_from": "NE MARTIN LUTHER KING JR BLVD / NE KNOTT ST",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "VYL009",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-11-09T02:52:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-09T00:38:09.009695+00:00",
+      "last_seen_at": "2026-12-09T00:38:09.009695+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-09T00:38:09.009695+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9940198",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9940198",
+      "tr_number": "2026-325002",
+      "license": "140GAQ - OR",
+      "vin_masked": "*************8981",
+      "vin_last4": "8981",
+      "vehicle": "BLACK 2008 MITSUBISHI GALANT",
+      "towed_at_raw": "11/9/26, 2:25 AM",
+      "towed_by": "PPB",
+      "towed_from": "NE LOMBARD ST / NE 42ND AVE",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "140GAQ",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-11-09T02:25:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-09T00:38:09.009695+00:00",
+      "last_seen_at": "2026-12-09T00:38:09.009695+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-09T00:38:09.009695+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9940170",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9940170",
+      "tr_number": "2026-325105",
+      "license": "ZXS290 - OR",
+      "vin_masked": "*************9239",
+      "vin_last4": "9239",
+      "vehicle": "BLACK 1995 CHEVROLET S-10 PICK-UP",
+      "towed_at_raw": "11/9/26, 2:04 AM",
+      "towed_by": "PPB",
+      "towed_from": "SE 122ND AVE / SE STARK ST",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "STORED",
+      "tow_company": "Elite - 5838 SE 111th",
+      "tow_company_address": "5838 SE 111th Ave, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "ZXS290",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-11-09T02:04:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-09T00:38:09.009695+00:00",
+      "last_seen_at": "2026-12-09T00:38:09.009695+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-09T00:38:09.009695+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9940165",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9940165",
+      "tr_number": "2026-325105",
+      "license": "CWR5930 - WA",
+      "vin_masked": "*************9443",
+      "vin_last4": "9443",
+      "vehicle": "GRAY 2020 DODGE JOURNEY",
+      "towed_at_raw": "11/9/26, 2:02 AM",
+      "towed_by": "PPB",
+      "towed_from": "SE 122ND AVE / SE STARK ST",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CWR5930",
+      "license_state": "WA",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-11-09T02:02:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-09T00:38:09.009695+00:00",
+      "last_seen_at": "2026-12-09T00:38:09.009695+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-09T00:38:09.009695+00:00"
         }
       ]
     }
