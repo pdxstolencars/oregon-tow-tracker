@@ -83471,5 +83471,180 @@
         "observed_at": "2026-12-09T23:26:40.178168+00:00"
       }
     ]
+  },
+  "10038782": {
+    "id": "10038782",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10038782",
+    "tr_number": "2026-231023",
+    "license": "E297969 - OR",
+    "vin_masked": "*************2023",
+    "vin_last4": "2023",
+    "vehicle": "WHITE CHEVROLET BOLT EV",
+    "towed_at_raw": "12/9/26, 3:32 PM",
+    "towed_by": "AGENCY TOW",
+    "towed_from": "2713 N Willamette Blvd",
+    "reason_raw": "BRKDWN/RECOV/ACCDNT FLEET-BRKDWN/RECOV/ACCDNT",
+    "status": "Please call +15032345555",
+    "tow_company": "Speed's Towing",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "E297969",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "other",
+    "towed_at": "2026-12-09T15:32:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-09T23:36:28.748019+00:00",
+    "last_seen_at": "2026-12-09T23:36:28.748019+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15032345555",
+        "observed_at": "2026-12-09T23:36:28.748019+00:00"
+      }
+    ]
+  },
+  "10038759": {
+    "id": "10038759",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10038759",
+    "tr_number": "P3911146",
+    "license": "586NHW - OR",
+    "vin_masked": "*************8776",
+    "vin_last4": "8776",
+    "vehicle": "RED 2007 FORD ESCAPE",
+    "towed_at_raw": "12/9/26, 3:19 PM",
+    "towed_by": "PPI",
+    "towed_from": "1838 sw jefferson st",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15034548300",
+    "tow_company": "EXECUTIVE TOWING",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15034548300",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "586NHW",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-12-09T15:19:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-09T23:36:28.748019+00:00",
+    "last_seen_at": "2026-12-09T23:36:28.748019+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15034548300",
+        "observed_at": "2026-12-09T23:36:28.748019+00:00"
+      }
+    ]
+  },
+  "10038741": {
+    "id": "10038741",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10038741",
+    "tr_number": "2026-353745",
+    "license": "579GUF - OR",
+    "vin_masked": "*************9044",
+    "vin_last4": "9044",
+    "vehicle": "RED 1998 HONDA ACCORD",
+    "towed_at_raw": "12/9/26, 3:13 PM",
+    "towed_by": "PPB",
+    "towed_from": "13446 NE SANDY BLVD",
+    "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+    "status": "STORED",
+    "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "579GUF",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "stolen_recovery",
+    "towed_at": "2026-12-09T15:13:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-09T23:36:28.748019+00:00",
+    "last_seen_at": "2026-12-09T23:36:28.748019+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-09T23:36:28.748019+00:00"
+      }
+    ]
+  },
+  "10038733": {
+    "id": "10038733",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10038733",
+    "tr_number": "P3911141",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************9701",
+    "vin_last4": "9701",
+    "vehicle": "SILVER 2016 FORD EDGE",
+    "towed_at_raw": "12/9/26, 3:09 PM",
+    "towed_by": "PPI",
+    "towed_from": "2160 SE 96TH AVE",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15032811948",
+    "tow_company": "SERGEANTS TOWING INC",
+    "tow_company_address": "1625 NW RALEIGH ST, PORTLAND-, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-12-09T15:09:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-09T23:36:28.748019+00:00",
+    "last_seen_at": "2026-12-09T23:36:28.748019+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15032811948",
+        "observed_at": "2026-12-09T23:36:28.748019+00:00"
+      }
+    ]
+  },
+  "10038703": {
+    "id": "10038703",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10038703",
+    "tr_number": "P3911128",
+    "license": "264QWC - OR",
+    "vin_masked": "*************1769",
+    "vin_last4": "1769",
+    "vehicle": "GREEN 1996 JEEP CHEROKEE",
+    "towed_at_raw": "12/9/26, 2:07 PM",
+    "towed_by": "PPI",
+    "towed_from": "16046 e burnside",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15032837788",
+    "tow_company": "21ST CENTURY TOWING",
+    "tow_company_address": "8510 N Kerby Ave, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "264QWC",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-12-09T14:07:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-09T23:36:28.748019+00:00",
+    "last_seen_at": "2026-12-09T23:36:28.748019+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15032837788",
+        "observed_at": "2026-12-09T23:36:28.748019+00:00"
+      }
+    ]
   }
 }
