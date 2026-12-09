@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T01:52:21.929739+00:00",
+  "generated_at": "2026-12-09T02:10:46.555005+00:00",
   "records": [
     {
       "id": "10035294",
@@ -76226,6 +76226,111 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-09T01:52:21.929739+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9939251",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9939251",
+      "tr_number": "2026-324755",
+      "license": "277LWP - OR",
+      "vin_masked": "*************1252",
+      "vin_last4": "1252",
+      "vehicle": "SILVER 2000 BUICK LESABRE",
+      "towed_at_raw": "11/8/26, 7:04 PM",
+      "towed_by": "PPB",
+      "towed_from": "7417 N MOBILE AVE",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "277LWP",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-08T19:04:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-09T02:10:46.555005+00:00",
+      "last_seen_at": "2026-12-09T02:10:46.555005+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-09T02:10:46.555005+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9939057",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9939057",
+      "tr_number": "2026-21901",
+      "license": "673HZN - OR",
+      "vin_masked": "*************8656",
+      "vin_last4": "8656",
+      "vehicle": "BLACK 2017 BMW X3",
+      "towed_at_raw": "11/8/26, 5:28 PM",
+      "towed_by": "PORT POLICE",
+      "towed_from": "NE 82nd Ave",
+      "reason_raw": "PORT-HAZ HAZARD (PORT)",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "673HZN",
+      "license_state": "OR",
+      "agency": "PORT_POLICE",
+      "reason_category": "traffic",
+      "towed_at": "2026-11-08T17:28:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-09T02:10:46.555005+00:00",
+      "last_seen_at": "2026-12-09T02:10:46.555005+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-09T02:10:46.555005+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9939049",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9939049",
+      "tr_number": "2026-21901",
+      "license": "342GWH - OR",
+      "vin_masked": "*************5433",
+      "vin_last4": "5433",
+      "vehicle": "BLACK 2014 MAZDA 3",
+      "towed_at_raw": "11/8/26, 5:23 PM",
+      "towed_by": "PORT POLICE",
+      "towed_from": "NE 82nd Ave",
+      "reason_raw": "PORT-HAZ HAZARD (PORT)",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "342GWH",
+      "license_state": "OR",
+      "agency": "PORT_POLICE",
+      "reason_category": "traffic",
+      "towed_at": "2026-11-08T17:23:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-09T02:10:46.555005+00:00",
+      "last_seen_at": "2026-12-09T02:10:46.555005+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-09T02:10:46.555005+00:00"
         }
       ]
     }
