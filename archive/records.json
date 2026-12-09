@@ -81966,5 +81966,110 @@
         "observed_at": "2026-12-09T15:49:29.858993+00:00"
       }
     ]
+  },
+  "9933476": {
+    "id": "9933476",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9933476",
+    "tr_number": "2026-51882",
+    "license": "790MBS - OR",
+    "vin_masked": "*************9019",
+    "vin_last4": "9019",
+    "vehicle": "BLUE 2015 TOYOTA PRIUS",
+    "towed_at_raw": "11/6/26, 6:18 PM",
+    "towed_by": "MCSO",
+    "towed_from": "EB I84 FWY AT / NE FAIRVIEW AVE",
+    "reason_raw": "MCSO-PRVT PRIVATE",
+    "status": "Please call",
+    "tow_company": "",
+    "tow_company_address": "10275 SE 242nd ave, damascus, OR",
+    "tow_company_phone": "",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "790MBS",
+    "license_state": "OR",
+    "agency": "MCSO",
+    "reason_category": "other",
+    "towed_at": "2026-11-06T18:18:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-09T16:01:30.501795+00:00",
+    "last_seen_at": "2026-12-09T16:01:30.501795+00:00",
+    "status_history": [
+      {
+        "status": "Please call",
+        "observed_at": "2026-12-09T16:01:30.501795+00:00"
+      }
+    ]
+  },
+  "9933440": {
+    "id": "9933440",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9933440",
+    "tr_number": "2026-11-0570",
+    "license": "GW44617 - OR",
+    "vin_masked": "*************6537",
+    "vin_last4": "6537",
+    "vehicle": "BLACK 2026 FORD F350",
+    "towed_at_raw": "11/6/26, 6:27 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "1207 SE Mall St",
+    "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+    "status": "RELEASED",
+    "tow_company": "Newhouse & Hutchins Towing and Recovery",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "GW44617",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-11-06T18:27:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-09T16:01:30.501795+00:00",
+    "last_seen_at": "2026-12-09T16:01:30.501795+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-09T16:01:30.501795+00:00"
+      }
+    ]
+  },
+  "9933355": {
+    "id": "9933355",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9933355",
+    "tr_number": "2026-11-0569",
+    "license": "850QBH - OR",
+    "vin_masked": "*************2945",
+    "vin_last4": "2945",
+    "vehicle": "WHITE 2020 VOLKSWAGEN GOLF",
+    "towed_at_raw": "11/6/26, 5:27 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "NW 24th Pl",
+    "reason_raw": "NPA (35) NO PARKING ANYTIME (16.20.210/PE)",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "850QBH",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "parking",
+    "towed_at": "2026-11-06T17:27:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-09T16:01:30.501795+00:00",
+    "last_seen_at": "2026-12-09T16:01:30.501795+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-09T16:01:30.501795+00:00"
+      }
+    ]
   }
 }
