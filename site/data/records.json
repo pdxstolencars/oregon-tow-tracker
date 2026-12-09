@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T03:24:59.079975+00:00",
+  "generated_at": "2026-12-09T03:36:25.173632+00:00",
   "records": [
     {
       "id": "10035594",
@@ -78190,6 +78190,146 @@
       ]
     },
     {
+      "id": "9937345",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9937345",
+      "tr_number": "2026-324031",
+      "license": "9BCF169 - CA",
+      "vin_masked": "*************1711",
+      "vin_last4": "1711",
+      "vehicle": "WHITE 2019 HONDA CIVIC",
+      "towed_at_raw": "11/7/26, 11:35 PM",
+      "towed_by": "PPB",
+      "towed_from": "SE LAURELHURST PL / SE ANKENY ST",
+      "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "9BCF169",
+      "license_state": "CA",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-07T23:35:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-09T03:36:25.173632+00:00",
+      "last_seen_at": "2026-12-09T03:36:25.173632+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-09T03:36:25.173632+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9937326",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9937326",
+      "tr_number": "2026-11-0683",
+      "license": "0G4850 - OR",
+      "vin_masked": "*************4498",
+      "vin_last4": "4498",
+      "vehicle": "BLUE 2016 FORD FIESTA",
+      "towed_at_raw": "11/7/26, 11:27 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "5560 SE Ankeny St",
+      "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "0G4850",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-11-07T23:27:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-09T03:36:25.173632+00:00",
+      "last_seen_at": "2026-12-09T03:36:25.173632+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-09T03:36:25.173632+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9937309",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9937309",
+      "tr_number": "2026-11-0685",
+      "license": "A375YT - BC",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "WHITE HYUNDAI VENUE",
+      "towed_at_raw": "11/7/26, 11:23 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "335 SW 10th Ave",
+      "reason_raw": "FREE (88) FREE PASSAGE (16.20.120E/PE)",
+      "status": "TOW CANCELLED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "A375YT",
+      "license_state": "BC",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-11-07T23:23:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-09T03:36:25.173632+00:00",
+      "last_seen_at": "2026-12-09T03:36:25.173632+00:00",
+      "status_history": [
+        {
+          "status": "TOW CANCELLED",
+          "observed_at": "2026-12-09T03:36:25.173632+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9937306",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9937306",
+      "tr_number": "2026-11-0684",
+      "license": "9V3975 - OR",
+      "vin_masked": "*************2217",
+      "vin_last4": "2217",
+      "vehicle": "WHITE 2007 ACURA TL",
+      "towed_at_raw": "11/7/26, 11:23 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "150 SW 5th Ave",
+      "reason_raw": "ILPK-AL (101) NO PARKING - AUX LANE (16.50.200/PE)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "9V3975",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-11-07T23:23:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-09T03:36:25.173632+00:00",
+      "last_seen_at": "2026-12-09T03:36:25.173632+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-09T03:36:25.173632+00:00"
+        }
+      ]
+    },
+    {
       "id": "9937609",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9937609",
       "tr_number": "P3861356",
@@ -78225,6 +78365,41 @@
       ]
     },
     {
+      "id": "9937208",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9937208",
+      "tr_number": "2026-11-0682",
+      "license": "A505TY - BC",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "BLACK VOLVO S60",
+      "towed_at_raw": "11/7/26, 10:53 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "2215 SE 51st Ave",
+      "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+      "status": "TOW CANCELLED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "A505TY",
+      "license_state": "BC",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-11-07T22:53:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-09T03:36:25.173632+00:00",
+      "last_seen_at": "2026-12-09T03:36:25.173632+00:00",
+      "status_history": [
+        {
+          "status": "TOW CANCELLED",
+          "observed_at": "2026-12-09T03:36:25.173632+00:00"
+        }
+      ]
+    },
+    {
       "id": "9937575",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9937575",
       "tr_number": "P3861346",
@@ -78256,6 +78431,111 @@
         {
           "status": "Please call +15032533030",
           "observed_at": "2026-12-09T02:49:53.110434+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9937182",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9937182",
+      "tr_number": "2026-11-0676",
+      "license": "551JSG - OR",
+      "vin_masked": "*************0042",
+      "vin_last4": "0042",
+      "vehicle": "SILVER 2009 FORD EXPLORER",
+      "towed_at_raw": "11/7/26, 10:45 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "1665 SE Spokane St",
+      "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "551JSG",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-11-07T22:45:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-09T03:36:25.173632+00:00",
+      "last_seen_at": "2026-12-09T03:36:25.173632+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-09T03:36:25.173632+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9937066",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9937066",
+      "tr_number": "2026-323986",
+      "license": "554PBR - OR",
+      "vin_masked": "*************5484",
+      "vin_last4": "5484",
+      "vehicle": "GRAY 2014 BUICK REGAL",
+      "towed_at_raw": "11/7/26, 10:07 PM",
+      "towed_by": "PPB",
+      "towed_from": "SE 82ND AVE / SE CLINTON ST",
+      "reason_raw": "PS PUBLIC SAFETY",
+      "status": "STORED",
+      "tow_company": "21st Century-111th Ave",
+      "tow_company_address": "5643 SE 111th Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "554PBR",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-07T22:07:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-09T03:36:25.173632+00:00",
+      "last_seen_at": "2026-12-09T03:36:25.173632+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-09T03:36:25.173632+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9937054",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9937054",
+      "tr_number": "2026-11-0675",
+      "license": "254QBR - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "WHITE FORD EXPLORER",
+      "towed_at_raw": "11/7/26, 10:04 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "N Broadway",
+      "reason_raw": "BIKE (67) BIKE LANE (16.20.130U/PE)",
+      "status": "DROPPED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "254QBR",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-11-07T22:04:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-09T03:36:25.173632+00:00",
+      "last_seen_at": "2026-12-09T03:36:25.173632+00:00",
+      "status_history": [
+        {
+          "status": "DROPPED",
+          "observed_at": "2026-12-09T03:36:25.173632+00:00"
         }
       ]
     }
