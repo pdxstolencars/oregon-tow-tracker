@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T00:38:09.009695+00:00",
+  "generated_at": "2026-12-09T00:53:40.988606+00:00",
   "records": [
     {
       "id": "10035019",
@@ -75736,6 +75736,146 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-09T00:38:09.009695+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9939970",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9939970",
+      "tr_number": "2026-324899",
+      "license": "69790U3 - CA",
+      "vin_masked": "*************0194",
+      "vin_last4": "0194",
+      "vehicle": "WHITE 2023 GMC SIERRA",
+      "towed_at_raw": "11/9/26, 12:32 AM",
+      "towed_by": "PPB",
+      "towed_from": "SW CLAY ST / SW NAITO PKWY",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "69790U3",
+      "license_state": "CA",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-09T00:32:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-09T00:53:40.988606+00:00",
+      "last_seen_at": "2026-12-09T00:53:40.988606+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-09T00:53:40.988606+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9939881",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9939881",
+      "tr_number": "2026-324979",
+      "license": "9TWS668 - CA",
+      "vin_masked": "*************4264",
+      "vin_last4": "4264",
+      "vehicle": "GRAY 2025 NISSAN SENTRA",
+      "towed_at_raw": "11/8/26, 11:52 PM",
+      "towed_by": "PPB",
+      "towed_from": "NE GLISAN ST / I205 FWY",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "9TWS668",
+      "license_state": "CA",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-11-08T23:52:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-09T00:53:40.988606+00:00",
+      "last_seen_at": "2026-12-09T00:53:40.988606+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-09T00:53:40.988606+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9939807",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9939807",
+      "tr_number": "2026-324983",
+      "license": "CND7308 - WA",
+      "vin_masked": "*************4791",
+      "vin_last4": "4791",
+      "vehicle": "GREEN 2024 MERCEDES GLE-CLASS",
+      "towed_at_raw": "11/8/26, 11:19 PM",
+      "towed_by": "PPB",
+      "towed_from": "SE 82ND AVE / SE BUSH ST",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CND7308",
+      "license_state": "WA",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-11-08T23:19:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-09T00:53:40.988606+00:00",
+      "last_seen_at": "2026-12-09T00:53:40.988606+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-09T00:53:40.988606+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9939727",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9939727",
+      "tr_number": "2026-52138",
+      "license": "D77108 - OR",
+      "vin_masked": "*************3351",
+      "vin_last4": "3351",
+      "vehicle": "BLACK 2020 NISSAN ROGUE",
+      "towed_at_raw": "11/8/26, 10:48 PM",
+      "towed_by": "MCSO",
+      "towed_from": "N DENVER AVE / N ARGYLE ST",
+      "reason_raw": "MCSO-INS INSURANCE (MCSO)",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "D77108",
+      "license_state": "OR",
+      "agency": "MCSO",
+      "reason_category": "other",
+      "towed_at": "2026-11-08T22:48:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-09T00:53:40.988606+00:00",
+      "last_seen_at": "2026-12-09T00:53:40.988606+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-09T00:53:40.988606+00:00"
         }
       ]
     }
