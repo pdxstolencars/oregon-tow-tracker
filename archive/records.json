@@ -78151,5 +78151,110 @@
         "observed_at": "2026-12-09T02:51:09.846014+00:00"
       }
     ]
+  },
+  "10035594": {
+    "id": "10035594",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10035594",
+    "tr_number": "2026-353028",
+    "license": "GW28526 - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "GOLD HONDA",
+    "towed_at_raw": "12/8/26, 7:21 PM",
+    "towed_by": "PPB",
+    "towed_from": "16047 SE POWELL BLVD",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "TOW COMPLETED",
+    "tow_company": "Northwestern Towing & Recovery",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "GW28526",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-08T19:21:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-09T03:24:59.079975+00:00",
+    "last_seen_at": "2026-12-09T03:24:59.079975+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-09T03:24:59.079975+00:00"
+      }
+    ]
+  },
+  "10035574": {
+    "id": "10035574",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10035574",
+    "tr_number": "2026-127839",
+    "license": "642QQZ - OR",
+    "vin_masked": "*************1019",
+    "vin_last4": "1019",
+    "vehicle": "BLUE 2006 MINI COOPER",
+    "towed_at_raw": "12/8/26, 7:14 PM",
+    "towed_by": "ODOT",
+    "towed_from": "Sylvan",
+    "reason_raw": "ODOT-PRVT PRIVATE NON-PREFERENCE",
+    "status": "STORED",
+    "tow_company": "SGTTC-1625 NW Raleigh St",
+    "tow_company_address": "1625 NW Raleigh St, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "642QQZ",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "other",
+    "towed_at": "2026-12-08T19:14:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-09T03:24:59.079975+00:00",
+    "last_seen_at": "2026-12-09T03:24:59.079975+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-09T03:24:59.079975+00:00"
+      }
+    ]
+  },
+  "10035543": {
+    "id": "10035543",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10035543",
+    "tr_number": "2026-127844",
+    "license": "CB95164 - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "WHITE SUBARU FORESTER",
+    "towed_at_raw": "12/8/26, 7:02 PM",
+    "towed_by": "ODOT",
+    "towed_from": "Exit 302A",
+    "reason_raw": "ODOT-PRVT PRIVATE NON-PREFERENCE",
+    "status": "TOW COMPLETED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CB95164",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "other",
+    "towed_at": "2026-12-08T19:02:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-09T03:24:59.079975+00:00",
+    "last_seen_at": "2026-12-09T03:24:59.079975+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-09T03:24:59.079975+00:00"
+      }
+    ]
   }
 }
