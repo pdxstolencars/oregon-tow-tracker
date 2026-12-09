@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T15:26:24.107403+00:00",
+  "generated_at": "2026-12-09T15:49:29.858993+00:00",
   "records": [
     {
       "id": "10036941",
@@ -81756,6 +81756,216 @@
         {
           "status": "TOW CANCELLED",
           "observed_at": "2026-12-09T15:26:24.107403+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9934019",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9934019",
+      "tr_number": "2026-322806",
+      "license": "119QHP - OR",
+      "vin_masked": "*************2468",
+      "vin_last4": "2468",
+      "vehicle": "WHITE 2001 MAZDA B-SERIES",
+      "towed_at_raw": "11/6/26, 9:19 PM",
+      "towed_by": "PPB",
+      "towed_from": "18018 SE Division St",
+      "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "119QHP",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-06T21:19:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-09T15:49:29.858993+00:00",
+      "last_seen_at": "2026-12-09T15:49:29.858993+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-09T15:49:29.858993+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9933926",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9933926",
+      "tr_number": "P3859457",
+      "license": "853KFN - OR",
+      "vin_masked": "*************4905",
+      "vin_last4": "4905",
+      "vehicle": "SILVER 2005 TOYOTA COROLLA",
+      "towed_at_raw": "11/6/26, 8:53 PM",
+      "towed_by": "PPI",
+      "towed_from": "2701 NW Vaughn St",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15034548300",
+      "tow_company": "EXECUTIVE TOWING",
+      "tow_company_address": "14330 Ne Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15034548300",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "853KFN",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-11-06T20:53:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-09T15:49:29.858993+00:00",
+      "last_seen_at": "2026-12-09T15:49:29.858993+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15034548300",
+          "observed_at": "2026-12-09T15:49:29.858993+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9933857",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9933857",
+      "tr_number": "2026-322811",
+      "license": "730NAT - OR",
+      "vin_masked": "*************3098",
+      "vin_last4": "3098",
+      "vehicle": "RED 2018 HONDA CRV",
+      "towed_at_raw": "11/6/26, 8:30 PM",
+      "towed_by": "PPB",
+      "towed_from": "SW NAITO PKWY / SW MARKET ST",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "STORED",
+      "tow_company": "Elite - 1550 NW Kearney",
+      "tow_company_address": "1550 NW Kearney St, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "730NAT",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-06T20:30:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-09T15:49:29.858993+00:00",
+      "last_seen_at": "2026-12-09T15:49:29.858993+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-09T15:49:29.858993+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9933800",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9933800",
+      "tr_number": "2026-322800",
+      "license": "CVH6592 - WA",
+      "vin_masked": "*************3165",
+      "vin_last4": "3165",
+      "vehicle": "BLACK 2026 HONDA CRV",
+      "towed_at_raw": "11/6/26, 8:09 PM",
+      "towed_by": "PPB",
+      "towed_from": "NB FREMONT BRG AT / NORTHEND",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "Speed's Towing",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CVH6592",
+      "license_state": "WA",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-06T20:09:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-09T15:49:29.858993+00:00",
+      "last_seen_at": "2026-12-09T15:49:29.858993+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-09T15:49:29.858993+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9933671",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9933671",
+      "tr_number": "2026-11-0566",
+      "license": "981PBV - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "RED FIAT OTHER",
+      "towed_at_raw": "11/6/26, 7:24 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "3744 SE Clay St",
+      "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+      "status": "TOW CANCELLED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "981PBV",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-11-06T19:24:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-09T15:49:29.858993+00:00",
+      "last_seen_at": "2026-12-09T15:49:29.858993+00:00",
+      "status_history": [
+        {
+          "status": "TOW CANCELLED",
+          "observed_at": "2026-12-09T15:49:29.858993+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9933654",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9933654",
+      "tr_number": "2026-322755",
+      "license": "583DEK - OR",
+      "vin_masked": "*************8623",
+      "vin_last4": "8623",
+      "vehicle": "BLACK 2007 FORD FUSION",
+      "towed_at_raw": "11/6/26, 7:19 PM",
+      "towed_by": "PPB",
+      "towed_from": "SE FOSTER RD / SE 158TH AVE",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "583DEK",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-06T19:19:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-09T15:49:29.858993+00:00",
+      "last_seen_at": "2026-12-09T15:49:29.858993+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-09T15:49:29.858993+00:00"
         }
       ]
     }
