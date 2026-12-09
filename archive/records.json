@@ -79901,5 +79901,180 @@
         "observed_at": "2026-12-09T14:12:15.845204+00:00"
       }
     ]
+  },
+  "10036411": {
+    "id": "10036411",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10036411",
+    "tr_number": "2026-353213",
+    "license": "BWC9946 - WA",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "GRAY FORD",
+    "towed_at_raw": "12/9/26, 12:12 AM",
+    "towed_by": "PPB",
+    "towed_from": "9026 NE 13TH AVE",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "TOW COMPLETED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "BWC9946",
+    "license_state": "WA",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-09T00:12:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-09T14:19:17.183005+00:00",
+    "last_seen_at": "2026-12-09T14:19:17.183005+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-09T14:19:17.183005+00:00"
+      }
+    ]
+  },
+  "10036362": {
+    "id": "10036362",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10036362",
+    "tr_number": "2026-57235",
+    "license": "471NXR - OR",
+    "vin_masked": "*************4979",
+    "vin_last4": "4979",
+    "vehicle": "RED 2005 PONTIAC VIBE",
+    "towed_at_raw": "12/8/26, 11:53 PM",
+    "towed_by": "MCSO",
+    "towed_from": "NB I205 FWY SO / I84 FWY",
+    "reason_raw": "MCSO-DWS DWS",
+    "status": "STORED",
+    "tow_company": "Elite - 5838 SE 111th",
+    "tow_company_address": "5838 SE 111th Ave, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "471NXR",
+    "license_state": "OR",
+    "agency": "MCSO",
+    "reason_category": "other",
+    "towed_at": "2026-12-08T23:53:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-09T14:19:17.183005+00:00",
+    "last_seen_at": "2026-12-09T14:19:17.183005+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-09T14:19:17.183005+00:00"
+      }
+    ]
+  },
+  "10036353": {
+    "id": "10036353",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10036353",
+    "tr_number": "2026-12-0677",
+    "license": "890QTR - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "GRAY HONDA CIVIC",
+    "towed_at_raw": "12/8/26, 11:50 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "2268 NW Pettygrove St",
+    "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+    "status": "TOW COMPLETED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "890QTR",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-12-08T23:50:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-09T14:19:17.183005+00:00",
+    "last_seen_at": "2026-12-09T14:19:17.183005+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-09T14:19:17.183005+00:00"
+      }
+    ]
+  },
+  "10036113": {
+    "id": "10036113",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10036113",
+    "tr_number": "2026-12-0673",
+    "license": "0A6348 - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "GRAY HONDA CIVIC",
+    "towed_at_raw": "12/8/26, 10:24 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "1315 NW 19th Ave",
+    "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+    "status": "TOW COMPLETED",
+    "tow_company": "Sergeant's Towing Corporation",
+    "tow_company_address": "480 SE Market St, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "0A6348",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-12-08T22:24:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-09T14:19:17.183005+00:00",
+    "last_seen_at": "2026-12-09T14:19:17.183005+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-09T14:19:17.183005+00:00"
+      }
+    ]
+  },
+  "10036084": {
+    "id": "10036084",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10036084",
+    "tr_number": "2026-12-0671",
+    "license": "978PXG - OR",
+    "vin_masked": "*************8809",
+    "vin_last4": "8809",
+    "vehicle": "BLUE 2014 VOLKSWAGEN BEETLE",
+    "towed_at_raw": "12/8/26, 10:16 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "1001 SE Pine St",
+    "reason_raw": "NPA (35) NO PARKING ANYTIME (16.20.210/PE)",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "978PXG",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "parking",
+    "towed_at": "2026-12-08T22:16:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-09T14:19:17.183005+00:00",
+    "last_seen_at": "2026-12-09T14:19:17.183005+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-09T14:19:17.183005+00:00"
+      }
+    ]
   }
 }
