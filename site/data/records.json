@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T01:36:11.714440+00:00",
+  "generated_at": "2026-12-09T01:52:21.929739+00:00",
   "records": [
     {
       "id": "10035294",
@@ -76086,6 +76086,146 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-09T00:53:40.988606+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9939685",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9939685",
+      "tr_number": "2026-324967",
+      "license": "215LPS - OR",
+      "vin_masked": "*************3897",
+      "vin_last4": "3897",
+      "vehicle": "SILVER 2015 NISSAN ALTIMA",
+      "towed_at_raw": "11/8/26, 10:30 PM",
+      "towed_by": "PPB",
+      "towed_from": "6550 SE 49TH AVE",
+      "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+      "status": "SOLD",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "215LPS",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-08T22:30:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-09T01:52:21.929739+00:00",
+      "last_seen_at": "2026-12-09T01:52:21.929739+00:00",
+      "status_history": [
+        {
+          "status": "SOLD",
+          "observed_at": "2026-12-09T01:52:21.929739+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9939547",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9939547",
+      "tr_number": "2026-11-0736",
+      "license": "617LPZ - OR",
+      "vin_masked": "*************9721",
+      "vin_last4": "9721",
+      "vehicle": "WHITE 2014 FORD FOCUS",
+      "towed_at_raw": "11/8/26, 9:26 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "1002 SE Ash St",
+      "reason_raw": "PE/HAZ-PWI (66) PARKED WITHIN INTERSECTION (16.20.130P)",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "617LPZ",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-11-08T21:26:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-09T01:52:21.929739+00:00",
+      "last_seen_at": "2026-12-09T01:52:21.929739+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-09T01:52:21.929739+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9939363",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9939363",
+      "tr_number": "2026-17171",
+      "license": "180QMS - OR",
+      "vin_masked": "*************4770",
+      "vin_last4": "4770",
+      "vehicle": "BLACK 2015 SUBARU IMPREZA",
+      "towed_at_raw": "11/8/26, 7:55 PM",
+      "towed_by": "PPB",
+      "towed_from": "SE Martin Luther King Jr Blvd",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "Please call",
+      "tow_company": "",
+      "tow_company_address": "2232 24th ave, Forest Grove, OR",
+      "tow_company_phone": "",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "180QMS",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-08T19:55:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-09T01:52:21.929739+00:00",
+      "last_seen_at": "2026-12-09T01:52:21.929739+00:00",
+      "status_history": [
+        {
+          "status": "Please call",
+          "observed_at": "2026-12-09T01:52:21.929739+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9939356",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9939356",
+      "tr_number": "2026-324799",
+      "license": "BZ22802 - OR",
+      "vin_masked": "*************4541",
+      "vin_last4": "4541",
+      "vehicle": "BLACK 2014 KIA SPORTAGE",
+      "towed_at_raw": "11/8/26, 7:52 PM",
+      "towed_by": "PPB",
+      "towed_from": "SE MADISON ST / SE MARTIN LUTHER KING JR BLVD",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "BZ22802",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-08T19:52:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-09T01:52:21.929739+00:00",
+      "last_seen_at": "2026-12-09T01:52:21.929739+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-09T01:52:21.929739+00:00"
         }
       ]
     }
