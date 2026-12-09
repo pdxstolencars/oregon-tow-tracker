@@ -80636,5 +80636,145 @@
         "observed_at": "2026-12-09T14:48:18.340332+00:00"
       }
     ]
+  },
+  "9935520": {
+    "id": "9935520",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9935520",
+    "tr_number": "2026-51949",
+    "license": "595PHX - OR",
+    "vin_masked": "*************6566",
+    "vin_last4": "6566",
+    "vehicle": "BLACK 2009 HONDA CIVIC",
+    "towed_at_raw": "11/7/26, 8:41 AM",
+    "towed_by": "MCSO",
+    "towed_from": "SW WOODS CT / SW SCHOLLS FERRY RD",
+    "reason_raw": "MCSO-PRVT PRIVATE",
+    "status": "STORED",
+    "tow_company": "Elite - 1550 NW Kearney",
+    "tow_company_address": "1550 NW Kearney St, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "595PHX",
+    "license_state": "OR",
+    "agency": "MCSO",
+    "reason_category": "other",
+    "towed_at": "2026-11-07T08:41:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-09T14:53:34.456499+00:00",
+    "last_seen_at": "2026-12-09T14:53:34.456499+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-09T14:53:34.456499+00:00"
+      }
+    ]
+  },
+  "9935445": {
+    "id": "9935445",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9935445",
+    "tr_number": "2026-323242",
+    "license": "407RDR - OR",
+    "vin_masked": "*************6522",
+    "vin_last4": "6522",
+    "vehicle": "SILVER 2006 TOYOTA PRIUS",
+    "towed_at_raw": "11/7/26, 7:49 AM",
+    "towed_by": "PPB",
+    "towed_from": "SB I405 FWY TO / SB I5 FWY",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "SOLD",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "407RDR",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-11-07T07:49:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-09T14:53:34.456499+00:00",
+    "last_seen_at": "2026-12-09T14:53:34.456499+00:00",
+    "status_history": [
+      {
+        "status": "SOLD",
+        "observed_at": "2026-12-09T14:53:34.456499+00:00"
+      }
+    ]
+  },
+  "9935351": {
+    "id": "9935351",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9935351",
+    "tr_number": "2026-323264",
+    "license": "810QDL - OR",
+    "vin_masked": "*************8099",
+    "vin_last4": "8099",
+    "vehicle": "GRAY 2008 HONDA ACCORD",
+    "towed_at_raw": "11/7/26, 6:30 AM",
+    "towed_by": "PPB",
+    "towed_from": "2303 NW FRONT AVE",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "RELEASED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "810QDL",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-11-07T06:30:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-09T14:53:34.456499+00:00",
+    "last_seen_at": "2026-12-09T14:53:34.456499+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-09T14:53:34.456499+00:00"
+      }
+    ]
+  },
+  "9935190": {
+    "id": "9935190",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9935190",
+    "tr_number": "2026-323222",
+    "license": "CB83364 - OR",
+    "vin_masked": "*************7895",
+    "vin_last4": "7895",
+    "vehicle": "SILVER 2008 HYUNDAI SANTA FE",
+    "towed_at_raw": "11/7/26, 4:22 AM",
+    "towed_by": "PPB",
+    "towed_from": "SE 11TH AVE / SE MORRISON ST",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "STORED",
+    "tow_company": "SPEED14333 NE Whitaker Way",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CB83364",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-11-07T04:22:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-09T14:53:34.456499+00:00",
+    "last_seen_at": "2026-12-09T14:53:34.456499+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-09T14:53:34.456499+00:00"
+      }
+    ]
   }
 }
