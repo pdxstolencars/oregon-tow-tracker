@@ -86481,5 +86481,110 @@
         "observed_at": "2026-12-10T15:53:58.640819+00:00"
       }
     ]
+  },
+  "10040928": {
+    "id": "10040928",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10040928",
+    "tr_number": "2026-354382",
+    "license": "HD13130 - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "WHITE OTHER-NOT FOUND",
+    "towed_at_raw": "12/10/26, 7:30 AM",
+    "towed_by": "PPB",
+    "towed_from": "NE 12TH AVE / NE JARRETT ST",
+    "reason_raw": "OTHER (PPB) OTHER (PPB)",
+    "status": "TOW COMPLETED",
+    "tow_company": "Speed's Towing",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "HD13130",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-10T07:30:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-10T15:56:27.199079+00:00",
+    "last_seen_at": "2026-12-10T15:56:27.199079+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-10T15:56:27.199079+00:00"
+      }
+    ]
+  },
+  "10040908": {
+    "id": "10040908",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10040908",
+    "tr_number": "2026-354388",
+    "license": "764QHM - OR",
+    "vin_masked": "*************0919",
+    "vin_last4": "0919",
+    "vehicle": "SILVER 2003 HONDA ACCORD",
+    "towed_at_raw": "12/10/26, 7:21 AM",
+    "towed_by": "PPB",
+    "towed_from": "1275 SW CARDINELL DR",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "STORED",
+    "tow_company": "21st Century-N Kerby",
+    "tow_company_address": "8510 N Kerby, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "764QHM",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-12-10T07:21:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-10T15:56:27.199079+00:00",
+    "last_seen_at": "2026-12-10T15:56:27.199079+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-10T15:56:27.199079+00:00"
+      }
+    ]
+  },
+  "10040874": {
+    "id": "10040874",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10040874",
+    "tr_number": "2026-354376",
+    "license": "CU97818 - OR",
+    "vin_masked": "*************8028",
+    "vin_last4": "8028",
+    "vehicle": "BLACK 2021 AUDI OTHER",
+    "towed_at_raw": "12/10/26, 7:05 AM",
+    "towed_by": "PPB",
+    "towed_from": "5207 NE 89TH AVE",
+    "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+    "status": "STORED",
+    "tow_company": "21st Century-N Kerby",
+    "tow_company_address": "8510 N Kerby, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CU97818",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-10T07:05:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-10T15:56:27.199079+00:00",
+    "last_seen_at": "2026-12-10T15:56:27.199079+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-10T15:56:27.199079+00:00"
+      }
+    ]
   }
 }
