@@ -85816,5 +85816,75 @@
         "observed_at": "2026-12-10T05:37:32.794782+00:00"
       }
     ]
+  },
+  "10039734": {
+    "id": "10039734",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10039734",
+    "tr_number": "2026-354106",
+    "license": "250QBZ - OR",
+    "vin_masked": "*************6560",
+    "vin_last4": "6560",
+    "vehicle": "BLACK 2004 CHEVROLET TRAILBLAZER",
+    "towed_at_raw": "12/9/26, 9:55 PM",
+    "towed_by": "PPB",
+    "towed_from": "SE 92ND AVE / SE MARKET ST",
+    "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+    "status": "STORED",
+    "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "250QBZ",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-09T21:55:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-10T14:27:24.296890+00:00",
+    "last_seen_at": "2026-12-10T14:27:24.296890+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-10T14:27:24.296890+00:00"
+      }
+    ]
+  },
+  "10039717": {
+    "id": "10039717",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10039717",
+    "tr_number": "2026-354061",
+    "license": "055RKV - OR",
+    "vin_masked": "*************6356",
+    "vin_last4": "6356",
+    "vehicle": "WHITE 2022 KIA FORTE",
+    "towed_at_raw": "12/9/26, 9:51 PM",
+    "towed_by": "PPB",
+    "towed_from": "7059 N FAIRPORT PL",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "STORED",
+    "tow_company": "NWNTR-10721 NE Simpson St",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "055RKV",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-12-09T21:51:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-10T14:27:24.296890+00:00",
+    "last_seen_at": "2026-12-10T14:27:24.296890+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-10T14:27:24.296890+00:00"
+      }
+    ]
   }
 }
