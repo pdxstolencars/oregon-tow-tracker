@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T14:58:07.682957+00:00",
+  "generated_at": "2026-12-10T15:17:49.932576+00:00",
   "records": [
     {
       "id": "10040786",
@@ -86096,6 +86096,111 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-10T02:46:35.013419+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9931220",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9931220",
+      "tr_number": "2026-322068",
+      "license": "417PXM - OR",
+      "vin_masked": "*************8905",
+      "vin_last4": "8905",
+      "vehicle": "SILVER 2021 TOYOTA HIGHLANDER",
+      "towed_at_raw": "11/6/26, 1:05 AM",
+      "towed_by": "PPB",
+      "towed_from": "EB I84 FWY AT / EXIT 6 & SB I205 FWY",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "417PXM",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-06T01:05:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-10T15:17:49.932576+00:00",
+      "last_seen_at": "2026-12-10T15:17:49.932576+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-10T15:17:49.932576+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9931169",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9931169",
+      "tr_number": "2026-322041",
+      "license": "421CBD - OR",
+      "vin_masked": "*************8389",
+      "vin_last4": "8389",
+      "vehicle": "SILVER 2011 MAZDA 3",
+      "towed_at_raw": "11/6/26, 12:50 AM",
+      "towed_by": "PPB",
+      "towed_from": "15440 SE FOSTER RD",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "421CBD",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-11-06T00:50:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-10T15:17:49.932576+00:00",
+      "last_seen_at": "2026-12-10T15:17:49.932576+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-10T15:17:49.932576+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9931138",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9931138",
+      "tr_number": "2026-322030",
+      "license": "864MTG - OR",
+      "vin_masked": "*************1022",
+      "vin_last4": "1022",
+      "vehicle": "BLACK 2020 NISSAN ROGUE",
+      "towed_at_raw": "11/6/26, 12:38 AM",
+      "towed_by": "PPB",
+      "towed_from": "WB I84 FWY EO / NE 82ND AVE",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "864MTG",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-06T00:38:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-10T15:17:49.932576+00:00",
+      "last_seen_at": "2026-12-10T15:17:49.932576+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-10T15:17:49.932576+00:00"
         }
       ]
     }
