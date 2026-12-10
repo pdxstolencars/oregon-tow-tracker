@@ -85186,5 +85186,145 @@
         "observed_at": "2026-12-10T02:37:20.548873+00:00"
       }
     ]
+  },
+  "9931550": {
+    "id": "9931550",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9931550",
+    "tr_number": "2026-322180",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************6430",
+    "vin_last4": "6430",
+    "vehicle": "BLACK 2009 TOYOTA CAMRY",
+    "towed_at_raw": "11/6/26, 3:35 AM",
+    "towed_by": "PPB",
+    "towed_from": "SW 4TH AVE / SW ALDER ST",
+    "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-11-06T03:35:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-10T02:46:35.013419+00:00",
+    "last_seen_at": "2026-12-10T02:46:35.013419+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-10T02:46:35.013419+00:00"
+      }
+    ]
+  },
+  "9931524": {
+    "id": "9931524",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9931524",
+    "tr_number": "2026-322140",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************2758",
+    "vin_last4": "2758",
+    "vehicle": "BLACK 2017 JAGUAR F-PACE",
+    "towed_at_raw": "11/6/26, 3:21 AM",
+    "towed_by": "PPB",
+    "towed_from": "SW YAMHILL ST / SW KING AVE",
+    "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+    "status": "RELEASED",
+    "tow_company": "Sergeant's Towing Corporation",
+    "tow_company_address": "480 SE Market St, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PPB",
+    "reason_category": "stolen_recovery",
+    "towed_at": "2026-11-06T03:21:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-10T02:46:35.013419+00:00",
+    "last_seen_at": "2026-12-10T02:46:35.013419+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-10T02:46:35.013419+00:00"
+      }
+    ]
+  },
+  "9931515": {
+    "id": "9931515",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9931515",
+    "tr_number": "2026-321966",
+    "license": "SB52876 - OR",
+    "vin_masked": "*************0105",
+    "vin_last4": "0105",
+    "vehicle": "RED 2022 TOYOTA TUNDRA",
+    "towed_at_raw": "11/6/26, 3:17 AM",
+    "towed_by": "PPB",
+    "towed_from": "2938 SW FAIRMOUNT BLVD",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "RELEASED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "SB52876",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-11-06T03:17:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-10T02:46:35.013419+00:00",
+    "last_seen_at": "2026-12-10T02:46:35.013419+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-10T02:46:35.013419+00:00"
+      }
+    ]
+  },
+  "9931383": {
+    "id": "9931383",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9931383",
+    "tr_number": "2026-322126",
+    "license": "259QTL - OR",
+    "vin_masked": "*************8548",
+    "vin_last4": "8548",
+    "vehicle": "BLUE 2015 JEEP GRAND CHER",
+    "towed_at_raw": "11/6/26, 2:11 AM",
+    "towed_by": "PPB",
+    "towed_from": "SE 99TH AVE / SE OAK ST",
+    "reason_raw": "SAFE SAFEKEEPING",
+    "status": "RELEASED",
+    "tow_company": "Newhouse & Hutchins Towing and Recovery",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "259QTL",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-11-06T02:11:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-10T02:46:35.013419+00:00",
+    "last_seen_at": "2026-12-10T02:46:35.013419+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-10T02:46:35.013419+00:00"
+      }
+    ]
   }
 }
