@@ -1,6 +1,146 @@
 {
-  "generated_at": "2026-12-11T18:55:02.690913+00:00",
+  "generated_at": "2026-12-11T19:03:55.772990+00:00",
   "records": [
+    {
+      "id": "10045259",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10045259",
+      "tr_number": "2026-12-0852",
+      "license": "263EQP - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "SILVER VOLKSWAGEN",
+      "towed_at_raw": "12/11/26, 10:31 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "SW Clifton St",
+      "reason_raw": "NPA (35) NO PARKING ANYTIME (16.20.210/PE)",
+      "status": "TOW CANCELLED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "263EQP",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-12-11T10:31:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-11T19:03:55.772990+00:00",
+      "last_seen_at": "2026-12-11T19:03:55.772990+00:00",
+      "status_history": [
+        {
+          "status": "TOW CANCELLED",
+          "observed_at": "2026-12-11T19:03:55.772990+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10045237",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10045237",
+      "tr_number": "2026-355553",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************5789",
+      "vin_last4": "5789",
+      "vehicle": "BLUE 2010 SCION XD",
+      "towed_at_raw": "12/11/26, 10:24 AM",
+      "towed_by": "PPB",
+      "towed_from": "N WILLIAMS AVE / N MULTNOMAH ST",
+      "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+      "status": "STORED",
+      "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-12-11T10:24:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-11T19:03:55.772990+00:00",
+      "last_seen_at": "2026-12-11T19:03:55.772990+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-11T19:03:55.772990+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10045231",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10045231",
+      "tr_number": "2026-33435",
+      "license": "255KTC - OR",
+      "vin_masked": "*************6166",
+      "vin_last4": "6166",
+      "vehicle": "WHITE 2000 FORD OTHER",
+      "towed_at_raw": "12/11/26, 10:22 AM",
+      "towed_by": "PBOT-ABAN",
+      "towed_from": "1236 SE 46th Ave",
+      "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+      "status": "STORED",
+      "tow_company": "Elite - 5838 SE 111th",
+      "tow_company_address": "5838 SE 111th Ave, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "255KTC",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "abandoned",
+      "towed_at": "2026-12-11T10:22:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-11T19:03:55.772990+00:00",
+      "last_seen_at": "2026-12-11T19:03:55.772990+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-11T19:03:55.772990+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10045281",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10045281",
+      "tr_number": "P3914456",
+      "license": "874FZN - OR",
+      "vin_masked": "*************5097",
+      "vin_last4": "5097",
+      "vehicle": "BLUE 2001 CHEVROLET ASTRO VAN",
+      "towed_at_raw": "12/11/26, 10:02 AM",
+      "towed_by": "PPI",
+      "towed_from": "4125 ne Hancock st",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "8510 N Kerby Ave, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "874FZN",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-12-11T10:02:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-11T19:03:55.772990+00:00",
+      "last_seen_at": "2026-12-11T19:03:55.772990+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-11T19:03:55.772990+00:00"
+        }
+      ]
+    },
     {
       "id": "10045040",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10045040",
@@ -68,6 +208,41 @@
         {
           "status": "Please call",
           "observed_at": "2026-12-11T17:13:35.210594+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10045228",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10045228",
+      "tr_number": "P3914432",
+      "license": "008KZD - OR",
+      "vin_masked": "*************7021",
+      "vin_last4": "7021",
+      "vehicle": "WHITE 2011 JEEP GRAND CHER",
+      "towed_at_raw": "12/11/26, 9:04 AM",
+      "towed_by": "PPI",
+      "towed_from": "12540 SE Powell, Portland, OR, 97236",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15039220004",
+      "tow_company": "RIVER CITY RECOVERY",
+      "tow_company_address": "5838 SE 111TH AVE, PORTLAND, OR",
+      "tow_company_phone": "+15039220004",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "008KZD",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-12-11T09:04:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "pickup_address_or",
+      "first_seen_at": "2026-12-11T19:03:55.772990+00:00",
+      "last_seen_at": "2026-12-11T19:03:55.772990+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15039220004",
+          "observed_at": "2026-12-11T19:03:55.772990+00:00"
         }
       ]
     },
