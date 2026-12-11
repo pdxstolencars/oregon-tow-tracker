@@ -1,6 +1,41 @@
 {
-  "generated_at": "2026-12-11T18:16:08.540118+00:00",
+  "generated_at": "2026-12-11T18:19:37.190248+00:00",
   "records": [
+    {
+      "id": "10045040",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10045040",
+      "tr_number": "2026-355537",
+      "license": "030LNW - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "RED TOYOTA",
+      "towed_at_raw": "12/11/26, 9:19 AM",
+      "towed_by": "PPB",
+      "towed_from": "SE 122ND AVE / SE KELLY ST",
+      "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+      "status": "TOW COMPLETED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "030LNW",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-12-11T09:19:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-11T18:19:37.190248+00:00",
+      "last_seen_at": "2026-12-11T18:19:37.190248+00:00",
+      "status_history": [
+        {
+          "status": "TOW COMPLETED",
+          "observed_at": "2026-12-11T18:19:37.190248+00:00"
+        }
+      ]
+    },
     {
       "id": "10045007",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10045007",
