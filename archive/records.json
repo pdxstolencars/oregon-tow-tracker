@@ -93376,5 +93376,110 @@
         "observed_at": "2026-12-11T20:28:00.188595+00:00"
       }
     ]
+  },
+  "9927990": {
+    "id": "9927990",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9927990",
+    "tr_number": "P3856613",
+    "license": "059RAM - OR",
+    "vin_masked": "*************2866",
+    "vin_last4": "2866",
+    "vehicle": "WHITE 2018 SUBARU CROSSTREK",
+    "towed_at_raw": "11/5/26, 4:16 AM",
+    "towed_by": "PPI",
+    "towed_from": "865 Ne 122nd",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15032837788",
+    "tow_company": "21ST CENTURY TOWING",
+    "tow_company_address": "11237 Ne Marx Pl. , Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "059RAM",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-11-05T04:16:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-11T21:12:23.880628+00:00",
+    "last_seen_at": "2026-12-11T21:12:23.880628+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15032837788",
+        "observed_at": "2026-12-11T21:12:23.880628+00:00"
+      }
+    ]
+  },
+  "9927857": {
+    "id": "9927857",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9927857",
+    "tr_number": "2026-321149",
+    "license": "230HAQ - OR",
+    "vin_masked": "*************1949",
+    "vin_last4": "1949",
+    "vehicle": "SILVER 2014 SUBARU OUTBACK",
+    "towed_at_raw": "11/5/26, 2:56 AM",
+    "towed_by": "PPB",
+    "towed_from": "700–798 NE Couch St",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "Please call",
+    "tow_company": "RAS, Portland, OR",
+    "tow_company_address": "",
+    "tow_company_phone": "",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "230HAQ",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-11-05T02:56:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_agency_only",
+    "first_seen_at": "2026-12-11T21:12:23.880628+00:00",
+    "last_seen_at": "2026-12-11T21:12:23.880628+00:00",
+    "status_history": [
+      {
+        "status": "Please call",
+        "observed_at": "2026-12-11T21:12:23.880628+00:00"
+      }
+    ]
+  },
+  "9927690": {
+    "id": "9927690",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9927690",
+    "tr_number": "2026-321106",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************7740",
+    "vin_last4": "7740",
+    "vehicle": "BLACK 2016 FORD EDGE",
+    "towed_at_raw": "11/5/26, 1:41 AM",
+    "towed_by": "PPB",
+    "towed_from": "SE Powell Blvd",
+    "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+    "status": "STORED",
+    "tow_company": "Elite - 1550 NW Kearney",
+    "tow_company_address": "1550 NW Kearney St, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-11-05T01:41:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-11T21:12:23.880628+00:00",
+    "last_seen_at": "2026-12-11T21:12:23.880628+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-11T21:12:23.880628+00:00"
+      }
+    ]
   }
 }
