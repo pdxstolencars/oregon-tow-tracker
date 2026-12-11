@@ -1,6 +1,111 @@
 {
-  "generated_at": "2026-12-11T05:31:38.205842+00:00",
+  "generated_at": "2026-12-11T08:12:57.176969+00:00",
   "records": [
+    {
+      "id": "10043611",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10043611",
+      "tr_number": "2026-355217",
+      "license": "771QQC - OR",
+      "vin_masked": "*************7613",
+      "vin_last4": "7613",
+      "vehicle": "BLACK 2010 FORD EXPLORER",
+      "towed_at_raw": "12/10/26, 10:42 PM",
+      "towed_by": "PPB",
+      "towed_from": "SE PINE ST / SE MARTIN LUTHER KING JR BLVD",
+      "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+      "status": "STORED",
+      "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "771QQC",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-12-10T22:42:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-11T08:12:57.176969+00:00",
+      "last_seen_at": "2026-12-11T08:12:57.176969+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-11T08:12:57.176969+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10043578",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10043578",
+      "tr_number": "2026-355100",
+      "license": "770RAC - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "WHITE CHEVROLET",
+      "towed_at_raw": "12/10/26, 10:35 PM",
+      "towed_by": "PPB",
+      "towed_from": "SW 19TH AVE / SW BARBUR BLVD",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "TOW COMPLETED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "770RAC",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-12-10T22:35:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-11T08:12:57.176969+00:00",
+      "last_seen_at": "2026-12-11T08:12:57.176969+00:00",
+      "status_history": [
+        {
+          "status": "TOW COMPLETED",
+          "observed_at": "2026-12-11T08:12:57.176969+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10043571",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10043571",
+      "tr_number": "2026-12-0847",
+      "license": "637QVZ - OR",
+      "vin_masked": "*************9083",
+      "vin_last4": "9083",
+      "vehicle": "WHITE 2014 TOYOTA RAV4",
+      "towed_at_raw": "12/10/26, 10:33 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "124 SW 5th Ave",
+      "reason_raw": "TA (68) NO STOPPING OR PARKING (16.20.213/PE)",
+      "status": "STORED",
+      "tow_company": "Elite - 1550 NW Kearney",
+      "tow_company_address": "1550 NW Kearney St, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "637QVZ",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-12-10T22:33:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-11T08:12:57.176969+00:00",
+      "last_seen_at": "2026-12-11T08:12:57.176969+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-11T08:12:57.176969+00:00"
+        }
+      ]
+    },
     {
       "id": "10043314",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10043314",
