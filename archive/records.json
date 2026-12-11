@@ -93831,5 +93831,180 @@
         "observed_at": "2026-12-11T21:22:36.846144+00:00"
       }
     ]
+  },
+  "9927194": {
+    "id": "9927194",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9927194",
+    "tr_number": "P3856015",
+    "license": "PC436370 - DE",
+    "vin_masked": "*************4563",
+    "vin_last4": "4563",
+    "vehicle": "GRAY 2024 TOYOTA RAV4",
+    "towed_at_raw": "11/4/26, 9:49 PM",
+    "towed_by": "PPI",
+    "towed_from": "6331 SW CANYON CT",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15034548300",
+    "tow_company": "EXECUTIVE TOWING",
+    "tow_company_address": "14330 Ne Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15034548300",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "PC436370",
+    "license_state": "DE",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-11-04T21:49:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-11T21:27:56.876125+00:00",
+    "last_seen_at": "2026-12-11T21:27:56.876125+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15034548300",
+        "observed_at": "2026-12-11T21:27:56.876125+00:00"
+      }
+    ]
+  },
+  "9927149": {
+    "id": "9927149",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9927149",
+    "tr_number": "P3855985",
+    "license": "629PUB - OR",
+    "vin_masked": "*************3765",
+    "vin_last4": "3765",
+    "vehicle": "GRAY 2021 HYUNDAI VENUE",
+    "towed_at_raw": "11/4/26, 9:49 PM",
+    "towed_by": "PPI",
+    "towed_from": "6331 SW CANYON CT",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15034548300",
+    "tow_company": "EXECUTIVE TOWING",
+    "tow_company_address": "14330 Ne Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15034548300",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "629PUB",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-11-04T21:49:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-11T21:27:56.876125+00:00",
+    "last_seen_at": "2026-12-11T21:27:56.876125+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15034548300",
+        "observed_at": "2026-12-11T21:27:56.876125+00:00"
+      }
+    ]
+  },
+  "9927124": {
+    "id": "9927124",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9927124",
+    "tr_number": "2026-320985",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************6482",
+    "vin_last4": "6482",
+    "vehicle": "BLUE 2009 FORD FOCUS",
+    "towed_at_raw": "11/4/26, 10:26 PM",
+    "towed_by": "PPB",
+    "towed_from": "3470–3498 SE 49th Ave",
+    "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+    "status": "STORED",
+    "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-11-04T22:26:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-11T21:27:56.876125+00:00",
+    "last_seen_at": "2026-12-11T21:27:56.876125+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-11T21:27:56.876125+00:00"
+      }
+    ]
+  },
+  "9927029": {
+    "id": "9927029",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9927029",
+    "tr_number": "2026-11-0360",
+    "license": "UO32524 - OR",
+    "vin_masked": "*************3610",
+    "vin_last4": "3610",
+    "vehicle": "BLACK 2026 TOYOTA OTHER",
+    "towed_at_raw": "11/4/26, 9:48 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "2535 SE 32nd Ave",
+    "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "UO32524",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-11-04T21:48:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-11T21:27:56.876125+00:00",
+    "last_seen_at": "2026-12-11T21:27:56.876125+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-11T21:27:56.876125+00:00"
+      }
+    ]
+  },
+  "9927022": {
+    "id": "9927022",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9927022",
+    "tr_number": "2026-320960",
+    "license": "491QLY - OR",
+    "vin_masked": "*************5491",
+    "vin_last4": "5491",
+    "vehicle": "GRAY 2025 LEXUS RX",
+    "towed_at_raw": "11/4/26, 9:45 PM",
+    "towed_by": "PPB",
+    "towed_from": "NW 25TH AVE / NW LOVEJOY ST",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "RELEASED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "491QLY",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-11-04T21:45:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-11T21:27:56.876125+00:00",
+    "last_seen_at": "2026-12-11T21:27:56.876125+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-11T21:27:56.876125+00:00"
+      }
+    ]
   }
 }
