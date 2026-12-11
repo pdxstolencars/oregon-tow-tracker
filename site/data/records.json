@@ -1,6 +1,181 @@
 {
-  "generated_at": "2026-12-11T22:15:02.323870+00:00",
+  "generated_at": "2026-12-11T22:17:52.991392+00:00",
   "records": [
+    {
+      "id": "10045805",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10045805",
+      "tr_number": "P3914673",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************1870",
+      "vin_last4": "1870",
+      "vehicle": "BLUE 2004 HONDA ODYSSEY",
+      "towed_at_raw": "12/11/26, 1:34 PM",
+      "towed_by": "PPI",
+      "towed_from": "9537 N COLUMBIA BLVD",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032811948",
+      "tow_company": "SERGEANTS TOWING INC",
+      "tow_company_address": "9537 N COLUMBIA BLVD, PORTLAND-, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-12-11T13:34:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-11T22:17:52.991392+00:00",
+      "last_seen_at": "2026-12-11T22:17:52.991392+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032811948",
+          "observed_at": "2026-12-11T22:17:52.991392+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10045815",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10045815",
+      "tr_number": "P3914681",
+      "license": "376KHZ - OR",
+      "vin_masked": "*************0846",
+      "vin_last4": "0846",
+      "vehicle": "SILVER 2006 HONDA CIVIC",
+      "towed_at_raw": "12/11/26, 1:31 PM",
+      "towed_by": "PPI",
+      "towed_from": "911 Sw Broadway Dr",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032335189",
+      "tow_company": "YOUNGS TOWING",
+      "tow_company_address": "3455 SE 21ST AVE, Portland, OR",
+      "tow_company_phone": "+15032335189",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "376KHZ",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-12-11T13:31:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-11T22:17:52.991392+00:00",
+      "last_seen_at": "2026-12-11T22:17:52.991392+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032335189",
+          "observed_at": "2026-12-11T22:17:52.991392+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10045761",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10045761",
+      "tr_number": "2026-12-0871",
+      "license": "024JYF - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "GRAY TOYOTA CAMRY",
+      "towed_at_raw": "12/11/26, 1:24 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "NE Beech St",
+      "reason_raw": "ILPK-HR (23) HANDICAP RAMP (16.20.130D/PE)",
+      "status": "TOW CANCELLED",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "024JYF",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-12-11T13:24:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-11T22:17:52.991392+00:00",
+      "last_seen_at": "2026-12-11T22:17:52.991392+00:00",
+      "status_history": [
+        {
+          "status": "TOW CANCELLED",
+          "observed_at": "2026-12-11T22:17:52.991392+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10045811",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10045811",
+      "tr_number": "P3914678",
+      "license": "035MAS - OR",
+      "vin_masked": "*************2320",
+      "vin_last4": "2320",
+      "vehicle": "SILVER 2006 TOYOTA PRIUS",
+      "towed_at_raw": "12/11/26, 1:20 PM",
+      "towed_by": "PPI",
+      "towed_from": "8510 s e steele",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "5643 s e 111, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "035MAS",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-12-11T13:20:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-11T22:17:52.991392+00:00",
+      "last_seen_at": "2026-12-11T22:17:52.991392+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-11T22:17:52.991392+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10045730",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10045730",
+      "tr_number": "2026-54842",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************0076",
+      "vin_last4": "0076",
+      "vehicle": "BROWN 2000 TRAILER-GENERIC TRAILER",
+      "towed_at_raw": "12/11/26, 1:15 PM",
+      "towed_by": "PBOT-ABAN",
+      "towed_from": "2134 SE 119th Ave",
+      "reason_raw": "ABAN-PROH PROHIBITED VEHICLE (16.20.120H/PE)",
+      "status": "STORED",
+      "tow_company": "Elite - 5838 SE 111th",
+      "tow_company_address": "5838 SE 111th Ave, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-12-11T13:15:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-11T22:17:52.991392+00:00",
+      "last_seen_at": "2026-12-11T22:17:52.991392+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-11T22:17:52.991392+00:00"
+        }
+      ]
+    },
     {
       "id": "10045695",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10045695",
@@ -33,6 +208,41 @@
         {
           "status": "STORED",
           "observed_at": "2026-12-11T21:14:39.805298+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10045788",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10045788",
+      "tr_number": "P3914667",
+      "license": "ZYE339 - OR",
+      "vin_masked": "*************6732",
+      "vin_last4": "6732",
+      "vehicle": "WHITE 2004 FORD EXPLORER",
+      "towed_at_raw": "12/11/26, 1:02 PM",
+      "towed_by": "PPI",
+      "towed_from": "10535 E Burnside St",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "11237 NE Marx Pl, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "ZYE339",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-12-11T13:02:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-11T22:17:52.991392+00:00",
+      "last_seen_at": "2026-12-11T22:17:52.991392+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-11T22:17:52.991392+00:00"
         }
       ]
     },
