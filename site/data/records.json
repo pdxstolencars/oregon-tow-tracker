@@ -1,6 +1,111 @@
 {
-  "generated_at": "2026-12-11T01:39:52.357765+00:00",
+  "generated_at": "2026-12-11T03:23:19.745534+00:00",
   "records": [
+    {
+      "id": "10042944",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10042944",
+      "tr_number": "2026-355073",
+      "license": "CB35045 - OR",
+      "vin_masked": "*************4212",
+      "vin_last4": "4212",
+      "vehicle": "BLUE 2019 NISSAN SENTRA",
+      "towed_at_raw": "12/10/26, 7:20 PM",
+      "towed_by": "PPB",
+      "towed_from": "SE 129TH AVE / SE STARK ST",
+      "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+      "status": "STORED",
+      "tow_company": "SPEED14333 NE Whitaker Way",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CB35045",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-12-10T19:20:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-11T03:23:19.745534+00:00",
+      "last_seen_at": "2026-12-11T03:23:19.745534+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-11T03:23:19.745534+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10042836",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10042836",
+      "tr_number": "2026-354983",
+      "license": "420KCY - OR",
+      "vin_masked": "*************3641",
+      "vin_last4": "3641",
+      "vehicle": "BROWN 1999 TOYOTA CAMRY",
+      "towed_at_raw": "12/10/26, 6:42 PM",
+      "towed_by": "PPB",
+      "towed_from": "3967 NE SANDY BLVD",
+      "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+      "status": "STORED",
+      "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "420KCY",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-12-10T18:42:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-11T03:23:19.745534+00:00",
+      "last_seen_at": "2026-12-11T03:23:19.745534+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-11T03:23:19.745534+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10042835",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10042835",
+      "tr_number": "2026-51569",
+      "license": "273PUQ - OR",
+      "vin_masked": "*************1630",
+      "vin_last4": "1630",
+      "vehicle": "GRAY 2005 TOYOTA OTHER",
+      "towed_at_raw": "12/10/26, 6:42 PM",
+      "towed_by": "PBOT-ABAN",
+      "towed_from": "40 NE Thompson St",
+      "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+      "status": "STORED",
+      "tow_company": "SGTTC-9537 N Columbia",
+      "tow_company_address": "9537 N Columbia Blvd, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "273PUQ",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "abandoned",
+      "towed_at": "2026-12-10T18:42:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-11T03:23:19.745534+00:00",
+      "last_seen_at": "2026-12-11T03:23:19.745534+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-11T03:23:19.745534+00:00"
+        }
+      ]
+    },
     {
       "id": "10042615",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10042615",
