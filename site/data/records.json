@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T19:41:00.716880+00:00",
+  "generated_at": "2026-12-11T20:23:11.525915+00:00",
   "records": [
     {
       "id": "10045458",
@@ -93061,6 +93061,251 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-11T19:31:34.098907+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9928356",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9928356",
+      "tr_number": "2026-11-0367",
+      "license": "984QJE - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "GREEN SUBARU FORESTER",
+      "towed_at_raw": "11/5/26, 7:43 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "SE Clinton St",
+      "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+      "status": "TOW CANCELLED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "984QJE",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-11-05T07:43:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-11T20:23:11.525915+00:00",
+      "last_seen_at": "2026-12-11T20:23:11.525915+00:00",
+      "status_history": [
+        {
+          "status": "TOW CANCELLED",
+          "observed_at": "2026-12-11T20:23:11.525915+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9928353",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9928353",
+      "tr_number": "2026-11-0369",
+      "license": "323MYH - OR",
+      "vin_masked": "*************3697",
+      "vin_last4": "3697",
+      "vehicle": "WHITE 2021 HONDA ACCORD",
+      "towed_at_raw": "11/5/26, 7:41 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "629 SE Morrison St",
+      "reason_raw": "PRO (48) PROHIBITED TIME ZONE (16.20.205C/PE)",
+      "status": "RELEASED",
+      "tow_company": "Speed's Towing",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "323MYH",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-11-05T07:41:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-11T20:23:11.525915+00:00",
+      "last_seen_at": "2026-12-11T20:23:11.525915+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-11T20:23:11.525915+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9928310",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9928310",
+      "tr_number": "2026-321154",
+      "license": "9VPA991 - CA",
+      "vin_masked": "*************6021",
+      "vin_last4": "6021",
+      "vehicle": "GRAY 2010 HONDA ELEMENT",
+      "towed_at_raw": "11/5/26, 7:29 AM",
+      "towed_by": "PPB",
+      "towed_from": "2313 NE MARTIN LUTHER KING JR BLVD",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "9VPA991",
+      "license_state": "CA",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-11-05T07:29:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-11T20:23:11.525915+00:00",
+      "last_seen_at": "2026-12-11T20:23:11.525915+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-11T20:23:11.525915+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9928284",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9928284",
+      "tr_number": "2026-321242",
+      "license": "947NEM - OR",
+      "vin_masked": "*************6667",
+      "vin_last4": "6667",
+      "vehicle": "SILVER 2016 SUBARU CROSSTREK",
+      "towed_at_raw": "11/5/26, 7:19 AM",
+      "towed_by": "PPB",
+      "towed_from": "NE 3RD AVE / NE MULTNOMAH ST",
+      "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "947NEM",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-05T07:19:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-11T20:23:11.525915+00:00",
+      "last_seen_at": "2026-12-11T20:23:11.525915+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-11T20:23:11.525915+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9928044",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9928044",
+      "tr_number": "2026-321215",
+      "license": "CGA3038 - WA",
+      "vin_masked": "*************9459",
+      "vin_last4": "9459",
+      "vehicle": "BLUE 1999 HONDA CIVIC",
+      "towed_at_raw": "11/5/26, 5:08 AM",
+      "towed_by": "PPB",
+      "towed_from": "N THOMPSON ST / N KERBY AVE",
+      "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+      "status": "STORED",
+      "tow_company": "SGTTC-12175 N Portland Rd",
+      "tow_company_address": "12175 North Portland Rd, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CGA3038",
+      "license_state": "WA",
+      "agency": "PPB",
+      "reason_category": "stolen_recovery",
+      "towed_at": "2026-11-05T05:08:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-11T20:23:11.525915+00:00",
+      "last_seen_at": "2026-12-11T20:23:11.525915+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-11T20:23:11.525915+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9928045",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9928045",
+      "tr_number": "P3856642",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************0183",
+      "vin_last4": "0183",
+      "vehicle": "RED 2006 CHRYSLER PT CRUISER",
+      "towed_at_raw": "11/5/26, 5:07 AM",
+      "towed_by": "PPI",
+      "towed_from": "618 Se 160th",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "5643 Se 111th , Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-11-05T05:07:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-11T20:23:11.525915+00:00",
+      "last_seen_at": "2026-12-11T20:23:11.525915+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-11T20:23:11.525915+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9928039",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9928039",
+      "tr_number": "2026-321216",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************3321",
+      "vin_last4": "3321",
+      "vehicle": "WHITE 2011 CHRYSLER 300",
+      "towed_at_raw": "11/5/26, 5:02 AM",
+      "towed_by": "PPB",
+      "towed_from": "2–98 NE Martin Luther King Jr Blvd",
+      "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+      "status": "SOLD",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-05T05:02:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-11T20:23:11.525915+00:00",
+      "last_seen_at": "2026-12-11T20:23:11.525915+00:00",
+      "status_history": [
+        {
+          "status": "SOLD",
+          "observed_at": "2026-12-11T20:23:11.525915+00:00"
         }
       ]
     }
