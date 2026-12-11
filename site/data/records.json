@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T03:23:19.745534+00:00",
+  "generated_at": "2026-12-11T03:33:25.546501+00:00",
   "records": [
     {
       "id": "10042944",
@@ -89001,6 +89001,216 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-10T15:53:58.640819+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9930584",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9930584",
+      "tr_number": "2026-21730",
+      "license": "087PGM - OR",
+      "vin_masked": "*************4603",
+      "vin_last4": "4603",
+      "vehicle": "SILVER 2015 HONDA CIVIC",
+      "towed_at_raw": "11/5/26, 9:33 PM",
+      "towed_by": "PORT POLICE",
+      "towed_from": "9987 NE Cascades Pkwy",
+      "reason_raw": "PORT-HAZ HAZARD (PORT)",
+      "status": "RELEASED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "087PGM",
+      "license_state": "OR",
+      "agency": "PORT_POLICE",
+      "reason_category": "traffic",
+      "towed_at": "2026-11-05T21:33:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-11T03:33:25.546501+00:00",
+      "last_seen_at": "2026-12-11T03:33:25.546501+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-11T03:33:25.546501+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9930524",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9930524",
+      "tr_number": "2026-321889",
+      "license": "B07866Z - WA",
+      "vin_masked": "*************0402",
+      "vin_last4": "0402",
+      "vehicle": "WHITE 2006 ISUZU NPR",
+      "towed_at_raw": "11/5/26, 9:10 PM",
+      "towed_by": "PPB",
+      "towed_from": "SE 162ND AVE / SE LORA ST",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "SOLD",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "B07866Z",
+      "license_state": "WA",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-11-05T21:10:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-11T03:33:25.546501+00:00",
+      "last_seen_at": "2026-12-11T03:33:25.546501+00:00",
+      "status_history": [
+        {
+          "status": "SOLD",
+          "observed_at": "2026-12-11T03:33:25.546501+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9930511",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9930511",
+      "tr_number": "2026-11-0478",
+      "license": "779PEA - OR",
+      "vin_masked": "*************3572",
+      "vin_last4": "3572",
+      "vehicle": "BLACK 2013 FORD F150",
+      "towed_at_raw": "11/5/26, 9:06 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "909 NE 122nd Ave",
+      "reason_raw": "BIKE (67) BIKE LANE (16.20.130U/PE)",
+      "status": "RELEASED",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "779PEA",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-11-05T21:06:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-11T03:33:25.546501+00:00",
+      "last_seen_at": "2026-12-11T03:33:25.546501+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-11T03:33:25.546501+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9930488",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9930488",
+      "tr_number": "2026-321930",
+      "license": "HLL9850 - OH",
+      "vin_masked": "*************5106",
+      "vin_last4": "5106",
+      "vehicle": "SILVER 2011 KIA SORENTO",
+      "towed_at_raw": "11/5/26, 8:58 PM",
+      "towed_by": "PPB",
+      "towed_from": "NE 20TH AVE / NE COUCH ST",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "HLL9850",
+      "license_state": "OH",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-11-05T20:58:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-11T03:33:25.546501+00:00",
+      "last_seen_at": "2026-12-11T03:33:25.546501+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-11T03:33:25.546501+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9930494",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9930494",
+      "tr_number": "P3857678",
+      "license": "912NJA - OR",
+      "vin_masked": "*************2375",
+      "vin_last4": "2375",
+      "vehicle": "WHITE 2002 SUBARU IMPREZA",
+      "towed_at_raw": "11/5/26, 8:16 PM",
+      "towed_by": "PPI",
+      "towed_from": "9912 se division",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "Marxs, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "912NJA",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-11-05T20:16:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-11T03:33:25.546501+00:00",
+      "last_seen_at": "2026-12-11T03:33:25.546501+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-11T03:33:25.546501+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9930291",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9930291",
+      "tr_number": "2026-321888",
+      "license": "246QRN - OR",
+      "vin_masked": "*************7565",
+      "vin_last4": "7565",
+      "vehicle": "BLACK 2024 KIA SOUL",
+      "towed_at_raw": "11/5/26, 7:59 PM",
+      "towed_by": "PPB",
+      "towed_from": "SE 148TH AVE / SE DIVISION ST",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "246QRN",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-05T19:59:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-11T03:33:25.546501+00:00",
+      "last_seen_at": "2026-12-11T03:33:25.546501+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-11T03:33:25.546501+00:00"
         }
       ]
     }
