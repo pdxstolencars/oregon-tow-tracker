@@ -90226,5 +90226,75 @@
         "observed_at": "2026-12-11T15:00:15.694279+00:00"
       }
     ]
+  },
+  "10044673": {
+    "id": "10044673",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10044673",
+    "tr_number": "2026-355467",
+    "license": "CRF7521 - WA",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "BLACK BMW",
+    "towed_at_raw": "12/11/26, 7:00 AM",
+    "towed_by": "PPB",
+    "towed_from": "SE STARK ST / SE 143RD AVE",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "TOW COMPLETED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CRF7521",
+    "license_state": "WA",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-12-11T07:00:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-11T15:01:32.850158+00:00",
+    "last_seen_at": "2026-12-11T15:01:32.850158+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-11T15:01:32.850158+00:00"
+      }
+    ]
+  },
+  "10044660": {
+    "id": "10044660",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10044660",
+    "tr_number": "2026-57716",
+    "license": "515RFN - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "WHITE CHEVROLET",
+    "towed_at_raw": "12/11/26, 6:54 AM",
+    "towed_by": "MCSO",
+    "towed_from": "SW JENNINGS WAY / SW 257TH AVE",
+    "reason_raw": "MCSO-HAZ HAZARD (MCSO)",
+    "status": "TOW COMPLETED",
+    "tow_company": "Northwestern Towing & Recovery",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "515RFN",
+    "license_state": "OR",
+    "agency": "MCSO",
+    "reason_category": "traffic",
+    "towed_at": "2026-12-11T06:54:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-11T15:01:32.850158+00:00",
+    "last_seen_at": "2026-12-11T15:01:32.850158+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-11T15:01:32.850158+00:00"
+      }
+    ]
   }
 }
