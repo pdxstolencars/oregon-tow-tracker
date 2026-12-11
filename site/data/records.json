@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T22:07:38.048935+00:00",
+  "generated_at": "2026-12-11T22:15:02.323870+00:00",
   "records": [
     {
       "id": "10045695",
@@ -94286,6 +94286,181 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-11T22:07:38.048935+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9926520",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9926520",
+      "tr_number": "2026-320805",
+      "license": "CLJ6667 - WA",
+      "vin_masked": "*************2811",
+      "vin_last4": "2811",
+      "vehicle": "RED 2008 TOYOTA YARIS",
+      "towed_at_raw": "11/4/26, 6:37 PM",
+      "towed_by": "PPB",
+      "towed_from": "NB I5 FWY AT / SW TERWILLIGER BLVD",
+      "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+      "status": "SOLD",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CLJ6667",
+      "license_state": "WA",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-04T18:37:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-11T22:15:02.323870+00:00",
+      "last_seen_at": "2026-12-11T22:15:02.323870+00:00",
+      "status_history": [
+        {
+          "status": "SOLD",
+          "observed_at": "2026-12-11T22:15:02.323870+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9926433",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9926433",
+      "tr_number": "2026-43136",
+      "license": "CA96990 - OR",
+      "vin_masked": "*************2396",
+      "vin_last4": "2396",
+      "vehicle": "SILVER 2008 VOLKSWAGEN RABBIT",
+      "towed_at_raw": "11/4/26, 6:06 PM",
+      "towed_by": "PBOT-ABAN",
+      "towed_from": "8039 N Leavitt Ave",
+      "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+      "status": "STORED",
+      "tow_company": "SPEED14333 NE Whitaker Way",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CA96990",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "abandoned",
+      "towed_at": "2026-11-04T18:06:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-11T22:15:02.323870+00:00",
+      "last_seen_at": "2026-12-11T22:15:02.323870+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-11T22:15:02.323870+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9926333",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9926333",
+      "tr_number": "2026-115511",
+      "license": "863NHX - OR",
+      "vin_masked": "*************4961",
+      "vin_last4": "4961",
+      "vehicle": "GRAY 2008 VOLKSWAGEN RABBIT",
+      "towed_at_raw": "11/4/26, 5:25 PM",
+      "towed_by": "ODOT",
+      "towed_from": "I-84 E",
+      "reason_raw": "ODOT-PRVT PRIVATE NON-PREFERENCE",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "863NHX",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "other",
+      "towed_at": "2026-11-04T17:25:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-11T22:15:02.323870+00:00",
+      "last_seen_at": "2026-12-11T22:15:02.323870+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-11T22:15:02.323870+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9926184",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9926184",
+      "tr_number": "P3855444",
+      "license": "9ZDC156 - CA",
+      "vin_masked": "*************4945",
+      "vin_last4": "4945",
+      "vehicle": "WHITE 2024 TESLA MODEL 3",
+      "towed_at_raw": "11/4/26, 4:25 PM",
+      "towed_by": "PPI",
+      "towed_from": "221 SW Alder St",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15034548300",
+      "tow_company": "EXECUTIVE TOWING",
+      "tow_company_address": "14330 Ne Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15034548300",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "9ZDC156",
+      "license_state": "CA",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-11-04T16:25:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-11T22:15:02.323870+00:00",
+      "last_seen_at": "2026-12-11T22:15:02.323870+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15034548300",
+          "observed_at": "2026-12-11T22:15:02.323870+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9926203",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9926203",
+      "tr_number": "P3855452",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************8303",
+      "vin_last4": "8303",
+      "vehicle": "SILVER 2008 TOYOTA PRIUS",
+      "towed_at_raw": "11/4/26, 4:10 PM",
+      "towed_by": "PPI",
+      "towed_from": "8439 ne Columbia blvd",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15038193783",
+      "tow_company": "TRI COUNTY TOWING",
+      "tow_company_address": "14330 ne whitaker way, Portland, OR",
+      "tow_company_phone": "+15038193783",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-11-04T16:10:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-11T22:15:02.323870+00:00",
+      "last_seen_at": "2026-12-11T22:15:02.323870+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15038193783",
+          "observed_at": "2026-12-11T22:15:02.323870+00:00"
         }
       ]
     }
