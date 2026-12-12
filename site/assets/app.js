@@ -2,7 +2,7 @@
 (() => {
   'use strict';
   const $ = id => document.getElementById(id);
-  const state = { records:[], demo:false, tab:'all', limit:30, map:null, mapsRequested:false, mapGeneration:0, manual:[], overrides:[], manualDB:null, manualLoading:false, mapCleanup:null, mapReady:false, authEpoch:0, mapUser:null, bridge:{sync:null,alerts:[],error:''} };
+  const state = { records:[], demo:false, tab:'all', limit:30, map:null, mapsRequested:false, mapGeneration:0, manual:[], overrides:[], manualDB:null, manualLoading:false, mapCleanup:null, mapReady:false, authEpoch:0, mapUser:null, mapPeriodDefault:true, bridge:{sync:null,alerts:[],error:''} };
   const recovery = window.PDXRecovery;
   const isManual = r => r.source === 'manual';
   const sourceLabel = r => isManual(r) ? (recovery.TYPES[r.recovery_type] || 'Manual recovery') : r.linked_manual_type ? 'AutoReturn + '+(recovery.TYPES[r.linked_manual_type]||'manual recovery') : r.reviewed_source ? 'AutoReturn + PDXSC review' : 'AutoReturn';
@@ -30,12 +30,15 @@
   const MONTH_COLORS = ['#3B82F6','#8B5CF6','#14B8A6','#22C55E','#84CC16','#EAB308',
                         '#F97316','#EF4444','#EC4899','#A855F7','#06B6D4','#64748B'];
   const MONTH_NAMES = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+  function pacificMonthYear(date=new Date()) {
+    const parts = DATE_FORMAT.formatToParts(date);
+    return {year:parts.find(x=>x.type==='year')?.value || '',month:Number(parts.find(x=>x.type==='month')?.value || 0)};
+  }
   function recoveryMonthYear(r) {
     if (isManual(r)) return {year:r.recovery_date.slice(0,4),month:Number(r.recovery_date.slice(5,7))};
     const d = parsedDate(r);
     if (Number.isFinite(+d) && +d > 0) {
-      const parts = DATE_FORMAT.formatToParts(d);
-      return {year:parts.find(x=>x.type==='year')?.value || '',month:Number(parts.find(x=>x.type==='month')?.value || 0)};
+      return pacificMonthYear(d);
     }
     const raw = String(r.towed_at || r.towed_at_raw || '');
     const m = raw.match(/^(20\d\d)[-/](0?[1-9]|1[0-2])(?:[-/]|$)/);
@@ -49,9 +52,24 @@
     const select=$('mapYear');
     if(!select) return;
     const previous=select.value;
-    const years=[...new Set(allRecoveryRecords().concat(state.manual).map(r=>recoveryMonthYear(r).year).filter(Boolean))].sort((a,b)=>Number(b)-Number(a));
+    const current=pacificMonthYear();
+    // Include all tow years (not just stolen records) and the current year even if empty.
+    const years=[...new Set([current.year,...state.records.concat(state.manual).map(r=>recoveryMonthYear(r).year)].filter(Boolean))].sort((a,b)=>Number(b)-Number(a));
     select.innerHTML='<option value="all">All years</option>'+years.map(year=>`<option value="${year}">${year}</option>`).join('');
-    if(years.includes(previous)) select.value=previous;
+    select.value=previous==='all'||years.includes(previous)?previous:current.year;
+  }
+  function setCurrentMapPeriod() {
+    state.mapPeriodDefault=true;
+    populateMapYears();
+    const current=pacificMonthYear();
+    $('mapMonth').value=String(current.month);
+    $('mapYear').value=current.year;
+  }
+  function matchesMapPeriod(r) {
+    const month=$('mapMonth').value,year=$('mapYear').value;
+    if(month==='all'&&year==='all')return true;
+    const date=recoveryMonthYear(r);
+    return (month==='all'||date.month===Number(month))&&(year==='all'||date.year===year);
   }
   const showDate = rec => {
     if(isManual(rec)) return new Date(rec.recovery_date+'T12:00:00-08:00').toLocaleDateString('en-US',{timeZone:'America/Los_Angeles',year:'numeric',month:'short',day:'numeric'});
@@ -113,15 +131,13 @@
       if (reason === 'evidence_hold' && !isEvidenceTow(r)) return false;
       if (reason !== 'all' && reason !== 'stolen_related' && reason !== 'evidence_hold' && r.reason_category !== reason) return false;
       if ($('agency').value !== 'all' && r.agency !== $('agency').value) return false;
-      if (state.tab === 'stolenMap') {
-        if ($('mapStatus').value !== 'all' && r.reason_category !== $('mapStatus').value) return false;
-        const date = recoveryMonthYear(r);
-        if ($('mapMonth').value !== 'all' && date.month !== Number($('mapMonth').value)) return false;
-        if ($('mapYear').value !== 'all' && date.year !== $('mapYear').value) return false;
+      if (isMapTab()&&!matchesMapPeriod(r)) return false;
+      if (state.tab === 'stolenMap' && $('mapStatus').value !== 'all' && r.reason_category !== $('mapStatus').value) return false;
+      if (from||to) {
+        const date = r.recovery_date || recovery.datePT(r.towed_at||r.towed_at_raw);
+        if (from && (!date || date < from)) return false;
+        if (to && (!date || date > to)) return false;
       }
-      const date = r.recovery_date || recovery.datePT(r.towed_at||r.towed_at_raw);
-      if (from && (!date || date < from)) return false;
-      if (to && (!date || date > to)) return false;
       if (!q) return true;
       const searchFields = [r.license_plate, r.license_state, r.vehicle, r.towed_by, r.reason_raw, r.tr_number, r.id].map(norm);
       if (searchFields.some(s => s.includes(q))) return true;
@@ -161,7 +177,11 @@
     for (const b of document.querySelectorAll('[data-tab]')) b.classList.toggle('active',b.dataset.tab===state.tab);
     $('resultsView').hidden = isMapTab();
     $('mapView').hidden = !isMapTab();
-    $('mapFilterPanel').hidden = state.tab !== 'stolenMap';
+    $('mapFilterPanel').hidden = !isMapTab();
+    $('mapRecoveryFilters').hidden = state.tab !== 'stolenMap';
+    $('mapModeHelp').hidden = state.tab !== 'stolenMap';
+    $('mapRecoveryLegendHelp').hidden = state.tab !== 'stolenMap';
+    $('mapMonthLegend').hidden = state.tab !== 'stolenMap'||$('mapMode').value==='density';
     if (!isMapTab()) { state.mapGeneration++; if(state.mapCleanup){state.mapCleanup();state.mapCleanup=null;} }
     if (isMapTab()) {
       $('mapLogin').hidden=state.mapReady; $('mapSession').hidden=!state.mapReady; $('mapPrivate').hidden=!state.mapReady;
@@ -514,7 +534,7 @@
   }
   function exportStolenCsv() {
     if(!state.mapReady||!isMapTab())return;
-    const rows = (state.tab==='stolenMap'?activeRecords():allRecoveryRecords()).filter(r=>r.towed_from||validOregonPoint(r));
+    const rows = (state.tab==='stolenMap'?activeRecords():allRecoveryRecords().filter(matchesMapPeriod)).filter(r=>r.towed_from||validOregonPoint(r));
     if (!rows.length) {
       $('csvStatus').textContent = 'No recovered or possible stolen records with pickup locations are available to export.';
       return;
@@ -537,7 +557,9 @@
   function bind() {
     let searchTimer;
     $('q').addEventListener('input',()=>{state.limit=30;window.clearTimeout(searchTimer);searchTimer=window.setTimeout(render,250);});
-    ['reason','agency','from','to','sort','mapMonth','mapYear','mapStatus','mapSource','mapMode'].forEach(id=>$(id).addEventListener('change',()=>{state.limit=30;updateMapHelp();render();}));
+    ['reason','agency','from','to','sort','mapMonth','mapYear','mapStatus','mapSource','mapMode'].forEach(id=>$(id).addEventListener('change',()=>{if(id==='mapMonth'||id==='mapYear')state.mapPeriodDefault=false;state.limit=30;updateMapHelp();render();}));
+    $('mapCurrentMonth').addEventListener('click',()=>{setCurrentMapPeriod();render();});
+    $('mapAllTime').addEventListener('click',()=>{state.mapPeriodDefault=false;$('mapMonth').value='all';$('mapYear').value='all';render();});
     $('refreshManual').addEventListener('click',async()=>{
       if(!state.mapReady)return;
       try{
@@ -546,14 +568,17 @@
           state.records=data.records.filter(r=>r.geo_scope==='include').map(r=>({...r,reason_category:displayedCategory(r)}));state.demo=false;
         }}
       }catch(_){}
-      if(state.mapReady)await ensureMapAccess(true);
+      if(state.mapReady){
+        if(state.mapPeriodDefault)setCurrentMapPeriod();
+        await ensureMapAccess(true);
+      }
     });
     $('mapLoginForm').addEventListener('submit',signInMap);
     $('mapSignOut').addEventListener('click',signOutMap);
-    $('clear').addEventListener('click',()=>{['q','from','to'].forEach(id=>$(id).value='');['reason','agency','sort','mapMonth','mapYear','mapStatus','mapSource','mapMode'].forEach(id=>$(id).selectedIndex=0);state.limit=30;updateMapHelp();render();});
+    $('clear').addEventListener('click',()=>{['q','from','to'].forEach(id=>$(id).value='');['reason','agency','sort','mapStatus','mapSource','mapMode'].forEach(id=>$(id).selectedIndex=0);setCurrentMapPeriod();state.limit=30;updateMapHelp();render();});
     $('more').addEventListener('click',()=>{state.limit+=30;render();});
     $('exportStolenCsv').addEventListener('click',exportStolenCsv);
-    document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>{state.tab=b.dataset.tab;state.limit=30;render();if(isMapTab())void ensureMapAccess();}));
+    document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>{state.tab=b.dataset.tab;state.limit=30;if(isMapTab()&&state.mapPeriodDefault)setCurrentMapPeriod();render();if(isMapTab())void ensureMapAccess();}));
     // Shared delegated handler: cards, map list rows, and Google Maps info windows
     // all open the exact same existing tow-history dialog.
     document.addEventListener('click',e=>{
@@ -567,7 +592,7 @@
   function updateMapHelp(){
     const mode=$('mapMode').value;
     $('mapModeHelp').textContent=mode==='density'?'Relative heat-style concentration of mapped reports at this zoom. Red = higher relative count; yellow = lower. Not a theft or crime rate.':mode==='pins'?'Monthly colors show dates; multiple records at exactly the same point are grouped so none is hidden.':'Clusters combine nearby pins at the current zoom. Click a cluster to see all its records; zoom in to separate nearby locations.';
-    $('mapMonthLegend').hidden=mode==='density';
+    $('mapMonthLegend').hidden=state.tab!=='stolenMap'||mode==='density';
   }
   function lockMap(message='Sign in with your authorized recovery-map account.') {
     state.authEpoch++;state.mapReady=false;state.mapUser=null;state.manual=[];state.overrides=[];state.bridge={sync:null,alerts:[],error:''};clearTeamGeoMemory();
@@ -634,6 +659,7 @@
     try{await state.manualDB?.auth.signOut({scope:'local'});}catch(e){$('mapAuthStatus').textContent='Signed out locally. '+e.message;}
   }
   async function initialize() {
+    setCurrentMapPeriod();
     bind();
     try {
       const res=await fetch('data/records.json',{cache:'no-store'});
