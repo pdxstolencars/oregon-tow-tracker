@@ -2,11 +2,11 @@
 (() => {
   'use strict';
   const $ = id => document.getElementById(id);
-  const state = { records:[], demo:false, tab:'all', limit:30, map:null, mapsRequested:false, mapGeneration:0, manual:[], overrides:[], manualDB:null, manualLoading:false, mapCleanup:null, mapReady:false, authEpoch:0, mapUser:null };
+  const state = { records:[], demo:false, tab:'all', limit:30, map:null, mapsRequested:false, mapGeneration:0, manual:[], overrides:[], manualDB:null, manualLoading:false, mapCleanup:null, mapReady:false, authEpoch:0, mapUser:null, bridge:{sync:null,alerts:[],error:''} };
   const recovery = window.PDXRecovery;
   const isManual = r => r.source === 'manual';
   const sourceLabel = r => isManual(r) ? (recovery.TYPES[r.recovery_type] || 'Manual recovery') : r.linked_manual_type ? 'AutoReturn + '+(recovery.TYPES[r.linked_manual_type]||'manual recovery') : r.reviewed_source ? 'AutoReturn + PDXSC review' : 'AutoReturn';
-  const mapArchive = () => recovery.applyOverrides(state.records,state.overrides);
+  const mapArchive = () => recovery.applySourceAlerts(recovery.applyOverrides(state.records,state.overrides),state.bridge.alerts);
   const allRecoveryRecords = (source='all') => recovery.merged((state.demo?[]:mapArchive().filter(isStolenRelated)),state.manual,source);
   const editLink = r => '<a class="pin-edit" href="recovery-admin.html?'+(isManual(r)?'manual='+encodeURIComponent(r.database_id):'tow='+encodeURIComponent(r.id))+'">'+(isManual(r)?'Edit report / pin':'Correct location / pin')+' ↗</a>';
   const label = {
@@ -538,7 +538,16 @@
     let searchTimer;
     $('q').addEventListener('input',()=>{state.limit=30;window.clearTimeout(searchTimer);searchTimer=window.setTimeout(render,250);});
     ['reason','agency','from','to','sort','mapMonth','mapYear','mapStatus','mapSource','mapMode'].forEach(id=>$(id).addEventListener('change',()=>{state.limit=30;updateMapHelp();render();}));
-    $('refreshManual').addEventListener('click',()=>void ensureMapAccess(true));
+    $('refreshManual').addEventListener('click',async()=>{
+      if(!state.mapReady)return;
+      try{
+        const r=await fetch('data/records.json',{cache:'no-store'});
+        if(r.ok){const data=await r.json();if(Array.isArray(data.records)&&data.records.length){
+          state.records=data.records.filter(r=>r.geo_scope==='include').map(r=>({...r,reason_category:displayedCategory(r)}));state.demo=false;
+        }}
+      }catch(_){}
+      if(state.mapReady)await ensureMapAccess(true);
+    });
     $('mapLoginForm').addEventListener('submit',signInMap);
     $('mapSignOut').addEventListener('click',signOutMap);
     $('clear').addEventListener('click',()=>{['q','from','to'].forEach(id=>$(id).value='');['reason','agency','sort','mapMonth','mapYear','mapStatus','mapSource','mapMode'].forEach(id=>$(id).selectedIndex=0);state.limit=30;updateMapHelp();render();});
@@ -561,11 +570,11 @@
     $('mapMonthLegend').hidden=mode==='density';
   }
   function lockMap(message='Sign in with your authorized recovery-map account.') {
-    state.authEpoch++;state.mapReady=false;state.mapUser=null;state.manual=[];state.overrides=[];clearTeamGeoMemory();
+    state.authEpoch++;state.mapReady=false;state.mapUser=null;state.manual=[];state.overrides=[];state.bridge={sync:null,alerts:[],error:''};clearTeamGeoMemory();
     state.mapGeneration++;if(state.mapCleanup){state.mapCleanup();state.mapCleanup=null;}
     for(const id of ['map','mapUnmapped','mapFallback','mapProgress','csvStatus']) $(id).innerHTML='';
     $('detailContent').innerHTML='';closeHistory();
-    $('mapAuthStatus').textContent=message;$('manualMapStatus').textContent='';
+    $('mapAuthStatus').textContent=message;$('manualMapStatus').textContent='';$('bridgeMapStatus').textContent='';
     populateMapYears();render();
   }
   function mapDB(){
@@ -583,16 +592,28 @@
       const db=mapDB(),user=await recovery.authorized(db);
       if(epoch!==state.authEpoch)return;
       if(!user){lockMap('Sign in with your authorized PDXSC recovery-map account.');return;}
-      if(state.mapReady&&!force&&state.mapUser===user.id)return;
-      const [manual,overrides]=await Promise.all([
+      if(state.mapReady&&!force&&state.mapUser===user.id){
+        const bridge=await recovery.readSourceBridge(db).catch(e=>({sync:null,alerts:[],error:e.message}));
+        if(epoch!==state.authEpoch)return;
+        // A failed refresh must not erase a previously received bridge snapshot.
+        if(bridge.error){$('bridgeMapStatus').textContent='⚠ Source refresh failed. '+recovery.bridgeSummary(state.bridge);return;}
+        const changed=JSON.stringify(bridge.alerts)!==JSON.stringify(state.bridge.alerts);
+        state.bridge=bridge;$('bridgeMapStatus').textContent=recovery.bridgeSummary(bridge);
+        if(changed){populateMapYears();render();}
+        return;
+      }
+      const [manual,overrides,bridge]=await Promise.all([
         recovery.rowsFrom(db,recovery.TABLE,recovery.PUBLIC_COLUMNS,'id',q=>q.eq('published',true)),
-        recovery.rowsFrom(db,recovery.OVERRIDES,'tow_id,location,city,latitude,longitude,classification,reviewed_source','tow_id')
+        recovery.rowsFrom(db,recovery.OVERRIDES,'tow_id,location,city,latitude,longitude,classification,reviewed_source','tow_id'),
+        recovery.readSourceBridge(db).catch(e=>({sync:null,alerts:[],error:e.message}))
       ]);
       if(epoch!==state.authEpoch)return;
       if(state.mapUser!==user.id)clearTeamGeoMemory();
       // An explicit refresh may retry unresolved addresses while keeping valid cached pins.
       if(force)recentLookupAttempts.clear();
       state.manual=manual.filter(r=>r.published===true).map(recovery.toRecord);
+      if(!bridge.error||state.mapUser!==user.id)state.bridge=bridge;
+      $('bridgeMapStatus').textContent=recovery.bridgeSummary(state.bridge);
       state.overrides=overrides;state.mapReady=true;state.mapUser=user.id;
       $('mapIdentity').textContent='Team map · '+(user.email||'authorized user');
       $('manualMapStatus').textContent=state.manual.length+' team-published manual report(s) · '+state.overrides.length+' saved tow correction(s) / review(s).';

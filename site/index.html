@@ -130,7 +130,7 @@
           <label>Classification<select id="mapStatus"><option value="all">Confirmed + possible</option><option value="stolen_recovery">Confirmed recoveries</option><option value="possible_stolen">Possible stolen (unconfirmed)</option></select></label>
         </div>
         <div class="map-controls"><button id="refreshManual" type="button" class="secondary">Refresh team map data</button><a href="recovery-admin.html">Manage recoveries ↗</a></div>
-        <p id="manualMapStatus" role="status">Checking team recoveries…</p>
+        <p id="bridgeMapStatus" class="fine" role="status"></p><p id="manualMapStatus" role="status">Checking team recoveries…</p>
         <p id="mapModeHelp">Clusters combine nearby pins at the current zoom. Open a cluster to see all records.</p>
         <div id="mapMonthLegend" aria-label="Color code by recovery month"></div>
         <p class="legend-help">Pin color = recorded recovery month. A ? indicates possible stolen; M means manually reported (M? = possible manual). Different years reuse the same month colors; use the year filter to narrow your view.</p>
@@ -156,7 +156,7 @@
 <div id="detailModal" class="modal" hidden><div class="modal-backdrop" data-close="true"></div><section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="detailTitle"><div class="modal-top"><span class="eyebrow" id="detailTitle">VEHICLE TOW HISTORY</span><button id="closeDetail" class="close" aria-label="Close vehicle history">×</button></div><div id="detailContent"></div></section></div>
 <script src="config.js?v=3"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script defer src="assets/recoveries.js?v=4"></script>
-<script defer src="assets/app.js?v=recovery-map-v4-speed1"></script>
+<script defer src="assets/recoveries.js?v=5-sync"></script>
+<script defer src="assets/app.js?v=recovery-map-v5-sync"></script>
 </body>
 </html>
