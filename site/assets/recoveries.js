@@ -30,21 +30,6 @@
     if(!root.supabase?.createClient) throw Error('Supabase client did not load.');
     return root.supabase.createClient(config.supabaseUrl,config.supabasePublishableKey,{auth:{persistSession:admin,autoRefreshToken:admin,detectSessionInUrl:false,storageKey:admin?'pdxsc-recovery-admin-auth':'pdxsc-recovery-public-auth'}});
   }
-  async function publicRows(config){
-    validateConfig(config);
-    const key=config.supabasePublishableKey, headers={apikey:key,Accept:'application/json'};
-    if(key.split('.').length===3) headers.Authorization='Bearer '+key;
-    const rows=[];
-    for(let offset=0;;offset+=500){
-      const params=new URLSearchParams({select:PUBLIC_COLUMNS,order:'id.asc',limit:'500',offset:String(offset)});
-      const res=await root.fetch(config.supabaseUrl.replace(/\/$/,'')+'/rest/v1/'+TABLE+'?'+params,{headers,cache:'no-store'});
-      if(!res.ok)throw Error('Recovery database HTTP '+res.status);
-      const data=await res.json();
-      if(!Array.isArray(data))throw Error('Invalid recovery response');
-      rows.push(...data);
-      if(data.length<500)return rows;
-    }
-  }
   async function allRows(db, isAdmin=false) {
     const rows=[];
     for(let offset=0;;offset+=500) {
@@ -98,6 +83,66 @@
     }
     return hits;
   }
+  const OVERRIDES='pdxsc_tow_overrides';
+  async function authorized(db){
+    const {data:s,error:e}=await db.auth.getSession();
+    if(e)throw e;
+    if(!s?.session?.user)return null;
+    const {data,error}=await db.from('pdxsc_recovery_admins').select('user_id').eq('user_id',s.session.user.id).maybeSingle();
+    if(error)throw error;
+    return data?s.session.user:null;
+  }
+  async function rowsFrom(db,table,columns='*',id='id',configure=q=>q){
+    const rows=[];
+    for(let offset=0;;offset+=500){
+      const {data,error}=await configure(db.from(table).select(columns)).order(id,{ascending:true}).range(offset,offset+499);
+      if(error)throw error;
+      if(!Array.isArray(data))throw Error('Invalid database response');
+      rows.push(...data);
+      if(data.length<500)return rows;
+    }
+  }
+  function applyOverrides(archive,overrides){
+    const byId=new Map(overrides.map(o=>[String(o.tow_id),o]));
+    return archive.map(r=>{
+      const o=byId.get(String(r.id));if(!o)return r;
+      const corrected=!!o.location||inBounds(o.latitude,o.longitude);
+      const reported=o.location?[o.location,o.city,'Oregon'].filter(Boolean).join(', '):r.towed_from;
+      return {...r,original_towed_from:r.towed_from,original_reason_category:r.reason_category,
+        tow_override:true,location_corrected:corrected,towed_from:reported,
+        ...(corrected?{lat:inBounds(o.latitude,o.longitude)?Number(o.latitude):null,lng:inBounds(o.latitude,o.longitude)?Number(o.longitude):null}:{}),
+        ...(o.classification?{reason_category:o.classification==='confirmed'?'stolen_recovery':r.reason_category==='stolen_recovery'?'stolen_recovery':'possible_stolen',reviewed_source:o.reviewed_source}:{} )};
+    });
+  }
+  // Read-only cross-reference. Compare all included Oregon tows, not just stolen-coded reasons.
+  function matches(archive,vehicles){
+    const plates=new Map(),suffixes=new Map();
+    const add=(m,k,v)=>{if(k){if(!m.has(k))m.set(k,[]);m.get(k).push(v);}};
+    const suffix=v=>/^[A-HJ-NPR-Z0-9]{17}$/.test(norm(v))?norm(v).slice(-4):'';
+    for(const v of vehicles){
+      if(!['reported','stolen','recovered'].includes(v.status))continue;
+      add(plates,norm(v.plate),v);add(suffixes,suffix(v.vin),v);
+    }
+    const out=[];
+    for(const t of archive){
+      const p=norm(t.license_plate),st=norm(t.license_state),last=norm(t.vin_last4)||suffix(t.vin);
+      const day=datePT(t.towed_at||t.towed_at_raw);
+      const potentials=new Map();
+      for(const v of [...(plates.get(p)||[]),...(suffixes.get(last)||[])])potentials.set(v.id,v);
+      for(const v of potentials.values()){
+        // Historical tows before a known theft date are not recovery candidates.
+        if(v.theft_date&&day&&day<v.theft_date)continue;
+        if(v.status==='recovered'&&(!v.recovered_date||!day||day!==v.recovered_date))continue;
+        const plate=!!p&&norm(v.plate)===p;
+        const sameState=!!st&&!!norm(v.plate_state)&&st===norm(v.plate_state);
+        const conflict=plate&&((st&&norm(v.plate_state)&&!sameState)||(last&&suffix(v.vin)&&last!==suffix(v.vin)));
+        const vin=!!last&&last===suffix(v.vin);
+        if(!plate&&!vin)continue;
+        out.push({tow_id:String(t.id),vehicle_id:v.id,private_vehicle:[v.year,v.make,v.model,v.color].filter(Boolean).join(' '),private_plate:v.plate||'',private_state:v.plate_state||'',private_suffix:suffix(v.vin),theft_date:v.theft_date||'',private_status:v.status,evidence:conflict?'conflict':plate&&sameState&&vin?'plate + state + VIN suffix':plate&&sameState?'plate + state':plate?'plate (state unverified)':'VIN suffix only',conflict:!!conflict});
+      }
+    }
+    return out;
+  }
   let googlePromise;
   function googleMaps(key){
     if(root.google?.maps?.Map)return Promise.resolve(root.google.maps);
@@ -113,7 +158,7 @@
     }).catch(e=>{googlePromise=null;throw e;});
     return googlePromise;
   }
-  const api={googleMaps,publicRows,TABLE,PUBLIC_COLUMNS,TYPES,norm,datePT,inBounds,client,allRows,toRecord,merged,duplicateCandidates};
+  const api={googleMaps,TABLE,PUBLIC_COLUMNS,TYPES,norm,datePT,inBounds,client,allRows,toRecord,merged,duplicateCandidates,OVERRIDES,authorized,rowsFrom,applyOverrides,matches};
   root.PDXRecovery=api;
   if(typeof module!=='undefined') module.exports=api;
 })(typeof window!=='undefined'?window:globalThis);
