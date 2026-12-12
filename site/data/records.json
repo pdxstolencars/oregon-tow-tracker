@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T22:21:45.793446+00:00",
+  "generated_at": "2026-12-12T22:29:45.422683+00:00",
   "records": [
     {
       "id": "10049179",
@@ -99921,6 +99921,146 @@
         {
           "status": "TOW CANCELLED",
           "observed_at": "2026-12-12T22:21:45.793446+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9922755",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9922755",
+      "tr_number": "2026-319796",
+      "license": "SKF706 - OR",
+      "vin_masked": "*************0476",
+      "vin_last4": "0476",
+      "vehicle": "SILVER 1992 NISSAN PICK-UP",
+      "towed_at_raw": "11/3/26, 5:39 PM",
+      "towed_by": "PPB",
+      "towed_from": "6406 SE 41ST AVE",
+      "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Speed's Towing",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "SKF706",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "stolen_recovery",
+      "towed_at": "2026-11-03T17:39:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-12T22:29:45.422683+00:00",
+      "last_seen_at": "2026-12-12T22:29:45.422683+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-12T22:29:45.422683+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9922709",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9922709",
+      "tr_number": "2026-319836",
+      "license": "491PGA - OR",
+      "vin_masked": "*************3037",
+      "vin_last4": "3037",
+      "vehicle": "WHITE 2012 DODGE CHALLENGER",
+      "towed_at_raw": "11/3/26, 5:10 PM",
+      "towed_by": "PPB",
+      "towed_from": "6025 E BURNSIDE ST",
+      "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "491PGA",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-03T17:10:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-12T22:29:45.422683+00:00",
+      "last_seen_at": "2026-12-12T22:29:45.422683+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-12T22:29:45.422683+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9922704",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9922704",
+      "tr_number": "2026-11-0244",
+      "license": "717QMX - OR",
+      "vin_masked": "*************6862",
+      "vin_last4": "6862",
+      "vehicle": "BLUE 2025 BUICK ENVISTA",
+      "towed_at_raw": "11/3/26, 5:09 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "1763 NW Davis St",
+      "reason_raw": "XWALK (38) OVER CROSSWALK (16.20.130Q/PE)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "717QMX",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-11-03T17:09:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-12T22:29:45.422683+00:00",
+      "last_seen_at": "2026-12-12T22:29:45.422683+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-12T22:29:45.422683+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9922673",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9922673",
+      "tr_number": "2026-51150",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************0670",
+      "vin_last4": "0670",
+      "vehicle": "SILVER 2003 HONDA ODYSSEY",
+      "towed_at_raw": "11/3/26, 4:53 PM",
+      "towed_by": "PBOT-ABAN",
+      "towed_from": "2495 NW Nicolai St",
+      "reason_raw": "PE-HAZ HAZARD (PE)",
+      "status": "SOLD",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PBOT",
+      "reason_category": "traffic",
+      "towed_at": "2026-11-03T16:53:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-12T22:29:45.422683+00:00",
+      "last_seen_at": "2026-12-12T22:29:45.422683+00:00",
+      "status_history": [
+        {
+          "status": "SOLD",
+          "observed_at": "2026-12-12T22:29:45.422683+00:00"
         }
       ]
     }
