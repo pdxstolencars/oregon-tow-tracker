@@ -39,6 +39,9 @@
     #mapFilterPanel .map-filter-controls{display:flex;flex-wrap:wrap;gap:12px 16px;align-items:flex-end}
     #mapFilterPanel label{display:flex;flex-direction:column;gap:5px;font-size:13px;color:var(--muted)}
     #mapFilterPanel select{min-width:138px}
+    #mapRecoveryFilters{margin-top:12px}
+    #mapRecoveryFilters[hidden],#mapRecoveryLegendHelp[hidden],#mapModeHelp[hidden]{display:none}
+    #mapFilterPanel .map-period-help{margin:8px 0 0;font-size:12px;color:var(--muted)}
     #mapMonthLegend[hidden]{display:none} #mapMonthLegend{display:flex;flex-wrap:wrap;gap:8px 13px;margin-top:14px;font-size:12px;color:var(--muted)}
     #mapMonthLegend .legend-month{display:inline-flex;align-items:center;gap:5px}
     #mapMonthLegend .legend-dot{display:inline-block;width:11px;height:11px;border-radius:50%;border:1px solid rgba(255,255,255,.4)}
@@ -123,8 +126,13 @@
       <div id="mapPrivate" hidden>
       <div id="mapFilterPanel" hidden>
         <div class="map-filter-controls">
-          <label>Recovery month<select id="mapMonth"><option value="all">All months</option><option value="1">January</option><option value="2">February</option><option value="3">March</option><option value="4">April</option><option value="5">May</option><option value="6">June</option><option value="7">July</option><option value="8">August</option><option value="9">September</option><option value="10">October</option><option value="11">November</option><option value="12">December</option></select></label>
-          <label>Recovery year<select id="mapYear"><option value="all">All years</option></select></label>
+          <label>Map month<select id="mapMonth"><option value="all">All months</option><option value="1">January</option><option value="2">February</option><option value="3">March</option><option value="4">April</option><option value="5">May</option><option value="6">June</option><option value="7">July</option><option value="8">August</option><option value="9">September</option><option value="10">October</option><option value="11">November</option><option value="12">December</option></select></label>
+          <label>Map year<select id="mapYear"><option value="all">All years</option></select></label>
+          <button id="mapCurrentMonth" type="button" class="secondary">This month</button>
+          <button id="mapAllTime" type="button" class="secondary">All time</button>
+        </div>
+        <p class="map-period-help">Maps open on the current month (Pacific Time). Select another period to view older locations. All time may take longer to load.</p>
+        <div id="mapRecoveryFilters" class="map-filter-controls" hidden>
           <label>Source<select id="mapSource"><option value="all">All recovery sources</option><option value="autoreturn">AutoReturn only</option><option value="manual">Manual recoveries only</option></select></label>
           <label>Map view<select id="mapMode"><option value="cluster">Clustered pins</option><option value="pins">Individual pins</option><option value="density">Recovery density / heatmap</option></select></label>
           <label>Classification<select id="mapStatus"><option value="all">Confirmed + possible</option><option value="stolen_recovery">Confirmed recoveries</option><option value="possible_stolen">Possible stolen (unconfirmed)</option></select></label>
@@ -133,7 +141,7 @@
         <p id="bridgeMapStatus" class="fine" role="status"></p><p id="manualMapStatus" role="status">Checking team recoveries…</p>
         <p id="mapModeHelp">Clusters combine nearby pins at the current zoom. Open a cluster to see all records.</p>
         <div id="mapMonthLegend" aria-label="Color code by recovery month"></div>
-        <p class="legend-help">Pin color = recorded recovery month. A ? indicates possible stolen; M means manually reported (M? = possible manual). Different years reuse the same month colors; use the year filter to narrow your view.</p>
+        <p id="mapRecoveryLegendHelp" class="legend-help">Pin color = recorded recovery month. A ? indicates possible stolen; M means manually reported (M? = possible manual). Different years reuse the same month colors; use the year filter to narrow your view.</p>
       </div>
       <p id="mapProgress" class="fine" role="status" aria-live="polite"></p>
       <div id="map" class="map-frame" aria-label="Map of reported tow pickup locations"></div>
@@ -157,6 +165,6 @@
 <script src="config.js?v=3"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script defer src="assets/recoveries.js?v=5-sync"></script>
-<script defer src="assets/app.js?v=recovery-map-v5-sync"></script>
+<script defer src="assets/app.js?v=recovery-map-v5-month"></script>
 </body>
 </html>
