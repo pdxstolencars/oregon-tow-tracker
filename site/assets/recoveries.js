@@ -114,6 +114,31 @@
         ...(o.classification?{reason_category:o.classification==='confirmed'?'stolen_recovery':r.reason_category==='stolen_recovery'?'stolen_recovery':'possible_stolen',reviewed_source:o.reviewed_source}:{} )};
     });
   }
+  // Server-to-server bridge exposes only tow IDs and reviewed alert state.
+  // Older deployments without the migration remain usable.
+  async function readSourceBridge(db){
+    if(typeof db?.rpc!=='function')return {sync:null,alerts:[],error:''};
+    const {data,error}=await db.rpc('pdxsc_read_source_alerts');
+    if(error)return {sync:null,alerts:[],error:error.message||'Source sync unavailable.'};
+    if(!data?.sync)return {sync:null,alerts:[],error:''};
+    const alerts=Array.isArray(data.alerts)?data.alerts.filter(a=>/^\d{1,20}$/.test(String(a.tow_id))&&['confirmed','pending'].includes(a.state)):[];
+    return {sync:data.sync,alerts,error:''};
+  }
+  function applySourceAlerts(archive,alerts){
+    const confirmed=new Set((alerts||[]).filter(a=>a.state==='confirmed').map(a=>String(a.tow_id)));
+    return archive.map(r=>{
+      if(!confirmed.has(String(r.id))||r.reason_category==='stolen_recovery'||r.reviewed_source)return r;
+      return {...r,original_reason_category:r.original_reason_category||r.reason_category,
+        reason_category:'stolen_recovery',reviewed_source:'stolen_db_confirmed',source_bridge_verified:true};
+    });
+  }
+  function bridgeSummary(bridge){
+    if(!bridge?.sync?.last_sync_at)return bridge?.error?'Automatic alert link unavailable. Existing team data still available.':'Automatic alert link awaiting its first synchronization.';
+    const age=Date.now()-Date.parse(bridge.sync.last_sync_at);
+    const confirmed=bridge.alerts.filter(a=>a.state==='confirmed').length;
+    const pending=bridge.alerts.filter(a=>a.state==='pending').length;
+    return (age>15*60*1000?'⚠ Source link delayed · ':'Source database linked · ')+confirmed+' confirmed · '+pending+' pending review · last sync '+new Date(bridge.sync.last_sync_at).toLocaleString('en-US',{timeZone:'America/Los_Angeles'})+' PT.';
+  }
   // Read-only cross-reference. Compare all included Oregon tows, not just stolen-coded reasons.
   function matches(archive,vehicles){
     const plates=new Map(),suffixes=new Map();
@@ -158,7 +183,7 @@
     }).catch(e=>{googlePromise=null;throw e;});
     return googlePromise;
   }
-  const api={googleMaps,TABLE,PUBLIC_COLUMNS,TYPES,norm,datePT,inBounds,client,allRows,toRecord,merged,duplicateCandidates,OVERRIDES,authorized,rowsFrom,applyOverrides,matches};
+  const api={googleMaps,TABLE,PUBLIC_COLUMNS,TYPES,norm,datePT,inBounds,client,allRows,toRecord,merged,duplicateCandidates,OVERRIDES,authorized,rowsFrom,applyOverrides,readSourceBridge,applySourceAlerts,bridgeSummary,matches};
   root.PDXRecovery=api;
   if(typeof module!=='undefined') module.exports=api;
 })(typeof window!=='undefined'?window:globalThis);

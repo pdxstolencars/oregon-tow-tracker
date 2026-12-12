@@ -4,6 +4,7 @@
   const $=id=>document.getElementById(id), model=window.PDXRecovery;
   const form=$('towOverrideForm'), fields=form.elements, config=window.TOW_TRACKER_CONFIG||{};
   let db=null,archive=[],overrides=[],selected=null,editing=null,reviewSource=null,reviewConflict=false,epoch=0,busy=false;
+  let bridge={sync:null,alerts:[],error:''},bridgeLimit=50,bridgeEpoch=0;
   let source=null,candidates=[],verifiedAlerts=[],crossEpoch=0,crossBusy=false,limit=50, map=null,marker=null;
   const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
   const button=(label,fn)=>{const n=el('button',label,'secondary');n.type='button';n.onclick=fn;return n;};
@@ -101,6 +102,44 @@
   };
   $('towClearPin').onclick=()=>{fields.latitude.value=fields.longitude.value='';syncPin();};
   fields.latitude.onchange=fields.longitude.onchange=syncPin;
+  function renderBridge(){
+    const container=$('autoBridgeResults');container.replaceChildren();
+    const syncedConfirmed=new Set(bridge.alerts.filter(a=>a.state==='confirmed').map(a=>String(a.tow_id)));
+    const stale=bridge.sync?.last_sync_at?overrides.filter(o=>o.classification==='confirmed'&&o.reviewed_source==='stolen_db_confirmed'&&!syncedConfirmed.has(String(o.tow_id))&&findTow(o.tow_id)):[];
+    $('autoBridgeStatus').textContent=model.bridgeSummary(bridge)+(stale.length?' '+stale.length+' previously imported confirmation(s) no longer appear confirmed at source; review below.':'');
+    for(const o of stale){
+      const r=findTow(o.tow_id),card=el('article',undefined,'entry');
+      card.append(el('h3',fmt(r)),el('p','Previously imported confirmation not present in the latest source snapshot — verify in original database. Existing team classification retained pending review.','possible'),button('Review previous import',()=>openTow(r.id)));
+      container.append(card);
+    }
+    const q=$('autoBridgeSearch').value.trim().toLowerCase();
+    const rows=bridge.alerts.map(a=>({...a,tow:findTow(a.tow_id)}))
+      .filter(a=>a.tow&&(!q||[a.tow_id,a.tow.vehicle,a.tow.license_plate,a.evidence,a.state].join(' ').toLowerCase().includes(q)))
+      .sort((a,b)=>Number(b.state==='confirmed')-Number(a.state==='confirmed')||String(b.tow.towed_at||'').localeCompare(String(a.tow.towed_at||'')));
+    for(const a of rows.slice(0,bridgeLimit)){
+      const card=el('article',undefined,'entry'),r=a.tow;
+      card.append(el('h3',fmt(r)),el('p','Tow #'+r.id+' · '+(r.reason_raw||r.reason_category||'Unknown reason')),
+        el('p',r.towed_from||'No reported pickup location'),el('p',a.state==='confirmed'?'Confirmed in original database · included automatically unless a team classification overrides it.':'Pending lead — verify in original database. Not automatically classified as stolen.',a.state==='pending'?'possible':''),
+        el('p','Source evidence: '+(a.evidence||'Review source alert')),button('Review tow / correct pin',()=>openTow(r.id)));
+      container.append(card);
+    }
+    if(!rows.length)container.append(el('p','No synchronized alerts in the currently loaded Oregon archive match this filter.'));
+    $('autoBridgeMore').hidden=rows.length<=bridgeLimit;
+  }
+  async function refreshBridge(){
+    if(!db)return;const e=epoch,b=++bridgeEpoch;
+    $('autoBridgeRefresh').disabled=true;
+    try{
+      const result=await model.readSourceBridge(db);
+      if(!current(e)||b!==bridgeEpoch)return;
+      if(result.error&&bridge.sync){$('autoBridgeStatus').textContent='⚠ Could not refresh. '+model.bridgeSummary(bridge);return;}
+      bridge=result;renderBridge();
+    }catch(err){if(current(e)&&b===bridgeEpoch)$('autoBridgeStatus').textContent='Automatic source link unavailable: '+err.message;}
+    finally{if(current(e)&&b===bridgeEpoch)$('autoBridgeRefresh').disabled=false;}
+  }
+  $('autoBridgeRefresh').onclick=refreshBridge;
+  $('autoBridgeSearch').oninput=()=>{bridgeLimit=50;renderBridge();};
+  $('autoBridgeMore').onclick=()=>{bridgeLimit+=50;renderBridge();};
   // The private vehicle project already maintains automatic tow-alert candidates.
   // Authenticate separately using the original project; never embed a service-role key or send its data to GitHub.
   async function disconnect(){
@@ -183,7 +222,7 @@
       if(crossCurrent(e,c)){await reloadOverrides();renderSearch();renderCandidates();crossStatus('Added '+added+' verified tow recovery event(s). '+errors+' skipped due to a conflict or write error. Refresh the team map. The original vehicle database was not modified.');}
     }catch(err){if(crossCurrent(e,c))crossStatus(err.message);}finally{busy=false;$('crossImport').disabled=false;}
   };
-  function deactivate(){epoch++;db=null;archive=[];overrides=[];closeTow();$('towSearch').value='';$('towSearchResults').replaceChildren();status('');void disconnect();$('crossEmail').value='';$('crossUrl').value='';if(marker){marker.setMap(null);marker=null;}map=null;$('towPicker').replaceChildren();}
-  async function activate(database,records){db=database;archive=records;const e=++epoch;try{await reloadOverrides();if(!current(e))return;renderSearch();const requested=new URLSearchParams(location.search).get('tow');if(requested){$('towSearch').value=requested;renderSearch();openTow(requested);}status('Ready to correct original tow map locations.');}catch(e){status('Correction storage unavailable: '+e.message);}}
-  window.PDXTowReview={activate,deactivate,setArchive(records){if(db){archive=records;renderSearch();}}};
+  function deactivate(){epoch++;bridgeEpoch++;bridge={sync:null,alerts:[],error:''};bridgeLimit=50;$('autoBridgeSearch').value='';$('autoBridgeResults').replaceChildren();$('autoBridgeStatus').textContent='';$('autoBridgeRefresh').disabled=false;db=null;archive=[];overrides=[];closeTow();$('towSearch').value='';$('towSearchResults').replaceChildren();status('');void disconnect();$('crossEmail').value='';$('crossUrl').value='';if(marker){marker.setMap(null);marker=null;}map=null;$('towPicker').replaceChildren();}
+  async function activate(database,records){db=database;archive=records;const e=++epoch;try{await reloadOverrides();if(!current(e))return;renderSearch();const requested=new URLSearchParams(location.search).get('tow');if(requested){$('towSearch').value=requested;renderSearch();openTow(requested);}status('Ready to correct original tow map locations.');void refreshBridge();}catch(e){status('Correction storage unavailable: '+e.message);}}
+  window.PDXTowReview={activate,deactivate,setArchive(records){if(db){archive=records;renderSearch();renderBridge();void refreshBridge();}}};
 })();
