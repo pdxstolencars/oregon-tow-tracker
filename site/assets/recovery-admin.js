@@ -47,6 +47,7 @@
   }
   async function loadArchive(){
     try{const res=await fetch('data/records.json',{cache:'no-store'});if(!res.ok)throw Error();const data=await res.json();if(!Array.isArray(data.records))throw Error();archive=data.records.filter(r=>r.geo_scope==='include').map(r=>({...r,reason_category:/\b(?:POSSSTLN|POSSTLN|POSSSTOLEN)\b|\b(?:POSS(?:IBLE)?|SUSPECTED|UNCONFIRMED)\s+(?:STOLEN|STLN)\b/i.test(r.reason_raw||'')?'possible_stolen':r.reason_category}));archiveOK=true;}catch{archive=[];archiveOK=false;}
+    window.PDXTowReview?.setArchive(archive);
   }
   function render(){
     const q=$('search').value.toLowerCase().trim(), v=$('visibility').value;
@@ -81,12 +82,12 @@
       showDuplicates(hits);
       const unlinked=hits.filter(h=>h.kind==='manual'||h.id!==data.autoreturn_id);
       if(unlinked.length && !confirm('Possible duplicate found. Review the suggestions. Save this as a separate recovery anyway?')){status('Not saved — review possible duplicates.');return;}
-      if(data.published&&!confirm('Publish this record on the public map? The vehicle, plate, VIN suffix, recovery date and location are public. Private notes and source remain private.')){status('Not published.');return;}
+      if(data.published&&!confirm('Publish this record on the team map? The vehicle, plate, VIN suffix, recovery date and location are visible to authorized team members. Private notes and source remain private.')){status('Not published.');return;}
       const q=editing?db.from(model.TABLE).update(data).eq('id',editing.id).eq('updated_at',editing.updated_at):db.from(model.TABLE).insert(data);
       const {data:saved,error}=await q.select('id');
       if(error){if(error.code==='23505')throw Error('Duplicate record or AutoReturn link already exists. Review the record list.');throw error;}
       if(!saved?.length)throw Error('Record changed or access was revoked. Refresh before retrying.');
-      reset();await refresh();status(data.published?'Recovery saved and published.':'Draft saved. Not visible to the public.');
+      reset();await refresh();status(data.published?'Recovery saved and published.':'Draft saved. Not visible on the team map.');
     }catch(e){status(e.message,true);}finally{setBusy(false);}
   });
   // Google lookup is only a viewport preview. It never copies Google geocodes into the saved form.
@@ -95,16 +96,16 @@
     if(!config.googleMapsApiKey)throw Error('Configure the restricted Google Maps browser key first. You may still save an address or independently supplied coordinates.');
     $('picker').hidden=false;
     if(!pickerLoading)pickerLoading=(async()=>{
-      await model.googleMaps(config.googleMapsApiKey);
+      const generation=authEpoch;await model.googleMaps(config.googleMapsApiKey);if(!user||generation!==authEpoch)throw Error('Sign in again.');
       map=new google.maps.Map($('picker'),{center:{lat:45.52,lng:-122.67},zoom:11,mapTypeControl:false,streetViewControl:false});
-      map.addListener('click',e=>{if(!confirm('Use this independently verified recovery location as the public pin?'))return;const lat=e.latLng.lat(),lng=e.latLng.lng();if(!model.inBounds(lat,lng)){status('Pin outside the Oregon region.',true);return;}fields.latitude.value=lat.toFixed(6);fields.longitude.value=lng.toFixed(6);syncPin();});
+      map.addListener('click',e=>{if(!confirm('Use this independently verified recovery location as the team map pin?'))return;const lat=e.latLng.lat(),lng=e.latLng.lng();if(!model.inBounds(lat,lng)){status('Pin outside the Oregon region.',true);return;}fields.latitude.value=lat.toFixed(6);fields.longitude.value=lng.toFixed(6);syncPin();});
       syncPin();return map;
     })().catch(e=>{pickerLoading=null;throw e;});
     return pickerLoading;
   }
   function syncPin(){
     const lat=fields.latitude.value,lng=fields.longitude.value,valid=model.inBounds(lat,lng);
-    $('pinStatus').textContent=valid?'Custom pin: '+Number(lat).toFixed(6)+', '+Number(lng).toFixed(6):'No custom coordinates. The public map will geocode the reported location.';
+    $('pinStatus').textContent=valid?'Custom pin: '+Number(lat).toFixed(6)+', '+Number(lng).toFixed(6):'No custom coordinates. The team map will geocode the reported location.';
     if(marker){marker.setMap(null);marker=null;}
     if(map&&valid){const pos={lat:+lat,lng:+lng};marker=new google.maps.Marker({map,position:pos,draggable:true,title:'Verified recovery pin'});marker.addListener('dragend',e=>{const a=e.latLng.lat(),b=e.latLng.lng();if(model.inBounds(a,b)&&confirm('Save this updated pin position in the form?')){fields.latitude.value=a.toFixed(6);fields.longitude.value=b.toFixed(6);}syncPin();});map.panTo(pos);}
   }
@@ -117,17 +118,19 @@
   $('search').oninput=$('visibility').onchange=render;
   async function applySession(session){
     const epoch=++authEpoch;user=null;$('workspace').hidden=true;$('login').hidden=true;
-    if(!session){$('login').hidden=false;status('Sign in to manage manual recoveries.');return;}
+    if(!session){window.PDXTowReview?.deactivate();rows=[];archive=[];reset();$('picker').hidden=true;$('picker').replaceChildren();map=null;pickerLoading=null;$('records').replaceChildren();$('who').textContent='';$('login').hidden=false;status('Sign in to manage manual recoveries.');return;}
     const {data,error}=await db.from('pdxsc_recovery_admins').select('user_id').eq('user_id',session.user.id).maybeSingle();
     if(epoch!==authEpoch)return;
     if(error||!data){$('login').hidden=false;status('This account is not an authorized recovery-map admin.',true);await db.auth.signOut();return;}
     user=session.user;$('who').textContent=user.email||'Authorized admin';
-    try{await refresh();await loadArchive();if(epoch!==authEpoch)return;reset();$('workspace').hidden=false;status(archiveOK?'Ready. AutoReturn duplicate review is available.':'Ready. AutoReturn archive unavailable; cross-source duplicate review is limited.');}catch(e){if(epoch===authEpoch){$('login').hidden=false;status(e.message,true);}}
+    try{await refresh();await loadArchive();if(epoch!==authEpoch)return;reset();$('workspace').hidden=false;window.PDXTowReview?.activate(db,archive);
+      try{const requested=new URLSearchParams(window.location.search).get('manual');const r=rows.find(r=>r.id===requested);if(r)edit(r);}catch(_){}
+      status(archiveOK?'Ready. AutoReturn duplicate review is available.':'Ready. AutoReturn archive unavailable; cross-source duplicate review is limited.');}catch(e){if(epoch===authEpoch){$('login').hidden=false;status(e.message,true);}}
   }
   $('loginForm').onsubmit=async e=>{e.preventDefault();if(busy)return;setBusy(true);try{const {data,error}=await db.auth.signInWithPassword({email:$('email').value.trim(),password:$('password').value});if(error)throw error;$('password').value='';await applySession(data.session);}catch(e){status(e.message,true);}finally{setBusy(false);}};
   $('logout').onclick=async()=>{try{const {error}=await db.auth.signOut();if(error)throw error;rows=[];archive=[];reset();await applySession(null);}catch(e){status(e.message,true);}};
   async function init(){
-    try{db=model.client(config,true);const {data,error}=await db.auth.getSession();if(error)throw error;await applySession(data.session);}
+    try{db=model.client(config,true);db.auth.onAuthStateChange?.(event=>{if(event==='SIGNED_OUT')window.setTimeout(()=>{rows=[];archive=[];reset();void applySession(null);},0);});const {data,error}=await db.auth.getSession();if(error)throw error;await applySession(data.session);}
     catch(e){status(e.message,true);}
   }
   init();
