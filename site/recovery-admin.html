@@ -6,8 +6,8 @@
 <link rel="stylesheet" href="assets/recovery-admin.css?v=4">
 <script src="config.js?v=3"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script defer src="assets/recoveries.js?v=4"></script>
-<script defer src="assets/tow-review.js?v=4"></script>
+<script defer src="assets/recoveries.js?v=5-sync"></script>
+<script defer src="assets/tow-review.js?v=5-sync"></script>
 <script defer src="assets/recovery-admin.js?v=4"></script>
 </head>
 <body>
@@ -46,6 +46,16 @@
   <section id="crossReview" class="panel review-panel">
     <h2>Stolen-car database cross-reference</h2>
     <p>Search <strong>all Oregon tow reasons</strong>, including private-property impounds, against the separate private PDXSC vehicle database. Matching leads require review. The full VIN is never copied into the recovery-map database.</p>
+    <div class="entry" id="autoBridgePanel">
+      <h3>Automatic source alert link</h3>
+      <p id="autoBridgeStatus" role="status">Checking sync…</p>
+      <p class="hint">Confirmed recovery alerts appear on the private map automatically. Pending alerts are leads only. Review their identity and recovery in the original database before confirming. Use the optional direct comparison below for a historical recheck.</p>
+      <button id="autoBridgeRefresh" class="secondary" type="button">Refresh synchronized alerts</button>
+      <label>Filter synchronized alerts<input id="autoBridgeSearch" placeholder="Vehicle, plate, tow ID or match evidence"></label>
+      <div id="autoBridgeResults" class="records"></div>
+      <button id="autoBridgeMore" class="secondary" type="button" hidden>Show more alerts</button>
+    </div>
+    <details id="directCrossReference"><summary>Optional direct database comparison / separate login</summary>
     <form id="crossLogin">
       <p class="hint">Use the original stolen-car Supabase project (not this recovery-map project). Its existing owner/admin login is required. This connection stays in this tab only.</p>
       <div class="grid"><label>Original project URL<input id="crossUrl" type="url" placeholder="https://project.supabase.co" required></label><label>Original publishable key<input id="crossKey" type="password" autocomplete="off" required placeholder="sb_publishable_…"></label>
@@ -55,7 +65,7 @@
     <div id="crossTools" hidden><div class="toolbar"><button id="crossScan" type="button">Run cross-reference</button><button id="crossImport" type="button" class="secondary">Add verified alerts to team map</button><button id="crossLogout" type="button" class="secondary">Disconnect database</button></div>
       <label>Filter candidates<input id="crossSearch" placeholder="Vehicle, plate, tow ID, evidence or reason"></label>
       <div id="crossResults" class="records"></div><button id="crossMore" class="secondary" type="button" hidden>Show more candidates</button>
-    </div><p id="crossStatus" role="status"></p>
+    </div><p id="crossStatus" role="status"></p></details>
   </section>
   <div class="layout" id="manualEditor">
   <section class="panel">
