@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T21:38:15.720921+00:00",
+  "generated_at": "2026-12-12T21:47:27.060609+00:00",
   "records": [
     {
       "id": "10049083",
@@ -98941,6 +98941,111 @@
         {
           "status": "Please call +15032837788",
           "observed_at": "2026-12-12T21:38:15.720921+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9924678",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9924678",
+      "tr_number": "2026-11-0277",
+      "license": "YWE489 - OR",
+      "vin_masked": "*************0765",
+      "vin_last4": "0765",
+      "vehicle": "WHITE 1998 HONDA ACCORD",
+      "towed_at_raw": "11/4/26, 7:37 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "SW St Clair Ave",
+      "reason_raw": "FH (1) FIRE HYDRANT (16.20.130C130C/PE)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "YWE489",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-11-04T07:37:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-12T21:47:27.060609+00:00",
+      "last_seen_at": "2026-12-12T21:47:27.060609+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-12T21:47:27.060609+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9924656",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9924656",
+      "tr_number": "2026-320280",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************4819",
+      "vin_last4": "4819",
+      "vehicle": "SILVER 2007 TOYOTA YARIS",
+      "towed_at_raw": "11/4/26, 7:28 AM",
+      "towed_by": "PPB",
+      "towed_from": "3847 SE 92ND AVE",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-04T07:28:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-12T21:47:27.060609+00:00",
+      "last_seen_at": "2026-12-12T21:47:27.060609+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-12T21:47:27.060609+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9924684",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9924684",
+      "tr_number": "P3854813",
+      "license": "873GVK - OR",
+      "vin_masked": "*************0258",
+      "vin_last4": "0258",
+      "vehicle": "GRAY 2010 VOLKSWAGEN JETTA",
+      "towed_at_raw": "11/4/26, 7:20 AM",
+      "towed_by": "PPI",
+      "towed_from": "8138 ne sandy",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "11237 ne marx pl, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "873GVK",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-11-04T07:20:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-12T21:47:27.060609+00:00",
+      "last_seen_at": "2026-12-12T21:47:27.060609+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-12T21:47:27.060609+00:00"
         }
       ]
     }
