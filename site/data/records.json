@@ -1,6 +1,76 @@
 {
-  "generated_at": "2026-12-12T19:51:11.244692+00:00",
+  "generated_at": "2026-12-12T20:21:07.367301+00:00",
   "records": [
+    {
+      "id": "10048998",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10048998",
+      "tr_number": "P3916165",
+      "license": "806NRH - OR",
+      "vin_masked": "*************3620",
+      "vin_last4": "3620",
+      "vehicle": "WHITE 2014 VOLKSWAGEN JETTA",
+      "towed_at_raw": "12/12/26, 12:14 PM",
+      "towed_by": "PPI",
+      "towed_from": "639 se stark st",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15038193783",
+      "tow_company": "TRI COUNTY TOWING",
+      "tow_company_address": "14330 ne whitaker way, Portland, OR",
+      "tow_company_phone": "+15038193783",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "806NRH",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-12-12T12:14:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-12T20:21:07.367301+00:00",
+      "last_seen_at": "2026-12-12T20:21:07.367301+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15038193783",
+          "observed_at": "2026-12-12T20:21:07.367301+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10048965",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10048965",
+      "tr_number": "2026-12-0961",
+      "license": "514CCB - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "SILVER TOYOTA HIGHLANDER",
+      "towed_at_raw": "12/12/26, 11:58 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "NE 122nd Ave",
+      "reason_raw": "ILPK-NPIB (59) NO PARKING IN BLOCK (16.20.205B/PE)",
+      "status": "TOW COMPLETED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "514CCB",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-12-12T11:58:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-12T20:21:07.367301+00:00",
+      "last_seen_at": "2026-12-12T20:21:07.367301+00:00",
+      "status_history": [
+        {
+          "status": "TOW COMPLETED",
+          "observed_at": "2026-12-12T20:21:07.367301+00:00"
+        }
+      ]
+    },
     {
       "id": "10048929",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10048929",
