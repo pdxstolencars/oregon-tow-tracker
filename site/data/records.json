@@ -1,6 +1,111 @@
 {
-  "generated_at": "2026-12-12T18:51:34.256951+00:00",
+  "generated_at": "2026-12-12T19:51:11.244692+00:00",
   "records": [
+    {
+      "id": "10048929",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10048929",
+      "tr_number": "2026-12-0958",
+      "license": "990NNC - OR",
+      "vin_masked": "*************2917",
+      "vin_last4": "2917",
+      "vehicle": "BLACK 2013 HONDA FIT",
+      "towed_at_raw": "12/12/26, 11:41 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "NE Grand Ave",
+      "reason_raw": "FH (1) FIRE HYDRANT (16.20.130C130C/PE)",
+      "status": "STORED",
+      "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "990NNC",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-12-12T11:41:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-12T19:51:11.244692+00:00",
+      "last_seen_at": "2026-12-12T19:51:11.244692+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-12T19:51:11.244692+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10048899",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10048899",
+      "tr_number": "2026-12-0954",
+      "license": "CJE5914 - WA",
+      "vin_masked": "*************6908",
+      "vin_last4": "6908",
+      "vehicle": "GOLD 2001 TOYOTA AVALON",
+      "towed_at_raw": "12/12/26, 11:24 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "SE 16th Ave",
+      "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+      "status": "STORED",
+      "tow_company": "Elite - 1550 NW Kearney",
+      "tow_company_address": "1550 NW Kearney St, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CJE5914",
+      "license_state": "WA",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-12-12T11:24:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-12T19:51:11.244692+00:00",
+      "last_seen_at": "2026-12-12T19:51:11.244692+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-12T19:51:11.244692+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10048891",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10048891",
+      "tr_number": "2026-12-0949",
+      "license": "D10428 - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "GREEN TOYOTA",
+      "towed_at_raw": "12/12/26, 11:20 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "374 SW Hamilton Ct",
+      "reason_raw": "FREE (88) FREE PASSAGE (16.20.120E/PE)",
+      "status": "TOW COMPLETED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "D10428",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-12-12T11:20:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-12T19:51:11.244692+00:00",
+      "last_seen_at": "2026-12-12T19:51:11.244692+00:00",
+      "status_history": [
+        {
+          "status": "TOW COMPLETED",
+          "observed_at": "2026-12-12T19:51:11.244692+00:00"
+        }
+      ]
+    },
     {
       "id": "10048819",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10048819",
