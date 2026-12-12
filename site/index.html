@@ -48,6 +48,26 @@
     .map-controls a{font-size:13px}
     #mapModeHelp{font-size:12px;color:var(--muted);margin:8px 0}
     .recovery-source{font-size:11px;letter-spacing:.3px;color:#83ccff}
+
+    /* Google Maps uses white info windows, regardless of the site's dark theme. */
+    #map .gm-style-iw,
+    #map .gm-style-iw p,
+    #map .gm-style-iw strong { color: #172437 !important; }
+    #map .gm-style-iw .gm-style-iw-d { font-size: 13px; line-height: 1.5; }
+    #map .gm-style-iw strong { font-size: 14px; font-weight: 750; }
+    #map .gm-style-iw .map-vehicle-button,
+    #map .gm-style-iw a { color: #14558e !important; text-decoration: underline; }
+    #map .gm-style-iw .map-vehicle-button:hover,
+    #map .gm-style-iw a:hover { color: #09355c !important; }
+    #map .gm-style-iw .map-vehicle-button:focus-visible,
+    #map .gm-style-iw a:focus-visible { outline: 2px solid #14558e; outline-offset: 3px; }
+    #mapLogin,#mapSession { margin:12px 0;padding:16px;border:1px solid var(--stroke);background:var(--panel);border-radius:12px; }
+    #mapLogin form { display:flex;flex-wrap:wrap;gap:12px;align-items:end; }
+    #mapLogin label { display:flex;flex-direction:column;gap:5px;flex:1 1 200px; }
+    #mapLogin input { min-height:40px;padding:8px; }
+    #mapSession { display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap; }
+    #mapLogin[hidden],#mapSession[hidden],#mapPrivate[hidden]{display:none!important}
+    .pin-edit{margin-left:10px;font-size:12px;font-weight:650}
   </style>
 </head>
 <body>
@@ -84,10 +104,17 @@
       <div><span id="countStolen">0</span><small>Stolen-related records</small><small id="stolenBreakdown">0 recovered · 0 possible</small></div>
       <div><span id="countMatches">0</span><small>Matching your filters</small></div>
     </section>
-    <nav class="tabs" aria-label="Views"><button data-tab="all" class="active">All Oregon tows</button><button data-tab="stolen">Stolen / possible stolen</button><button data-tab="map">All tow map</button><button data-tab="stolenMap">🚨 Stolen-related map</button></nav>
+    <nav class="tabs" aria-label="Views"><button data-tab="all" class="active">All Oregon tows</button><button data-tab="stolen">Stolen / possible stolen</button><button data-tab="map">🔒 All tow map</button><button data-tab="stolenMap">🔒 Stolen-related map</button></nav>
     <div id="resultsView"><div class="result-heading"><h2 id="resultTitle">Recent tow records</h2><span id="resultDescription"></span></div><div id="records" class="records"></div><div class="pager"><button id="more" class="secondary" hidden>Load more records</button></div></div>
     <div id="mapView" hidden>
       <div class="result-heading"><h2 id="mapTitle">Tow pickup locations</h2><span id="mapDescription">Maps show the reported “Towed From” location—not the storage lot or original theft location.</span></div>
+      <section id="mapLogin" hidden aria-label="Team map sign-in">
+        <h3>PDXSC team access only</h3><p>Both map views, manual recoveries, corrected locations and match reviews require an authorized team sign-in. Public tow search remains available.</p>
+        <form id="mapLoginForm"><label>Email<input id="mapEmail" type="email" autocomplete="username" required></label><label>Password<input id="mapPassword" type="password" autocomplete="current-password" required></label><button id="mapSignIn" type="submit">Sign in</button></form>
+        <p id="mapAuthStatus" role="status" aria-live="polite">Checking access…</p>
+      </section>
+      <div id="mapSession" hidden><span id="mapIdentity">Team map</span><div class="map-controls"><a href="recovery-admin.html">Manage locations &amp; recovery reviews ↗</a><button id="mapSignOut" type="button" class="secondary">Sign out</button></div></div>
+      <div id="mapPrivate" hidden>
       <div id="mapFilterPanel" hidden>
         <div class="map-filter-controls">
           <label>Recovery month<select id="mapMonth"><option value="all">All months</option><option value="1">January</option><option value="2">February</option><option value="3">March</option><option value="4">April</option><option value="5">May</option><option value="6">June</option><option value="7">July</option><option value="8">August</option><option value="9">September</option><option value="10">October</option><option value="11">November</option><option value="12">December</option></select></label>
@@ -96,8 +123,8 @@
           <label>Map view<select id="mapMode"><option value="cluster">Clustered pins</option><option value="pins">Individual pins</option><option value="density">Recovery density / heatmap</option></select></label>
           <label>Classification<select id="mapStatus"><option value="all">Confirmed + possible</option><option value="stolen_recovery">Confirmed recoveries</option><option value="possible_stolen">Possible stolen (unconfirmed)</option></select></label>
         </div>
-        <div class="map-controls"><button id="refreshManual" type="button" class="secondary">Refresh manual recoveries</button><a href="recovery-admin.html">PDXSC team sign-in ↗</a></div>
-        <p id="manualMapStatus" role="status">Checking manual recoveries…</p>
+        <div class="map-controls"><button id="refreshManual" type="button" class="secondary">Refresh team map data</button><a href="recovery-admin.html">Manage recoveries ↗</a></div>
+        <p id="manualMapStatus" role="status">Checking team recoveries…</p>
         <p id="mapModeHelp">Clusters combine nearby pins at the current zoom. Open a cluster to see all records.</p>
         <div id="mapMonthLegend" aria-label="Color code by recovery month"></div>
         <p class="legend-help">Pin color = recorded recovery month. A ? indicates possible stolen; M means manually reported (M? = possible manual). Different years reuse the same month colors; use the year filter to narrow your view.</p>
@@ -107,11 +134,12 @@
       <div id="mapUnmapped" class="map-fallback"></div>
       <div id="mapFallback" class="map-fallback"></div>
       <div class="map-export-panel">
-        <div><strong>Want these pins on your own Google map?</strong><p>Export currently filtered recoveries, labeled by source and classification, then import the CSV into Google My Maps. A Google Maps API key is not required for the export.</p></div>
+        <div><strong>Want these pins on your own Google map?</strong><p>Export currently filtered recoveries for authorized team use only. The CSV contains private team map data; do not share it publicly.</p></div>
         <button id="exportStolenCsv" type="button" class="secondary">Download stolen-related CSV</button>
-        <a href="https://www.google.com/maps/d/" target="_blank" rel="noopener noreferrer">Open Google My Maps ↗</a>
+    
       </div>
       <p id="csvStatus" class="fine" role="status" aria-live="polite"></p>
+      </div>
     </div>
     <footer>
       <div class="project-footer-credit">An independent project of <a href="https://pdxstolencars.org/" target="_blank" rel="noopener noreferrer">PDX Stolen Cars</a> · <a href="https://pdxstolencars.org/" target="_blank" rel="noopener noreferrer">pdxstolencars.org ↗</a></div>
@@ -121,7 +149,8 @@
 </div>
 <div id="detailModal" class="modal" hidden><div class="modal-backdrop" data-close="true"></div><section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="detailTitle"><div class="modal-top"><span class="eyebrow" id="detailTitle">VEHICLE TOW HISTORY</span><button id="closeDetail" class="close" aria-label="Close vehicle history">×</button></div><div id="detailContent"></div></section></div>
 <script src="config.js?v=3"></script>
-<script defer src="assets/recoveries.js?v=3"></script>
-<script defer src="assets/app.js?v=recovery-map-v3"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script defer src="assets/recoveries.js?v=4"></script>
+<script defer src="assets/app.js?v=recovery-map-v4"></script>
 </body>
 </html>

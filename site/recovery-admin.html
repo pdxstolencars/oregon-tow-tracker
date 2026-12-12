@@ -3,14 +3,15 @@
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Recovery Map Admin · PDX Stolen Cars</title>
 <meta name="robots" content="noindex,nofollow">
-<link rel="stylesheet" href="assets/recovery-admin.css">
+<link rel="stylesheet" href="assets/recovery-admin.css?v=4">
 <script src="config.js?v=3"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script defer src="assets/recoveries.js"></script>
-<script defer src="assets/recovery-admin.js"></script>
+<script defer src="assets/recoveries.js?v=4"></script>
+<script defer src="assets/tow-review.js?v=4"></script>
+<script defer src="assets/recovery-admin.js?v=4"></script>
 </head>
 <body>
-<header><div><span class="eyebrow">PDX STOLEN CARS / TEAM ONLY</span><h1>Recovery map admin</h1><p>Record recoveries that never make it into the tow archive.</p></div><a href="index.html">Back to public tracker ↗</a></header>
+<header><div><span class="eyebrow">PDX STOLEN CARS / TEAM ONLY</span><h1>Recovery map admin</h1><p>Manage private team recoveries, correct tow pins, and review stolen-car database matches.</p></div><a href="index.html">Back to tracker ↗</a></header>
 <main>
 <div id="status" role="status" aria-live="polite">Connecting…</div>
 <section id="login" class="panel" hidden>
@@ -19,7 +20,44 @@
 </section>
 <section id="workspace" hidden>
   <div class="toolbar"><span id="who"></span><div><button id="refresh" type="button" class="secondary">Refresh records</button> <button id="logout" type="button" class="secondary">Sign out</button></div></div>
-  <div class="layout">
+  <nav class="toolbar admin-nav"><a href="#towReview">Correct AutoReturn locations</a><a href="#crossReview">Stolen-car database cross-reference</a><a href="#manualEditor">Add manual recovery</a></nav>
+  <section id="towReview" class="panel review-panel">
+    <h2>Correct AutoReturn pickup / recovery locations</h2>
+    <p class="hint">Corrections are stored separately by original AutoReturn ID. Neither the scraper nor the original tow reason or archive is modified.</p>
+    <div class="grid"><label class="wide">Find an AutoReturn record<input id="towSearch" placeholder="AutoReturn ID, plate, vehicle or original address"></label></div>
+    <div id="towSearchResults" class="records"></div>
+    <form id="towOverrideForm" hidden>
+      <div class="entry"><h3 id="towSelected"></h3><p id="towOriginal"></p><p id="towEvidence"></p></div>
+      <div class="grid">
+        <label>Corrected street / intersection<input name="location" maxlength="220"></label>
+        <label>Oregon city<input name="city" maxlength="100"></label>
+        <label>Latitude<input name="latitude" type="number" step="any" min="41.8" max="46.3"></label>
+        <label>Longitude<input name="longitude" type="number" step="any" min="-124.9" max="-116.3"></label>
+        <label class="wide">Recovery classification<select name="classification"><option value="">Keep original tow classification</option><option value="possible">Possible stolen — review needed</option><option value="confirmed">Confirmed stolen recovery — independently verified</option></select></label>
+        <label class="wide">Private notes<textarea name="private_notes" rows="2" maxlength="4000"></textarea></label>
+      </div>
+      <div class="toolbar"><button type="button" class="secondary" id="towPick">Open map / position pin</button><button type="button" class="secondary" id="towPreview">Preview corrected address</button><button type="button" class="secondary" id="towClearPin">Clear pin</button></div>
+      <div id="towPicker" hidden aria-label="Corrected tow pin picker"></div><p id="towPinStatus" class="hint"></p>
+      <label class="check"><input type="checkbox" name="verified" required> I verified any corrected location and classification. A confirmed recovery requires independent identity and recovery verification.</label>
+      <div class="toolbar"><button type="submit" id="saveTowOverride">Save team map correction</button><button type="button" class="danger" id="deleteTowOverride" hidden>Remove correction</button><button type="button" class="secondary" id="closeTowOverride">Close</button></div>
+    </form>
+    <p role="status" id="towReviewStatus"></p>
+  </section>
+  <section id="crossReview" class="panel review-panel">
+    <h2>Stolen-car database cross-reference</h2>
+    <p>Search <strong>all Oregon tow reasons</strong>, including private-property impounds, against the separate private PDXSC vehicle database. Matching leads require review. The full VIN is never copied into the recovery-map database.</p>
+    <form id="crossLogin">
+      <p class="hint">Use the original stolen-car Supabase project (not this recovery-map project). Its existing owner/admin login is required. This connection stays in this tab only.</p>
+      <div class="grid"><label>Original project URL<input id="crossUrl" type="url" placeholder="https://project.supabase.co" required></label><label>Original publishable key<input id="crossKey" type="password" autocomplete="off" required placeholder="sb_publishable_…"></label>
+      <label>Original database email<input id="crossEmail" type="email" autocomplete="username" required></label><label>Password<input id="crossPassword" type="password" autocomplete="current-password" required></label></div>
+      <button type="submit">Connect private vehicle database</button>
+    </form>
+    <div id="crossTools" hidden><div class="toolbar"><button id="crossScan" type="button">Run cross-reference</button><button id="crossImport" type="button" class="secondary">Add verified alerts to team map</button><button id="crossLogout" type="button" class="secondary">Disconnect database</button></div>
+      <label>Filter candidates<input id="crossSearch" placeholder="Vehicle, plate, tow ID, evidence or reason"></label>
+      <div id="crossResults" class="records"></div><button id="crossMore" class="secondary" type="button" hidden>Show more candidates</button>
+    </div><p id="crossStatus" role="status"></p>
+  </section>
+  <div class="layout" id="manualEditor">
   <section class="panel">
     <div class="toolbar"><h2 id="formTitle">Add manual recovery</h2><button id="newRecord" class="secondary" type="button">New</button></div>
     <form id="recordForm">
@@ -27,16 +65,16 @@
         <label>Recovery date (Pacific)<input name="recovery_date" type="date" required></label>
         <label>Recovery type<select name="recovery_type"><option value="owner">Owner recovery</option><option value="community">Community recovery</option><option value="law_enforcement">Law enforcement</option><option value="other">Other</option></select></label>
         <label class="wide">Vehicle description<input name="vehicle" required maxlength="140" placeholder="2006 Ford F-250 · White"></label>
-        <label>Plate (optional, public)<input name="plate" maxlength="16" placeholder="295 EMP"></label>
+        <label>Plate (optional, team map)<input name="plate" maxlength="16" placeholder="295 EMP"></label>
         <label>Plate state<select name="plate_state" id="plateState"><option value="">—</option></select></label>
-        <label>VIN last 4 (optional, public)<input name="vin_last4" maxlength="4" placeholder="1234"></label>
+        <label>VIN last 4 (optional, team map)<input name="vin_last4" maxlength="4" placeholder="1234"></label>
         <label>Classification<select name="classification"><option value="confirmed">Confirmed recovery</option><option value="possible">Possible / not confirmed</option></select></label>
-        <label class="wide">Reported recovery location (public)<input name="location" required maxlength="220" placeholder="NE 82nd Ave &amp; NE Glisan St"></label>
+        <label class="wide">Reported recovery location (team map)<input name="location" required maxlength="220" placeholder="NE 82nd Ave &amp; NE Glisan St"></label>
         <label class="wide">Oregon city<input name="city" required maxlength="100" placeholder="Portland"></label>
       </div>
       <p class="hint">Use a public intersection or suitably generalized recovery location if the exact address could identify a victim, witness, or private residence. Do not enter a theft location here.</p>
       <div class="toolbar"><button id="openMap" type="button" class="secondary">Open pin picker</button><button id="findAddress" type="button" class="secondary">Preview address</button><button id="clearPin" type="button" class="secondary">Clear custom pin</button></div>
-      <div id="picker" hidden aria-label="Map pin picker"></div><p id="pinStatus" class="hint">No custom coordinates. The public map will geocode the reported location.</p>
+      <div id="picker" hidden aria-label="Map pin picker"></div><p id="pinStatus" class="hint">No custom coordinates. The team map will geocode the reported location.</p>
       <div class="grid">
         <label>Latitude (optional)<input name="latitude" type="number" step="any" min="41.8" max="46.3"></label>
         <label>Longitude (optional)<input name="longitude" type="number" step="any" min="-124.9" max="-116.3"></label>
@@ -46,8 +84,8 @@
       </div>
       <div id="duplicates" hidden></div>
       <label class="check"><input name="oregon" type="checkbox" required> I verified the recovery was in Oregon, and any custom coordinates represent the reported recovery spot.</label>
-      <label class="check"><input name="published" type="checkbox"> Publish on the public recovery map (otherwise save as private draft).</label>
-      <p class="hint">Before publishing, verify the report, classification, and public fields. Only store coordinates independently supplied/verified by the team; the address preview does not save Google's geocoding result.</p>
+      <label class="check"><input name="published" type="checkbox"> Publish on the signed-in team recovery map (otherwise save as private draft).</label>
+      <p class="hint">Before publishing, verify the report, classification, and team-visible fields. Only store coordinates independently supplied/verified by the team; the address preview does not save Google's geocoding result.</p>
       <button id="save" type="submit">Save recovery</button>
       <button id="cancel" class="secondary" type="button">Reset form</button>
     </form>
