@@ -99676,5 +99676,40 @@
         "observed_at": "2026-12-12T22:13:20.934848+00:00"
       }
     ]
+  },
+  "10049179": {
+    "id": "10049179",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10049179",
+    "tr_number": "2026-12-0970",
+    "license": "346QDX - OR",
+    "vin_masked": "*************4001",
+    "vin_last4": "4001",
+    "vehicle": "WHITE 2008 BUICK LUCERNE",
+    "towed_at_raw": "12/12/26, 1:58 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "3138 N Vancouver Ave",
+    "reason_raw": "XWALK (38) OVER CROSSWALK (16.20.130Q/PE)",
+    "status": "STORED",
+    "tow_company": "SPEED14333 NE Whitaker Way",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "346QDX",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-12-12T13:58:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-12T22:14:48.090911+00:00",
+    "last_seen_at": "2026-12-12T22:14:48.090911+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-12T22:14:48.090911+00:00"
+      }
+    ]
   }
 }
