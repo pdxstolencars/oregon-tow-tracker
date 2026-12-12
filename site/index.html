@@ -30,6 +30,24 @@
     .map-vehicle-button:hover{color:#c4e3ff}
     .map-vehicle-button:focus-visible{outline:2px solid #87c5ff;outline-offset:3px;border-radius:2px}
     .map-link-help{margin:7px 0 12px;font-size:13px;color:var(--muted)}
+    #mapProgress {padding:10px 2px 12px;color:#aac8e5;}
+    #mapUnmapped:empty{display:none}
+    #mapUnmapped details,#mapFallback details{margin-top:12px}
+    #mapUnmapped summary,#mapFallback summary{cursor:pointer;color:#90caff;font-weight:650;padding:9px 0}
+    #mapFilterPanel{margin:12px 0 10px;padding:14px;background:var(--panel);border:1px solid var(--stroke);border-radius:12px}
+    #mapFilterPanel[hidden]{display:none}
+    #mapFilterPanel .map-filter-controls{display:flex;flex-wrap:wrap;gap:12px 16px;align-items:flex-end}
+    #mapFilterPanel label{display:flex;flex-direction:column;gap:5px;font-size:13px;color:var(--muted)}
+    #mapFilterPanel select{min-width:138px}
+    #mapMonthLegend[hidden]{display:none} #mapMonthLegend{display:flex;flex-wrap:wrap;gap:8px 13px;margin-top:14px;font-size:12px;color:var(--muted)}
+    #mapMonthLegend .legend-month{display:inline-flex;align-items:center;gap:5px}
+    #mapMonthLegend .legend-dot{display:inline-block;width:11px;height:11px;border-radius:50%;border:1px solid rgba(255,255,255,.4)}
+    #mapFilterPanel .legend-help{margin:10px 0 0;font-size:12px;color:var(--muted)}
+    #manualMapStatus{margin:8px 0;color:var(--muted);font-size:13px}
+    .map-controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}
+    .map-controls a{font-size:13px}
+    #mapModeHelp{font-size:12px;color:var(--muted);margin:8px 0}
+    .recovery-source{font-size:11px;letter-spacing:.3px;color:#83ccff}
   </style>
 </head>
 <body>
@@ -70,10 +88,26 @@
     <div id="resultsView"><div class="result-heading"><h2 id="resultTitle">Recent tow records</h2><span id="resultDescription"></span></div><div id="records" class="records"></div><div class="pager"><button id="more" class="secondary" hidden>Load more records</button></div></div>
     <div id="mapView" hidden>
       <div class="result-heading"><h2 id="mapTitle">Tow pickup locations</h2><span id="mapDescription">Maps show the reported “Towed From” location—not the storage lot or original theft location.</span></div>
+      <div id="mapFilterPanel" hidden>
+        <div class="map-filter-controls">
+          <label>Recovery month<select id="mapMonth"><option value="all">All months</option><option value="1">January</option><option value="2">February</option><option value="3">March</option><option value="4">April</option><option value="5">May</option><option value="6">June</option><option value="7">July</option><option value="8">August</option><option value="9">September</option><option value="10">October</option><option value="11">November</option><option value="12">December</option></select></label>
+          <label>Recovery year<select id="mapYear"><option value="all">All years</option></select></label>
+          <label>Source<select id="mapSource"><option value="all">All recovery sources</option><option value="autoreturn">AutoReturn only</option><option value="manual">Manual recoveries only</option></select></label>
+          <label>Map view<select id="mapMode"><option value="cluster">Clustered pins</option><option value="pins">Individual pins</option><option value="density">Recovery density / heatmap</option></select></label>
+          <label>Classification<select id="mapStatus"><option value="all">Confirmed + possible</option><option value="stolen_recovery">Confirmed recoveries</option><option value="possible_stolen">Possible stolen (unconfirmed)</option></select></label>
+        </div>
+        <div class="map-controls"><button id="refreshManual" type="button" class="secondary">Refresh manual recoveries</button><a href="recovery-admin.html">PDXSC team sign-in ↗</a></div>
+        <p id="manualMapStatus" role="status">Checking manual recoveries…</p>
+        <p id="mapModeHelp">Clusters combine nearby pins at the current zoom. Open a cluster to see all records.</p>
+        <div id="mapMonthLegend" aria-label="Color code by recovery month"></div>
+        <p class="legend-help">Pin color = recorded recovery month. A ? indicates possible stolen; M means manually reported (M? = possible manual). Different years reuse the same month colors; use the year filter to narrow your view.</p>
+      </div>
+      <p id="mapProgress" class="fine" role="status" aria-live="polite"></p>
       <div id="map" class="map-frame" aria-label="Map of reported tow pickup locations"></div>
+      <div id="mapUnmapped" class="map-fallback"></div>
       <div id="mapFallback" class="map-fallback"></div>
       <div class="map-export-panel">
-        <div><strong>Want these pins on your own Google map?</strong><p>Export recovered and possible-stolen pickup locations, clearly labeled, then import the CSV into Google My Maps. A Google Maps API key is not required for the export.</p></div>
+        <div><strong>Want these pins on your own Google map?</strong><p>Export currently filtered recoveries, labeled by source and classification, then import the CSV into Google My Maps. A Google Maps API key is not required for the export.</p></div>
         <button id="exportStolenCsv" type="button" class="secondary">Download stolen-related CSV</button>
         <a href="https://www.google.com/maps/d/" target="_blank" rel="noopener noreferrer">Open Google My Maps ↗</a>
       </div>
@@ -81,11 +115,13 @@
     </div>
     <footer>
       <div class="project-footer-credit">An independent project of <a href="https://pdxstolencars.org/" target="_blank" rel="noopener noreferrer">PDX Stolen Cars</a> · <a href="https://pdxstolencars.org/" target="_blank" rel="noopener noreferrer">pdxstolencars.org ↗</a></div>
-      <p class="project-footer-note">Not affiliated with AutoReturn, police, or towing agencies. “Possible stolen” indicates suspected theft only, not a confirmed recovery. A tow record is not proof of theft, ownership, or criminal conduct. Not every recovered vehicle appears in AutoReturn. <span id="updated"></span></p>
+      <p class="project-footer-note">Not affiliated with AutoReturn, police, or towing agencies. “Possible stolen” indicates suspected theft only, not a confirmed recovery. A tow record is not proof of theft, ownership, or criminal conduct. Not every recovered vehicle appears in AutoReturn. Manual recoveries are reported by the PDXSC team; counts reflect reported events, not total thefts or crime rates. <span id="updated"></span></p>
     </footer>
   </main>
 </div>
 <div id="detailModal" class="modal" hidden><div class="modal-backdrop" data-close="true"></div><section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="detailTitle"><div class="modal-top"><span class="eyebrow" id="detailTitle">VEHICLE TOW HISTORY</span><button id="closeDetail" class="close" aria-label="Close vehicle history">×</button></div><div id="detailContent"></div></section></div>
-<script src="config.js"></script><script src="assets/app.js?v=evidence-filter-20261129" defer></script>
+<script src="config.js"></script>
+<script defer src="assets/recoveries.js?v=3"></script>
+<script defer src="assets/app.js?v=recovery-map-v3"></script>
 </body>
 </html>
