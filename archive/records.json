@@ -99081,5 +99081,145 @@
         "observed_at": "2026-12-12T21:50:52.256274+00:00"
       }
     ]
+  },
+  "9924379": {
+    "id": "9924379",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9924379",
+    "tr_number": "2026-320217",
+    "license": "M4BMW - OR",
+    "vin_masked": "*************7718",
+    "vin_last4": "7718",
+    "vehicle": "ORANGE 2015 BMW M4",
+    "towed_at_raw": "11/4/26, 4:44 AM",
+    "towed_by": "PPB",
+    "towed_from": "S PORTER ST / S MOODY AVE",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "M4BMW",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-11-04T04:44:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-12T22:01:00.585661+00:00",
+    "last_seen_at": "2026-12-12T22:01:00.585661+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-12T22:01:00.585661+00:00"
+      }
+    ]
+  },
+  "9924278": {
+    "id": "9924278",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9924278",
+    "tr_number": "2026-51411",
+    "license": "225BEY - OR",
+    "vin_masked": "*************7346",
+    "vin_last4": "7346",
+    "vehicle": "SILVER 2004 DODGE NEON",
+    "towed_at_raw": "11/4/26, 3:45 AM",
+    "towed_by": "MCSO",
+    "towed_from": "SE STARK ST / SE 190TH AVE",
+    "reason_raw": "MCSO-DWS/INS DWS/INSURANCE",
+    "status": "RELEASED",
+    "tow_company": "NWNTR-10721 NE Simpson St",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "225BEY",
+    "license_state": "OR",
+    "agency": "MCSO",
+    "reason_category": "other",
+    "towed_at": "2026-11-04T03:45:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-12T22:01:00.585661+00:00",
+    "last_seen_at": "2026-12-12T22:01:00.585661+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-12T22:01:00.585661+00:00"
+      }
+    ]
+  },
+  "9924246": {
+    "id": "9924246",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9924246",
+    "tr_number": "2026-320188",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************7405",
+    "vin_last4": "7405",
+    "vehicle": "RED 2001 JEEP GRAND CHER",
+    "towed_at_raw": "11/4/26, 3:21 AM",
+    "towed_by": "PPB",
+    "towed_from": "E BURNSIDE ST / NE 99TH AVE",
+    "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+    "status": "RELEASED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-11-04T03:21:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-12T22:01:00.585661+00:00",
+    "last_seen_at": "2026-12-12T22:01:00.585661+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-12T22:01:00.585661+00:00"
+      }
+    ]
+  },
+  "9924145": {
+    "id": "9924145",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9924145",
+    "tr_number": "2026-320182",
+    "license": "B66063X - WA",
+    "vin_masked": "*************6964",
+    "vin_last4": "6964",
+    "vehicle": "GRAY 2006 FORD F150",
+    "towed_at_raw": "11/4/26, 2:27 AM",
+    "towed_by": "PPB",
+    "towed_from": "NW 3rd Ave",
+    "reason_raw": "NPA (PPB) NO PARKING ANYTIME (16.20.210/PPB)",
+    "status": "RELEASED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "B66063X",
+    "license_state": "WA",
+    "agency": "PPB",
+    "reason_category": "parking",
+    "towed_at": "2026-11-04T02:27:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-12T22:01:00.585661+00:00",
+    "last_seen_at": "2026-12-12T22:01:00.585661+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-12T22:01:00.585661+00:00"
+      }
+    ]
   }
 }
