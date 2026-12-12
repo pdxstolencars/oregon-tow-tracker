@@ -64,7 +64,13 @@
     #mapLogin,#mapSession { margin:12px 0;padding:16px;border:1px solid var(--stroke);background:var(--panel);border-radius:12px; }
     #mapLogin form { display:flex;flex-wrap:wrap;gap:12px;align-items:end; }
     #mapLogin label { display:flex;flex-direction:column;gap:5px;flex:1 1 200px; }
-    #mapLogin input { min-height:40px;padding:8px; }
+    #mapLogin input { display:block;box-sizing:border-box;width:100%;min-height:44px;padding:10px 12px;border:1px solid #52677e;border-radius:8px;background:#0f1b29;color:#f1f6fc;font:inherit; }
+    #mapLogin input:focus { border-color:#87c5ff;outline:2px solid #87c5ff;outline-offset:2px; }
+    #mapLogin input::placeholder { color:#90a5bc; }
+    #mapSignIn { min-height:44px;padding:10px 20px;border:1px solid #629ce0;border-radius:8px;background:#2863a4;color:#fff;font:inherit;font-weight:700;cursor:pointer; }
+    #mapSignIn:hover { background:#3478bf; }
+    #mapSignIn:disabled { opacity:.6;cursor:wait; }
+    #mapSignIn:focus-visible { outline:2px solid #87c5ff;outline-offset:2px; }
     #mapSession { display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap; }
     #mapLogin[hidden],#mapSession[hidden],#mapPrivate[hidden]{display:none!important}
     .pin-edit{margin-left:10px;font-size:12px;font-weight:650}
@@ -110,7 +116,7 @@
       <div class="result-heading"><h2 id="mapTitle">Tow pickup locations</h2><span id="mapDescription">Maps show the reported “Towed From” location—not the storage lot or original theft location.</span></div>
       <section id="mapLogin" hidden aria-label="Team map sign-in">
         <h3>PDXSC team access only</h3><p>Both map views, manual recoveries, corrected locations and match reviews require an authorized team sign-in. Public tow search remains available.</p>
-        <form id="mapLoginForm"><label>Email<input id="mapEmail" type="email" autocomplete="username" required></label><label>Password<input id="mapPassword" type="password" autocomplete="current-password" required></label><button id="mapSignIn" type="submit">Sign in</button></form>
+        <form id="mapLoginForm"><label>Email<input id="mapEmail" placeholder="Email address" type="email" autocomplete="username" required></label><label>Password<input id="mapPassword" placeholder="Password" type="password" autocomplete="current-password" required></label><button id="mapSignIn" type="submit">Sign in</button></form>
         <p id="mapAuthStatus" role="status" aria-live="polite">Checking access…</p>
       </section>
       <div id="mapSession" hidden><span id="mapIdentity">Team map</span><div class="map-controls"><a href="recovery-admin.html">Manage locations &amp; recovery reviews ↗</a><button id="mapSignOut" type="button" class="secondary">Sign out</button></div></div>
