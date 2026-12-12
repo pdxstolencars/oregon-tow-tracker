@@ -224,15 +224,33 @@
   // A new website visitor may still incur geocoding charges. See Google Maps terms.
   const GEO_CACHE_KEY = 'pdx-stolen-recovery-geocodes-v2-public-only';
   const GEO_CACHE_MS = 28 * 24 * 60 * 60 * 1000;
+  // Only public archive coordinates may be stored persistently. Team-derived
+  // coordinates and unsuccessful-attempt timestamps live in this signed-in page only.
+  const teamGeoMemory = new Map(), recentLookupAttempts = new Map();
+  const RETRY_MS = 15 * 60 * 1000;
   const sleep = ms => new Promise(done => window.setTimeout(done, ms));
+  function freshPoint(item) {
+    const age = Date.now() - item?.time;
+    return age >= 0 && age < GEO_CACHE_MS && validOregonPoint(item);
+  }
+  function clearTeamGeoMemory() {
+    teamGeoMemory.clear(); recentLookupAttempts.clear();
+  }
+  function geocodeOnce(geocoder, query) {
+    return new Promise(resolve => {
+      const timer=window.setTimeout(()=>resolve({results:[],status:'TIMEOUT'}),12000);
+      const finish=(results,status)=>{window.clearTimeout(timer);resolve({results,status});};
+      try {
+        geocoder.geocode({address:query,region:'US',componentRestrictions:{country:'US'}},finish);
+      } catch (_) { finish([],'ERROR'); }
+    });
+  }
   function loadGeoCache() {
     try {
       const entries = JSON.parse(localStorage.getItem(GEO_CACHE_KEY) || '{}');
-      const now = Date.now();
-      const clean = {};
+      const clean = Object.create(null);
       for (const [query, item] of Object.entries(entries)) {
-        if (item && now - item.time >= 0 && now - item.time < GEO_CACHE_MS &&
-            validOregonPoint(item)) clean[query] = item;
+        if (freshPoint(item)) clean[query] = {lat:Number(item.lat),lng:Number(item.lng),time:item.time};
       }
       localStorage.setItem(GEO_CACHE_KEY, JSON.stringify(clean));
       return clean;
@@ -398,47 +416,70 @@
         groups.get(key).records.push(r);
       }
     }
-    visualize();
     let done = 0, unmapped = missingLocation, failed = false;
-    const total = groups.size;
+    const total = groups.size, pending = [];
+    // First pass: place ALL cached coordinates and verified custom pins immediately.
+    // Never delay cached hits. Private addresses stay in memory for the current login.
     for (const [key, entry] of groups) {
-      if (state.mapGeneration !== generation || state.tab !== mapType) return;
       const cacheable=entry.records.every(r=>!isManual(r)&&!r.location_corrected&&!r.linked_manual_id);
-      let point = cacheable ? cache[key] : null;
-      if (!point || !validOregonPoint(point)) {
-        const response = await new Promise(resolve => {
-          try {
-            geocoder.geocode({address:entry.query,region:'US',componentRestrictions:{country:'US'}},
-              (results,status)=>resolve({results,status}));
-          } catch (_) { resolve({results:[],status:'ERROR'}); }
-        });
-        if (state.mapGeneration !== generation || state.tab !== mapType) return;
-        if (response.status === 'OVER_QUERY_LIMIT' || response.status === 'REQUEST_DENIED') {
-          failed = true; unmapped += entry.records.length;
-          break; // Stop; no retries against a quota or access restriction.
-        }
-        const first = response.results?.[0];
-        const statePart = first?.address_components?.find(x=>x.types?.includes('administrative_area_level_1'));
-        const inOregon = statePart?.short_name === 'OR' || statePart?.long_name === 'Oregon';
-        if (response.status === 'OK' && first && inOregon && !first.partial_match && first.types?.some(t=>['street_address','intersection','premise','subpremise','establishment','point_of_interest','route'].includes(t))) {
-          const coords = first.geometry?.location;
-          const proposed = {lat:typeof coords?.lat==='function'?coords.lat():coords?.lat,
-            lng:typeof coords?.lng==='function'?coords.lng():coords?.lng,time:Date.now()};
-          if (validOregonPoint(proposed)) { point = proposed; if(cacheable){cache[key]=proposed; saveGeoCache(cache);} }
+      const point = cacheable ? cache[key] : teamGeoMemory.get(key);
+      const attemptKey = (cacheable?'public:':'team:')+key;
+      if(freshPoint(point)) {
+        entry.records.forEach(r=>addPin(point,r)); done++;
+      } else if(Date.now()-(recentLookupAttempts.get(attemptKey)??-Infinity)<RETRY_MS) {
+        unmapped+=entry.records.length; done++;
+      } else {
+        pending.push({key,entry,cacheable,attemptKey});
+      }
+    }
+    function fitPoints(){
+      if(points.length===1){map.setCenter(points[0].point);map.setZoom(12);}
+      else if(points.length>1){if(points.every(p=>p.point.lat===points[0].point.lat&&p.point.lng===points[0].point.lng)){map.setCenter(points[0].point);map.setZoom(14);}else map.fitBounds(bounds);}
+    }
+    const reportProgress = () => mapProgress(`${pinCount.toLocaleString()} pin(s) placed · ${done}/${total} pickup address(es) checked${unmapped?' · '+unmapped+' without reliable coordinates':''}`);
+    if(points.length)fitPoints();
+    visualize();reportProgress();
+    if(mode!=='pins'){zoomListener=map.addListener('zoom_changed',visualize);projectionListener=map.addListener('projection_changed',visualize);}
+    // Second pass: contact Google only for new/expired addresses.
+    // Pace actual network calls, not the cached addresses, and never guess coordinates.
+    for (let i=0;i<pending.length;i++) {
+      const {key,entry,cacheable,attemptKey}=pending[i];
+      if (state.mapGeneration !== generation || state.tab !== mapType) return;
+      if (i>0) await sleep(350);
+      if (state.mapGeneration !== generation || state.tab !== mapType) return;
+      const response = await geocodeOnce(geocoder,entry.query);
+      if (state.mapGeneration !== generation || state.tab !== mapType) return;
+      if (response.status === 'OVER_QUERY_LIMIT' || response.status === 'REQUEST_DENIED') {
+        failed = true; unmapped += entry.records.length;
+        break; // Stop; no retries against a quota or access restriction.
+      }
+      let point=null;
+      const first = response.results?.[0];
+      const statePart = first?.address_components?.find(x=>x.types?.includes('administrative_area_level_1'));
+      const inOregon = statePart?.short_name === 'OR' || statePart?.long_name === 'Oregon';
+      if (response.status === 'OK' && first && inOregon && !first.partial_match && first.types?.some(t=>['street_address','intersection','premise','subpremise','establishment','point_of_interest','route'].includes(t))) {
+        const coords = first.geometry?.location;
+        const proposed = {lat:typeof coords?.lat==='function'?coords.lat():coords?.lat,
+          lng:typeof coords?.lng==='function'?coords.lng():coords?.lng,time:Date.now()};
+        if (validOregonPoint(proposed)) {
+          point=proposed;
+          if(cacheable){cache[key]=proposed;saveGeoCache(cache);}
+          else teamGeoMemory.set(key,proposed);
         }
       }
-      if (point && validOregonPoint(point)) entry.records.forEach(r=>addPin(point,r));
-      else unmapped += entry.records.length;
-      done++;
-      mapProgress(`${pinCount.toLocaleString()} pin(s) placed · ${done}/${total} pickup address(es) checked${unmapped?' · '+unmapped+' without reliable coordinates':''}`);
-      if (done%15===0) visualize();
-      if (done < total) await sleep(350); // Pace geocoding; no parallel request burst.
+      if(point)entry.records.forEach(r=>addPin(point,r));
+      else {
+        unmapped+=entry.records.length;
+        // Short-lived local retry cooldown for completed attempts, not stored Google content.
+        // Do not suppress temporary network/quota/timeout errors.
+        if(response.status==='OK'||response.status==='ZERO_RESULTS')recentLookupAttempts.set(attemptKey,Date.now());
+      }
+      done++;reportProgress();
+      if (i%5===0) visualize();
     }
     if (state.mapGeneration !== generation || state.tab !== mapType) return;
-    if(points.length===1){map.setCenter(points[0].point);map.setZoom(12);}
-    else if(points.length>1){if(points.every(p=>p.point.lat===points[0].point.lat&&p.point.lng===points[0].point.lng)){map.setCenter(points[0].point);map.setZoom(14);}else map.fitBounds(bounds);}
+    if(pending.length)fitPoints();
     visualize();
-    if(mode!=='pins'){zoomListener=map.addListener('zoom_changed',visualize);projectionListener=map.addListener('projection_changed',visualize);}
     const notPinned = candidates.filter(r=>!plotted.has(String(r.id)));
     const missingList = notPinned.map(r=>`<div class="map-link-row"><button type="button" class="map-vehicle-button" data-history="${html(r.id)}">${html(r.vehicle || 'Unknown vehicle')}</button> · ${html(r.towed_from || 'Pickup location not provided')} ${editLink(r)}</div>`).join('');
     $('mapUnmapped').innerHTML = notPinned.length ?
@@ -520,7 +561,7 @@
     $('mapMonthLegend').hidden=mode==='density';
   }
   function lockMap(message='Sign in with your authorized recovery-map account.') {
-    state.authEpoch++;state.mapReady=false;state.mapUser=null;state.manual=[];state.overrides=[];
+    state.authEpoch++;state.mapReady=false;state.mapUser=null;state.manual=[];state.overrides=[];clearTeamGeoMemory();
     state.mapGeneration++;if(state.mapCleanup){state.mapCleanup();state.mapCleanup=null;}
     for(const id of ['map','mapUnmapped','mapFallback','mapProgress','csvStatus']) $(id).innerHTML='';
     $('detailContent').innerHTML='';closeHistory();
@@ -548,6 +589,9 @@
         recovery.rowsFrom(db,recovery.OVERRIDES,'tow_id,location,city,latitude,longitude,classification,reviewed_source','tow_id')
       ]);
       if(epoch!==state.authEpoch)return;
+      if(state.mapUser!==user.id)clearTeamGeoMemory();
+      // An explicit refresh may retry unresolved addresses while keeping valid cached pins.
+      if(force)recentLookupAttempts.clear();
       state.manual=manual.filter(r=>r.published===true).map(recovery.toRecord);
       state.overrides=overrides;state.mapReady=true;state.mapUser=user.id;
       $('mapIdentity').textContent='Team map · '+(user.email||'authorized user');
@@ -591,6 +635,8 @@
     populateMapYears();monthLegend();updateMapHelp();render();
     // Remove V3's mixed public/private browser geocode cache on upgrade.
     try{localStorage.removeItem('pdx-stolen-recovery-geocodes-v1');}catch(_){}
+    loadGeoCache(); // Purge expired coordinates even when the user only visits the public search.
+    window.setInterval?.(loadGeoCache,60*60*1000);
     window.addEventListener('focus',()=>{if(isMapTab())void ensureMapAccess();});
     window.setInterval?.(()=>{if(isMapTab()&&state.mapReady)void ensureMapAccess();},60000);
   }
