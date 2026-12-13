@@ -103981,5 +103981,75 @@
         "observed_at": "2026-12-13T18:38:00.386032+00:00"
       }
     ]
+  },
+  "9919668": {
+    "id": "9919668",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9919668",
+    "tr_number": "2026-11-0172",
+    "license": "682QDE - OR",
+    "vin_masked": "*************3811",
+    "vin_last4": "3811",
+    "vehicle": "BLUE 2021 KIA FORTE",
+    "towed_at_raw": "11/2/26, 7:38 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "SW Green Ave",
+    "reason_raw": "NPA (35) NO PARKING ANYTIME (16.20.210/PE)",
+    "status": "RELEASED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "682QDE",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "parking",
+    "towed_at": "2026-11-02T19:38:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-13T18:46:07.534094+00:00",
+    "last_seen_at": "2026-12-13T18:46:07.534094+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-13T18:46:07.534094+00:00"
+      }
+    ]
+  },
+  "9919548": {
+    "id": "9919548",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9919548",
+    "tr_number": "2026-11-0170",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************5003",
+    "vin_last4": "5003",
+    "vehicle": "WHITE 2024 VOLKSWAGEN TIGUAN",
+    "towed_at_raw": "11/2/26, 6:49 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "SW 3rd Ave",
+    "reason_raw": "NO-VIN-OR-PLATE NO VIN/No Plate (16.30.220.F)",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-11-02T18:49:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-13T18:46:07.534094+00:00",
+    "last_seen_at": "2026-12-13T18:46:07.534094+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-13T18:46:07.534094+00:00"
+      }
+    ]
   }
 }
