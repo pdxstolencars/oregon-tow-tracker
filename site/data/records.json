@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T22:43:33.836831+00:00",
+  "generated_at": "2026-12-13T22:54:25.338537+00:00",
   "records": [
     {
       "id": "10052149",
@@ -107726,6 +107726,181 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-13T22:43:33.836831+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9915621",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9915621",
+      "tr_number": "2026-317727",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************0043",
+      "vin_last4": "0043",
+      "vehicle": "BLACK 2018 SUZUKI GSX-R750",
+      "towed_at_raw": "11/1/26, 1:16 PM",
+      "towed_by": "PPB",
+      "towed_from": "NB I205 FWY TO / EXIT 24A & NE AIRPORT WAY WB",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-01T13:16:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-13T22:54:25.338537+00:00",
+      "last_seen_at": "2026-12-13T22:54:25.338537+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-13T22:54:25.338537+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9915613",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9915613",
+      "tr_number": "2026-11-0017",
+      "license": "411JSQ - OR",
+      "vin_masked": "*************7613",
+      "vin_last4": "7613",
+      "vehicle": "WHITE 2015 SUBARU OUTBACK",
+      "towed_at_raw": "11/1/26, 1:11 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "6521 S Corbett Ave",
+      "reason_raw": "FREE (88) FREE PASSAGE (16.20.120E/PE)",
+      "status": "RELEASED",
+      "tow_company": "Sergeant's Towing Corporation",
+      "tow_company_address": "480 SE Market St, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "411JSQ",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-11-01T13:11:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-13T22:54:25.338537+00:00",
+      "last_seen_at": "2026-12-13T22:54:25.338537+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-13T22:54:25.338537+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9915494",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9915494",
+      "tr_number": "2026-11-0024",
+      "license": "919RCX - OR",
+      "vin_masked": "*************2740",
+      "vin_last4": "2740",
+      "vehicle": "BROWN 2015 KIA CADENZA",
+      "towed_at_raw": "11/1/26, 12:02 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "588 SW Mill St",
+      "reason_raw": "EDGE (20) EDGE LINE (16.20.120F/PE)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "919RCX",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-11-01T12:02:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-13T22:54:25.338537+00:00",
+      "last_seen_at": "2026-12-13T22:54:25.338537+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-13T22:54:25.338537+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9915428",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9915428",
+      "tr_number": "2026-01-0014",
+      "license": "CXJ2803 - WA",
+      "vin_masked": "*************3784",
+      "vin_last4": "3784",
+      "vehicle": "BLACK 2016 NISSAN ALTIMA",
+      "towed_at_raw": "11/1/26, 11:23 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "SW 3rd Ave",
+      "reason_raw": "FH (1) FIRE HYDRANT (16.20.130C130C/PE)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CXJ2803",
+      "license_state": "WA",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-11-01T11:23:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-13T22:54:25.338537+00:00",
+      "last_seen_at": "2026-12-13T22:54:25.338537+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-13T22:54:25.338537+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9915395",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9915395",
+      "tr_number": "2026-11-0009",
+      "license": "F0A8CW - AZ",
+      "vin_masked": "*************8794",
+      "vin_last4": "8794",
+      "vehicle": "YELLOW 2015 TOYOTA PRIUS",
+      "towed_at_raw": "11/1/26, 11:00 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "1297 SE Ankeny St",
+      "reason_raw": "ILPK-HR (23) HANDICAP RAMP (16.20.130D/PE)",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "F0A8CW",
+      "license_state": "AZ",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-11-01T11:00:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-13T22:54:25.338537+00:00",
+      "last_seen_at": "2026-12-13T22:54:25.338537+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-13T22:54:25.338537+00:00"
         }
       ]
     }
