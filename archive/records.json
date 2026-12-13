@@ -103841,5 +103841,145 @@
         "observed_at": "2026-12-13T18:26:37.117729+00:00"
       }
     ]
+  },
+  "9919989": {
+    "id": "9919989",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9919989",
+    "tr_number": "P3852165",
+    "license": "CHC0263 - WA",
+    "vin_masked": "*************1944",
+    "vin_last4": "1944",
+    "vehicle": "WHITE 2013 KIA OPTIMA",
+    "towed_at_raw": "11/2/26, 9:48 PM",
+    "towed_by": "PPI",
+    "towed_from": "9924 ne Halsey",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15032811948",
+    "tow_company": "SERGEANTS TOWING INC",
+    "tow_company_address": "1625 NW RALEIGH ST, PORTLAND-, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CHC0263",
+    "license_state": "WA",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-11-02T21:48:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-13T18:38:00.386032+00:00",
+    "last_seen_at": "2026-12-13T18:38:00.386032+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15032811948",
+        "observed_at": "2026-12-13T18:38:00.386032+00:00"
+      }
+    ]
+  },
+  "9919894": {
+    "id": "9919894",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9919894",
+    "tr_number": "2026-319028",
+    "license": "710CWK - OR",
+    "vin_masked": "*************7574",
+    "vin_last4": "7574",
+    "vehicle": "GOLD 2003 MERCEDES E CLASS",
+    "towed_at_raw": "11/2/26, 9:13 PM",
+    "towed_by": "PPB",
+    "towed_from": "529 SW 4TH AVE",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "SOLD",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "710CWK",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-11-02T21:13:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-13T18:38:00.386032+00:00",
+    "last_seen_at": "2026-12-13T18:38:00.386032+00:00",
+    "status_history": [
+      {
+        "status": "SOLD",
+        "observed_at": "2026-12-13T18:38:00.386032+00:00"
+      }
+    ]
+  },
+  "9919768": {
+    "id": "9919768",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9919768",
+    "tr_number": "P3852019",
+    "license": "224KVQ - OR",
+    "vin_masked": "*************4956",
+    "vin_last4": "4956",
+    "vehicle": "RED 2013 TOYOTA HIGHLANDER",
+    "towed_at_raw": "11/2/26, 8:18 PM",
+    "towed_by": "PPI",
+    "towed_from": "12923 Se Foster Rd",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15034548300",
+    "tow_company": "EXECUTIVE TOWING",
+    "tow_company_address": "14330 Ne Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15034548300",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "224KVQ",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-11-02T20:18:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-13T18:38:00.386032+00:00",
+    "last_seen_at": "2026-12-13T18:38:00.386032+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15034548300",
+        "observed_at": "2026-12-13T18:38:00.386032+00:00"
+      }
+    ]
+  },
+  "9919762": {
+    "id": "9919762",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9919762",
+    "tr_number": "2026-11-0174",
+    "license": "CB93070 - OR",
+    "vin_masked": "*************9097",
+    "vin_last4": "9097",
+    "vehicle": "GRAY 2004 SUBARU FORESTER",
+    "towed_at_raw": "11/2/26, 8:17 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "3702 NE Cleveland Ave",
+    "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+    "status": "RELEASED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CB93070",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-11-02T20:17:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-13T18:38:00.386032+00:00",
+    "last_seen_at": "2026-12-13T18:38:00.386032+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-13T18:38:00.386032+00:00"
+      }
+    ]
   }
 }
