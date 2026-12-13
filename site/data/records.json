@@ -1,6 +1,111 @@
 {
-  "generated_at": "2026-12-13T16:08:45.809462+00:00",
+  "generated_at": "2026-12-13T16:13:36.054676+00:00",
   "records": [
+    {
+      "id": "10050299",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10050299",
+      "tr_number": "P3916699",
+      "license": "684QUU - OR",
+      "vin_masked": "*************7981",
+      "vin_last4": "7981",
+      "vehicle": "BLACK 2020 KIA OPTIMA",
+      "towed_at_raw": "12/12/26, 10:03 PM",
+      "towed_by": "PPI",
+      "towed_from": "425 NE Hassalo",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15022811948",
+      "tow_company": "SERGEANTS",
+      "tow_company_address": "1625 NW Raleigh St, Portland, OR",
+      "tow_company_phone": "+15022811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "684QUU",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-12-12T22:03:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-13T16:13:36.054676+00:00",
+      "last_seen_at": "2026-12-13T16:13:36.054676+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15022811948",
+          "observed_at": "2026-12-13T16:13:36.054676+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10050169",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10050169",
+      "tr_number": "2026-12-1021",
+      "license": "146NBX - OR",
+      "vin_masked": "*************9284",
+      "vin_last4": "9284",
+      "vehicle": "SILVER 2012 TOYOTA PRIUS",
+      "towed_at_raw": "12/12/26, 9:19 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "1100 SW Harvey Milk St",
+      "reason_raw": "TA (68) NO STOPPING OR PARKING (16.20.213/PE)",
+      "status": "STORED",
+      "tow_company": "SGTTC-1625 NW Raleigh St",
+      "tow_company_address": "1625 NW Raleigh St, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "146NBX",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-12-12T21:19:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-13T16:13:36.054676+00:00",
+      "last_seen_at": "2026-12-13T16:13:36.054676+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-13T16:13:36.054676+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10050181",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10050181",
+      "tr_number": "P3916635",
+      "license": "536PFT - OR",
+      "vin_masked": "*************5689",
+      "vin_last4": "5689",
+      "vehicle": "SILVER 1997 FORD RANGER",
+      "towed_at_raw": "12/12/26, 8:22 PM",
+      "towed_by": "PPI",
+      "towed_from": "10280 ne cascades pkwy",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032811948",
+      "tow_company": "SERGEANTS TOWING INC",
+      "tow_company_address": "1625 NW RALEIGH ST, PORTLAND-, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "536PFT",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-12-12T20:22:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-13T16:13:36.054676+00:00",
+      "last_seen_at": "2026-12-13T16:13:36.054676+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032811948",
+          "observed_at": "2026-12-13T16:13:36.054676+00:00"
+        }
+      ]
+    },
     {
       "id": "10049990",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10049990",
