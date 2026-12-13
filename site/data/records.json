@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T22:38:17.052867+00:00",
+  "generated_at": "2026-12-13T22:43:33.836831+00:00",
   "records": [
     {
       "id": "10052149",
@@ -107446,6 +107446,286 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-13T22:38:17.052867+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9916032",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9916032",
+      "tr_number": "2026-11-0054",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************9519",
+      "vin_last4": "9519",
+      "vehicle": "BLACK 2016 JEEP WRANGLER",
+      "towed_at_raw": "11/1/26, 5:10 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "3425 N Michigan Ave",
+      "reason_raw": "NPA (35) NO PARKING ANYTIME (16.20.210/PE)",
+      "status": "Please call",
+      "tow_company": "",
+      "tow_company_address": "15679 se 135th ave, null, OR",
+      "tow_company_phone": "",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-11-01T17:10:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-13T22:43:33.836831+00:00",
+      "last_seen_at": "2026-12-13T22:43:33.836831+00:00",
+      "status_history": [
+        {
+          "status": "Please call",
+          "observed_at": "2026-12-13T22:43:33.836831+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9916003",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9916003",
+      "tr_number": "2026-11-0047",
+      "license": "CCS3018 - WA",
+      "vin_masked": "*************8696",
+      "vin_last4": "8696",
+      "vehicle": "GRAY 2017 FORD FOCUS",
+      "towed_at_raw": "11/1/26, 4:54 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "1930 SW Morrison St",
+      "reason_raw": "RES (50) RESERVED ZONE (16.20.280B/PE)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CCS3018",
+      "license_state": "WA",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-11-01T16:54:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-13T22:43:33.836831+00:00",
+      "last_seen_at": "2026-12-13T22:43:33.836831+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-13T22:43:33.836831+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9915968",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9915968",
+      "tr_number": "2026-317813",
+      "license": "913RGD - OR",
+      "vin_masked": "*************2923",
+      "vin_last4": "2923",
+      "vehicle": "GRAY 2012 JEEP WRANGLER",
+      "towed_at_raw": "11/1/26, 4:31 PM",
+      "towed_by": "PPB",
+      "towed_from": "NB I5 FWY SO / EXIT 295 & SW TAYLORS FERRY RD",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "913RGD",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-01T16:31:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-13T22:43:33.836831+00:00",
+      "last_seen_at": "2026-12-13T22:43:33.836831+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-13T22:43:33.836831+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9915946",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9915946",
+      "tr_number": "2026-11-0047",
+      "license": "CA88153 - OR",
+      "vin_masked": "*************3524",
+      "vin_last4": "3524",
+      "vehicle": "BLACK 2013 MERCEDES GL CLASS",
+      "towed_at_raw": "11/1/26, 4:22 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "1930 SW Morrison St",
+      "reason_raw": "RES (50) RESERVED ZONE (16.20.280B/PE)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CA88153",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-11-01T16:22:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-13T22:43:33.836831+00:00",
+      "last_seen_at": "2026-12-13T22:43:33.836831+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-13T22:43:33.836831+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9915915",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9915915",
+      "tr_number": "2026-11-0035",
+      "license": "963NGP - OR",
+      "vin_masked": "*************9926",
+      "vin_last4": "9926",
+      "vehicle": "WHITE 2010 KIA RIO",
+      "towed_at_raw": "11/1/26, 4:04 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "1935 NE Halsey St",
+      "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+      "status": "RELEASED",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "963NGP",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-11-01T16:04:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-13T22:43:33.836831+00:00",
+      "last_seen_at": "2026-12-13T22:43:33.836831+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-13T22:43:33.836831+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9915789",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9915789",
+      "tr_number": "2026-11-0004",
+      "license": "BGY0905 - WA",
+      "vin_masked": "*************4251",
+      "vin_last4": "4251",
+      "vehicle": "WHITE 2004 PORSCHE CAYENNE",
+      "towed_at_raw": "11/1/26, 2:54 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "2640 SE 52nd Ave",
+      "reason_raw": "BIKE (67) BIKE LANE (16.20.130U/PE)",
+      "status": "SOLD",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "BGY0905",
+      "license_state": "WA",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-11-01T14:54:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-13T22:43:33.836831+00:00",
+      "last_seen_at": "2026-12-13T22:43:33.836831+00:00",
+      "status_history": [
+        {
+          "status": "SOLD",
+          "observed_at": "2026-12-13T22:43:33.836831+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9915778",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9915778",
+      "tr_number": "2026-11-0029",
+      "license": "CWL8207 - WA",
+      "vin_masked": "*************3137",
+      "vin_last4": "3137",
+      "vehicle": "BLACK 2016 MITSUBISHI LANCER",
+      "towed_at_raw": "11/1/26, 2:39 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "N Peninsular Ave",
+      "reason_raw": "ILPK-HR (23) HANDICAP RAMP (16.20.130D/PE)",
+      "status": "RELEASED",
+      "tow_company": "Sergeant's Towing Corporation",
+      "tow_company_address": "480 SE Market St, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CWL8207",
+      "license_state": "WA",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-11-01T14:39:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-13T22:43:33.836831+00:00",
+      "last_seen_at": "2026-12-13T22:43:33.836831+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-13T22:43:33.836831+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9915753",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9915753",
+      "tr_number": "2026-11-0008",
+      "license": "890PMC - OR",
+      "vin_masked": "*************7791",
+      "vin_last4": "7791",
+      "vehicle": "RED 2019 CHEVROLET IMPALA",
+      "towed_at_raw": "11/1/26, 2:32 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "357 NE 29th Ave",
+      "reason_raw": "ILPK-HR (23) HANDICAP RAMP (16.20.130D/PE)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "890PMC",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-11-01T14:32:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-13T22:43:33.836831+00:00",
+      "last_seen_at": "2026-12-13T22:43:33.836831+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-13T22:43:33.836831+00:00"
         }
       ]
     }
