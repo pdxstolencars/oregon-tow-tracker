@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T20:22:43.541152+00:00",
+  "generated_at": "2026-12-13T20:29:36.816906+00:00",
   "records": [
     {
       "id": "10052040",
@@ -106711,6 +106711,146 @@
         {
           "status": "SOLD",
           "observed_at": "2026-12-13T20:05:22.774294+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9916908",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9916908",
+      "tr_number": "2026-318176",
+      "license": "969CHQ - OR",
+      "vin_masked": "*************2167",
+      "vin_last4": "2167",
+      "vehicle": "SILVER 2006 TOYOTA CAMRY",
+      "towed_at_raw": "11/2/26, 12:12 AM",
+      "towed_by": "PPB",
+      "towed_from": "NE SANDY BLVD / NE 101ST AVE",
+      "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+      "status": "STORED",
+      "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "969CHQ",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-02T00:12:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-13T20:29:36.816906+00:00",
+      "last_seen_at": "2026-12-13T20:29:36.816906+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-13T20:29:36.816906+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9916793",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9916793",
+      "tr_number": "2026-11-0078",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************2895",
+      "vin_last4": "2895",
+      "vehicle": "GRAY 2013 DODGE GRAND CARAVAN",
+      "towed_at_raw": "11/1/26, 11:18 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "2015 NW Johnson St",
+      "reason_raw": "NPA (35) NO PARKING ANYTIME (16.20.210/PE)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-11-01T23:18:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-13T20:29:36.816906+00:00",
+      "last_seen_at": "2026-12-13T20:29:36.816906+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-13T20:29:36.816906+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9916774",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9916774",
+      "tr_number": "2026-11-0077",
+      "license": "606PAB - OR",
+      "vin_masked": "*************5541",
+      "vin_last4": "5541",
+      "vehicle": "BLUE 2010 HONDA ACCORD",
+      "towed_at_raw": "11/1/26, 11:08 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "603 NW Couch St",
+      "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "606PAB",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-11-01T23:08:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-13T20:29:36.816906+00:00",
+      "last_seen_at": "2026-12-13T20:29:36.816906+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-13T20:29:36.816906+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9916735",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9916735",
+      "tr_number": "2026-11-0069",
+      "license": "206QSF - OR",
+      "vin_masked": "*************5541",
+      "vin_last4": "5541",
+      "vehicle": "WHITE 2025 FORD TRANSIT",
+      "towed_at_raw": "11/1/26, 10:52 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "SE 30th Pl",
+      "reason_raw": "PE/HAZ-VIEW (8) BLOCKING VIEW AT INTERS. (16.20.130A)",
+      "status": "RELEASED",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "206QSF",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "traffic",
+      "towed_at": "2026-11-01T22:52:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-13T20:29:36.816906+00:00",
+      "last_seen_at": "2026-12-13T20:29:36.816906+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-13T20:29:36.816906+00:00"
         }
       ]
     }
