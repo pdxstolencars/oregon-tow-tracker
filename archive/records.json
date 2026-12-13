@@ -104786,5 +104786,40 @@
         "observed_at": "2026-12-13T18:58:39.057278+00:00"
       }
     ]
+  },
+  "10051916": {
+    "id": "10051916",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10051916",
+    "tr_number": "P3917465",
+    "license": "GW36703 - OR",
+    "vin_masked": "*************9489",
+    "vin_last4": "9489",
+    "vehicle": "SILVER 2008 DODGE DURANGO",
+    "towed_at_raw": "12/13/26, 10:35 AM",
+    "towed_by": "PPI",
+    "towed_from": "15139 se Powell blvd",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15032837788",
+    "tow_company": "21ST CENTURY TOWING",
+    "tow_company_address": "8520 N Kerby Ave, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "GW36703",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-12-13T10:35:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-13T18:59:44.109016+00:00",
+    "last_seen_at": "2026-12-13T18:59:44.109016+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15032837788",
+        "observed_at": "2026-12-13T18:59:44.109016+00:00"
+      }
+    ]
   }
 }
