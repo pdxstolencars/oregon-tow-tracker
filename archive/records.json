@@ -103421,5 +103421,40 @@
         "observed_at": "2026-12-13T17:42:41.976114+00:00"
       }
     ]
+  },
+  "10051820": {
+    "id": "10051820",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10051820",
+    "tr_number": "P3917427",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************1509",
+    "vin_last4": "1509",
+    "vehicle": "GRAY 2007 TOYOTA PRIUS",
+    "towed_at_raw": "12/13/26, 9:06 AM",
+    "towed_by": "PPI",
+    "towed_from": "13116 se Powell blvd",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15032837788",
+    "tow_company": "21ST CENTURY TOWING",
+    "tow_company_address": "8520 N Kerby Ave, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-12-13T09:06:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-13T17:49:31.019229+00:00",
+    "last_seen_at": "2026-12-13T17:49:31.019229+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15032837788",
+        "observed_at": "2026-12-13T17:49:31.019229+00:00"
+      }
+    ]
   }
 }
