@@ -103456,5 +103456,75 @@
         "observed_at": "2026-12-13T17:49:31.019229+00:00"
       }
     ]
+  },
+  "9920726": {
+    "id": "9920726",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9920726",
+    "tr_number": "2026-46946",
+    "license": "NO PLATE - --",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "BLACK 2000 TRAILER-GENERIC TRAILER",
+    "towed_at_raw": "11/3/26, 3:28 AM",
+    "towed_by": "PBOT-ABAN",
+    "towed_from": "5875 SE Boise St",
+    "reason_raw": "ABAN-PROH PROHIBITED VEHICLE (16.20.120H/PE)",
+    "status": "STORED",
+    "tow_company": "SPEED14333 NE Whitaker Way",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-11-03T03:28:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-13T17:56:59.654591+00:00",
+    "last_seen_at": "2026-12-13T17:56:59.654591+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-13T17:56:59.654591+00:00"
+      }
+    ]
+  },
+  "9920402": {
+    "id": "9920402",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9920402",
+    "tr_number": "2026-319197",
+    "license": "138QQV - OR",
+    "vin_masked": "*************9550",
+    "vin_last4": "9550",
+    "vehicle": "SILVER 2008 VOLKSWAGEN BEETLE",
+    "towed_at_raw": "11/3/26, 12:42 AM",
+    "towed_by": "PPB",
+    "towed_from": "7401–7409 SE Division St",
+    "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+    "status": "RELEASED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "138QQV",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-11-03T00:42:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-13T17:56:59.654591+00:00",
+    "last_seen_at": "2026-12-13T17:56:59.654591+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-13T17:56:59.654591+00:00"
+      }
+    ]
   }
 }
