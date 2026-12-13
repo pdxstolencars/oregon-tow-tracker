@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T17:35:22.615469+00:00",
+  "generated_at": "2026-12-13T17:42:41.976114+00:00",
   "records": [
     {
       "id": "10051676",
@@ -103351,6 +103351,76 @@
         {
           "status": "Please call +15039220004",
           "observed_at": "2026-12-13T17:35:22.615469+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9920856",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9920856",
+      "tr_number": "P3852761",
+      "license": "129QWE - OR",
+      "vin_masked": "*************2529",
+      "vin_last4": "2529",
+      "vehicle": "WHITE 2016 VOLKSWAGEN PASSAT",
+      "towed_at_raw": "11/3/26, 5:02 AM",
+      "towed_by": "PPI",
+      "towed_from": "16000 Se Alder",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "11237 Ne Marx Pl . , Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "129QWE",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-11-03T05:02:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-13T17:42:41.976114+00:00",
+      "last_seen_at": "2026-12-13T17:42:41.976114+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-13T17:42:41.976114+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9920788",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9920788",
+      "tr_number": "P3852717",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************2172",
+      "vin_last4": "2172",
+      "vehicle": "BLACK 2002 ACURA MDX",
+      "towed_at_raw": "11/3/26, 4:04 AM",
+      "towed_by": "PPI",
+      "towed_from": "618 Se 160th",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "11237 Ne Marx Pl . , Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-11-03T04:04:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-13T17:42:41.976114+00:00",
+      "last_seen_at": "2026-12-13T17:42:41.976114+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-13T17:42:41.976114+00:00"
         }
       ]
     }
