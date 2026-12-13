@@ -106991,5 +106991,110 @@
         "observed_at": "2026-12-13T21:10:51.589847+00:00"
       }
     ]
+  },
+  "10052149": {
+    "id": "10052149",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10052149",
+    "tr_number": "P3917536",
+    "license": "WQB993 - OR",
+    "vin_masked": "*************6740",
+    "vin_last4": "6740",
+    "vehicle": "WHITE 2015 VOLKSWAGEN PASSAT",
+    "towed_at_raw": "12/13/26, 1:20 PM",
+    "towed_by": "PPI",
+    "towed_from": "6331 SW CANYON CT",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15034548300",
+    "tow_company": "EXECUTIVE TOWING",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15034548300",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "WQB993",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-12-13T13:20:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-13T21:46:59.374667+00:00",
+    "last_seen_at": "2026-12-13T21:46:59.374667+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15034548300",
+        "observed_at": "2026-12-13T21:46:59.374667+00:00"
+      }
+    ]
+  },
+  "10052144": {
+    "id": "10052144",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10052144",
+    "tr_number": "2026-12-1051",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************1697",
+    "vin_last4": "1697",
+    "vehicle": "WHITE 2027 HONDA CIVIC",
+    "towed_at_raw": "12/13/26, 1:19 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "3087 SE Ankeny St",
+    "reason_raw": "ILPK-HR (23) HANDICAP RAMP (16.20.130D/PE)",
+    "status": "STORED",
+    "tow_company": "21st Century-N Kerby",
+    "tow_company_address": "8510 N Kerby, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-12-13T13:19:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-13T21:46:59.374667+00:00",
+    "last_seen_at": "2026-12-13T21:46:59.374667+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-13T21:46:59.374667+00:00"
+      }
+    ]
+  },
+  "10052142": {
+    "id": "10052142",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10052142",
+    "tr_number": "2026-357712",
+    "license": "LTWU - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "BLUE HYUNDAI",
+    "towed_at_raw": "12/13/26, 1:18 PM",
+    "towed_by": "PPB",
+    "towed_from": "NE 55TH AVE / NE CLACKAMAS ST",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "TOW COMPLETED",
+    "tow_company": "Newhouse & Hutchins Towing and Recovery",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "LTWU",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-13T13:18:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-13T21:46:59.374667+00:00",
+    "last_seen_at": "2026-12-13T21:46:59.374667+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-13T21:46:59.374667+00:00"
+      }
+    ]
   }
 }
