@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:09:33.898928+00:00",
+  "generated_at": "2026-12-13T23:14:46.904547+00:00",
   "records": [
     {
       "id": "10052253",
@@ -107936,6 +107936,216 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-13T22:54:25.338537+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9915342",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9915342",
+      "tr_number": "2026-11-0002",
+      "license": "OG01410 - OR",
+      "vin_masked": "*************1176",
+      "vin_last4": "1176",
+      "vehicle": "BROWN 2008 PORSCHE CAYMAN",
+      "towed_at_raw": "11/1/26, 10:32 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "123 SE 13th Ave",
+      "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "OG01410",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-11-01T10:32:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-13T23:14:46.904547+00:00",
+      "last_seen_at": "2026-12-13T23:14:46.904547+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-13T23:14:46.904547+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9915307",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9915307",
+      "tr_number": "2026-317581",
+      "license": "010QET - OR",
+      "vin_masked": "*************5578",
+      "vin_last4": "5578",
+      "vehicle": "RED 2021 NISSAN VERSA",
+      "towed_at_raw": "11/1/26, 10:07 AM",
+      "towed_by": "PPB",
+      "towed_from": "NE 11TH AVE / NE ALBERTA ST",
+      "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "010QET",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-01T10:07:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-13T23:14:46.904547+00:00",
+      "last_seen_at": "2026-12-13T23:14:46.904547+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-13T23:14:46.904547+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9915257",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9915257",
+      "tr_number": "2026-50870",
+      "license": "414NSH - OR",
+      "vin_masked": "*************5438",
+      "vin_last4": "5438",
+      "vehicle": "SILVER 2014 HYUNDAI ELANTRA",
+      "towed_at_raw": "11/1/26, 9:39 AM",
+      "towed_by": "MCSO",
+      "towed_from": "SE TROUTDALE RD / SE DIVISION DR",
+      "reason_raw": "MCSO-HAZ HAZARD (MCSO)",
+      "status": "RELEASED",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "414NSH",
+      "license_state": "OR",
+      "agency": "MCSO",
+      "reason_category": "traffic",
+      "towed_at": "2026-11-01T09:39:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-13T23:14:46.904547+00:00",
+      "last_seen_at": "2026-12-13T23:14:46.904547+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-13T23:14:46.904547+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9915249",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9915249",
+      "tr_number": "2026-317576",
+      "license": "OG1618 - OR",
+      "vin_masked": "*************9655",
+      "vin_last4": "9655",
+      "vehicle": "RED 2003 CADILLAC CTS",
+      "towed_at_raw": "11/1/26, 9:32 AM",
+      "towed_by": "PPB",
+      "towed_from": "420 SE 122nd Ave",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "OG1618",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-11-01T09:32:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-13T23:14:46.904547+00:00",
+      "last_seen_at": "2026-12-13T23:14:46.904547+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-13T23:14:46.904547+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9915191",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9915191",
+      "tr_number": "2026-317553",
+      "license": "CXM7727 - WA",
+      "vin_masked": "*************5321",
+      "vin_last4": "5321",
+      "vehicle": "BLACK 2026 HONDA ACCORD",
+      "towed_at_raw": "11/1/26, 8:52 AM",
+      "towed_by": "PPB",
+      "towed_from": "13145 NE GLISAN ST",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Speed's Towing",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CXM7727",
+      "license_state": "WA",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-11-01T08:52:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-13T23:14:46.904547+00:00",
+      "last_seen_at": "2026-12-13T23:14:46.904547+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-13T23:14:46.904547+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9915074",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9915074",
+      "tr_number": "264-06668",
+      "license": "G732NE - UT",
+      "vin_masked": "*************2501",
+      "vin_last4": "2501",
+      "vehicle": "BLACK 2017 HONDA CIVIC",
+      "towed_at_raw": "11/1/26, 8:47 AM",
+      "towed_by": "DPS",
+      "towed_from": "5459 300 West",
+      "reason_raw": "OTHER S. Tax-Other",
+      "status": "STORED",
+      "tow_company": "Tango Auto & Towing 3",
+      "tow_company_address": "6551 W 2100 S, West Valley City, OR",
+      "tow_company_phone": "+18018796210",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "G732NE",
+      "license_state": "UT",
+      "agency": "OTHER",
+      "reason_category": "other",
+      "towed_at": "2026-11-01T08:47:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-13T23:14:46.904547+00:00",
+      "last_seen_at": "2026-12-13T23:14:46.904547+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-13T23:14:46.904547+00:00"
         }
       ]
     }
