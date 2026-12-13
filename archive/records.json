@@ -106256,5 +106256,75 @@
         "observed_at": "2026-12-13T19:35:44.128856+00:00"
       }
     ]
+  },
+  "9917516": {
+    "id": "9917516",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9917516",
+    "tr_number": "2026-318330",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************7925",
+    "vin_last4": "7925",
+    "vehicle": "BLACK 1999 CHEVROLET BLAZER",
+    "towed_at_raw": "11/2/26, 5:40 AM",
+    "towed_by": "PPB",
+    "towed_from": "SE 162nd Ave",
+    "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+    "status": "STORED",
+    "tow_company": "Elite - 5838 SE 111th",
+    "tow_company_address": "5838 SE 111th Ave, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-11-02T05:40:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-13T19:58:24.942495+00:00",
+    "last_seen_at": "2026-12-13T19:58:24.942495+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-13T19:58:24.942495+00:00"
+      }
+    ]
+  },
+  "9917422": {
+    "id": "9917422",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9917422",
+    "tr_number": "2026-318340",
+    "license": "497MVK - OR",
+    "vin_masked": "*************7108",
+    "vin_last4": "7108",
+    "vehicle": "GREEN 1996 TOYOTA TACOMA",
+    "towed_at_raw": "11/2/26, 4:42 AM",
+    "towed_by": "PPB",
+    "towed_from": "457 NW 2nd Ave",
+    "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "497MVK",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "stolen_recovery",
+    "towed_at": "2026-11-02T04:42:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-13T19:58:24.942495+00:00",
+    "last_seen_at": "2026-12-13T19:58:24.942495+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-13T19:58:24.942495+00:00"
+      }
+    ]
   }
 }
