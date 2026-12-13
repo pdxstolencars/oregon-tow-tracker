@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T17:56:59.654591+00:00",
+  "generated_at": "2026-12-13T18:05:27.095133+00:00",
   "records": [
     {
       "id": "10051820",
@@ -103526,6 +103526,251 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-13T17:56:59.654591+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9920347",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9920347",
+      "tr_number": "2026-50268",
+      "license": "170EGS - OR",
+      "vin_masked": "*************3390",
+      "vin_last4": "3390",
+      "vehicle": "GRAY 2003 FORD F150",
+      "towed_at_raw": "11/3/26, 12:19 AM",
+      "towed_by": "PBOT-ABAN",
+      "towed_from": "NW 24th Ave",
+      "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+      "status": "STORED",
+      "tow_company": "SPEED14333 NE Whitaker Way",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "170EGS",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "abandoned",
+      "towed_at": "2026-11-03T00:19:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-13T18:05:27.095133+00:00",
+      "last_seen_at": "2026-12-13T18:05:27.095133+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-13T18:05:27.095133+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9920278",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9920278",
+      "tr_number": "2026-10-0182",
+      "license": "CVH7382 - WA",
+      "vin_masked": "*************5266",
+      "vin_last4": "5266",
+      "vehicle": "GRAY 2023 KIA SOUL",
+      "towed_at_raw": "11/2/26, 11:51 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "SW Park Ave",
+      "reason_raw": "TA (68) NO STOPPING OR PARKING (16.20.213/PE)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CVH7382",
+      "license_state": "WA",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-11-02T23:51:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-13T18:05:27.095133+00:00",
+      "last_seen_at": "2026-12-13T18:05:27.095133+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-13T18:05:27.095133+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9920235",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9920235",
+      "tr_number": "2026-11-0181",
+      "license": "XXM107 - OR",
+      "vin_masked": "*************4706",
+      "vin_last4": "4706",
+      "vehicle": "RED 2000 CHEVROLET LUMINA",
+      "towed_at_raw": "11/2/26, 11:33 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "S Abernethy St",
+      "reason_raw": "NPA (35) NO PARKING ANYTIME (16.20.210/PE)",
+      "status": "RELEASED",
+      "tow_company": "Elite - 1550 NW Kearney",
+      "tow_company_address": "1550 NW Kearney St, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "XXM107",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-11-02T23:33:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-13T18:05:27.095133+00:00",
+      "last_seen_at": "2026-12-13T18:05:27.095133+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-13T18:05:27.095133+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9920216",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9920216",
+      "tr_number": "2026-11-0181",
+      "license": "DL0555B - OR",
+      "vin_masked": "*************9231",
+      "vin_last4": "9231",
+      "vehicle": "BLACK 2011 MASERATI OTHER",
+      "towed_at_raw": "11/2/26, 11:25 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "S Abernethy St",
+      "reason_raw": "NPA (35) NO PARKING ANYTIME (16.20.210/PE)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "DL0555B",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-11-02T23:25:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-13T18:05:27.095133+00:00",
+      "last_seen_at": "2026-12-13T18:05:27.095133+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-13T18:05:27.095133+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9920208",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9920208",
+      "tr_number": "2026-319054",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************0539",
+      "vin_last4": "0539",
+      "vehicle": "SILVER 2019 DUCATI SCRAMBLER",
+      "towed_at_raw": "11/2/26, 11:23 PM",
+      "towed_by": "PPB",
+      "towed_from": "N LOMBARD ST / N BERKELEY AVE",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-02T23:23:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-13T18:05:27.095133+00:00",
+      "last_seen_at": "2026-12-13T18:05:27.095133+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-13T18:05:27.095133+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9920136",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9920136",
+      "tr_number": "2026-11-0180",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************1088",
+      "vin_last4": "1088",
+      "vehicle": "SILVER 2005 KIA SEDONA",
+      "towed_at_raw": "11/2/26, 10:53 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "1174 N Fremont St",
+      "reason_raw": "FREE (88) FREE PASSAGE (16.20.120E/PE)",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-11-02T22:53:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-13T18:05:27.095133+00:00",
+      "last_seen_at": "2026-12-13T18:05:27.095133+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-13T18:05:27.095133+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9920045",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9920045",
+      "tr_number": "2026-319074",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************4755",
+      "vin_last4": "4755",
+      "vehicle": "GREEN 2002 BMW 5 SERIES",
+      "towed_at_raw": "11/2/26, 10:12 PM",
+      "towed_by": "PPB",
+      "towed_from": "NE MULTNOMAH ST / NE 82ND AVE",
+      "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-02T22:12:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-13T18:05:27.095133+00:00",
+      "last_seen_at": "2026-12-13T18:05:27.095133+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-13T18:05:27.095133+00:00"
         }
       ]
     }
