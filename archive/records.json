@@ -110316,5 +110316,40 @@
         "observed_at": "2026-12-14T14:21:53.761856+00:00"
       }
     ]
+  },
+  "10054045": {
+    "id": "10054045",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10054045",
+    "tr_number": "2026-358318",
+    "license": "350QDW - OR",
+    "vin_masked": "*************1714",
+    "vin_last4": "1714",
+    "vehicle": "BLACK 2015 BMW 3 SERIES",
+    "towed_at_raw": "12/14/26, 6:27 AM",
+    "towed_by": "PPB",
+    "towed_from": "3776 S RIVER PKWY",
+    "reason_raw": "NPA (PPB) NO PARKING ANYTIME (16.20.210/PPB)",
+    "status": "STORED",
+    "tow_company": "21st Century-N Kerby",
+    "tow_company_address": "8510 N Kerby, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "350QDW",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "parking",
+    "towed_at": "2026-12-14T06:27:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-14T14:54:49.336413+00:00",
+    "last_seen_at": "2026-12-14T14:54:49.336413+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-14T14:54:49.336413+00:00"
+      }
+    ]
   }
 }
