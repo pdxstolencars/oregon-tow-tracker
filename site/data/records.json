@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T00:55:28.921563+00:00",
+  "generated_at": "2026-12-14T01:10:13.543986+00:00",
   "records": [
     {
       "id": "10052507",
@@ -108671,6 +108671,111 @@
         {
           "status": "SOLD",
           "observed_at": "2026-12-13T23:48:53.966906+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9914169",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9914169",
+      "tr_number": "2026-317202",
+      "license": "031PZJ - OR",
+      "vin_masked": "*************6322",
+      "vin_last4": "6322",
+      "vehicle": "BLUE 2020 DODGE CHARGER",
+      "towed_at_raw": "11/1/26, 2:07 AM",
+      "towed_by": "PPB",
+      "towed_from": "SE 122ND AVE / SE POWELL BLVD",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "031PZJ",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-11-01T02:07:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-14T01:10:13.543986+00:00",
+      "last_seen_at": "2026-12-14T01:10:13.543986+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-14T01:10:13.543986+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9914304",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9914304",
+      "tr_number": "2026-317217",
+      "license": "283QYS - OR",
+      "vin_masked": "*************6286",
+      "vin_last4": "6286",
+      "vehicle": "WHITE 2023 HONDA CIVIC",
+      "towed_at_raw": "11/1/26, 1:46 AM",
+      "towed_by": "PPB",
+      "towed_from": "7051 N ALBINA AVE",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "283QYS",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-11-01T01:46:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-14T01:10:13.543986+00:00",
+      "last_seen_at": "2026-12-14T01:10:13.543986+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-14T01:10:13.543986+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9914212",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9914212",
+      "tr_number": "2026-317262",
+      "license": "158LRR - OR",
+      "vin_masked": "*************6125",
+      "vin_last4": "6125",
+      "vehicle": "BLACK 2014 NISSAN FRONTIER",
+      "towed_at_raw": "11/1/26, 1:21 AM",
+      "towed_by": "PPB",
+      "towed_from": "16420 SE DIVISION ST",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "158LRR",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-11-01T01:21:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-14T01:10:13.543986+00:00",
+      "last_seen_at": "2026-12-14T01:10:13.543986+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-14T01:10:13.543986+00:00"
         }
       ]
     }
