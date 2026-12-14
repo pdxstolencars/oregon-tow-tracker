@@ -110491,5 +110491,145 @@
         "observed_at": "2026-12-14T15:02:29.499145+00:00"
       }
     ]
+  },
+  "9911442": {
+    "id": "9911442",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9911442",
+    "tr_number": "P3848627",
+    "license": "CLS3180 - WA",
+    "vin_masked": "*************7154",
+    "vin_last4": "7154",
+    "vehicle": "WHITE 2004 ACURA TL",
+    "towed_at_raw": "10/31/26, 5:05 PM",
+    "towed_by": "PPI",
+    "towed_from": "9209-9219 SE STARK STREET",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15032335189",
+    "tow_company": "YOUNGS TOWING",
+    "tow_company_address": "3455 SE 21ST AVE, Portland, OR",
+    "tow_company_phone": "+15032335189",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CLS3180",
+    "license_state": "WA",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-10-31T17:05:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-14T15:09:24.137313+00:00",
+    "last_seen_at": "2026-12-14T15:09:24.137313+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15032335189",
+        "observed_at": "2026-12-14T15:09:24.137313+00:00"
+      }
+    ]
+  },
+  "9911287": {
+    "id": "9911287",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9911287",
+    "tr_number": "2026-316726",
+    "license": "HC71350 - OR",
+    "vin_masked": "*************2684",
+    "vin_last4": "2684",
+    "vehicle": "WHITE 2001 FORD OTHER",
+    "towed_at_raw": "10/31/26, 3:38 PM",
+    "towed_by": "PPB",
+    "towed_from": "N LIBERTY ST / N KNOWLES AVE",
+    "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+    "status": "RELEASED",
+    "tow_company": "Sergeant's Towing Corporation",
+    "tow_company_address": "480 SE Market St, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "HC71350",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "stolen_recovery",
+    "towed_at": "2026-10-31T15:38:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-14T15:09:24.137313+00:00",
+    "last_seen_at": "2026-12-14T15:09:24.137313+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-14T15:09:24.137313+00:00"
+      }
+    ]
+  },
+  "9911273": {
+    "id": "9911273",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9911273",
+    "tr_number": "P3848567",
+    "license": "819PXR - OR",
+    "vin_masked": "*************0939",
+    "vin_last4": "0939",
+    "vehicle": "BLACK 2013 CHRYSLER 300",
+    "towed_at_raw": "10/31/26, 3:28 PM",
+    "towed_by": "PPI",
+    "towed_from": "11505 NE Yacht Harbor DR",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15034548300",
+    "tow_company": "EXECUTIVE TOWING",
+    "tow_company_address": "14330 Ne Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15034548300",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "819PXR",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-10-31T15:28:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-14T15:09:24.137313+00:00",
+    "last_seen_at": "2026-12-14T15:09:24.137313+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15034548300",
+        "observed_at": "2026-12-14T15:09:24.137313+00:00"
+      }
+    ]
+  },
+  "9911186": {
+    "id": "9911186",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9911186",
+    "tr_number": "P3848535",
+    "license": "540MPZ - OR",
+    "vin_masked": "*************5922",
+    "vin_last4": "5922",
+    "vehicle": "RED 2021 HYUNDAI VENUE",
+    "towed_at_raw": "10/31/26, 2:37 PM",
+    "towed_by": "PPI",
+    "towed_from": "3902 Se Hawthorne Blvd",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15034548300",
+    "tow_company": "EXECUTIVE TOWING",
+    "tow_company_address": "14330 Ne Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15034548300",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "540MPZ",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-10-31T14:37:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-14T15:09:24.137313+00:00",
+    "last_seen_at": "2026-12-14T15:09:24.137313+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15034548300",
+        "observed_at": "2026-12-14T15:09:24.137313+00:00"
+      }
+    ]
   }
 }
