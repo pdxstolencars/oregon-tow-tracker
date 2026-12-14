@@ -110666,5 +110666,75 @@
         "observed_at": "2026-12-14T15:34:21.375634+00:00"
       }
     ]
+  },
+  "10054303": {
+    "id": "10054303",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10054303",
+    "tr_number": "P3918512",
+    "license": "230RCQ - OR",
+    "vin_masked": "*************5001",
+    "vin_last4": "5001",
+    "vehicle": "GRAY 2015 AUDI A3",
+    "towed_at_raw": "12/14/26, 7:30 AM",
+    "towed_by": "PPI",
+    "towed_from": "7510 N INTERSTATE",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15032811948",
+    "tow_company": "SERGEANTS TOWING INC",
+    "tow_company_address": "1625 NW RALEIGH ST, PORTLAND-, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "230RCQ",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-12-14T07:30:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-14T16:32:39.772785+00:00",
+    "last_seen_at": "2026-12-14T16:32:39.772785+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15032811948",
+        "observed_at": "2026-12-14T16:32:39.772785+00:00"
+      }
+    ]
+  },
+  "10054285": {
+    "id": "10054285",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10054285",
+    "tr_number": "2026-129934",
+    "license": "CXF2128 - WA",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "WHITE TESLA MODEL 3",
+    "towed_at_raw": "12/14/26, 8:02 AM",
+    "towed_by": "ODOT",
+    "towed_from": "I-205 N",
+    "reason_raw": "ODOT-HAZ HAZARD (ODOT)",
+    "status": "TOW COMPLETED",
+    "tow_company": "Sergeant's Towing Corporation",
+    "tow_company_address": "480 SE Market St, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CXF2128",
+    "license_state": "WA",
+    "agency": "OTHER",
+    "reason_category": "traffic",
+    "towed_at": "2026-12-14T08:02:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-14T16:32:39.772785+00:00",
+    "last_seen_at": "2026-12-14T16:32:39.772785+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-14T16:32:39.772785+00:00"
+      }
+    ]
   }
 }
