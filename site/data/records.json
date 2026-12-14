@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T01:24:46.026573+00:00",
+  "generated_at": "2026-12-14T02:07:20.991871+00:00",
   "records": [
     {
       "id": "10052507",
@@ -109091,6 +109091,76 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-14T01:24:46.026573+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9913312",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9913312",
+      "tr_number": "2026-317077",
+      "license": "UO26070 - OR",
+      "vin_masked": "*************2295",
+      "vin_last4": "2295",
+      "vehicle": "WHITE 2016 KIA OPTIMA",
+      "towed_at_raw": "10/31/26, 11:04 PM",
+      "towed_by": "PPB",
+      "towed_from": "SE 82ND AVE / SE DIVISION ST",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "STORED",
+      "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "UO26070",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-10-31T23:04:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-14T02:07:20.991871+00:00",
+      "last_seen_at": "2026-12-14T02:07:20.991871+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-14T02:07:20.991871+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9913175",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9913175",
+      "tr_number": "2026-10-2626",
+      "license": "256BEX - OR",
+      "vin_masked": "*************5279",
+      "vin_last4": "5279",
+      "vehicle": "WHITE 1996 TOYOTA TACOMA",
+      "towed_at_raw": "10/31/26, 10:46 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "702 SE 16th Ave",
+      "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+      "status": "Please call",
+      "tow_company": "",
+      "tow_company_address": "702 se 16th ave, Portland, OR",
+      "tow_company_phone": "",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "256BEX",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-31T22:46:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-14T02:07:20.991871+00:00",
+      "last_seen_at": "2026-12-14T02:07:20.991871+00:00",
+      "status_history": [
+        {
+          "status": "Please call",
+          "observed_at": "2026-12-14T02:07:20.991871+00:00"
         }
       ]
     }
