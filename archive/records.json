@@ -109616,5 +109616,145 @@
         "observed_at": "2026-12-14T04:56:20.299452+00:00"
       }
     ]
+  },
+  "9912102": {
+    "id": "9912102",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9912102",
+    "tr_number": "2026-316880",
+    "license": "8JXZ769 - CA",
+    "vin_masked": "*************2721",
+    "vin_last4": "2721",
+    "vehicle": "WHITE 2012 CHRYSLER 300",
+    "towed_at_raw": "10/31/26, 7:57 PM",
+    "towed_by": "PPB",
+    "towed_from": "5200 BLOCK N MARINE DR",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "STORED",
+    "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "8JXZ769",
+    "license_state": "CA",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-31T19:57:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-14T05:01:43.855763+00:00",
+    "last_seen_at": "2026-12-14T05:01:43.855763+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-14T05:01:43.855763+00:00"
+      }
+    ]
+  },
+  "9911899": {
+    "id": "9911899",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9911899",
+    "tr_number": "2026-316888",
+    "license": "CU86430 - OR",
+    "vin_masked": "*************6551",
+    "vin_last4": "6551",
+    "vehicle": "WHITE 2020 HYUNDAI SONATA",
+    "towed_at_raw": "10/31/26, 7:07 PM",
+    "towed_by": "PPB",
+    "towed_from": "NE 158TH AVE / NE AIRPORT WAY",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "RELEASED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CU86430",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-31T19:07:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-14T05:01:43.855763+00:00",
+    "last_seen_at": "2026-12-14T05:01:43.855763+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-14T05:01:43.855763+00:00"
+      }
+    ]
+  },
+  "9911855": {
+    "id": "9911855",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9911855",
+    "tr_number": "2026-10-2606",
+    "license": "140QGF - OR",
+    "vin_masked": "*************9044",
+    "vin_last4": "9044",
+    "vehicle": "RED 2020 TOYOTA COROLLA",
+    "towed_at_raw": "10/31/26, 6:56 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "2130 N McClellan St",
+    "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+    "status": "RELEASED",
+    "tow_company": "Speed's Towing",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "140QGF",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-10-31T18:56:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-14T05:01:43.855763+00:00",
+    "last_seen_at": "2026-12-14T05:01:43.855763+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-14T05:01:43.855763+00:00"
+      }
+    ]
+  },
+  "9911850": {
+    "id": "9911850",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9911850",
+    "tr_number": "2026-316888",
+    "license": "130QUX - OR",
+    "vin_masked": "*************9579",
+    "vin_last4": "9579",
+    "vehicle": "BLACK 2025 MAZDA 3",
+    "towed_at_raw": "10/31/26, 6:54 PM",
+    "towed_by": "PPB",
+    "towed_from": "NE 158TH AVE / NE AIRPORT WAY",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "RELEASED",
+    "tow_company": "Newhouse & Hutchins Towing and Recovery",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "130QUX",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-10-31T18:54:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-14T05:01:43.855763+00:00",
+    "last_seen_at": "2026-12-14T05:01:43.855763+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-14T05:01:43.855763+00:00"
+      }
+    ]
   }
 }
