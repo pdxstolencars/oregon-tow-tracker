@@ -110351,5 +110351,145 @@
         "observed_at": "2026-12-14T14:54:49.336413+00:00"
       }
     ]
+  },
+  "9911811": {
+    "id": "9911811",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9911811",
+    "tr_number": "2026-316860",
+    "license": "737QZG - OR",
+    "vin_masked": "*************1148",
+    "vin_last4": "1148",
+    "vehicle": "RED 2025 HYUNDAI SONATA",
+    "towed_at_raw": "10/31/26, 6:47 PM",
+    "towed_by": "PPB",
+    "towed_from": "SE BELMONT ST / SE 60TH AVE",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "737QZG",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-10-31T18:47:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-14T15:02:29.499145+00:00",
+    "last_seen_at": "2026-12-14T15:02:29.499145+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-14T15:02:29.499145+00:00"
+      }
+    ]
+  },
+  "9911779": {
+    "id": "9911779",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9911779",
+    "tr_number": "2026-316859",
+    "license": "460JJC - OR",
+    "vin_masked": "*************2038",
+    "vin_last4": "2038",
+    "vehicle": "BLACK 2012 BMW 1 SERIES",
+    "towed_at_raw": "10/31/26, 6:37 PM",
+    "towed_by": "PPB",
+    "towed_from": "NE 37TH AVE / NE SANDY BLVD",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "Please call",
+    "tow_company": "",
+    "tow_company_address": "8308 sw terwilliger, null, OR",
+    "tow_company_phone": "",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "460JJC",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-31T18:37:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-14T15:02:29.499145+00:00",
+    "last_seen_at": "2026-12-14T15:02:29.499145+00:00",
+    "status_history": [
+      {
+        "status": "Please call",
+        "observed_at": "2026-12-14T15:02:29.499145+00:00"
+      }
+    ]
+  },
+  "9911585": {
+    "id": "9911585",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9911585",
+    "tr_number": "2026-316797",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************8839",
+    "vin_last4": "8839",
+    "vehicle": "WHITE 2015 HYUNDAI ELANTRA",
+    "towed_at_raw": "10/31/26, 5:56 PM",
+    "towed_by": "PPB",
+    "towed_from": "3129 SE 136TH AVE",
+    "reason_raw": "POSSSTLN POSSIBLE STOLEN",
+    "status": "RELEASED",
+    "tow_company": "Newhouse & Hutchins Towing and Recovery",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PPB",
+    "reason_category": "possible_stolen",
+    "towed_at": "2026-10-31T17:56:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-14T15:02:29.499145+00:00",
+    "last_seen_at": "2026-12-14T15:02:29.499145+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-14T15:02:29.499145+00:00"
+      }
+    ]
+  },
+  "9911543": {
+    "id": "9911543",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9911543",
+    "tr_number": "2026-316848",
+    "license": "038JXJ - OR",
+    "vin_masked": "*************1418",
+    "vin_last4": "1418",
+    "vehicle": "GRAY 2017 FORD ESCAPE",
+    "towed_at_raw": "10/31/26, 5:43 PM",
+    "towed_by": "PPB",
+    "towed_from": "4248 NE 148TH AVE",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "RELEASED",
+    "tow_company": "SPEED14333 NE Whitaker Way",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "038JXJ",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-10-31T17:43:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-14T15:02:29.499145+00:00",
+    "last_seen_at": "2026-12-14T15:02:29.499145+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-14T15:02:29.499145+00:00"
+      }
+    ]
   }
 }
