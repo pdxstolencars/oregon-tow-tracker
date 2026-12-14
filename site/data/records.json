@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T02:54:13.599113+00:00",
+  "generated_at": "2026-12-14T03:28:08.434695+00:00",
   "records": [
     {
       "id": "10052726",
@@ -109336,6 +109336,76 @@
         {
           "status": "TOW CANCELLED",
           "observed_at": "2026-12-14T02:18:17.379636+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9912773",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9912773",
+      "tr_number": "2026-21334",
+      "license": "BWL2255 - OR",
+      "vin_masked": "*************4179",
+      "vin_last4": "4179",
+      "vehicle": "BLACK 1998 HONDA CIVIC",
+      "towed_at_raw": "10/31/26, 9:48 PM",
+      "towed_by": "PORT POLICE",
+      "towed_from": "I-205 S",
+      "reason_raw": "PORT-DUI/DWS/PRISPROP DUI/DWS/PRIS PROP",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "BWL2255",
+      "license_state": "OR",
+      "agency": "PORT_POLICE",
+      "reason_category": "other",
+      "towed_at": "2026-10-31T21:48:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-14T03:28:08.434695+00:00",
+      "last_seen_at": "2026-12-14T03:28:08.434695+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-14T03:28:08.434695+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9912630",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9912630",
+      "tr_number": "2026-317007",
+      "license": "967QYR - OR",
+      "vin_masked": "*************9983",
+      "vin_last4": "9983",
+      "vehicle": "SILVER 2018 NISSAN ROGUE",
+      "towed_at_raw": "10/31/26, 9:28 PM",
+      "towed_by": "PPB",
+      "towed_from": "SE MAIN ST / SE CLAY ST",
+      "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "967QYR",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-31T21:28:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-14T03:28:08.434695+00:00",
+      "last_seen_at": "2026-12-14T03:28:08.434695+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-14T03:28:08.434695+00:00"
         }
       ]
     }
