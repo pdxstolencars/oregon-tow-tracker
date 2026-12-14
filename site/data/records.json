@@ -1,6 +1,41 @@
 {
-  "generated_at": "2026-12-14T19:35:36.837797+00:00",
+  "generated_at": "2026-12-14T19:39:07.296995+00:00",
   "records": [
+    {
+      "id": "10054861",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10054861",
+      "tr_number": "2026-12-1107",
+      "license": "498PZG - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "BLACK BMW X3",
+      "towed_at_raw": "12/14/26, 11:32 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "6547 N Salem Ave",
+      "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+      "status": "TOW COMPLETED",
+      "tow_company": "Sergeant's Towing Corporation",
+      "tow_company_address": "480 SE Market St, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "498PZG",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-12-14T11:32:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-14T19:39:07.296995+00:00",
+      "last_seen_at": "2026-12-14T19:39:07.296995+00:00",
+      "status_history": [
+        {
+          "status": "TOW COMPLETED",
+          "observed_at": "2026-12-14T19:39:07.296995+00:00"
+        }
+      ]
+    },
     {
       "id": "10054835",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10054835",
