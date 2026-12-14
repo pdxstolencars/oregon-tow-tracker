@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T04:10:15.289334+00:00",
+  "generated_at": "2026-12-14T04:56:20.299452+00:00",
   "records": [
     {
       "id": "10052847",
@@ -109476,6 +109476,146 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-14T03:28:08.434695+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9912288",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9912288",
+      "tr_number": "2026-316830",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************2129",
+      "vin_last4": "2129",
+      "vehicle": "WHITE 2007 CHEVROLET SILVERADO",
+      "towed_at_raw": "10/31/26, 8:38 PM",
+      "towed_by": "PPB",
+      "towed_from": "4017 SW COLLINS ST",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-31T20:38:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-14T04:56:20.299452+00:00",
+      "last_seen_at": "2026-12-14T04:56:20.299452+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-14T04:56:20.299452+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9912280",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9912280",
+      "tr_number": "2026-10-2605",
+      "license": "162NST - OR",
+      "vin_masked": "*************2698",
+      "vin_last4": "2698",
+      "vehicle": "GRAY 2015 MAZDA CX-5",
+      "towed_at_raw": "10/31/26, 8:36 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "1820 SE 38th Ave",
+      "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+      "status": "RELEASED",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "162NST",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-31T20:36:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-14T04:56:20.299452+00:00",
+      "last_seen_at": "2026-12-14T04:56:20.299452+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-14T04:56:20.299452+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9912176",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9912176",
+      "tr_number": "2026-50822",
+      "license": "521QYG - OR",
+      "vin_masked": "*************4143",
+      "vin_last4": "4143",
+      "vehicle": "GRAY 2014 FORD EXPLORER",
+      "towed_at_raw": "10/31/26, 8:18 PM",
+      "towed_by": "MCSO",
+      "towed_from": "EB I84 FWY AT / NE FAIRVIEW PKWY",
+      "reason_raw": "MCSO-PRVT PRIVATE",
+      "status": "STORED",
+      "tow_company": "SGTTC-9537 N Columbia",
+      "tow_company_address": "9537 N Columbia Blvd, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "521QYG",
+      "license_state": "OR",
+      "agency": "MCSO",
+      "reason_category": "other",
+      "towed_at": "2026-10-31T20:18:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-14T04:56:20.299452+00:00",
+      "last_seen_at": "2026-12-14T04:56:20.299452+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-14T04:56:20.299452+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9912167",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9912167",
+      "tr_number": "2026-10-2617",
+      "license": "D51266K - WA",
+      "vin_masked": "*************2180",
+      "vin_last4": "2180",
+      "vehicle": "BLUE 2026 RAM 1500",
+      "towed_at_raw": "10/31/26, 8:15 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "3764 SE Clay St",
+      "reason_raw": "ILPK-NPIB (59) NO PARKING IN BLOCK (16.20.205B/PE)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "D51266K",
+      "license_state": "WA",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-10-31T20:15:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-14T04:56:20.299452+00:00",
+      "last_seen_at": "2026-12-14T04:56:20.299452+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-14T04:56:20.299452+00:00"
         }
       ]
     }
