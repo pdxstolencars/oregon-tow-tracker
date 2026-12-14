@@ -1,6 +1,111 @@
 {
-  "generated_at": "2026-12-14T20:51:59.108973+00:00",
+  "generated_at": "2026-12-14T22:03:20.396224+00:00",
   "records": [
+    {
+      "id": "10055253",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10055253",
+      "tr_number": "2026-52858",
+      "license": "177EHS - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "WHITE TOYOTA TUNDRA",
+      "towed_at_raw": "12/14/26, 1:57 PM",
+      "towed_by": "PBOT-ABAN",
+      "towed_from": "SE 41st Ave",
+      "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+      "status": "TOW COMPLETED",
+      "tow_company": "Sergeant's Towing Corporation",
+      "tow_company_address": "480 SE Market St, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "177EHS",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "abandoned",
+      "towed_at": "2026-12-14T13:57:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-14T22:03:20.396224+00:00",
+      "last_seen_at": "2026-12-14T22:03:20.396224+00:00",
+      "status_history": [
+        {
+          "status": "TOW COMPLETED",
+          "observed_at": "2026-12-14T22:03:20.396224+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10055229",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10055229",
+      "tr_number": "2026-38661",
+      "license": "C77293E - WA",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "WHITE OTHER-NOT FOUND OTHER",
+      "towed_at_raw": "12/14/26, 1:46 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "NW 14th Ave",
+      "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+      "status": "TOW COMPLETED",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "C77293E",
+      "license_state": "WA",
+      "agency": "PBOT",
+      "reason_category": "abandoned",
+      "towed_at": "2026-12-14T13:46:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-14T22:03:20.396224+00:00",
+      "last_seen_at": "2026-12-14T22:03:20.396224+00:00",
+      "status_history": [
+        {
+          "status": "TOW COMPLETED",
+          "observed_at": "2026-12-14T22:03:20.396224+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10055213",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10055213",
+      "tr_number": "2026-12-1135",
+      "license": "CXK6855 - WA",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "BLUE CADILLAC",
+      "towed_at_raw": "12/14/26, 1:42 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "1872 SW 5th Ave",
+      "reason_raw": "BIKE (67) BIKE LANE (16.20.130U/PE)",
+      "status": "TOW COMPLETED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CXK6855",
+      "license_state": "WA",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-12-14T13:42:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-14T22:03:20.396224+00:00",
+      "last_seen_at": "2026-12-14T22:03:20.396224+00:00",
+      "status_history": [
+        {
+          "status": "TOW COMPLETED",
+          "observed_at": "2026-12-14T22:03:20.396224+00:00"
+        }
+      ]
+    },
     {
       "id": "10055048",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10055048",
