@@ -1,6 +1,76 @@
 {
-  "generated_at": "2026-12-14T03:28:08.434695+00:00",
+  "generated_at": "2026-12-14T04:10:15.289334+00:00",
   "records": [
+    {
+      "id": "10052847",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10052847",
+      "tr_number": "P3917751",
+      "license": "506MCZ - OR",
+      "vin_masked": "*************6907",
+      "vin_last4": "6907",
+      "vehicle": "BLACK FORD ECOSPORT",
+      "towed_at_raw": "12/13/26, 7:36 PM",
+      "towed_by": "PPI",
+      "towed_from": "3902 ne sandy blvd",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032811948",
+      "tow_company": "SERGEANTS TOWING INC",
+      "tow_company_address": "1625 NW RALEIGH ST, PORTLAND-, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "506MCZ",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-12-13T19:36:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-14T04:10:15.289334+00:00",
+      "last_seen_at": "2026-12-14T04:10:15.289334+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032811948",
+          "observed_at": "2026-12-14T04:10:15.289334+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10052834",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10052834",
+      "tr_number": "2026-357967",
+      "license": "CBB7783 - WA",
+      "vin_masked": "*************7239",
+      "vin_last4": "7239",
+      "vehicle": "WHITE 1997 LINCOLN TOWN CAR",
+      "towed_at_raw": "12/13/26, 7:34 PM",
+      "towed_by": "PPB",
+      "towed_from": "SE 122ND AVE / SE POWELL BLVD",
+      "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+      "status": "STORED",
+      "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CBB7783",
+      "license_state": "WA",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-12-13T19:34:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-14T04:10:15.289334+00:00",
+      "last_seen_at": "2026-12-14T04:10:15.289334+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-14T04:10:15.289334+00:00"
+        }
+      ]
+    },
     {
       "id": "10052726",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10052726",
