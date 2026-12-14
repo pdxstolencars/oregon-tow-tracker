@@ -1,6 +1,41 @@
 {
-  "generated_at": "2026-12-14T15:09:24.137313+00:00",
+  "generated_at": "2026-12-14T15:34:21.375634+00:00",
   "records": [
+    {
+      "id": "10054145",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10054145",
+      "tr_number": "2026-358339",
+      "license": "9MQF965 - CA",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "WHITE HONDA",
+      "towed_at_raw": "12/14/26, 7:16 AM",
+      "towed_by": "PPB",
+      "towed_from": "NW EVERETT ST / NW 16TH AVE",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "TOW COMPLETED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "9MQF965",
+      "license_state": "CA",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-12-14T07:16:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-14T15:34:21.375634+00:00",
+      "last_seen_at": "2026-12-14T15:34:21.375634+00:00",
+      "status_history": [
+        {
+          "status": "TOW COMPLETED",
+          "observed_at": "2026-12-14T15:34:21.375634+00:00"
+        }
+      ]
+    },
     {
       "id": "10054045",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10054045",
