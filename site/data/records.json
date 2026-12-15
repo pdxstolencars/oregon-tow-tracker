@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T17:50:23.762301+00:00",
+  "generated_at": "2026-12-15T18:03:12.078484+00:00",
   "records": [
     {
       "id": "10057805",
@@ -116056,6 +116056,216 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-15T17:50:23.762301+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9907624",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9907624",
+      "tr_number": "2026-315721",
+      "license": "T326VN - UT",
+      "vin_masked": "*************6540",
+      "vin_last4": "6540",
+      "vehicle": "WHITE 2003 JEEP GRAND CHER",
+      "towed_at_raw": "10/30/26, 2:44 PM",
+      "towed_by": "PPB",
+      "towed_from": "2700 BLOCK W BURNSIDE RD",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "SOLD",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "T326VN",
+      "license_state": "UT",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-30T14:44:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-15T18:03:12.078484+00:00",
+      "last_seen_at": "2026-12-15T18:03:12.078484+00:00",
+      "status_history": [
+        {
+          "status": "SOLD",
+          "observed_at": "2026-12-15T18:03:12.078484+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9907623",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9907623",
+      "tr_number": "2026-315721",
+      "license": "388KTB - OR",
+      "vin_masked": "*************2886",
+      "vin_last4": "2886",
+      "vehicle": "BLACK 2019 HONDA CRV",
+      "towed_at_raw": "10/30/26, 2:44 PM",
+      "towed_by": "PPB",
+      "towed_from": "2700 BLOCK W BURNSIDE RD",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "388KTB",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-30T14:44:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-15T18:03:12.078484+00:00",
+      "last_seen_at": "2026-12-15T18:03:12.078484+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-15T18:03:12.078484+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9907621",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9907621",
+      "tr_number": "2026-10-2503",
+      "license": "249KYA - OR",
+      "vin_masked": "*************7442",
+      "vin_last4": "7442",
+      "vehicle": "WHITE 2004 CHEVROLET COLORADO",
+      "towed_at_raw": "10/30/26, 2:42 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "1422 NW 24th Ave",
+      "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "249KYA",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-30T14:42:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-15T18:03:12.078484+00:00",
+      "last_seen_at": "2026-12-15T18:03:12.078484+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-15T18:03:12.078484+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9907563",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9907563",
+      "tr_number": "2026-315721",
+      "license": "ASD0712 - WA",
+      "vin_masked": "*************4174",
+      "vin_last4": "4174",
+      "vehicle": "WHITE 2014 NISSAN ALTIMA",
+      "towed_at_raw": "10/30/26, 2:23 PM",
+      "towed_by": "PPB",
+      "towed_from": "2700 BLOCK W BURNSIDE RD",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "ASD0712",
+      "license_state": "WA",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-30T14:23:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-15T18:03:12.078484+00:00",
+      "last_seen_at": "2026-12-15T18:03:12.078484+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-15T18:03:12.078484+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9907664",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9907664",
+      "tr_number": "P3846807",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************1219",
+      "vin_last4": "1219",
+      "vehicle": "SILVER 2005 MAZDA 3",
+      "towed_at_raw": "10/30/26, 1:25 PM",
+      "towed_by": "PPI",
+      "towed_from": "2415 N Williams Ave",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "8510 N Kerby Ave, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-30T13:25:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-15T18:03:12.078484+00:00",
+      "last_seen_at": "2026-12-15T18:03:12.078484+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-15T18:03:12.078484+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9907580",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9907580",
+      "tr_number": "P3846786",
+      "license": "GW34895 - OR",
+      "vin_masked": "*************3904",
+      "vin_last4": "3904",
+      "vehicle": "SILVER 2012 HONDA PILOT",
+      "towed_at_raw": "10/30/26, 1:24 PM",
+      "towed_by": "PPI",
+      "towed_from": "10503-10509 E. Burnside St, Portland, OR, 97216",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15039220004",
+      "tow_company": "RIVER CITY RECOVERY",
+      "tow_company_address": "1550 NW Kearney St, PORTLAND, OR",
+      "tow_company_phone": "+15039220004",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "GW34895",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-30T13:24:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "pickup_address_or",
+      "first_seen_at": "2026-12-15T18:03:12.078484+00:00",
+      "last_seen_at": "2026-12-15T18:03:12.078484+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15039220004",
+          "observed_at": "2026-12-15T18:03:12.078484+00:00"
         }
       ]
     }
