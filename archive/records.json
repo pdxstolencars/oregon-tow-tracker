@@ -118541,5 +118541,145 @@
         "observed_at": "2026-12-15T21:12:32.691498+00:00"
       }
     ]
+  },
+  "10058636": {
+    "id": "10058636",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10058636",
+    "tr_number": "2026-130651",
+    "license": "SUH378 - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "BLACK TOYOTA 4 RUNNER",
+    "towed_at_raw": "12/15/26, 1:48 PM",
+    "towed_by": "ODOT",
+    "towed_from": "I-205 S",
+    "reason_raw": "ODOT-HAZ HAZARD (ODOT)",
+    "status": "TOW COMPLETED",
+    "tow_company": "Speed's Towing",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "SUH378",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "traffic",
+    "towed_at": "2026-12-15T13:48:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-15T21:52:44.256053+00:00",
+    "last_seen_at": "2026-12-15T21:52:44.256053+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-15T21:52:44.256053+00:00"
+      }
+    ]
+  },
+  "10058631": {
+    "id": "10058631",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10058631",
+    "tr_number": "2026-54954",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************0682",
+    "vin_last4": "0682",
+    "vehicle": "GREEN 1999 AUDI A6",
+    "towed_at_raw": "12/15/26, 1:45 PM",
+    "towed_by": "PBOT-ABAN",
+    "towed_from": "4650 NE 135th Ave",
+    "reason_raw": "PE-HAZ HAZARD (PE)",
+    "status": "STORED",
+    "tow_company": "SGTTC-9537 N Columbia",
+    "tow_company_address": "9537 N Columbia Blvd, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PBOT",
+    "reason_category": "traffic",
+    "towed_at": "2026-12-15T13:45:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-15T21:52:44.256053+00:00",
+    "last_seen_at": "2026-12-15T21:52:44.256053+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-15T21:52:44.256053+00:00"
+      }
+    ]
+  },
+  "10058627": {
+    "id": "10058627",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10058627",
+    "tr_number": "2026-03297",
+    "license": "623JDR - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "BLUE 2016 MITSUBISHI OUTLANDER SPORT",
+    "towed_at_raw": "12/15/26, 1:44 PM",
+    "towed_by": "AGENCY TOW",
+    "towed_from": "18500 SE McLoughlin Blvd",
+    "reason_raw": "BRKDWN/RECOV/ACCDNT FLEET-BRKDWN/RECOV/ACCDNT",
+    "status": "Please call",
+    "tow_company": "",
+    "tow_company_address": "1221 SW 1st Ave, Portland, OR",
+    "tow_company_phone": "",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "623JDR",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "other",
+    "towed_at": "2026-12-15T13:44:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-15T21:52:44.256053+00:00",
+    "last_seen_at": "2026-12-15T21:52:44.256053+00:00",
+    "status_history": [
+      {
+        "status": "Please call",
+        "observed_at": "2026-12-15T21:52:44.256053+00:00"
+      }
+    ]
+  },
+  "10058618": {
+    "id": "10058618",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10058618",
+    "tr_number": "P3920578",
+    "license": "234QFE - OR",
+    "vin_masked": "*************6453",
+    "vin_last4": "6453",
+    "vehicle": "SILVER 2012 HONDA INSIGHT",
+    "towed_at_raw": "12/15/26, 1:26 PM",
+    "towed_by": "PPI",
+    "towed_from": "14948 se stark",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15032837788",
+    "tow_company": "21ST CENTURY TOWING",
+    "tow_company_address": "11237 ne Marx pl, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "234QFE",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-12-15T13:26:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-15T21:52:44.256053+00:00",
+    "last_seen_at": "2026-12-15T21:52:44.256053+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15032837788",
+        "observed_at": "2026-12-15T21:52:44.256053+00:00"
+      }
+    ]
   }
 }
