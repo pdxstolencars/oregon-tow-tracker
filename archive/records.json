@@ -115216,5 +115216,110 @@
         "observed_at": "2026-12-15T15:31:07.760592+00:00"
       }
     ]
+  },
+  "9908801": {
+    "id": "9908801",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9908801",
+    "tr_number": "2026-10-2540",
+    "license": "473HCL - OR",
+    "vin_masked": "*************4372",
+    "vin_last4": "4372",
+    "vehicle": "WHITE 2014 TOYOTA CAMRY",
+    "towed_at_raw": "10/30/26, 9:31 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "SW 4th Ave",
+    "reason_raw": "NPA (35) NO PARKING ANYTIME (16.20.210/PE)",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "473HCL",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "parking",
+    "towed_at": "2026-10-30T21:31:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-15T15:44:44.094603+00:00",
+    "last_seen_at": "2026-12-15T15:44:44.094603+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-15T15:44:44.094603+00:00"
+      }
+    ]
+  },
+  "9908766": {
+    "id": "9908766",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9908766",
+    "tr_number": "2026-50735",
+    "license": "679EPS - OR",
+    "vin_masked": "*************7923",
+    "vin_last4": "7923",
+    "vehicle": "WHITE 2008 PONTIAC VIBE",
+    "towed_at_raw": "10/30/26, 9:21 PM",
+    "towed_by": "MCSO",
+    "towed_from": "SE TROUT CREEK RD / SE GORDON CREEK RD",
+    "reason_raw": "MCSO-PRVT PRIVATE",
+    "status": "RELEASED",
+    "tow_company": "Northwestern Towing & Recovery",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "679EPS",
+    "license_state": "OR",
+    "agency": "MCSO",
+    "reason_category": "other",
+    "towed_at": "2026-10-30T21:21:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-15T15:44:44.094603+00:00",
+    "last_seen_at": "2026-12-15T15:44:44.094603+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-15T15:44:44.094603+00:00"
+      }
+    ]
+  },
+  "9908648": {
+    "id": "9908648",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9908648",
+    "tr_number": "2026-10-2535",
+    "license": "BNU5527 - WA",
+    "vin_masked": "*************5320",
+    "vin_last4": "5320",
+    "vehicle": "GRAY 2001 TOYOTA SEQUOIA",
+    "towed_at_raw": "10/30/26, 8:47 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "8338 N Interstate Ave",
+    "reason_raw": "BUS (10) BUS ZONE (16.20.230/PE)",
+    "status": "RELEASED",
+    "tow_company": "Newhouse & Hutchins Towing and Recovery",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "BNU5527",
+    "license_state": "WA",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-10-30T20:47:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-15T15:44:44.094603+00:00",
+    "last_seen_at": "2026-12-15T15:44:44.094603+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-15T15:44:44.094603+00:00"
+      }
+    ]
   }
 }
