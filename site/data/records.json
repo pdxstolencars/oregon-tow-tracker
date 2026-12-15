@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T13:34:03.882218+00:00",
+  "generated_at": "2026-12-15T14:13:20.373190+00:00",
   "records": [
     {
       "id": "10057289",
@@ -114656,6 +114656,216 @@
         {
           "status": "STORED",
           "observed_at": "2026-12-15T04:48:20.971317+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9909794",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9909794",
+      "tr_number": "2026-316230",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************7623",
+      "vin_last4": "7623",
+      "vehicle": "GRAY 2020 BMW X3",
+      "towed_at_raw": "10/31/26, 1:53 AM",
+      "towed_by": "PPB",
+      "towed_from": "7084–7098 SE McLoughlin Blvd",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-10-31T01:53:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-15T14:13:20.373190+00:00",
+      "last_seen_at": "2026-12-15T14:13:20.373190+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-15T14:13:20.373190+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9909792",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9909792",
+      "tr_number": "2026-50764",
+      "license": "337BJD - OR",
+      "vin_masked": "*************6859",
+      "vin_last4": "6859",
+      "vehicle": "WHITE 2004 HYUNDAI ELANTRA",
+      "towed_at_raw": "10/31/26, 1:53 AM",
+      "towed_by": "MCSO",
+      "towed_from": "SW 257TH AVE / SW CHERRY PARK RD",
+      "reason_raw": "MCSO-PRVT PRIVATE",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "337BJD",
+      "license_state": "OR",
+      "agency": "MCSO",
+      "reason_category": "other",
+      "towed_at": "2026-10-31T01:53:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-15T14:13:20.373190+00:00",
+      "last_seen_at": "2026-12-15T14:13:20.373190+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-15T14:13:20.373190+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9909757",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9909757",
+      "tr_number": "2026-50764",
+      "license": "637PZG - OR",
+      "vin_masked": "*************0429",
+      "vin_last4": "0429",
+      "vehicle": "GRAY 2007 TOYOTA TACOMA",
+      "towed_at_raw": "10/31/26, 1:40 AM",
+      "towed_by": "MCSO",
+      "towed_from": "SW 257TH AVE / SW CHERRY PARK RD",
+      "reason_raw": "MCSO-PRVT PRIVATE",
+      "status": "RELEASED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "637PZG",
+      "license_state": "OR",
+      "agency": "MCSO",
+      "reason_category": "other",
+      "towed_at": "2026-10-31T01:40:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-15T14:13:20.373190+00:00",
+      "last_seen_at": "2026-12-15T14:13:20.373190+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-15T14:13:20.373190+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9909706",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9909706",
+      "tr_number": "2026-316280",
+      "license": "503MTK - OR",
+      "vin_masked": "*************1061",
+      "vin_last4": "1061",
+      "vehicle": "BLUE 2006 ACURA TL",
+      "towed_at_raw": "10/31/26, 1:27 AM",
+      "towed_by": "PPB",
+      "towed_from": "12128 E BURNSIDE ST",
+      "reason_raw": "SAFE SAFEKEEPING",
+      "status": "RELEASED",
+      "tow_company": "Elite - 5838 SE 111th",
+      "tow_company_address": "5838 SE 111th Ave, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "503MTK",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-31T01:27:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-15T14:13:20.373190+00:00",
+      "last_seen_at": "2026-12-15T14:13:20.373190+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-15T14:13:20.373190+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9909680",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9909680",
+      "tr_number": "2026-316182",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************7862",
+      "vin_last4": "7862",
+      "vehicle": "BLACK 2017 MERCEDES GLS-CLASS",
+      "towed_at_raw": "10/31/26, 1:22 AM",
+      "towed_by": "PPB",
+      "towed_from": "N Interstate Ave",
+      "reason_raw": "EVID EVIDENCE (PPB)",
+      "status": "STORED - Under investigative hold",
+      "tow_company": "Rivergate (RVS)",
+      "tow_company_address": "7027 NW Saint Helens Rd, Portland, OR",
+      "tow_company_phone": "+15038230044",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-31T01:22:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-15T14:13:20.373190+00:00",
+      "last_seen_at": "2026-12-15T14:13:20.373190+00:00",
+      "status_history": [
+        {
+          "status": "STORED - Under investigative hold",
+          "observed_at": "2026-12-15T14:13:20.373190+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9909580",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9909580",
+      "tr_number": "P3847789",
+      "license": "CB76459 - OR",
+      "vin_masked": "*************8517",
+      "vin_last4": "8517",
+      "vehicle": "BLACK 2023 TESLA MODEL Y",
+      "towed_at_raw": "10/31/26, 12:54 AM",
+      "towed_by": "PPI",
+      "towed_from": "938 E Burnside",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "8510 N Kerby Ave, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CB76459",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-31T00:54:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-15T14:13:20.373190+00:00",
+      "last_seen_at": "2026-12-15T14:13:20.373190+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-15T14:13:20.373190+00:00"
         }
       ]
     }
