@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T04:23:06.998589+00:00",
+  "generated_at": "2026-12-15T04:48:20.971317+00:00",
   "records": [
     {
       "id": "10056154",
@@ -113921,6 +113921,181 @@
         {
           "status": "STORED",
           "observed_at": "2026-12-15T02:51:09.425674+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9910109",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9910109",
+      "tr_number": "2026-316403",
+      "license": "BV01358 - OR",
+      "vin_masked": "*************1779",
+      "vin_last4": "1779",
+      "vehicle": "BLACK 2013 DODGE CHALLENGER",
+      "towed_at_raw": "10/31/26, 3:47 AM",
+      "towed_by": "PPB",
+      "towed_from": "SE 122ND AVE / SE GRANT ST",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "BV01358",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-10-31T03:47:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-15T04:48:20.971317+00:00",
+      "last_seen_at": "2026-12-15T04:48:20.971317+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-15T04:48:20.971317+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9910055",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9910055",
+      "tr_number": "2026-316306",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************3543",
+      "vin_last4": "3543",
+      "vehicle": "GRAY 2023 MAZDA CX-5",
+      "towed_at_raw": "10/31/26, 3:26 AM",
+      "towed_by": "PPB",
+      "towed_from": "9006 N POLK AVE",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "STORED",
+      "tow_company": "SPEED14333 NE Whitaker Way",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-31T03:26:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-15T04:48:20.971317+00:00",
+      "last_seen_at": "2026-12-15T04:48:20.971317+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-15T04:48:20.971317+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9909987",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9909987",
+      "tr_number": "2026-316369",
+      "license": "195QVP - OR",
+      "vin_masked": "*************9330",
+      "vin_last4": "9330",
+      "vehicle": "BLACK 2013 HYUNDAI ELANTRA",
+      "towed_at_raw": "10/31/26, 2:58 AM",
+      "towed_by": "PPB",
+      "towed_from": "EB I84 FWY AT / NE 47TH AVE",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "SOLD",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "195QVP",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-31T02:58:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-15T04:48:20.971317+00:00",
+      "last_seen_at": "2026-12-15T04:48:20.971317+00:00",
+      "status_history": [
+        {
+          "status": "SOLD",
+          "observed_at": "2026-12-15T04:48:20.971317+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9909879",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9909879",
+      "tr_number": "2026-316320",
+      "license": "TB51789 - OR",
+      "vin_masked": "*************4687",
+      "vin_last4": "4687",
+      "vehicle": "BLACK 2016 BMW X SERIES",
+      "towed_at_raw": "10/31/26, 2:22 AM",
+      "towed_by": "PPB",
+      "towed_from": "NE 80TH AVE / NE OREGON ST",
+      "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "TB51789",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-31T02:22:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-15T04:48:20.971317+00:00",
+      "last_seen_at": "2026-12-15T04:48:20.971317+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-15T04:48:20.971317+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9909848",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9909848",
+      "tr_number": "2026-316267",
+      "license": "305NTT - OR",
+      "vin_masked": "*************3448",
+      "vin_last4": "3448",
+      "vehicle": "BLUE 2008 FORD EDGE",
+      "towed_at_raw": "10/31/26, 2:10 AM",
+      "towed_by": "PPB",
+      "towed_from": "941 NW NAITO PKWY",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "STORED",
+      "tow_company": "Elite - 1550 NW Kearney",
+      "tow_company_address": "1550 NW Kearney St, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "305NTT",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-10-31T02:10:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-15T04:48:20.971317+00:00",
+      "last_seen_at": "2026-12-15T04:48:20.971317+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-15T04:48:20.971317+00:00"
         }
       ]
     }
