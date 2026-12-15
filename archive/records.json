@@ -115671,5 +115671,75 @@
         "observed_at": "2026-12-15T17:28:21.712958+00:00"
       }
     ]
+  },
+  "9908468": {
+    "id": "9908468",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9908468",
+    "tr_number": "2026-10-2536",
+    "license": "9S7330 - OR",
+    "vin_masked": "*************0071",
+    "vin_last4": "0071",
+    "vehicle": "BLACK 2015 FORD ESCAPE",
+    "towed_at_raw": "10/30/26, 7:58 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "835 SE Hawthorne Blvd",
+    "reason_raw": "PRO (48) PROHIBITED TIME ZONE (16.20.205C/PE)",
+    "status": "RELEASED",
+    "tow_company": "Northwestern Towing & Recovery",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "9S7330",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-10-30T19:58:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-15T17:44:01.936059+00:00",
+    "last_seen_at": "2026-12-15T17:44:01.936059+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-15T17:44:01.936059+00:00"
+      }
+    ]
+  },
+  "9908270": {
+    "id": "9908270",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9908270",
+    "tr_number": "2026-315946",
+    "license": "297CKG - OR",
+    "vin_masked": "*************9216",
+    "vin_last4": "9216",
+    "vehicle": "RED 2006 HONDA ODYSSEY",
+    "towed_at_raw": "10/30/26, 6:51 PM",
+    "towed_by": "PPB",
+    "towed_from": "555 NE 122ND AVE",
+    "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+    "status": "RELEASED",
+    "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "297CKG",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-30T18:51:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-15T17:44:01.936059+00:00",
+    "last_seen_at": "2026-12-15T17:44:01.936059+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-15T17:44:01.936059+00:00"
+      }
+    ]
   }
 }
