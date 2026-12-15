@@ -114096,5 +114096,110 @@
         "observed_at": "2026-12-15T04:48:20.971317+00:00"
       }
     ]
+  },
+  "10056385": {
+    "id": "10056385",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10056385",
+    "tr_number": "2026-35201",
+    "license": "583QDU - OR",
+    "vin_masked": "*************5214",
+    "vin_last4": "5214",
+    "vehicle": "BLACK 2004 FORD EXPEDITION",
+    "towed_at_raw": "12/14/26, 9:43 PM",
+    "towed_by": "PBOT-ABAN",
+    "towed_from": "2916 N Willamette Blvd",
+    "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+    "status": "STORED",
+    "tow_company": "Elite - 5838 SE 111th",
+    "tow_company_address": "5838 SE 111th Ave, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "583QDU",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "abandoned",
+    "towed_at": "2026-12-14T21:43:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-15T13:08:43.330979+00:00",
+    "last_seen_at": "2026-12-15T13:08:43.330979+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-15T13:08:43.330979+00:00"
+      }
+    ]
+  },
+  "10056373": {
+    "id": "10056373",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10056373",
+    "tr_number": "2026-51387",
+    "license": "241GFT - OR",
+    "vin_masked": "*************1844",
+    "vin_last4": "1844",
+    "vehicle": "WHITE 1995 SUBARU IMPREZA",
+    "towed_at_raw": "12/14/26, 9:39 PM",
+    "towed_by": "PBOT-ABAN",
+    "towed_from": "2406 SE 28th Pl",
+    "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+    "status": "STORED",
+    "tow_company": "SPEED14333 NE Whitaker Way",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "241GFT",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "abandoned",
+    "towed_at": "2026-12-14T21:39:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-15T13:08:43.330979+00:00",
+    "last_seen_at": "2026-12-15T13:08:43.330979+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-15T13:08:43.330979+00:00"
+      }
+    ]
+  },
+  "10056223": {
+    "id": "10056223",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10056223",
+    "tr_number": "2026-359021",
+    "license": "024JRF - OR",
+    "vin_masked": "*************4027",
+    "vin_last4": "4027",
+    "vehicle": "GRAY 2013 VOLVO S60",
+    "towed_at_raw": "12/14/26, 8:37 PM",
+    "towed_by": "PPB",
+    "towed_from": "NE SANDY BLVD / NE 28TH AVE",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "STORED",
+    "tow_company": "21st Century-N Kerby",
+    "tow_company_address": "8510 N Kerby, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "024JRF",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-14T20:37:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-15T13:08:43.330979+00:00",
+    "last_seen_at": "2026-12-15T13:08:43.330979+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-15T13:08:43.330979+00:00"
+      }
+    ]
   }
 }
