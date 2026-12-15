@@ -115041,5 +115041,180 @@
         "observed_at": "2026-12-15T14:20:58.819598+00:00"
       }
     ]
+  },
+  "9909065": {
+    "id": "9909065",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9909065",
+    "tr_number": "2026-50751",
+    "license": "WC64696 - OR",
+    "vin_masked": "*************6723",
+    "vin_last4": "6723",
+    "vehicle": "BLACK 2013 FORD TAURUS",
+    "towed_at_raw": "10/30/26, 10:40 PM",
+    "towed_by": "MCSO",
+    "towed_from": "SE 181st Ave",
+    "reason_raw": "MCSO-PRIS PROP PRISON PROPERTY",
+    "status": "STORED",
+    "tow_company": "SPEED14333 NE Whitaker Way",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "WC64696",
+    "license_state": "OR",
+    "agency": "MCSO",
+    "reason_category": "other",
+    "towed_at": "2026-10-30T22:40:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-15T15:31:07.760592+00:00",
+    "last_seen_at": "2026-12-15T15:31:07.760592+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-15T15:31:07.760592+00:00"
+      }
+    ]
+  },
+  "9908999": {
+    "id": "9908999",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9908999",
+    "tr_number": "2026-10-2541",
+    "license": "899QYT - OR",
+    "vin_masked": "*************5231",
+    "vin_last4": "5231",
+    "vehicle": "GRAY 2025 PORSCHE CAYMAN",
+    "towed_at_raw": "10/30/26, 10:26 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "SE Morrison St",
+    "reason_raw": "BUS (10) BUS ZONE (16.20.230/PE)",
+    "status": "RELEASED",
+    "tow_company": "Northwestern Towing & Recovery",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "899QYT",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-10-30T22:26:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-15T15:31:07.760592+00:00",
+    "last_seen_at": "2026-12-15T15:31:07.760592+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-15T15:31:07.760592+00:00"
+      }
+    ]
+  },
+  "9908953": {
+    "id": "9908953",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9908953",
+    "tr_number": "2026-10-2541",
+    "license": "466FFR - OR",
+    "vin_masked": "*************8368",
+    "vin_last4": "8368",
+    "vehicle": "WHITE 2011 MAZDA 3",
+    "towed_at_raw": "10/30/26, 10:12 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "SE Morrison St",
+    "reason_raw": "BUS (10) BUS ZONE (16.20.230/PE)",
+    "status": "RELEASED",
+    "tow_company": "Northwestern Towing & Recovery",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "466FFR",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-10-30T22:12:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-15T15:31:07.760592+00:00",
+    "last_seen_at": "2026-12-15T15:31:07.760592+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-15T15:31:07.760592+00:00"
+      }
+    ]
+  },
+  "9908914": {
+    "id": "9908914",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9908914",
+    "tr_number": "2026-10-2541",
+    "license": "180PEV - OR",
+    "vin_masked": "*************0469",
+    "vin_last4": "0469",
+    "vehicle": "WHITE 2020 TOYOTA RAV4",
+    "towed_at_raw": "10/30/26, 10:02 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "SE Morrison St",
+    "reason_raw": "BUS (10) BUS ZONE (16.20.230/PE)",
+    "status": "RELEASED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "180PEV",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-10-30T22:02:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-15T15:31:07.760592+00:00",
+    "last_seen_at": "2026-12-15T15:31:07.760592+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-15T15:31:07.760592+00:00"
+      }
+    ]
+  },
+  "9908887": {
+    "id": "9908887",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9908887",
+    "tr_number": "2026-316077",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************2969",
+    "vin_last4": "2969",
+    "vehicle": "SILVER 2012 AUDI A8",
+    "towed_at_raw": "10/30/26, 9:55 PM",
+    "towed_by": "PPB",
+    "towed_from": "NE 82ND AVE / NE RUSSELL ST",
+    "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+    "status": "RELEASED",
+    "tow_company": "Newhouse & Hutchins Towing and Recovery",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-30T21:55:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-15T15:31:07.760592+00:00",
+    "last_seen_at": "2026-12-15T15:31:07.760592+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-15T15:31:07.760592+00:00"
+      }
+    ]
   }
 }
