@@ -1,6 +1,76 @@
 {
-  "generated_at": "2026-12-15T21:52:44.256053+00:00",
+  "generated_at": "2026-12-15T22:30:37.317602+00:00",
   "records": [
+    {
+      "id": "10058729",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10058729",
+      "tr_number": "2026-12-1240",
+      "license": "NO PLATE - --",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "WHITE TESLA",
+      "towed_at_raw": "12/15/26, 2:26 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "1905 NW 23rd Pl",
+      "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+      "status": "TOW COMPLETED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-12-15T14:26:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-15T22:30:37.317602+00:00",
+      "last_seen_at": "2026-12-15T22:30:37.317602+00:00",
+      "status_history": [
+        {
+          "status": "TOW COMPLETED",
+          "observed_at": "2026-12-15T22:30:37.317602+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10058653",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10058653",
+      "tr_number": "2026-12-1232",
+      "license": "688QZH - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "WHITE RAM 3500",
+      "towed_at_raw": "12/15/26, 1:53 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "2018 NW Everett St",
+      "reason_raw": "NPA (35) NO PARKING ANYTIME (16.20.210/PE)",
+      "status": "TOW COMPLETED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "688QZH",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-12-15T13:53:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-15T22:30:37.317602+00:00",
+      "last_seen_at": "2026-12-15T22:30:37.317602+00:00",
+      "status_history": [
+        {
+          "status": "TOW COMPLETED",
+          "observed_at": "2026-12-15T22:30:37.317602+00:00"
+        }
+      ]
+    },
     {
       "id": "10058636",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10058636",
