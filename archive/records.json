@@ -113606,5 +113606,145 @@
         "observed_at": "2026-12-15T02:34:37.287017+00:00"
       }
     ]
+  },
+  "9910284": {
+    "id": "9910284",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9910284",
+    "tr_number": "2026-316436",
+    "license": "SB62330 - OR",
+    "vin_masked": "*************4348",
+    "vin_last4": "4348",
+    "vehicle": "WHITE 2009 TOYOTA TACOMA",
+    "towed_at_raw": "10/31/26, 5:16 AM",
+    "towed_by": "PPB",
+    "towed_from": "SW SALMON ST / SW PARK AVE",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "SB62330",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-10-31T05:16:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-15T02:51:09.425674+00:00",
+    "last_seen_at": "2026-12-15T02:51:09.425674+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-15T02:51:09.425674+00:00"
+      }
+    ]
+  },
+  "9910281": {
+    "id": "9910281",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9910281",
+    "tr_number": "2026-316446",
+    "license": "239QCR - OR",
+    "vin_masked": "*************5201",
+    "vin_last4": "5201",
+    "vehicle": "BLACK 2012 FORD FUSION",
+    "towed_at_raw": "10/31/26, 5:13 AM",
+    "towed_by": "PPB",
+    "towed_from": "SE 99TH AVE / SE PINE ST",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "STORED",
+    "tow_company": "NWNTR-10721 NE Simpson St",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "239QCR",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-31T05:13:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-15T02:51:09.425674+00:00",
+    "last_seen_at": "2026-12-15T02:51:09.425674+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-15T02:51:09.425674+00:00"
+      }
+    ]
+  },
+  "9910213": {
+    "id": "9910213",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9910213",
+    "tr_number": "2026-50781",
+    "license": "864PVT - OR",
+    "vin_masked": "*************7960",
+    "vin_last4": "7960",
+    "vehicle": "GRAY 2012 CHEVROLET TAHOE",
+    "towed_at_raw": "10/31/26, 4:33 AM",
+    "towed_by": "MCSO",
+    "towed_from": "NE HALSEY ST / NE 227TH AVE",
+    "reason_raw": "MCSO-PRVT PRIVATE",
+    "status": "RELEASED",
+    "tow_company": "NWNTR-10721 NE Simpson St",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "864PVT",
+    "license_state": "OR",
+    "agency": "MCSO",
+    "reason_category": "other",
+    "towed_at": "2026-10-31T04:33:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-15T02:51:09.425674+00:00",
+    "last_seen_at": "2026-12-15T02:51:09.425674+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-15T02:51:09.425674+00:00"
+      }
+    ]
+  },
+  "9910191": {
+    "id": "9910191",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9910191",
+    "tr_number": "2026-316423",
+    "license": "VUG922 - OR",
+    "vin_masked": "*************7368",
+    "vin_last4": "7368",
+    "vehicle": "WHITE 1994 FORD EXPLORER",
+    "towed_at_raw": "10/31/26, 4:17 AM",
+    "towed_by": "PPB",
+    "towed_from": "SE STARK ST / SE 86TH AVE",
+    "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+    "status": "STORED",
+    "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "VUG922",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-31T04:17:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-15T02:51:09.425674+00:00",
+    "last_seen_at": "2026-12-15T02:51:09.425674+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-15T02:51:09.425674+00:00"
+      }
+    ]
   }
 }
