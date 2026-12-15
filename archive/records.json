@@ -114551,5 +114551,110 @@
         "observed_at": "2026-12-15T13:27:19.167394+00:00"
       }
     ]
+  },
+  "10057289": {
+    "id": "10057289",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10057289",
+    "tr_number": "2026-58246",
+    "license": "CU07748 - OR",
+    "vin_masked": "*************9346",
+    "vin_last4": "9346",
+    "vehicle": "BLACK 1996 MERCEDES SL",
+    "towed_at_raw": "12/15/26, 5:27 AM",
+    "towed_by": "MCSO-ABAN",
+    "towed_from": "1512 NE 208th Pl",
+    "reason_raw": "MCSO-ABAN ABANDONED (MCSO)",
+    "status": "STORED",
+    "tow_company": "Elite - 5838 SE 111th",
+    "tow_company_address": "5838 SE 111th Ave, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CU07748",
+    "license_state": "OR",
+    "agency": "MCSO",
+    "reason_category": "abandoned",
+    "towed_at": "2026-12-15T05:27:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-15T13:34:03.882218+00:00",
+    "last_seen_at": "2026-12-15T13:34:03.882218+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-15T13:34:03.882218+00:00"
+      }
+    ]
+  },
+  "10057225": {
+    "id": "10057225",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10057225",
+    "tr_number": "P3919971",
+    "license": "558PNT - OR",
+    "vin_masked": "*************6089",
+    "vin_last4": "6089",
+    "vehicle": "SILVER 2007 KIA RIO",
+    "towed_at_raw": "12/15/26, 4:20 AM",
+    "towed_by": "PPI",
+    "towed_from": "13801 Se Stark",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15032837788",
+    "tow_company": "21ST CENTURY TOWING",
+    "tow_company_address": "5643 Se 111th , Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "558PNT",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-12-15T04:20:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-15T13:34:03.882218+00:00",
+    "last_seen_at": "2026-12-15T13:34:03.882218+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15032837788",
+        "observed_at": "2026-12-15T13:34:03.882218+00:00"
+      }
+    ]
+  },
+  "10057224": {
+    "id": "10057224",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10057224",
+    "tr_number": "2026-58289",
+    "license": "173ALA - OR",
+    "vin_masked": "*************8042",
+    "vin_last4": "8042",
+    "vehicle": "GRAY 1990 TOYOTA PICK-UP",
+    "towed_at_raw": "12/15/26, 4:21 AM",
+    "towed_by": "MCSO-ABAN",
+    "towed_from": "11046 NE Blue Lake Rd",
+    "reason_raw": "MCSO-ABAN ABANDONED (MCSO)",
+    "status": "STORED",
+    "tow_company": "Elite - 5838 SE 111th",
+    "tow_company_address": "5838 SE 111th Ave, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "173ALA",
+    "license_state": "OR",
+    "agency": "MCSO",
+    "reason_category": "abandoned",
+    "towed_at": "2026-12-15T04:21:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-15T13:34:03.882218+00:00",
+    "last_seen_at": "2026-12-15T13:34:03.882218+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-15T13:34:03.882218+00:00"
+      }
+    ]
   }
 }
