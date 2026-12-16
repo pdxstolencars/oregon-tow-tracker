@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T14:03:47.312444+00:00",
+  "generated_at": "2026-12-16T14:29:35.738769+00:00",
   "records": [
     {
       "id": "10060760",
@@ -123196,6 +123196,216 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-16T14:03:47.312444+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9902468",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9902468",
+      "tr_number": "P3844243",
+      "license": "411QTP - OR",
+      "vin_masked": "*************7088",
+      "vin_last4": "7088",
+      "vehicle": "SILVER 2000 TOYOTA TUNDRA",
+      "towed_at_raw": "10/29/26, 4:40 AM",
+      "towed_by": "PPI",
+      "towed_from": "618 Se 160th",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "5643 Se 111th Ave , Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "411QTP",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-29T04:40:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T14:29:35.738769+00:00",
+      "last_seen_at": "2026-12-16T14:29:35.738769+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-16T14:29:35.738769+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9902459",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9902459",
+      "tr_number": "2026-314324",
+      "license": "T613461 - OR",
+      "vin_masked": "*************7001",
+      "vin_last4": "7001",
+      "vehicle": "WHITE 2019 CHEVROLET EXPRESS",
+      "towed_at_raw": "10/29/26, 4:31 AM",
+      "towed_by": "PPB",
+      "towed_from": "SB I5 FWY AT / EXIT 306 & DELTA PARK",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "Please call",
+      "tow_company": "",
+      "tow_company_address": "5365 SE International Way, Milwaukie, OR",
+      "tow_company_phone": "",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "T613461",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-29T04:31:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T14:29:35.738769+00:00",
+      "last_seen_at": "2026-12-16T14:29:35.738769+00:00",
+      "status_history": [
+        {
+          "status": "Please call",
+          "observed_at": "2026-12-16T14:29:35.738769+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9902398",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9902398",
+      "tr_number": "P3844200",
+      "license": "957QSL - OR",
+      "vin_masked": "*************4146",
+      "vin_last4": "4146",
+      "vehicle": "GOLD 2000 TOYOTA AVALON",
+      "towed_at_raw": "10/29/26, 3:43 AM",
+      "towed_by": "PPI",
+      "towed_from": "618 Se 160th",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "11237 NE Marx Pl, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "957QSL",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-29T03:43:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T14:29:35.738769+00:00",
+      "last_seen_at": "2026-12-16T14:29:35.738769+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-16T14:29:35.738769+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9902376",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9902376",
+      "tr_number": "2026-314324",
+      "license": "595RGP - OR",
+      "vin_masked": "*************3921",
+      "vin_last4": "3921",
+      "vehicle": "ORANGE 2022 TOYOTA GR86",
+      "towed_at_raw": "10/29/26, 3:31 AM",
+      "towed_by": "PPB",
+      "towed_from": "SB I5 FWY AT / EXIT 306 & DELTA PARK",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "595RGP",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-29T03:31:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T14:29:35.738769+00:00",
+      "last_seen_at": "2026-12-16T14:29:35.738769+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-16T14:29:35.738769+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9902328",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9902328",
+      "tr_number": "2026-314299",
+      "license": "541NBP - OR",
+      "vin_masked": "*************2890",
+      "vin_last4": "2890",
+      "vehicle": "GRAY 2016 CHEVROLET OTHER",
+      "towed_at_raw": "10/29/26, 2:56 AM",
+      "towed_by": "PPB",
+      "towed_from": "5613 SE 82ND AVE",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "541NBP",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-29T02:56:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T14:29:35.738769+00:00",
+      "last_seen_at": "2026-12-16T14:29:35.738769+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-16T14:29:35.738769+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9902276",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9902276",
+      "tr_number": "2026-314309",
+      "license": "967PRS - OR",
+      "vin_masked": "*************0767",
+      "vin_last4": "0767",
+      "vehicle": "GRAY 2006 TOYOTA SIENNA",
+      "towed_at_raw": "10/29/26, 2:26 AM",
+      "towed_by": "PPB",
+      "towed_from": "SE 122ND AVE / SE HAROLD ST",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "STORED",
+      "tow_company": "SPEED14333 NE Whitaker Way",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "967PRS",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-29T02:26:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T14:29:35.738769+00:00",
+      "last_seen_at": "2026-12-16T14:29:35.738769+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-16T14:29:35.738769+00:00"
         }
       ]
     }
