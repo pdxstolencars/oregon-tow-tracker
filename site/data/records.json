@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:35:13.723065+00:00",
+  "generated_at": "2026-12-16T02:03:53.033303+00:00",
   "records": [
     {
       "id": "10059202",
@@ -120011,6 +120011,181 @@
         {
           "status": "Please call +15032335189",
           "observed_at": "2026-12-16T01:31:47.161908+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9905277",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9905277",
+      "tr_number": "2026-315151",
+      "license": "338PVF - OR",
+      "vin_masked": "*************3021",
+      "vin_last4": "3021",
+      "vehicle": "SILVER 2020 MERCEDES A-CLASS",
+      "towed_at_raw": "10/29/26, 10:30 PM",
+      "towed_by": "PPB",
+      "towed_from": "NW 4TH AVE / NW DAVIS ST",
+      "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "338PVF",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-29T22:30:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T02:03:53.033303+00:00",
+      "last_seen_at": "2026-12-16T02:03:53.033303+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-16T02:03:53.033303+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9905211",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9905211",
+      "tr_number": "2026-10-2433",
+      "license": "235QZX - OR",
+      "vin_masked": "*************7515",
+      "vin_last4": "7515",
+      "vehicle": "BLACK 2021 CHEVROLET SPARK",
+      "towed_at_raw": "10/29/26, 10:11 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "720 NE Grand Ave",
+      "reason_raw": "NPA (35) NO PARKING ANYTIME (16.20.210/PE)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "235QZX",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-10-29T22:11:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T02:03:53.033303+00:00",
+      "last_seen_at": "2026-12-16T02:03:53.033303+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-16T02:03:53.033303+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9905114",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9905114",
+      "tr_number": "2026-10-2436",
+      "license": "625NTW - OR",
+      "vin_masked": "*************2149",
+      "vin_last4": "2149",
+      "vehicle": "BLUE 2022 MAZDA CX-30",
+      "towed_at_raw": "10/29/26, 9:38 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "6 NE Irving St",
+      "reason_raw": "ILPK-HR (23) HANDICAP RAMP (16.20.130D/PE)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "625NTW",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-29T21:38:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T02:03:53.033303+00:00",
+      "last_seen_at": "2026-12-16T02:03:53.033303+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-16T02:03:53.033303+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9905086",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9905086",
+      "tr_number": "2026-315094",
+      "license": "911BZG - OR",
+      "vin_masked": "*************7112",
+      "vin_last4": "7112",
+      "vehicle": "GRAY 2005 JEEP LIBERTY",
+      "towed_at_raw": "10/29/26, 9:29 PM",
+      "towed_by": "PPB",
+      "towed_from": "449 NE EMERSON ST",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "STORED",
+      "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "911BZG",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-10-29T21:29:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T02:03:53.033303+00:00",
+      "last_seen_at": "2026-12-16T02:03:53.033303+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-16T02:03:53.033303+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9905024",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9905024",
+      "tr_number": "2026-315040",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************9660",
+      "vin_last4": "9660",
+      "vehicle": "WHITE 2022 OTHER-NOT FOUND OTHER",
+      "towed_at_raw": "10/29/26, 9:08 PM",
+      "towed_by": "PPB",
+      "towed_from": "7035 NE CLACKAMAS ST",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-10-29T21:08:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T02:03:53.033303+00:00",
+      "last_seen_at": "2026-12-16T02:03:53.033303+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-16T02:03:53.033303+00:00"
         }
       ]
     }
