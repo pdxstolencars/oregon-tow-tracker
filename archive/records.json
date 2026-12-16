@@ -119591,5 +119591,110 @@
         "observed_at": "2026-12-16T01:01:22.480549+00:00"
       }
     ]
+  },
+  "9905786": {
+    "id": "9905786",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9905786",
+    "tr_number": "2026-315249",
+    "license": "821RER - OR",
+    "vin_masked": "*************7103",
+    "vin_last4": "7103",
+    "vehicle": "SILVER 2004 AUDI A8",
+    "towed_at_raw": "10/30/26, 1:15 AM",
+    "towed_by": "PPB",
+    "towed_from": "NE 99TH AVE / NE GLISAN ST",
+    "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+    "status": "STORED",
+    "tow_company": "SPEED14333 NE Whitaker Way",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "821RER",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-30T01:15:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-16T01:25:50.951059+00:00",
+    "last_seen_at": "2026-12-16T01:25:50.951059+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-16T01:25:50.951059+00:00"
+      }
+    ]
+  },
+  "9905713": {
+    "id": "9905713",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9905713",
+    "tr_number": "2026-315241",
+    "license": "YTX529 - OR",
+    "vin_masked": "*************9515",
+    "vin_last4": "9515",
+    "vehicle": "TAN 2002 HONDA CIVIC",
+    "towed_at_raw": "10/30/26, 12:50 AM",
+    "towed_by": "PPB",
+    "towed_from": "SB I5 FWY AT / SW BRIER PL",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "STORED",
+    "tow_company": "Elite - 1550 NW Kearney",
+    "tow_company_address": "1550 NW Kearney St, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "YTX529",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-10-30T00:50:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-16T01:25:50.951059+00:00",
+    "last_seen_at": "2026-12-16T01:25:50.951059+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-16T01:25:50.951059+00:00"
+      }
+    ]
+  },
+  "9905641": {
+    "id": "9905641",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9905641",
+    "tr_number": "2026-315213",
+    "license": "485PTP - OR",
+    "vin_masked": "*************0634",
+    "vin_last4": "0634",
+    "vehicle": "RED 2016 HYUNDAI ACCENT",
+    "towed_at_raw": "10/30/26, 12:22 AM",
+    "towed_by": "PPB",
+    "towed_from": "SE 102ND AVE / SE WASHINGTON ST",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "RELEASED",
+    "tow_company": "Elite - 5838 SE 111th",
+    "tow_company_address": "5838 SE 111th Ave, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "485PTP",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-30T00:22:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-16T01:25:50.951059+00:00",
+    "last_seen_at": "2026-12-16T01:25:50.951059+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-16T01:25:50.951059+00:00"
+      }
+    ]
   }
 }
