@@ -119416,5 +119416,180 @@
         "observed_at": "2026-12-16T00:38:25.581144+00:00"
       }
     ]
+  },
+  "10059125": {
+    "id": "10059125",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10059125",
+    "tr_number": "2026-3118",
+    "license": "E277830 - OR",
+    "vin_masked": "*************7266",
+    "vin_last4": "7266",
+    "vehicle": "BLACK 2018 CHEVROLET TAHOE",
+    "towed_at_raw": "12/15/26, 4:57 PM",
+    "towed_by": "AGENCY TOW",
+    "towed_from": "1075 NE 2nd Ave",
+    "reason_raw": "BRKDWN/RECOV/ACCDNT-MULTCO MULTCO-BRKDWN/RECOV/ACCDNT",
+    "status": "Please call",
+    "tow_company": "",
+    "tow_company_address": "1620 SE 190TH Ave, Portland, OR",
+    "tow_company_phone": "",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "E277830",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "other",
+    "towed_at": "2026-12-15T16:57:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-16T01:01:22.480549+00:00",
+    "last_seen_at": "2026-12-16T01:01:22.480549+00:00",
+    "status_history": [
+      {
+        "status": "Please call",
+        "observed_at": "2026-12-16T01:01:22.480549+00:00"
+      }
+    ]
+  },
+  "10059069": {
+    "id": "10059069",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10059069",
+    "tr_number": "2026-53034",
+    "license": "SB50520 - OR",
+    "vin_masked": "*************5865",
+    "vin_last4": "5865",
+    "vehicle": "GOLD 2015 TOYOTA RAV4",
+    "towed_at_raw": "12/15/26, 4:33 PM",
+    "towed_by": "PBOT-ABAN",
+    "towed_from": "423 NE Church St",
+    "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+    "status": "STORED",
+    "tow_company": "SPEED14333 NE Whitaker Way",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "SB50520",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "abandoned",
+    "towed_at": "2026-12-15T16:33:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-16T01:01:22.480549+00:00",
+    "last_seen_at": "2026-12-16T01:01:22.480549+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-16T01:01:22.480549+00:00"
+      }
+    ]
+  },
+  "10059055": {
+    "id": "10059055",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10059055",
+    "tr_number": "P3920745",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************7276",
+    "vin_last4": "7276",
+    "vehicle": "WHITE 2007 CHEVROLET MALIBU",
+    "towed_at_raw": "12/15/26, 4:28 PM",
+    "towed_by": "PPI",
+    "towed_from": "15075 Se Powell Blvd",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15034548300",
+    "tow_company": "EXECUTIVE TOWING",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15034548300",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-12-15T16:28:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-16T01:01:22.480549+00:00",
+    "last_seen_at": "2026-12-16T01:01:22.480549+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15034548300",
+        "observed_at": "2026-12-16T01:01:22.480549+00:00"
+      }
+    ]
+  },
+  "10059018": {
+    "id": "10059018",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10059018",
+    "tr_number": "2026-52509",
+    "license": "NO PLATE -",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "RED",
+    "towed_at_raw": "12/15/26, 4:18 PM",
+    "towed_by": "PBOT-ABAN",
+    "towed_from": "7516 SE Lambert St",
+    "reason_raw": "ABAN-PROH PROHIBITED VEHICLE (16.20.120H/PE)",
+    "status": "TOW COMPLETED",
+    "tow_company": "Speed's Towing",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE -",
+    "license_state": "",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-12-15T16:18:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-16T01:01:22.480549+00:00",
+    "last_seen_at": "2026-12-16T01:01:22.480549+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-16T01:01:22.480549+00:00"
+      }
+    ]
+  },
+  "10059013": {
+    "id": "10059013",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10059013",
+    "tr_number": "2026-54813",
+    "license": "BNB1597 - WA",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "WHITE CHEVROLET",
+    "towed_at_raw": "12/15/26, 4:16 PM",
+    "towed_by": "PBOT-ABAN",
+    "towed_from": "3534 SE 16th Ave",
+    "reason_raw": "ABV-UNATTENDED Abandoned-Unattended",
+    "status": "TOW CANCELLED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "BNB1597",
+    "license_state": "WA",
+    "agency": "PBOT",
+    "reason_category": "abandoned",
+    "towed_at": "2026-12-15T16:16:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-16T01:01:22.480549+00:00",
+    "last_seen_at": "2026-12-16T01:01:22.480549+00:00",
+    "status_history": [
+      {
+        "status": "TOW CANCELLED",
+        "observed_at": "2026-12-16T01:01:22.480549+00:00"
+      }
+    ]
   }
 }
