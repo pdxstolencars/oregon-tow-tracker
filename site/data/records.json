@@ -1,6 +1,76 @@
 {
-  "generated_at": "2026-12-16T13:03:20.381764+00:00",
+  "generated_at": "2026-12-16T13:08:40.953591+00:00",
   "records": [
+    {
+      "id": "10060455",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10060455",
+      "tr_number": "2026-12-1282",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************4871",
+      "vin_last4": "4871",
+      "vehicle": "GREEN 2011 MERCURY MARINER",
+      "towed_at_raw": "12/16/26, 1:46 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "518 NE Holladay St",
+      "reason_raw": "NO-VIN-OR-PLATE NO VIN/No Plate (16.30.220.F)",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-12-16T01:46:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T13:08:40.953591+00:00",
+      "last_seen_at": "2026-12-16T13:08:40.953591+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-16T13:08:40.953591+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10060454",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10060454",
+      "tr_number": "2026-360228",
+      "license": "076PMZ - OR",
+      "vin_masked": "*************6383",
+      "vin_last4": "6383",
+      "vehicle": "WHITE 2021 KIA RIO",
+      "towed_at_raw": "12/16/26, 1:46 AM",
+      "towed_by": "PPB",
+      "towed_from": "5840 N COMMERCIAL AVE",
+      "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "076PMZ",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "stolen_recovery",
+      "towed_at": "2026-12-16T01:46:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T13:08:40.953591+00:00",
+      "last_seen_at": "2026-12-16T13:08:40.953591+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-16T13:08:40.953591+00:00"
+        }
+      ]
+    },
     {
       "id": "10060312",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10060312",
