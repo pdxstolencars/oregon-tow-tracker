@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:37:41.958622+00:00",
+  "generated_at": "2026-12-16T04:43:22.301481+00:00",
   "records": [
     {
       "id": "10059452",
@@ -120536,6 +120536,181 @@
         {
           "status": "SOLD",
           "observed_at": "2026-12-16T04:37:41.958622+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9904689",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9904689",
+      "tr_number": "2026-314936",
+      "license": "936FFH - OR",
+      "vin_masked": "*************3543",
+      "vin_last4": "3543",
+      "vehicle": "BLACK 2005 HUMMER H2",
+      "towed_at_raw": "10/29/26, 7:22 PM",
+      "towed_by": "PPB",
+      "towed_from": "4434 SE 112TH AVE",
+      "reason_raw": "POSSSTLN POSSIBLE STOLEN",
+      "status": "STORED",
+      "tow_company": "Elite - 5838 SE 111th",
+      "tow_company_address": "5838 SE 111th Ave, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "936FFH",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "possible_stolen",
+      "towed_at": "2026-10-29T19:22:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T04:43:22.301481+00:00",
+      "last_seen_at": "2026-12-16T04:43:22.301481+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-16T04:43:22.301481+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9904672",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9904672",
+      "tr_number": "2026-10-2422",
+      "license": "CMB0731 - WA",
+      "vin_masked": "*************6330",
+      "vin_last4": "6330",
+      "vehicle": "SILVER 2012 FORD FOCUS",
+      "towed_at_raw": "10/29/26, 7:14 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "2452 N Vancouver Ave",
+      "reason_raw": "NPA (35) NO PARKING ANYTIME (16.20.210/PE)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CMB0731",
+      "license_state": "WA",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-10-29T19:14:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T04:43:22.301481+00:00",
+      "last_seen_at": "2026-12-16T04:43:22.301481+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-16T04:43:22.301481+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9904613",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9904613",
+      "tr_number": "2026-113626",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************3097",
+      "vin_last4": "3097",
+      "vehicle": "GRAY 2009 INFINITI G37",
+      "towed_at_raw": "10/29/26, 6:55 PM",
+      "towed_by": "ODOT",
+      "towed_from": "I-5 N",
+      "reason_raw": "ODOT-HAZ HAZARD (ODOT)",
+      "status": "RELEASED",
+      "tow_company": "Speed's Towing",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "OTHER",
+      "reason_category": "traffic",
+      "towed_at": "2026-10-29T18:55:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T04:43:22.301481+00:00",
+      "last_seen_at": "2026-12-16T04:43:22.301481+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-16T04:43:22.301481+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9904577",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9904577",
+      "tr_number": "2026-10-2418",
+      "license": "562JWU - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "SILVER KIA SOUL",
+      "towed_at_raw": "10/29/26, 6:40 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "1279 N Sumner St",
+      "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+      "status": "TOW CANCELLED",
+      "tow_company": "Speed's Towing",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "562JWU",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-29T18:40:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T04:43:22.301481+00:00",
+      "last_seen_at": "2026-12-16T04:43:22.301481+00:00",
+      "status_history": [
+        {
+          "status": "TOW CANCELLED",
+          "observed_at": "2026-12-16T04:43:22.301481+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9904392",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9904392",
+      "tr_number": "2026-10-2407",
+      "license": "176QTY - OR",
+      "vin_masked": "*************9840",
+      "vin_last4": "9840",
+      "vehicle": "GRAY 2021 HYUNDAI KONA",
+      "towed_at_raw": "10/29/26, 5:24 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "850 SE Madison St",
+      "reason_raw": "PRO (48) PROHIBITED TIME ZONE (16.20.205C/PE)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "176QTY",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-29T17:24:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T04:43:22.301481+00:00",
+      "last_seen_at": "2026-12-16T04:43:22.301481+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-16T04:43:22.301481+00:00"
         }
       ]
     }
