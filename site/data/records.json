@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T13:17:53.548564+00:00",
+  "generated_at": "2026-12-16T14:03:47.312444+00:00",
   "records": [
     {
       "id": "10060760",
@@ -123056,6 +123056,146 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-16T13:17:53.548564+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9902728",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9902728",
+      "tr_number": "2026-17111",
+      "license": "934JKB - OR",
+      "vin_masked": "*************9344",
+      "vin_last4": "9344",
+      "vehicle": "RED 2003 TOYOTA CAMRY",
+      "towed_at_raw": "10/29/26, 7:18 AM",
+      "towed_by": "PRVT PREF",
+      "towed_from": "NE Grand Ave",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "934JKB",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "other",
+      "towed_at": "2026-10-29T07:18:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T14:03:47.312444+00:00",
+      "last_seen_at": "2026-12-16T14:03:47.312444+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-16T14:03:47.312444+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9902711",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9902711",
+      "tr_number": "2026-17111",
+      "license": "445PFF - OR",
+      "vin_masked": "*************5539",
+      "vin_last4": "5539",
+      "vehicle": "WHITE 2023 TOYOTA RAV4",
+      "towed_at_raw": "10/29/26, 7:11 AM",
+      "towed_by": "PRVT PREF",
+      "towed_from": "NE Grand Ave",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "445PFF",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "other",
+      "towed_at": "2026-10-29T07:11:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T14:03:47.312444+00:00",
+      "last_seen_at": "2026-12-16T14:03:47.312444+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-16T14:03:47.312444+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9902639",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9902639",
+      "tr_number": "2026-314412",
+      "license": "D76028B - WA",
+      "vin_masked": "*************9944",
+      "vin_last4": "9944",
+      "vehicle": "RED 1999 MAZDA B-SERIES",
+      "towed_at_raw": "10/29/26, 6:32 AM",
+      "towed_by": "PPB",
+      "towed_from": "SB I5 FWY AT / MARQUAM BRG",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "SOLD",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "D76028B",
+      "license_state": "WA",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-29T06:32:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T14:03:47.312444+00:00",
+      "last_seen_at": "2026-12-16T14:03:47.312444+00:00",
+      "status_history": [
+        {
+          "status": "SOLD",
+          "observed_at": "2026-12-16T14:03:47.312444+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9902554",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9902554",
+      "tr_number": "2026-314390",
+      "license": "784CFT - OR",
+      "vin_masked": "*************8501",
+      "vin_last4": "8501",
+      "vehicle": "GRAY 2006 FORD FOCUS",
+      "towed_at_raw": "10/29/26, 5:53 AM",
+      "towed_by": "PPB",
+      "towed_from": "NB I205 FWY TO / EXIT 24A & NE AIRPORT WAY WB",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "Speed's Towing",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "784CFT",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-29T05:53:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T14:03:47.312444+00:00",
+      "last_seen_at": "2026-12-16T14:03:47.312444+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-16T14:03:47.312444+00:00"
         }
       ]
     }
