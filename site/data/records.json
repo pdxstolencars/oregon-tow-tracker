@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T23:44:30.707204+00:00",
+  "generated_at": "2026-12-16T23:49:43.781405+00:00",
   "records": [
     {
       "id": "10062294",
@@ -128481,6 +128481,181 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-16T23:44:30.707204+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9898237",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9898237",
+      "tr_number": "2026-10-2250",
+      "license": "082RDT - OR",
+      "vin_masked": "*************6130",
+      "vin_last4": "6130",
+      "vehicle": "BLACK 2015 CHEVROLET SONIC",
+      "towed_at_raw": "10/27/26, 11:41 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "SE 12th Ave",
+      "reason_raw": "ILPK-HR (23) HANDICAP RAMP (16.20.130D/PE)",
+      "status": "RELEASED",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "082RDT",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-27T23:41:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T23:49:43.781405+00:00",
+      "last_seen_at": "2026-12-16T23:49:43.781405+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-16T23:49:43.781405+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9898210",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9898210",
+      "tr_number": "2026-10-2248",
+      "license": "954PSB - OR",
+      "vin_masked": "*************9243",
+      "vin_last4": "9243",
+      "vehicle": "GRAY 2020 LEXUS UX",
+      "towed_at_raw": "10/27/26, 11:32 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "7611 N Peninsular Ave",
+      "reason_raw": "ILPK-HR (23) HANDICAP RAMP (16.20.130D/PE)",
+      "status": "RELEASED",
+      "tow_company": "Speed's Towing",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "954PSB",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-27T23:32:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T23:49:43.781405+00:00",
+      "last_seen_at": "2026-12-16T23:49:43.781405+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-16T23:49:43.781405+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9898149",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9898149",
+      "tr_number": "2026-313201",
+      "license": "CGM1507 - WA",
+      "vin_masked": "*************8760",
+      "vin_last4": "8760",
+      "vehicle": "GRAY 2023 CHRYSLER PACIFICA",
+      "towed_at_raw": "10/27/26, 11:12 PM",
+      "towed_by": "PPB",
+      "towed_from": "SW BARBUR BLVD / SW CAPITOL HWY",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CGM1507",
+      "license_state": "WA",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-27T23:12:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T23:49:43.781405+00:00",
+      "last_seen_at": "2026-12-16T23:49:43.781405+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-16T23:49:43.781405+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9898025",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9898025",
+      "tr_number": "2026-313189",
+      "license": "006 - OR",
+      "vin_masked": "*************7071",
+      "vin_last4": "7071",
+      "vehicle": "SILVER 2004 INFINITI G35",
+      "towed_at_raw": "10/27/26, 10:32 PM",
+      "towed_by": "PPB",
+      "towed_from": "EB I84 FWY TO / SB I205 FWY",
+      "reason_raw": "EVID EVIDENCE (PPB)",
+      "status": "STORED - Under investigative hold",
+      "tow_company": "Rivergate (RVS)",
+      "tow_company_address": "7027 NW Saint Helens Rd, Portland, OR",
+      "tow_company_phone": "+15038230044",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "006",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-27T22:32:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T23:49:43.781405+00:00",
+      "last_seen_at": "2026-12-16T23:49:43.781405+00:00",
+      "status_history": [
+        {
+          "status": "STORED - Under investigative hold",
+          "observed_at": "2026-12-16T23:49:43.781405+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9897998",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9897998",
+      "tr_number": "2026-10-2243",
+      "license": "721PWH - OR",
+      "vin_masked": "*************8291",
+      "vin_last4": "8291",
+      "vehicle": "SILVER 2016 GMC CANYON",
+      "towed_at_raw": "10/27/26, 10:25 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "3954 SE Raymond St",
+      "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "721PWH",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-27T22:25:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T23:49:43.781405+00:00",
+      "last_seen_at": "2026-12-16T23:49:43.781405+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-16T23:49:43.781405+00:00"
         }
       ]
     }
