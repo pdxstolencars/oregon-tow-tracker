@@ -128061,5 +128061,75 @@
         "observed_at": "2026-12-16T22:58:11.079069+00:00"
       }
     ]
+  },
+  "9899009": {
+    "id": "9899009",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9899009",
+    "tr_number": "2026-313437",
+    "license": "M899172 - OR",
+    "vin_masked": "*************6186",
+    "vin_last4": "6186",
+    "vehicle": "BLACK 2024 KAWASAKI OTHER",
+    "towed_at_raw": "10/28/26, 6:12 AM",
+    "towed_by": "PPB",
+    "towed_from": "4419 N WILLAMETTE BLVD",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "STORED",
+    "tow_company": "Elite - 1550 NW Kearney",
+    "tow_company_address": "1550 NW Kearney St, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "M899172",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-28T06:12:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-16T23:04:01.158524+00:00",
+    "last_seen_at": "2026-12-16T23:04:01.158524+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-16T23:04:01.158524+00:00"
+      }
+    ]
+  },
+  "9898903": {
+    "id": "9898903",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9898903",
+    "tr_number": "2026-50215",
+    "license": "449QQX - OR",
+    "vin_masked": "*************1956",
+    "vin_last4": "1956",
+    "vehicle": "BLACK 2002 JEEP LIBERTY",
+    "towed_at_raw": "10/28/26, 4:53 AM",
+    "towed_by": "MCSO",
+    "towed_from": "2900 BLOCK SE TROUTDALE RD",
+    "reason_raw": "MCSO-PRVT PRIVATE",
+    "status": "SOLD",
+    "tow_company": "NWNTR-10721 NE Simpson St",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "449QQX",
+    "license_state": "OR",
+    "agency": "MCSO",
+    "reason_category": "other",
+    "towed_at": "2026-10-28T04:53:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-16T23:04:01.158524+00:00",
+    "last_seen_at": "2026-12-16T23:04:01.158524+00:00",
+    "status_history": [
+      {
+        "status": "SOLD",
+        "observed_at": "2026-12-16T23:04:01.158524+00:00"
+      }
+    ]
   }
 }
