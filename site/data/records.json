@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:35:14.629389+00:00",
+  "generated_at": "2026-12-16T04:37:41.958622+00:00",
   "records": [
     {
       "id": "10059452",
@@ -120466,6 +120466,76 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-16T02:03:53.033303+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9904961",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9904961",
+      "tr_number": "2026-315040",
+      "license": "723PNM - OR",
+      "vin_masked": "*************5814",
+      "vin_last4": "5814",
+      "vehicle": "WHITE 2009 CHEVROLET SILVERADO",
+      "towed_at_raw": "10/29/26, 8:50 PM",
+      "towed_by": "PPB",
+      "towed_from": "7035 NE CLACKAMAS ST",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "723PNM",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-10-29T20:50:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T04:37:41.958622+00:00",
+      "last_seen_at": "2026-12-16T04:37:41.958622+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-16T04:37:41.958622+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9904756",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9904756",
+      "tr_number": "2026-315013",
+      "license": "161BXB - OR",
+      "vin_masked": "*************1380",
+      "vin_last4": "1380",
+      "vehicle": "BLUE 2005 CHEVROLET EQUINOX",
+      "towed_at_raw": "10/29/26, 7:45 PM",
+      "towed_by": "CCRV",
+      "towed_from": "N WALL AVE / N LOMBARD ST",
+      "reason_raw": "CCRV ORS-133.033CCRV- COMMUNITY CARETAKING",
+      "status": "SOLD",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "161BXB",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "other",
+      "towed_at": "2026-10-29T19:45:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T04:37:41.958622+00:00",
+      "last_seen_at": "2026-12-16T04:37:41.958622+00:00",
+      "status_history": [
+        {
+          "status": "SOLD",
+          "observed_at": "2026-12-16T04:37:41.958622+00:00"
         }
       ]
     }
