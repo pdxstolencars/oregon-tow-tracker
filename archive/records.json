@@ -119906,5 +119906,110 @@
         "observed_at": "2026-12-16T01:31:47.161908+00:00"
       }
     ]
+  },
+  "10059202": {
+    "id": "10059202",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10059202",
+    "tr_number": "2026-359797",
+    "license": "CXV2572 - CA",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "BLACK BMW",
+    "towed_at_raw": "12/15/26, 5:31 PM",
+    "towed_by": "PPB",
+    "towed_from": "SW HUBER ST / SW BARBUR BLVD",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "TOW COMPLETED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CXV2572",
+    "license_state": "CA",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-15T17:31:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-16T01:35:13.723065+00:00",
+    "last_seen_at": "2026-12-16T01:35:13.723065+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-16T01:35:13.723065+00:00"
+      }
+    ]
+  },
+  "10059143": {
+    "id": "10059143",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10059143",
+    "tr_number": "2026-12-1260",
+    "license": "CZA8078 - WA",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "GRAY BMW X5",
+    "towed_at_raw": "12/15/26, 5:06 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "1050 SE Division St",
+    "reason_raw": "PRO (48) PROHIBITED TIME ZONE (16.20.205C/PE)",
+    "status": "TOW CANCELLED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CZA8078",
+    "license_state": "WA",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-12-15T17:06:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-16T01:35:13.723065+00:00",
+    "last_seen_at": "2026-12-16T01:35:13.723065+00:00",
+    "status_history": [
+      {
+        "status": "TOW CANCELLED",
+        "observed_at": "2026-12-16T01:35:13.723065+00:00"
+      }
+    ]
+  },
+  "10059142": {
+    "id": "10059142",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10059142",
+    "tr_number": "2026-12-1260",
+    "license": "838MZB - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "BLACK TOYOTA COROLLA",
+    "towed_at_raw": "12/15/26, 5:06 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "1050 SE Division St",
+    "reason_raw": "PRO (48) PROHIBITED TIME ZONE (16.20.205C/PE)",
+    "status": "TOW CANCELLED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "838MZB",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-12-15T17:06:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-16T01:35:13.723065+00:00",
+    "last_seen_at": "2026-12-16T01:35:13.723065+00:00",
+    "status_history": [
+      {
+        "status": "TOW CANCELLED",
+        "observed_at": "2026-12-16T01:35:13.723065+00:00"
+      }
+    ]
   }
 }
