@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:25:50.951059+00:00",
+  "generated_at": "2026-12-16T01:31:47.161908+00:00",
   "records": [
     {
       "id": "10059125",
@@ -119696,6 +119696,216 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-16T01:25:50.951059+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9905620",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9905620",
+      "tr_number": "2026-10-2440",
+      "license": "752JMV - OR",
+      "vin_masked": "*************8709",
+      "vin_last4": "8709",
+      "vehicle": "GRAY 2011 TOYOTA RAV4",
+      "towed_at_raw": "10/30/26, 12:15 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "1715 N Prescott St",
+      "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+      "status": "RELEASED",
+      "tow_company": "Speed's Towing",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "752JMV",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-30T00:15:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T01:31:47.161908+00:00",
+      "last_seen_at": "2026-12-16T01:31:47.161908+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-16T01:31:47.161908+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9905586",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9905586",
+      "tr_number": "2026-315213",
+      "license": "1423371 - OR",
+      "vin_masked": "*************8927",
+      "vin_last4": "8927",
+      "vehicle": "SILVER 2008 FORD TAURUS",
+      "towed_at_raw": "10/30/26, 12:04 AM",
+      "towed_by": "PPB",
+      "towed_from": "SE 102ND AVE / SE WASHINGTON ST",
+      "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "1423371",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-30T00:04:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T01:31:47.161908+00:00",
+      "last_seen_at": "2026-12-16T01:31:47.161908+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-16T01:31:47.161908+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9905552",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9905552",
+      "tr_number": "2026-50624",
+      "license": "CTH8098 - WA",
+      "vin_masked": "*************9612",
+      "vin_last4": "9612",
+      "vehicle": "GRAY 2012 NISSAN ALTIMA",
+      "towed_at_raw": "10/29/26, 11:54 PM",
+      "towed_by": "MCSO",
+      "towed_from": "E HISTORIC COLUMBIA RIVER HWY / NE ALEX BARR RD",
+      "reason_raw": "MCSO-DUII DUII (MCSO)",
+      "status": "RELEASED",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CTH8098",
+      "license_state": "WA",
+      "agency": "MCSO",
+      "reason_category": "other",
+      "towed_at": "2026-10-29T23:54:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T01:31:47.161908+00:00",
+      "last_seen_at": "2026-12-16T01:31:47.161908+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-16T01:31:47.161908+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9905408",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9905408",
+      "tr_number": "2026-10-2432",
+      "license": "171QNV - OR",
+      "vin_masked": "*************1771",
+      "vin_last4": "1771",
+      "vehicle": "BLACK 2020 FORD ESCAPE",
+      "towed_at_raw": "10/29/26, 11:14 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "1828 NE 1st Ave",
+      "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+      "status": "RELEASED",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "171QNV",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-29T23:14:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T01:31:47.161908+00:00",
+      "last_seen_at": "2026-12-16T01:31:47.161908+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-16T01:31:47.161908+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9905386",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9905386",
+      "tr_number": "2026-10-2437",
+      "license": "449NNK - OR",
+      "vin_masked": "*************7048",
+      "vin_last4": "7048",
+      "vehicle": "BLACK 2016 KIA OPTIMA",
+      "towed_at_raw": "10/29/26, 11:07 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "2008 N Williams Ave",
+      "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+      "status": "RELEASED",
+      "tow_company": "Speed's Towing",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "449NNK",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-29T23:07:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T01:31:47.161908+00:00",
+      "last_seen_at": "2026-12-16T01:31:47.161908+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-16T01:31:47.161908+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9905410",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9905410",
+      "tr_number": "P3845650",
+      "license": "CJA8141 - WA",
+      "vin_masked": "*************6906",
+      "vin_last4": "6906",
+      "vehicle": "SILVER 2010 CHEVROLET EQUINOX",
+      "towed_at_raw": "10/29/26, 10:55 PM",
+      "towed_by": "PPI",
+      "towed_from": "425 NE Broadway, Portland, OR 97232",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032335189",
+      "tow_company": "YOUNGS TOWING",
+      "tow_company_address": "3455 SE 21ST AVE, Portland, OR",
+      "tow_company_phone": "+15032335189",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CJA8141",
+      "license_state": "WA",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-29T22:55:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "pickup_address_or",
+      "first_seen_at": "2026-12-16T01:31:47.161908+00:00",
+      "last_seen_at": "2026-12-16T01:31:47.161908+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032335189",
+          "observed_at": "2026-12-16T01:31:47.161908+00:00"
         }
       ]
     }
