@@ -120711,5 +120711,110 @@
         "observed_at": "2026-12-16T04:43:22.301481+00:00"
       }
     ]
+  },
+  "10059728": {
+    "id": "10059728",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10059728",
+    "tr_number": "2026-12-1273",
+    "license": "SB73359 - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "WHITE SUBARU CROSSTREK",
+    "towed_at_raw": "12/15/26, 9:02 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "2035 NW Kearney St",
+    "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+    "status": "TOW CANCELLED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "SB73359",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-12-15T21:02:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-16T05:30:46.325020+00:00",
+    "last_seen_at": "2026-12-16T05:30:46.325020+00:00",
+    "status_history": [
+      {
+        "status": "TOW CANCELLED",
+        "observed_at": "2026-12-16T05:30:46.325020+00:00"
+      }
+    ]
+  },
+  "10059671": {
+    "id": "10059671",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10059671",
+    "tr_number": "2026-359980",
+    "license": "426LVM - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "GRAY TOYOTA TACOMA",
+    "towed_at_raw": "12/15/26, 8:40 PM",
+    "towed_by": "PPB",
+    "towed_from": "SE POWELL BLVD / SE 174TH AVE",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "TOW COMPLETED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "426LVM",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-15T20:40:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-16T05:30:46.325020+00:00",
+    "last_seen_at": "2026-12-16T05:30:46.325020+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-16T05:30:46.325020+00:00"
+      }
+    ]
+  },
+  "10059632": {
+    "id": "10059632",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10059632",
+    "tr_number": "2026-359999",
+    "license": "59628L4 - CA",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "WHITE CHEVROLET",
+    "towed_at_raw": "12/15/26, 8:24 PM",
+    "towed_by": "PPB",
+    "towed_from": "NB I5 FWY SO / SW HAINES ST",
+    "reason_raw": "EVID EVIDENCE (PPB)",
+    "status": "TOW COMPLETED - Under investigative hold",
+    "tow_company": "Portland PB",
+    "tow_company_address": "1120 SW Fifth Ave, Suite 1331 , Portland, OR",
+    "tow_company_phone": "+19999999999",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "59628L4",
+    "license_state": "CA",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-15T20:24:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-16T05:30:46.325020+00:00",
+    "last_seen_at": "2026-12-16T05:30:46.325020+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED - Under investigative hold",
+        "observed_at": "2026-12-16T05:30:46.325020+00:00"
+      }
+    ]
   }
 }
