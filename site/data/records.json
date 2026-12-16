@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T14:29:35.738769+00:00",
+  "generated_at": "2026-12-16T14:34:42.967356+00:00",
   "records": [
     {
       "id": "10060760",
@@ -123406,6 +123406,146 @@
         {
           "status": "STORED",
           "observed_at": "2026-12-16T14:29:35.738769+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9902161",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9902161",
+      "tr_number": "2026-314286",
+      "license": "291QSM - OR",
+      "vin_masked": "*************8961",
+      "vin_last4": "8961",
+      "vehicle": "GOLD 2007 HONDA ACCORD",
+      "towed_at_raw": "10/29/26, 1:34 AM",
+      "towed_by": "PPB",
+      "towed_from": "NE 46TH AVE / NE FREMONT ST",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "291QSM",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-10-29T01:34:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T14:34:42.967356+00:00",
+      "last_seen_at": "2026-12-16T14:34:42.967356+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-16T14:34:42.967356+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9902035",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9902035",
+      "tr_number": "2026-314091",
+      "license": "644QSL - OR",
+      "vin_masked": "*************8224",
+      "vin_last4": "8224",
+      "vehicle": "WHITE 2013 KIA OPTIMA",
+      "towed_at_raw": "10/29/26, 12:46 AM",
+      "towed_by": "PPB",
+      "towed_from": "262 SE 148TH AVE",
+      "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "644QSL",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "stolen_recovery",
+      "towed_at": "2026-10-29T00:46:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T14:34:42.967356+00:00",
+      "last_seen_at": "2026-12-16T14:34:42.967356+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-16T14:34:42.967356+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9901994",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9901994",
+      "tr_number": "2026-10-2341",
+      "license": "135DRW - OR",
+      "vin_masked": "*************7245",
+      "vin_last4": "7245",
+      "vehicle": "SILVER 2008 MAZDA CX-7",
+      "towed_at_raw": "10/29/26, 12:30 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "4934 N Vancouver Ave",
+      "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+      "status": "STORED",
+      "tow_company": "SPEED14333 NE Whitaker Way",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "135DRW",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-29T00:30:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T14:34:42.967356+00:00",
+      "last_seen_at": "2026-12-16T14:34:42.967356+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-16T14:34:42.967356+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9901898",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9901898",
+      "tr_number": "2026-314194",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************6156",
+      "vin_last4": "6156",
+      "vehicle": "GREEN 1997 JEEP CHEROKEE",
+      "towed_at_raw": "10/28/26, 11:56 PM",
+      "towed_by": "PPB",
+      "towed_from": "9350 SE STARK ST",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-28T23:56:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T14:34:42.967356+00:00",
+      "last_seen_at": "2026-12-16T14:34:42.967356+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-16T14:34:42.967356+00:00"
         }
       ]
     }
