@@ -123546,5 +123546,40 @@
         "observed_at": "2026-12-16T14:34:42.967356+00:00"
       }
     ]
+  },
+  "10060944": {
+    "id": "10060944",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10060944",
+    "tr_number": "2026-360381",
+    "license": "CRR5932 - WA",
+    "vin_masked": "*************3246",
+    "vin_last4": "3246",
+    "vehicle": "SILVER 2022 HONDA CRV",
+    "towed_at_raw": "12/16/26, 6:32 AM",
+    "towed_by": "PPB",
+    "towed_from": "NE COLUMBIA BLVD / NE LOMBARD ST",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "STORED",
+    "tow_company": "Elite - 5838 SE 111th",
+    "tow_company_address": "5838 SE 111th Ave, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CRR5932",
+    "license_state": "WA",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-16T06:32:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-16T14:45:52.286394+00:00",
+    "last_seen_at": "2026-12-16T14:45:52.286394+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-16T14:45:52.286394+00:00"
+      }
+    ]
   }
 }
