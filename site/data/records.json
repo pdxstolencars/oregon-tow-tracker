@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T23:04:01.158524+00:00",
+  "generated_at": "2026-12-16T23:21:14.185362+00:00",
   "records": [
     {
       "id": "10062294",
@@ -128131,6 +128131,181 @@
         {
           "status": "SOLD",
           "observed_at": "2026-12-16T23:04:01.158524+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9898653",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9898653",
+      "tr_number": "2026-313348",
+      "license": "157PSB - OR",
+      "vin_masked": "*************0857",
+      "vin_last4": "0857",
+      "vehicle": "BLACK 2021 NISSAN ROGUE SPORT",
+      "towed_at_raw": "10/28/26, 2:27 AM",
+      "towed_by": "PPB",
+      "towed_from": "SE 148TH AVE / SE DIVISION ST",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "157PSB",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-28T02:27:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T23:21:14.185362+00:00",
+      "last_seen_at": "2026-12-16T23:21:14.185362+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-16T23:21:14.185362+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9898621",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9898621",
+      "tr_number": "2026-313331",
+      "license": "7BR975U - ID",
+      "vin_masked": "*************3483",
+      "vin_last4": "3483",
+      "vehicle": "WHITE 2003 TOYOTA HIGHLANDER",
+      "towed_at_raw": "10/28/26, 2:16 AM",
+      "towed_by": "PPB",
+      "towed_from": "4702 SW SLAVIN RD",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "7BR975U",
+      "license_state": "ID",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-28T02:16:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T23:21:14.185362+00:00",
+      "last_seen_at": "2026-12-16T23:21:14.185362+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-16T23:21:14.185362+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9898614",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9898614",
+      "tr_number": "2026-313348",
+      "license": "792LDN - OR",
+      "vin_masked": "*************1046",
+      "vin_last4": "1046",
+      "vehicle": "WHITE 2004 FORD FOCUS",
+      "towed_at_raw": "10/28/26, 2:13 AM",
+      "towed_by": "PPB",
+      "towed_from": "SE 148TH AVE / SE DIVISION ST",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "STORED",
+      "tow_company": "SPEED14333 NE Whitaker Way",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "792LDN",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-10-28T02:13:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T23:21:14.185362+00:00",
+      "last_seen_at": "2026-12-16T23:21:14.185362+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-16T23:21:14.185362+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9898610",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9898610",
+      "tr_number": "2026-313347",
+      "license": "269GVE - OR",
+      "vin_masked": "*************8890",
+      "vin_last4": "8890",
+      "vehicle": "BLACK 2011 KIA OPTIMA",
+      "towed_at_raw": "10/28/26, 2:03 AM",
+      "towed_by": "PPB",
+      "towed_from": "EB I84 FWY AT / NE 148TH AVE",
+      "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "269GVE",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-28T02:03:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T23:21:14.185362+00:00",
+      "last_seen_at": "2026-12-16T23:21:14.185362+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-16T23:21:14.185362+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9898576",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9898576",
+      "tr_number": "2026-50202",
+      "license": "769FND - OR",
+      "vin_masked": "*************9452",
+      "vin_last4": "9452",
+      "vehicle": "SILVER 2008 BMW 3 SERIES",
+      "towed_at_raw": "10/28/26, 1:54 AM",
+      "towed_by": "MCSO",
+      "towed_from": "NE 99TH AVE / NE SHAVER ST",
+      "reason_raw": "MCSO-INS INSURANCE (MCSO)",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "769FND",
+      "license_state": "OR",
+      "agency": "MCSO",
+      "reason_category": "other",
+      "towed_at": "2026-10-28T01:54:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T23:21:14.185362+00:00",
+      "last_seen_at": "2026-12-16T23:21:14.185362+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-16T23:21:14.185362+00:00"
         }
       ]
     }
