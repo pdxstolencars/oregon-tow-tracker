@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T05:57:12.560296+00:00",
+  "generated_at": "2026-12-16T06:05:27.364126+00:00",
   "records": [
     {
       "id": "10059859",
@@ -121625,6 +121625,41 @@
       ]
     },
     {
+      "id": "9903745",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9903745",
+      "tr_number": "2026-10-2366",
+      "license": "264RCR - OR",
+      "vin_masked": "*************3210",
+      "vin_last4": "3210",
+      "vehicle": "SILVER 2004 DODGE RAM",
+      "towed_at_raw": "10/29/26, 1:16 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "1019 NE 122nd Ave",
+      "reason_raw": "BIKE (67) BIKE LANE (16.20.130U/PE)",
+      "status": "RELEASED",
+      "tow_company": "Speed's Towing",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "264RCR",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-10-29T13:16:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T06:05:27.364126+00:00",
+      "last_seen_at": "2026-12-16T06:05:27.364126+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-16T06:05:27.364126+00:00"
+        }
+      ]
+    },
+    {
       "id": "9903790",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9903790",
       "tr_number": "P3844799",
@@ -121660,6 +121695,41 @@
       ]
     },
     {
+      "id": "9903728",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9903728",
+      "tr_number": "2026-10-2366",
+      "license": "470KZL - OR",
+      "vin_masked": "*************4424",
+      "vin_last4": "4424",
+      "vehicle": "GRAY 2012 BUICK ENCLAVE",
+      "towed_at_raw": "10/29/26, 1:08 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "1111 NE 122nd Ave",
+      "reason_raw": "BIKE (67) BIKE LANE (16.20.130U/PE)",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "470KZL",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-10-29T13:08:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T06:05:27.364126+00:00",
+      "last_seen_at": "2026-12-16T06:05:27.364126+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-16T06:05:27.364126+00:00"
+        }
+      ]
+    },
+    {
       "id": "9903778",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9903778",
       "tr_number": "P3844791",
@@ -121691,6 +121761,286 @@
         {
           "status": "Please call +15032837788",
           "observed_at": "2026-12-16T05:50:26.861289+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9903658",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9903658",
+      "tr_number": "P3844746",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************2157",
+      "vin_last4": "2157",
+      "vehicle": "WHITE 2022 RAM 1500",
+      "towed_at_raw": "10/29/26, 12:43 PM",
+      "towed_by": "PPI",
+      "towed_from": "1200 NW NAITO PKWY",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032811948",
+      "tow_company": "SERGEANTS TOWING INC",
+      "tow_company_address": "9537 N COLUMBIA BLVD, PORTLAND-, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-29T12:43:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T06:05:27.364126+00:00",
+      "last_seen_at": "2026-12-16T06:05:27.364126+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032811948",
+          "observed_at": "2026-12-16T06:05:27.364126+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9903643",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9903643",
+      "tr_number": "2026-10-2366",
+      "license": "NO PLATE - --",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "WHITE VOLVO XC90",
+      "towed_at_raw": "10/29/26, 12:40 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "1111 NE 122nd Ave",
+      "reason_raw": "BIKE (67) BIKE LANE (16.20.130U/PE)",
+      "status": "TOW CANCELLED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-10-29T12:40:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T06:05:27.364126+00:00",
+      "last_seen_at": "2026-12-16T06:05:27.364126+00:00",
+      "status_history": [
+        {
+          "status": "TOW CANCELLED",
+          "observed_at": "2026-12-16T06:05:27.364126+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9903634",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9903634",
+      "tr_number": "2026-10-2366",
+      "license": "045MQQ - OR",
+      "vin_masked": "*************6853",
+      "vin_last4": "6853",
+      "vehicle": "SILVER 2006 HONDA ACCORD",
+      "towed_at_raw": "10/29/26, 12:37 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "1111 NE 122nd Ave",
+      "reason_raw": "BIKE (67) BIKE LANE (16.20.130U/PE)",
+      "status": "SOLD",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "045MQQ",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-10-29T12:37:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T06:05:27.364126+00:00",
+      "last_seen_at": "2026-12-16T06:05:27.364126+00:00",
+      "status_history": [
+        {
+          "status": "SOLD",
+          "observed_at": "2026-12-16T06:05:27.364126+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9903618",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9903618",
+      "tr_number": "2026-10-2368",
+      "license": "BSX8507 - WA",
+      "vin_masked": "*************2978",
+      "vin_last4": "2978",
+      "vehicle": "WHITE 2017 BMW 320I",
+      "towed_at_raw": "10/29/26, 12:31 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "S Meade St",
+      "reason_raw": "NPA (35) NO PARKING ANYTIME (16.20.210/PE)",
+      "status": "DROPPED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "BSX8507",
+      "license_state": "WA",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-10-29T12:31:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T06:05:27.364126+00:00",
+      "last_seen_at": "2026-12-16T06:05:27.364126+00:00",
+      "status_history": [
+        {
+          "status": "DROPPED",
+          "observed_at": "2026-12-16T06:05:27.364126+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9903583",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9903583",
+      "tr_number": "2026-314521",
+      "license": "SB23823 - OR",
+      "vin_masked": "*************5103",
+      "vin_last4": "5103",
+      "vehicle": "WHITE 2000 FORD RANGER",
+      "towed_at_raw": "10/29/26, 12:16 PM",
+      "towed_by": "PPB",
+      "towed_from": "16745 SE DIVISION ST",
+      "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+      "status": "STORED",
+      "tow_company": "SPEED14333 NE Whitaker Way",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "SB23823",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-29T12:16:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T06:05:27.364126+00:00",
+      "last_seen_at": "2026-12-16T06:05:27.364126+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-16T06:05:27.364126+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9903543",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9903543",
+      "tr_number": "2026-18213",
+      "license": "R02041G - OR",
+      "vin_masked": "*************8357",
+      "vin_last4": "8357",
+      "vehicle": "TAN 1972 OTHER-NOT FOUND OTHER",
+      "towed_at_raw": "10/29/26, 12:03 PM",
+      "towed_by": "PBOT-GUILDS",
+      "towed_from": "639 SE 157th Ave",
+      "reason_raw": "ABAN-PROH PROHIBITED VEHICLE (16.20.120H/PE)",
+      "status": "STORED",
+      "tow_company": "Rapid Response-Johnson Creek",
+      "tow_company_address": "7600 SE Johnson Creek Blvd, Portland, OR",
+      "tow_company_phone": "",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "R02041G",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-29T12:03:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T06:05:27.364126+00:00",
+      "last_seen_at": "2026-12-16T06:05:27.364126+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-16T06:05:27.364126+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9903477",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9903477",
+      "tr_number": "2026-10-2276",
+      "license": "527REG - OR",
+      "vin_masked": "*************7408",
+      "vin_last4": "7408",
+      "vehicle": "WHITE 2016 KIA FORTE",
+      "towed_at_raw": "10/29/26, 11:43 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "SW Montgomery St",
+      "reason_raw": "APP (6) AREA PERMIT REQUIRED (16.20.860/PE)",
+      "status": "STORED",
+      "tow_company": "Elite - 1550 NW Kearney",
+      "tow_company_address": "1550 NW Kearney St, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "527REG",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-29T11:43:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T06:05:27.364126+00:00",
+      "last_seen_at": "2026-12-16T06:05:27.364126+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-16T06:05:27.364126+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9903470",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9903470",
+      "tr_number": "2026-03102",
+      "license": "E273046 - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "WHITE 2017 FORD FUSION",
+      "towed_at_raw": "10/29/26, 11:39 AM",
+      "towed_by": "AGENCY TOW",
+      "towed_from": "1221 SW 1st Ave",
+      "reason_raw": "BRKDWN/RECOV/ACCDNT FLEET-BRKDWN/RECOV/ACCDNT",
+      "status": "Please call",
+      "tow_company": "",
+      "tow_company_address": "12375 SW Milikan Way, Beaverton, OR",
+      "tow_company_phone": "",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "E273046",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "other",
+      "towed_at": "2026-10-29T11:39:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T06:05:27.364126+00:00",
+      "last_seen_at": "2026-12-16T06:05:27.364126+00:00",
+      "status_history": [
+        {
+          "status": "Please call",
+          "observed_at": "2026-12-16T06:05:27.364126+00:00"
         }
       ]
     }
