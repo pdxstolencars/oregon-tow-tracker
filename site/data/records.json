@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T18:15:37.287942+00:00",
+  "generated_at": "2026-12-16T18:28:58.659945+00:00",
   "records": [
     {
       "id": "10061360",
@@ -126416,6 +126416,251 @@
         {
           "status": "SOLD",
           "observed_at": "2026-12-16T18:15:37.287942+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9899403",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9899403",
+      "tr_number": "2026-10-2257",
+      "license": "9NPW900 - CA",
+      "vin_masked": "*************5028",
+      "vin_last4": "5028",
+      "vehicle": "BLUE 2024 HONDA CIVIC",
+      "towed_at_raw": "10/28/26, 8:49 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "NW Davis St",
+      "reason_raw": "LOAD (29) LOADING ZONE (16.20.220B/PE)",
+      "status": "RELEASED",
+      "tow_company": "Sergeant's Towing Corporation",
+      "tow_company_address": "480 SE Market St, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "9NPW900",
+      "license_state": "CA",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-28T08:49:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T18:28:58.659945+00:00",
+      "last_seen_at": "2026-12-16T18:28:58.659945+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-16T18:28:58.659945+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9899373",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9899373",
+      "tr_number": "2026-313479",
+      "license": "037PQJ - OR",
+      "vin_masked": "*************1299",
+      "vin_last4": "1299",
+      "vehicle": "BLUE 2006 KIA SEDONA",
+      "towed_at_raw": "10/28/26, 8:38 AM",
+      "towed_by": "PPB",
+      "towed_from": "NE GLISAN ST / I205 FWY",
+      "reason_raw": "BLK (PPB) BLOCKING",
+      "status": "SOLD",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "037PQJ",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-10-28T08:38:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T18:28:58.659945+00:00",
+      "last_seen_at": "2026-12-16T18:28:58.659945+00:00",
+      "status_history": [
+        {
+          "status": "SOLD",
+          "observed_at": "2026-12-16T18:28:58.659945+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9899229",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9899229",
+      "tr_number": "2026-313455",
+      "license": "SM06487 - OR",
+      "vin_masked": "*************9451",
+      "vin_last4": "9451",
+      "vehicle": "GRAY 2022 SUBARU FORESTER",
+      "towed_at_raw": "10/28/26, 7:48 AM",
+      "towed_by": "PPB",
+      "towed_from": "EB SUNSET HWY WO / CANYON TUNNEL",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "SM06487",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-28T07:48:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T18:28:58.659945+00:00",
+      "last_seen_at": "2026-12-16T18:28:58.659945+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-16T18:28:58.659945+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9899227",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9899227",
+      "tr_number": "2026-313454",
+      "license": "CPE6154 - WA",
+      "vin_masked": "*************3332",
+      "vin_last4": "3332",
+      "vehicle": "BLACK 2023 TOYOTA CAMRY",
+      "towed_at_raw": "10/28/26, 7:48 AM",
+      "towed_by": "PPB",
+      "towed_from": "N LOMBARD ST / N COLUMBIA BLVD",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CPE6154",
+      "license_state": "WA",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-28T07:48:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T18:28:58.659945+00:00",
+      "last_seen_at": "2026-12-16T18:28:58.659945+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-16T18:28:58.659945+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9899220",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9899220",
+      "tr_number": "2026-416278",
+      "license": "295 RGH - OR",
+      "vin_masked": "*************9083",
+      "vin_last4": "9083",
+      "vehicle": "BLACK 2011 KIA SOUL",
+      "towed_at_raw": "10/28/26, 7:45 AM",
+      "towed_by": "AGENCY TOW",
+      "towed_from": "5636 N Maryland Ave",
+      "reason_raw": "TBTH-MO MO-TOW BY THE HOUR",
+      "status": "Please call",
+      "tow_company": "",
+      "tow_company_address": "5737 N Minnesota Ave, portland, OR",
+      "tow_company_phone": "",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "295 RGH",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "other",
+      "towed_at": "2026-10-28T07:45:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T18:28:58.659945+00:00",
+      "last_seen_at": "2026-12-16T18:28:58.659945+00:00",
+      "status_history": [
+        {
+          "status": "Please call",
+          "observed_at": "2026-12-16T18:28:58.659945+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9899327",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9899327",
+      "tr_number": "P3842559",
+      "license": "CK82471 - OR",
+      "vin_masked": "*************4290",
+      "vin_last4": "4290",
+      "vehicle": "BLACK 2017 MAZDA CX-5",
+      "towed_at_raw": "10/28/26, 7:30 AM",
+      "towed_by": "PPI",
+      "towed_from": "2070 NW Quimby St",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15039220004",
+      "tow_company": "RIVER CITY RECOVERY",
+      "tow_company_address": "1550 NW Kearney St, PORTLAND, OR",
+      "tow_company_phone": "+15039220004",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CK82471",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-28T07:30:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T18:28:58.659945+00:00",
+      "last_seen_at": "2026-12-16T18:28:58.659945+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15039220004",
+          "observed_at": "2026-12-16T18:28:58.659945+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9899213",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9899213",
+      "tr_number": "P3842509",
+      "license": "320QJD - OR",
+      "vin_masked": "*************4106",
+      "vin_last4": "4106",
+      "vehicle": "BLACK 2024 KIA SPORTAGE",
+      "towed_at_raw": "10/28/26, 7:29 AM",
+      "towed_by": "PPI",
+      "towed_from": "1915 N LOMBARD",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032811948",
+      "tow_company": "SERGEANTS TOWING INC",
+      "tow_company_address": "9537 N LOMBARD, PORTLAND-, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "320QJD",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-28T07:29:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T18:28:58.659945+00:00",
+      "last_seen_at": "2026-12-16T18:28:58.659945+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032811948",
+          "observed_at": "2026-12-16T18:28:58.659945+00:00"
         }
       ]
     }
