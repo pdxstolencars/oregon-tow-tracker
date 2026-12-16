@@ -124106,5 +124106,110 @@
         "observed_at": "2026-12-16T16:39:59.050265+00:00"
       }
     ]
+  },
+  "10061360": {
+    "id": "10061360",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10061360",
+    "tr_number": "2026-12-1291",
+    "license": "406CFJ - SC",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "BLACK SUBARU OUTBACK",
+    "towed_at_raw": "12/16/26, 9:12 AM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "2211 SW 4th Ave",
+    "reason_raw": "RES (50) RESERVED ZONE (16.20.280B/PE)",
+    "status": "TOW COMPLETED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "406CFJ",
+    "license_state": "SC",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-12-16T09:12:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-16T17:16:47.188481+00:00",
+    "last_seen_at": "2026-12-16T17:16:47.188481+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-16T17:16:47.188481+00:00"
+      }
+    ]
+  },
+  "10061317": {
+    "id": "10061317",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10061317",
+    "tr_number": "2026-58521",
+    "license": "UNKPLT - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "WHITE MINI",
+    "towed_at_raw": "12/16/26, 8:51 AM",
+    "towed_by": "MCSO",
+    "towed_from": "NE MARINE DR / NE 223RD AVE",
+    "reason_raw": "MCSO-PRVT PRIVATE",
+    "status": "TOW COMPLETED",
+    "tow_company": "Newhouse & Hutchins Towing and Recovery",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "UNKPLT",
+    "license_state": "OR",
+    "agency": "MCSO",
+    "reason_category": "other",
+    "towed_at": "2026-12-16T08:51:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-16T17:16:47.188481+00:00",
+    "last_seen_at": "2026-12-16T17:16:47.188481+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-16T17:16:47.188481+00:00"
+      }
+    ]
+  },
+  "10061312": {
+    "id": "10061312",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10061312",
+    "tr_number": "2026-58521",
+    "license": "CEE0730 - WA",
+    "vin_masked": "*************9696",
+    "vin_last4": "9696",
+    "vehicle": "TAN 2018 HONDA CRV",
+    "towed_at_raw": "12/16/26, 8:50 AM",
+    "towed_by": "MCSO",
+    "towed_from": "NE MARINE DR / NE BLUE LAKE RD",
+    "reason_raw": "MCSO-HAZ HAZARD (MCSO)",
+    "status": "STORED",
+    "tow_company": "SGTTC-9537 N Columbia",
+    "tow_company_address": "9537 N Columbia Blvd, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CEE0730",
+    "license_state": "WA",
+    "agency": "MCSO",
+    "reason_category": "traffic",
+    "towed_at": "2026-12-16T08:50:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-16T17:16:47.188481+00:00",
+    "last_seen_at": "2026-12-16T17:16:47.188481+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-16T17:16:47.188481+00:00"
+      }
+    ]
   }
 }
