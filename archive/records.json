@@ -123616,5 +123616,145 @@
         "observed_at": "2026-12-16T15:06:53.099966+00:00"
       }
     ]
+  },
+  "9901484": {
+    "id": "9901484",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9901484",
+    "tr_number": "2026-10-2332",
+    "license": "CSU0088 - WA",
+    "vin_masked": "*************4373",
+    "vin_last4": "4373",
+    "vehicle": "WHITE 2023 PORSCHE OTHER",
+    "towed_at_raw": "10/28/26, 9:27 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "708 SE 15th Ave",
+    "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CSU0088",
+    "license_state": "WA",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-10-28T21:27:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-16T15:16:58.142666+00:00",
+    "last_seen_at": "2026-12-16T15:16:58.142666+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-16T15:16:58.142666+00:00"
+      }
+    ]
+  },
+  "9901473": {
+    "id": "9901473",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9901473",
+    "tr_number": "2026-314127",
+    "license": "VLP9986 - TX",
+    "vin_masked": "*************0404",
+    "vin_last4": "0404",
+    "vehicle": "WHITE 2012 CHEVROLET TAHOE",
+    "towed_at_raw": "10/28/26, 9:24 PM",
+    "towed_by": "PPB",
+    "towed_from": "1139 NW Couch St",
+    "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+    "status": "RELEASED",
+    "tow_company": "Speed's Towing",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "VLP9986",
+    "license_state": "TX",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-28T21:24:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-16T15:16:58.142666+00:00",
+    "last_seen_at": "2026-12-16T15:16:58.142666+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-16T15:16:58.142666+00:00"
+      }
+    ]
+  },
+  "9901420": {
+    "id": "9901420",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9901420",
+    "tr_number": "2026-314072",
+    "license": "462JWT - OR",
+    "vin_masked": "*************4839",
+    "vin_last4": "4839",
+    "vehicle": "RED 2017 TOYOTA PRIUS",
+    "towed_at_raw": "10/28/26, 8:59 PM",
+    "towed_by": "PPB",
+    "towed_from": "N MACRUM AVE / N COLUMBIA WAY",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "SOLD",
+    "tow_company": "Newhouse & Hutchins Towing and Recovery",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "462JWT",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-28T20:59:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-16T15:16:58.142666+00:00",
+    "last_seen_at": "2026-12-16T15:16:58.142666+00:00",
+    "status_history": [
+      {
+        "status": "SOLD",
+        "observed_at": "2026-12-16T15:16:58.142666+00:00"
+      }
+    ]
+  },
+  "9901415": {
+    "id": "9901415",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9901415",
+    "tr_number": "2026-314072",
+    "license": "CCR4451 - WA",
+    "vin_masked": "*************8188",
+    "vin_last4": "8188",
+    "vehicle": "GRAY 2007 TOYOTA CAMRY",
+    "towed_at_raw": "10/28/26, 8:58 PM",
+    "towed_by": "PPB",
+    "towed_from": "N MACRUM AVE / N COLUMBIA WAY",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "STORED",
+    "tow_company": "SPEED14333 NE Whitaker Way",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CCR4451",
+    "license_state": "WA",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-28T20:58:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-16T15:16:58.142666+00:00",
+    "last_seen_at": "2026-12-16T15:16:58.142666+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-16T15:16:58.142666+00:00"
+      }
+    ]
   }
 }
