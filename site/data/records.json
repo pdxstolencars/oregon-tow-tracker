@@ -1,6 +1,146 @@
 {
-  "generated_at": "2026-12-16T21:41:49.437393+00:00",
+  "generated_at": "2026-12-16T22:58:11.079069+00:00",
   "records": [
+    {
+      "id": "10062294",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10062294",
+      "tr_number": "2026-360682",
+      "license": "A9826930 - WA",
+      "vin_masked": "*************0585",
+      "vin_last4": "0585",
+      "vehicle": "GRAY 2014 FORD ESCAPE",
+      "towed_at_raw": "12/16/26, 2:39 PM",
+      "towed_by": "PPB",
+      "towed_from": "NE AIRPORT WAY / NE HOLMAN ST",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "STORED",
+      "tow_company": "Elite - 5838 SE 111th",
+      "tow_company_address": "5838 SE 111th Ave, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "A9826930",
+      "license_state": "WA",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-12-16T14:39:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T22:58:11.079069+00:00",
+      "last_seen_at": "2026-12-16T22:58:11.079069+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-16T22:58:11.079069+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10062270",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10062270",
+      "tr_number": "2026-12-1325",
+      "license": "916PXS - OR",
+      "vin_masked": "*************4568",
+      "vin_last4": "4568",
+      "vehicle": "GRAY 2013 SUBARU OUTBACK",
+      "towed_at_raw": "12/16/26, 2:33 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "2337 SE Ankeny St",
+      "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+      "status": "STORED",
+      "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "916PXS",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-12-16T14:33:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T22:58:11.079069+00:00",
+      "last_seen_at": "2026-12-16T22:58:11.079069+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-16T22:58:11.079069+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10062209",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10062209",
+      "tr_number": "P3922433",
+      "license": "325QAY - OR",
+      "vin_masked": "*************4522",
+      "vin_last4": "4522",
+      "vehicle": "BLUE 2008 BMW 3 SERIES",
+      "towed_at_raw": "12/16/26, 2:02 PM",
+      "towed_by": "PPI",
+      "towed_from": "11827 SE STARK",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032811948",
+      "tow_company": "SERGEANTS TOWING INC",
+      "tow_company_address": "1625 NW RALEIGH ST, PORTLAND-, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "325QAY",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-12-16T14:02:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T22:58:11.079069+00:00",
+      "last_seen_at": "2026-12-16T22:58:11.079069+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032811948",
+          "observed_at": "2026-12-16T22:58:11.079069+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10062208",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10062208",
+      "tr_number": "P3922432",
+      "license": "985ASG - OR",
+      "vin_masked": "*************8124",
+      "vin_last4": "8124",
+      "vehicle": "GREEN 1995 CHEVROLET GMT-400",
+      "towed_at_raw": "12/16/26, 1:46 PM",
+      "towed_by": "PPI",
+      "towed_from": "450 se 127th Ave",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "8510 N Kerby , Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "985ASG",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-12-16T13:46:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T22:58:11.079069+00:00",
+      "last_seen_at": "2026-12-16T22:58:11.079069+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-16T22:58:11.079069+00:00"
+        }
+      ]
+    },
     {
       "id": "10062141",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10062141",
@@ -383,6 +523,41 @@
         {
           "status": "Please call",
           "observed_at": "2026-12-16T20:30:36.440890+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10062201",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10062201",
+      "tr_number": "P3922431",
+      "license": "T607785 - OR",
+      "vin_masked": "*************0453",
+      "vin_last4": "0453",
+      "vehicle": "WHITE 2017 FORD F550",
+      "towed_at_raw": "12/16/26, 12:14 PM",
+      "towed_by": "PPI",
+      "towed_from": "9622 NE VANCOUVER WAY",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032350542",
+      "tow_company": "GERLOCK TOWING",
+      "tow_company_address": "7821 NE 33rd Drive, Portland, OR",
+      "tow_company_phone": "+15032350542",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "T607785",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-12-16T12:14:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T22:58:11.079069+00:00",
+      "last_seen_at": "2026-12-16T22:58:11.079069+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032350542",
+          "observed_at": "2026-12-16T22:58:11.079069+00:00"
         }
       ]
     },
