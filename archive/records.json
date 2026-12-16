@@ -119276,5 +119276,145 @@
         "observed_at": "2026-12-16T00:33:05.177387+00:00"
       }
     ]
+  },
+  "9906240": {
+    "id": "9906240",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9906240",
+    "tr_number": "2026-315385",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************6910",
+    "vin_last4": "6910",
+    "vehicle": "BLACK 2019 MERCEDES CLA-CLASS",
+    "towed_at_raw": "10/30/26, 5:14 AM",
+    "towed_by": "PPB",
+    "towed_from": "527 SE 82ND AVE",
+    "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-30T05:14:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-16T00:38:25.581144+00:00",
+    "last_seen_at": "2026-12-16T00:38:25.581144+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-16T00:38:25.581144+00:00"
+      }
+    ]
+  },
+  "9906136": {
+    "id": "9906136",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9906136",
+    "tr_number": "2026-315340",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************4273",
+    "vin_last4": "4273",
+    "vehicle": "WHITE 2007 DODGE DURANGO",
+    "towed_at_raw": "10/30/26, 3:47 AM",
+    "towed_by": "PPB",
+    "towed_from": "12342 SE TIBBETTS ST",
+    "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+    "status": "SOLD",
+    "tow_company": "Northwestern Towing & Recovery",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-30T03:47:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-16T00:38:25.581144+00:00",
+    "last_seen_at": "2026-12-16T00:38:25.581144+00:00",
+    "status_history": [
+      {
+        "status": "SOLD",
+        "observed_at": "2026-12-16T00:38:25.581144+00:00"
+      }
+    ]
+  },
+  "9906077": {
+    "id": "9906077",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9906077",
+    "tr_number": "2026-315317",
+    "license": "878QXW - OR",
+    "vin_masked": "*************6804",
+    "vin_last4": "6804",
+    "vehicle": "SILVER 2010 HONDA ODYSSEY",
+    "towed_at_raw": "10/30/26, 3:17 AM",
+    "towed_by": "PPB",
+    "towed_from": "N SHAVER ST / N MICHIGAN AVE",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "SOLD",
+    "tow_company": "Newhouse & Hutchins Towing and Recovery",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "878QXW",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-30T03:17:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-16T00:38:25.581144+00:00",
+    "last_seen_at": "2026-12-16T00:38:25.581144+00:00",
+    "status_history": [
+      {
+        "status": "SOLD",
+        "observed_at": "2026-12-16T00:38:25.581144+00:00"
+      }
+    ]
+  },
+  "9906041": {
+    "id": "9906041",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9906041",
+    "tr_number": "2026-315298",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************3651",
+    "vin_last4": "3651",
+    "vehicle": "BLUE 2008 FORD TAURUS",
+    "towed_at_raw": "10/30/26, 3:01 AM",
+    "towed_by": "PPB",
+    "towed_from": "N MARINE DR / I5 FWY",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "RELEASED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-30T03:01:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-16T00:38:25.581144+00:00",
+    "last_seen_at": "2026-12-16T00:38:25.581144+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-16T00:38:25.581144+00:00"
+      }
+    ]
   }
 }
