@@ -124211,5 +124211,145 @@
         "observed_at": "2026-12-16T17:16:47.188481+00:00"
       }
     ]
+  },
+  "9900945": {
+    "id": "9900945",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9900945",
+    "tr_number": "2026-113238",
+    "license": "888LGZ - OR",
+    "vin_masked": "*************1886",
+    "vin_last4": "1886",
+    "vehicle": "GRAY 2019 HONDA ACCORD",
+    "towed_at_raw": "10/28/26, 5:53 PM",
+    "towed_by": "ODOT",
+    "towed_from": "12700 SW 65th Ave",
+    "reason_raw": "ODOT-PRVT PRIVATE NON-PREFERENCE",
+    "status": "RELEASED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "888LGZ",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "other",
+    "towed_at": "2026-10-28T17:53:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-16T17:23:46.580795+00:00",
+    "last_seen_at": "2026-12-16T17:23:46.580795+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-16T17:23:46.580795+00:00"
+      }
+    ]
+  },
+  "9900821": {
+    "id": "9900821",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9900821",
+    "tr_number": "2026-313895",
+    "license": "088KKY - OR",
+    "vin_masked": "*************2760",
+    "vin_last4": "2760",
+    "vehicle": "BLACK 2018 MERCEDES GLC-CLASS",
+    "towed_at_raw": "10/28/26, 4:59 PM",
+    "towed_by": "PPB",
+    "towed_from": "SW 20TH AVE / SW MADISON ST",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "RELEASED",
+    "tow_company": "Sergeant's Towing Corporation",
+    "tow_company_address": "480 SE Market St, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "088KKY",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-28T16:59:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-16T17:23:46.580795+00:00",
+    "last_seen_at": "2026-12-16T17:23:46.580795+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-16T17:23:46.580795+00:00"
+      }
+    ]
+  },
+  "9900769": {
+    "id": "9900769",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9900769",
+    "tr_number": "2026-10-2315",
+    "license": "CA84565 - OR",
+    "vin_masked": "*************3764",
+    "vin_last4": "3764",
+    "vehicle": "SILVER 2006 TOYOTA 4 RUNNER",
+    "towed_at_raw": "10/28/26, 5:10 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "1720 NE 15th Ave",
+    "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+    "status": "RELEASED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CA84565",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-10-28T17:10:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-16T17:23:46.580795+00:00",
+    "last_seen_at": "2026-12-16T17:23:46.580795+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-16T17:23:46.580795+00:00"
+      }
+    ]
+  },
+  "9900700": {
+    "id": "9900700",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9900700",
+    "tr_number": "2026-10-2312",
+    "license": "ZBT187 - OR",
+    "vin_masked": "*************7564",
+    "vin_last4": "7564",
+    "vehicle": "GOLD 2002 HONDA CIVIC",
+    "towed_at_raw": "10/28/26, 4:06 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "6500 S Virginia Ave",
+    "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "ZBT187",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-10-28T16:06:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-16T17:23:46.580795+00:00",
+    "last_seen_at": "2026-12-16T17:23:46.580795+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-16T17:23:46.580795+00:00"
+      }
+    ]
   }
 }
