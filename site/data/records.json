@@ -1,6 +1,41 @@
 {
-  "generated_at": "2026-12-16T15:16:58.142666+00:00",
+  "generated_at": "2026-12-16T15:22:07.824838+00:00",
   "records": [
+    {
+      "id": "10061006",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10061006",
+      "tr_number": "2026-360381",
+      "license": "312PNT - OR",
+      "vin_masked": "*************1126",
+      "vin_last4": "1126",
+      "vehicle": "WHITE 2010 TOYOTA COROLLA",
+      "towed_at_raw": "12/16/26, 6:58 AM",
+      "towed_by": "PPB",
+      "towed_from": "NE COLUMBIA BLVD / NE LOMBARD ST",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "STORED",
+      "tow_company": "21st Century-N Kerby",
+      "tow_company_address": "8510 N Kerby, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "312PNT",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-12-16T06:58:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T15:22:07.824838+00:00",
+      "last_seen_at": "2026-12-16T15:22:07.824838+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-16T15:22:07.824838+00:00"
+        }
+      ]
+    },
     {
       "id": "10060944",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10060944",
