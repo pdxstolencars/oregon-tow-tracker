@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T14:45:52.286394+00:00",
+  "generated_at": "2026-12-16T15:06:53.099966+00:00",
   "records": [
     {
       "id": "10060944",
@@ -123581,6 +123581,41 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-16T14:34:42.967356+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9901625",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9901625",
+      "tr_number": "2026-313686",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************1576",
+      "vin_last4": "1576",
+      "vehicle": "BLUE 2015 NISSAN SENTRA",
+      "towed_at_raw": "10/28/26, 10:20 PM",
+      "towed_by": "PPB",
+      "towed_from": "2133 N ARGYLE ST",
+      "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "stolen_recovery",
+      "towed_at": "2026-10-28T22:20:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-16T15:06:53.099966+00:00",
+      "last_seen_at": "2026-12-16T15:06:53.099966+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-16T15:06:53.099966+00:00"
         }
       ]
     }
