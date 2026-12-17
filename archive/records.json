@@ -133591,5 +133591,145 @@
         "observed_at": "2026-12-17T04:21:08.389644+00:00"
       }
     ]
+  },
+  "9893699": {
+    "id": "9893699",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9893699",
+    "tr_number": "2026-309947",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************7786",
+    "vin_last4": "7786",
+    "vehicle": "SILVER 2025 INFINITI QX60",
+    "towed_at_raw": "10/26/26, 4:58 PM",
+    "towed_by": "PPB",
+    "towed_from": "3501 NE Rocky Butte Rd",
+    "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PPB",
+    "reason_category": "stolen_recovery",
+    "towed_at": "2026-10-26T16:58:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-17T04:35:27.833619+00:00",
+    "last_seen_at": "2026-12-17T04:35:27.833619+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-17T04:35:27.833619+00:00"
+      }
+    ]
+  },
+  "9893652": {
+    "id": "9893652",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9893652",
+    "tr_number": "2026-311970",
+    "license": "028RAR - OR",
+    "vin_masked": "*************1940",
+    "vin_last4": "1940",
+    "vehicle": "WHITE 2016 FORD ESCAPE",
+    "towed_at_raw": "10/26/26, 4:39 PM",
+    "towed_by": "PPB",
+    "towed_from": "NE 82ND AVE / NE PRESCOTT ST",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "RELEASED",
+    "tow_company": "Newhouse & Hutchins Towing and Recovery",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "028RAR",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-26T16:39:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-17T04:35:27.833619+00:00",
+    "last_seen_at": "2026-12-17T04:35:27.833619+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-17T04:35:27.833619+00:00"
+      }
+    ]
+  },
+  "9893572": {
+    "id": "9893572",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9893572",
+    "tr_number": "2026-311981",
+    "license": "096KJM - OR",
+    "vin_masked": "*************9954",
+    "vin_last4": "9954",
+    "vehicle": "BLACK 2018 SUBARU FORESTER",
+    "towed_at_raw": "10/26/26, 4:10 PM",
+    "towed_by": "PPB",
+    "towed_from": "NE 148TH AVE / NE AIRPORT WAY",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "RELEASED",
+    "tow_company": "Northwestern Towing & Recovery",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "096KJM",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-26T16:10:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-17T04:35:27.833619+00:00",
+    "last_seen_at": "2026-12-17T04:35:27.833619+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-17T04:35:27.833619+00:00"
+      }
+    ]
+  },
+  "9893542": {
+    "id": "9893542",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9893542",
+    "tr_number": "2026-311918",
+    "license": "383KMT - OR",
+    "vin_masked": "*************8561",
+    "vin_last4": "8561",
+    "vehicle": "BLACK 2008 TOYOTA OTHER",
+    "towed_at_raw": "10/26/26, 3:58 PM",
+    "towed_by": "PPB",
+    "towed_from": "EB MORRISON BRG TO / EB I84 FWY",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "RELEASED",
+    "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "383KMT",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-26T15:58:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-17T04:35:27.833619+00:00",
+    "last_seen_at": "2026-12-17T04:35:27.833619+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-17T04:35:27.833619+00:00"
+      }
+    ]
   }
 }
