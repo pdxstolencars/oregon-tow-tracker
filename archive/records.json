@@ -135796,5 +135796,180 @@
         "observed_at": "2026-12-17T17:02:58.097480+00:00"
       }
     ]
+  },
+  "10064866": {
+    "id": "10064866",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10064866",
+    "tr_number": "2026-SWEEPS",
+    "license": "241QGU - OR",
+    "vin_masked": "*************8813",
+    "vin_last4": "8813",
+    "vehicle": "SILVER 2015 SUBARU CROSSTREK",
+    "towed_at_raw": "12/17/26, 8:38 AM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "NW NORTHRUP",
+    "reason_raw": "TNPA (54) TEMP NO PARK ANYTIME (16.10.050/PE)",
+    "status": "STORED",
+    "tow_company": "SGTTC-1625 NW Raleigh St",
+    "tow_company_address": "1625 NW Raleigh St, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "241QGU",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-12-17T08:38:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-17T17:09:40.435297+00:00",
+    "last_seen_at": "2026-12-17T17:09:40.435297+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-17T17:09:40.435297+00:00"
+      }
+    ]
+  },
+  "10064864": {
+    "id": "10064864",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10064864",
+    "tr_number": "2026-SWEEPS",
+    "license": "9X0359 - OR",
+    "vin_masked": "*************2580",
+    "vin_last4": "2580",
+    "vehicle": "WHITE 2019 SUBARU FORESTER",
+    "towed_at_raw": "12/17/26, 9:00 AM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "NW 21st",
+    "reason_raw": "RES (50) RESERVED ZONE (16.20.280B/PE)",
+    "status": "STORED",
+    "tow_company": "21st Century-N Kerby",
+    "tow_company_address": "8510 N Kerby, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "9X0359",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-12-17T09:00:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-17T17:09:40.435297+00:00",
+    "last_seen_at": "2026-12-17T17:09:40.435297+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-17T17:09:40.435297+00:00"
+      }
+    ]
+  },
+  "10064858": {
+    "id": "10064858",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10064858",
+    "tr_number": "2026-03436",
+    "license": "E277835 - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "WHITE 2018 CHEVROLET VOLT",
+    "towed_at_raw": "12/17/26, 9:04 AM",
+    "towed_by": "AGENCY TOW",
+    "towed_from": "15005 SW Tualatin Vally Hwy",
+    "reason_raw": "BRKDWN/RECOV/ACCDNT FLEET-BRKDWN/RECOV/ACCDNT",
+    "status": "Please call",
+    "tow_company": "",
+    "tow_company_address": "1221 SW 1st Ave, Portland, OR",
+    "tow_company_phone": "",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "E277835",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "other",
+    "towed_at": "2026-12-17T09:04:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-17T17:09:40.435297+00:00",
+    "last_seen_at": "2026-12-17T17:09:40.435297+00:00",
+    "status_history": [
+      {
+        "status": "Please call",
+        "observed_at": "2026-12-17T17:09:40.435297+00:00"
+      }
+    ]
+  },
+  "10064855": {
+    "id": "10064855",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10064855",
+    "tr_number": "2026-SWEEPS",
+    "license": "297GRM - OR",
+    "vin_masked": "*************6049",
+    "vin_last4": "6049",
+    "vehicle": "BLUE 2014 HONDA CRV",
+    "towed_at_raw": "12/17/26, 8:23 AM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "NW NORTHRUP",
+    "reason_raw": "TNPA (54) TEMP NO PARK ANYTIME (16.10.050/PE)",
+    "status": "STORED",
+    "tow_company": "SGTTC-1625 NW Raleigh St",
+    "tow_company_address": "1625 NW Raleigh St, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "297GRM",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-12-17T08:23:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-17T17:09:40.435297+00:00",
+    "last_seen_at": "2026-12-17T17:09:40.435297+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-17T17:09:40.435297+00:00"
+      }
+    ]
+  },
+  "10064846": {
+    "id": "10064846",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10064846",
+    "tr_number": "2026-SWEEPS",
+    "license": "723BHK - OR",
+    "vin_masked": "*************7709",
+    "vin_last4": "7709",
+    "vehicle": "GRAY 1993 MAZDA MX-6",
+    "towed_at_raw": "12/17/26, 8:27 AM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "NW NORTHRUP",
+    "reason_raw": "TNPA (54) TEMP NO PARK ANYTIME (16.10.050/PE)",
+    "status": "STORED",
+    "tow_company": "SGTTC-1625 NW Raleigh St",
+    "tow_company_address": "1625 NW Raleigh St, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "723BHK",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-12-17T08:27:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-17T17:09:40.435297+00:00",
+    "last_seen_at": "2026-12-17T17:09:40.435297+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-17T17:09:40.435297+00:00"
+      }
+    ]
   }
 }
