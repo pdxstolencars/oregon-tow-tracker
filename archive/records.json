@@ -137091,5 +137091,40 @@
         "observed_at": "2026-12-17T21:06:01.499874+00:00"
       }
     ]
+  },
+  "10065197": {
+    "id": "10065197",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10065197",
+    "tr_number": "2026-55410",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************4513",
+    "vin_last4": "4513",
+    "vehicle": "TAN 1984 CHEVROLET OTHER",
+    "towed_at_raw": "12/17/26, 10:49 AM",
+    "towed_by": "PBOT-GUILDS",
+    "towed_from": "5330 SE Flavel St",
+    "reason_raw": "BIKE (67) BIKE LANE (16.20.130U/PE)",
+    "status": "STORED",
+    "tow_company": "Guilds Lake",
+    "tow_company_address": "2619 NW Industrial St, Portland, OR",
+    "tow_company_phone": "+15038230044",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PBOT",
+    "reason_category": "parking",
+    "towed_at": "2026-12-17T10:49:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-17T22:45:27.293195+00:00",
+    "last_seen_at": "2026-12-17T22:45:27.293195+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-17T22:45:27.293195+00:00"
+      }
+    ]
   }
 }
