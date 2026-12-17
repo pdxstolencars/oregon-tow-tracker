@@ -132156,5 +132156,75 @@
         "observed_at": "2026-12-17T01:19:54.605115+00:00"
       }
     ]
+  },
+  "10062696": {
+    "id": "10062696",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10062696",
+    "tr_number": "2026-360803",
+    "license": "258KST - OR",
+    "vin_masked": "*************1190",
+    "vin_last4": "1190",
+    "vehicle": "GREEN 2022 NISSAN FRONTIER",
+    "towed_at_raw": "12/16/26, 5:09 PM",
+    "towed_by": "PPB",
+    "towed_from": "10800 SW BARBUR BLVD",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "STORED",
+    "tow_company": "21st Century-N Kerby",
+    "tow_company_address": "8510 N Kerby, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "258KST",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-16T17:09:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-17T01:22:20.249346+00:00",
+    "last_seen_at": "2026-12-17T01:22:20.249346+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-17T01:22:20.249346+00:00"
+      }
+    ]
+  },
+  "10062653": {
+    "id": "10062653",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10062653",
+    "tr_number": "2026-360789",
+    "license": "677NPP - OR",
+    "vin_masked": "*************3947",
+    "vin_last4": "3947",
+    "vehicle": "SILVER 2012 DODGE GRAND CARAVAN",
+    "towed_at_raw": "12/16/26, 4:54 PM",
+    "towed_by": "PPB",
+    "towed_from": "NE 122ND AVE / NE HALSEY ST",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "STORED",
+    "tow_company": "NWNTR-10721 NE Simpson St",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "677NPP",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-12-16T16:54:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-17T01:22:20.249346+00:00",
+    "last_seen_at": "2026-12-17T01:22:20.249346+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-17T01:22:20.249346+00:00"
+      }
+    ]
   }
 }
