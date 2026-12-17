@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T00:03:11.779022+00:00",
+  "generated_at": "2026-12-17T00:14:01.060059+00:00",
   "records": [
     {
       "id": "10062294",
@@ -128831,6 +128831,146 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-17T00:03:11.779022+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9897630",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9897630",
+      "tr_number": "2026-10-2237",
+      "license": "071QJT - OR",
+      "vin_masked": "*************3295",
+      "vin_last4": "3295",
+      "vehicle": "RED 2024 MINI OTHER",
+      "towed_at_raw": "10/27/26, 8:25 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "801 SW 4th Ave",
+      "reason_raw": "LOAD (29) LOADING ZONE (16.20.220B/PE)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "071QJT",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-27T20:25:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-17T00:14:01.060059+00:00",
+      "last_seen_at": "2026-12-17T00:14:01.060059+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-17T00:14:01.060059+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9897528",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9897528",
+      "tr_number": "2026-313022",
+      "license": "SB89561 - OR",
+      "vin_masked": "*************5263",
+      "vin_last4": "5263",
+      "vehicle": "WHITE 2015 VOLVO XC60",
+      "towed_at_raw": "10/27/26, 7:49 PM",
+      "towed_by": "PPB",
+      "towed_from": "3838 S BARBUR BLVD",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "STORED",
+      "tow_company": "SGTTC-1625 NW Raleigh St",
+      "tow_company_address": "1625 NW Raleigh St, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "SB89561",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-10-27T19:49:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-17T00:14:01.060059+00:00",
+      "last_seen_at": "2026-12-17T00:14:01.060059+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-17T00:14:01.060059+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9897517",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9897517",
+      "tr_number": "2026-45372",
+      "license": "290GHK - OR",
+      "vin_masked": "*************2328",
+      "vin_last4": "2328",
+      "vehicle": "BLACK 2009 NISSAN VERSA",
+      "towed_at_raw": "10/27/26, 7:47 PM",
+      "towed_by": "PBOT-ABAN",
+      "towed_from": "SE Market St",
+      "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+      "status": "RELEASED",
+      "tow_company": "Speed's Towing",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "290GHK",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "abandoned",
+      "towed_at": "2026-10-27T19:47:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-17T00:14:01.060059+00:00",
+      "last_seen_at": "2026-12-17T00:14:01.060059+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-17T00:14:01.060059+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9897393",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9897393",
+      "tr_number": "2026-45579",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************8811",
+      "vin_last4": "8811",
+      "vehicle": "BLUE 2001 NISSAN MAXIMA",
+      "towed_at_raw": "10/27/26, 6:57 PM",
+      "towed_by": "PBOT-ABAN",
+      "towed_from": "5250 NE 52nd Ave",
+      "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+      "status": "STORED",
+      "tow_company": "SGTTC-9537 N Columbia",
+      "tow_company_address": "9537 N Columbia Blvd, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PBOT",
+      "reason_category": "abandoned",
+      "towed_at": "2026-10-27T18:57:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-17T00:14:01.060059+00:00",
+      "last_seen_at": "2026-12-17T00:14:01.060059+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-17T00:14:01.060059+00:00"
         }
       ]
     }
