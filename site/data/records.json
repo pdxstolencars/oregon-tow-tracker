@@ -1,6 +1,41 @@
 {
-  "generated_at": "2026-12-17T14:41:11.722679+00:00",
+  "generated_at": "2026-12-17T14:54:33.382916+00:00",
   "records": [
+    {
+      "id": "10063873",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10063873",
+      "tr_number": "2026-361152",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************8358",
+      "vin_last4": "8358",
+      "vehicle": "BLUE 2009 SUBARU OUTBACK",
+      "towed_at_raw": "12/17/26, 1:02 AM",
+      "towed_by": "PPB",
+      "towed_from": "NW 6TH AVE / NW DAVIS ST",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "STORED",
+      "tow_company": "21st Century-N Kerby",
+      "tow_company_address": "8510 N Kerby, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-12-17T01:02:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-17T14:54:33.382916+00:00",
+      "last_seen_at": "2026-12-17T14:54:33.382916+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-17T14:54:33.382916+00:00"
+        }
+      ]
+    },
     {
       "id": "10063713",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10063713",
