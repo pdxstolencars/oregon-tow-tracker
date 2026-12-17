@@ -133836,5 +133836,110 @@
         "observed_at": "2026-12-17T13:47:19.013483+00:00"
       }
     ]
+  },
+  "10063306": {
+    "id": "10063306",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10063306",
+    "tr_number": "2026-12-1352",
+    "license": "645RDU - OR",
+    "vin_masked": "*************1489",
+    "vin_last4": "1489",
+    "vehicle": "BLUE 2026 TOYOTA COROLLA",
+    "towed_at_raw": "12/16/26, 9:18 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "46 NW 22nd Pl",
+    "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+    "status": "STORED",
+    "tow_company": "21st Century-N Kerby",
+    "tow_company_address": "8510 N Kerby, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "645RDU",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-12-16T21:18:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-17T13:53:37.038427+00:00",
+    "last_seen_at": "2026-12-17T13:53:37.038427+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-17T13:53:37.038427+00:00"
+      }
+    ]
+  },
+  "10063251": {
+    "id": "10063251",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10063251",
+    "tr_number": "2026-12-1353",
+    "license": "562RGC - OR",
+    "vin_masked": "*************1310",
+    "vin_last4": "1310",
+    "vehicle": "WHITE 2024 TOYOTA HIGHLANDER",
+    "towed_at_raw": "12/16/26, 8:58 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "1202 SE Malden St",
+    "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+    "status": "RELEASED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "562RGC",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-12-16T20:58:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-17T13:53:37.038427+00:00",
+    "last_seen_at": "2026-12-17T13:53:37.038427+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-17T13:53:37.038427+00:00"
+      }
+    ]
+  },
+  "10063249": {
+    "id": "10063249",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10063249",
+    "tr_number": "2026-50421",
+    "license": "ZNT848 - OR",
+    "vin_masked": "*************9729",
+    "vin_last4": "9729",
+    "vehicle": "SILVER 2003 MITSUBISHI ECLIPSE",
+    "towed_at_raw": "12/16/26, 8:57 PM",
+    "towed_by": "PBOT-ABAN",
+    "towed_from": "6805 NE Emerson St",
+    "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+    "status": "STORED",
+    "tow_company": "SPEED14333 NE Whitaker Way",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "ZNT848",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "abandoned",
+    "towed_at": "2026-12-16T20:57:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-17T13:53:37.038427+00:00",
+    "last_seen_at": "2026-12-17T13:53:37.038427+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-17T13:53:37.038427+00:00"
+      }
+    ]
   }
 }
