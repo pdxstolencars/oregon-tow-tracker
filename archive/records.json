@@ -134081,5 +134081,40 @@
         "observed_at": "2026-12-17T14:10:13.510963+00:00"
       }
     ]
+  },
+  "10063679": {
+    "id": "10063679",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10063679",
+    "tr_number": "P3923183",
+    "license": "092MVW - OR",
+    "vin_masked": "*************2490",
+    "vin_last4": "2490",
+    "vehicle": "SILVER 2014 JEEP COMPASS",
+    "towed_at_raw": "12/16/26, 10:58 PM",
+    "towed_by": "PPI",
+    "towed_from": "2135 se 122nd Ave",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15032837788",
+    "tow_company": "21ST CENTURY TOWING",
+    "tow_company_address": "8510 N Kerby , Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "092MVW",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-12-16T22:58:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-17T14:31:06.050147+00:00",
+    "last_seen_at": "2026-12-17T14:31:06.050147+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15032837788",
+        "observed_at": "2026-12-17T14:31:06.050147+00:00"
+      }
+    ]
   }
 }
