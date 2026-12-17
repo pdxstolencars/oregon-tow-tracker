@@ -133976,5 +133976,110 @@
         "observed_at": "2026-12-17T14:01:44.619043+00:00"
       }
     ]
+  },
+  "10063515": {
+    "id": "10063515",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10063515",
+    "tr_number": "2026-361079",
+    "license": "CVJ0514 - WA",
+    "vin_masked": "*************0030",
+    "vin_last4": "0030",
+    "vehicle": "GREEN 2026 SUBARU CROSSTREK",
+    "towed_at_raw": "12/16/26, 10:48 PM",
+    "towed_by": "PPB",
+    "towed_from": "NB I5 FWY AT / SW TERWILLIGER BLVD",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "STORED",
+    "tow_company": "SGTTC-1625 NW Raleigh St",
+    "tow_company_address": "1625 NW Raleigh St, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CVJ0514",
+    "license_state": "WA",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-16T22:48:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-17T14:10:13.510963+00:00",
+    "last_seen_at": "2026-12-17T14:10:13.510963+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-17T14:10:13.510963+00:00"
+      }
+    ]
+  },
+  "10063483": {
+    "id": "10063483",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10063483",
+    "tr_number": "2026-12-1356",
+    "license": "CHC6999 - WA",
+    "vin_masked": "*************6936",
+    "vin_last4": "6936",
+    "vehicle": "WHITE 2016 KIA SOUL",
+    "towed_at_raw": "12/16/26, 10:32 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "SE 8th Ave",
+    "reason_raw": "FH (1) FIRE HYDRANT (16.20.130C130C/PE)",
+    "status": "STORED",
+    "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CHC6999",
+    "license_state": "WA",
+    "agency": "PBOT",
+    "reason_category": "parking",
+    "towed_at": "2026-12-16T22:32:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-17T14:10:13.510963+00:00",
+    "last_seen_at": "2026-12-17T14:10:13.510963+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-17T14:10:13.510963+00:00"
+      }
+    ]
+  },
+  "10063461": {
+    "id": "10063461",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10063461",
+    "tr_number": "2026-361077",
+    "license": "040QYH - OR",
+    "vin_masked": "*************6966",
+    "vin_last4": "6966",
+    "vehicle": "GRAY 2026 TOYOTA COROLLA",
+    "towed_at_raw": "12/16/26, 10:23 PM",
+    "towed_by": "PPB",
+    "towed_from": "NW 14TH AVE / NW EVERETT ST",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "STORED",
+    "tow_company": "Elite - 1550 NW Kearney",
+    "tow_company_address": "1550 NW Kearney St, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "040QYH",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-16T22:23:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-17T14:10:13.510963+00:00",
+    "last_seen_at": "2026-12-17T14:10:13.510963+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-17T14:10:13.510963+00:00"
+      }
+    ]
   }
 }
