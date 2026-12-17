@@ -132226,5 +132226,75 @@
         "observed_at": "2026-12-17T01:22:20.249346+00:00"
       }
     ]
+  },
+  "9895545": {
+    "id": "9895545",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9895545",
+    "tr_number": "2026-10-2171",
+    "license": "KKP9249 - OH",
+    "vin_masked": "*************4174",
+    "vin_last4": "4174",
+    "vehicle": "WHITE 2014 FORD FLEX",
+    "towed_at_raw": "10/27/26, 7:51 AM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "1115 SE Morrison St",
+    "reason_raw": "NPA (35) NO PARKING ANYTIME (16.20.210/PE)",
+    "status": "RELEASED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "KKP9249",
+    "license_state": "OH",
+    "agency": "PBOT",
+    "reason_category": "parking",
+    "towed_at": "2026-10-27T07:51:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-17T01:27:40.521847+00:00",
+    "last_seen_at": "2026-12-17T01:27:40.521847+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-17T01:27:40.521847+00:00"
+      }
+    ]
+  },
+  "9895250": {
+    "id": "9895250",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9895250",
+    "tr_number": "2026-312466",
+    "license": "565BSS - OR",
+    "vin_masked": "*************2129",
+    "vin_last4": "2129",
+    "vehicle": "WHITE 2003 BUICK CENTURY",
+    "towed_at_raw": "10/27/26, 5:34 AM",
+    "towed_by": "PPB",
+    "towed_from": "2313 NE MARTIN LUTHER KING JR BLVD",
+    "reason_raw": "NPA (PPB) NO PARKING ANYTIME (16.20.210/PPB)",
+    "status": "RELEASED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "565BSS",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "parking",
+    "towed_at": "2026-10-27T05:34:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-17T01:27:40.521847+00:00",
+    "last_seen_at": "2026-12-17T01:27:40.521847+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-17T01:27:40.521847+00:00"
+      }
+    ]
   }
 }
