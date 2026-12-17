@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T23:49:43.781405+00:00",
+  "generated_at": "2026-12-17T00:03:11.779022+00:00",
   "records": [
     {
       "id": "10062294",
@@ -128656,6 +128656,181 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-16T23:49:43.781405+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9897885",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9897885",
+      "tr_number": "2026-313155",
+      "license": "CU90666 - OR",
+      "vin_masked": "*************1741",
+      "vin_last4": "1741",
+      "vehicle": "GRAY 2020 HONDA CIVIC",
+      "towed_at_raw": "10/27/26, 9:48 PM",
+      "towed_by": "PPB",
+      "towed_from": "SB I5 FWY AT / N HAYDEN ISLAND DR",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "Please call",
+      "tow_company": "",
+      "tow_company_address": "17045 sw blanton, beaverton, OR",
+      "tow_company_phone": "",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CU90666",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-27T21:48:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-17T00:03:11.779022+00:00",
+      "last_seen_at": "2026-12-17T00:03:11.779022+00:00",
+      "status_history": [
+        {
+          "status": "Please call",
+          "observed_at": "2026-12-17T00:03:11.779022+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9897859",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9897859",
+      "tr_number": "2026-10-2238",
+      "license": "665NHC - OR",
+      "vin_masked": "*************6869",
+      "vin_last4": "6869",
+      "vehicle": "WHITE 2021 GMC YUKON",
+      "towed_at_raw": "10/27/26, 9:41 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "4820 S Corbett Ave",
+      "reason_raw": "FREE (88) FREE PASSAGE (16.20.120E/PE)",
+      "status": "STORED",
+      "tow_company": "Elite - 1550 NW Kearney",
+      "tow_company_address": "1550 NW Kearney St, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "665NHC",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-27T21:41:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-17T00:03:11.779022+00:00",
+      "last_seen_at": "2026-12-17T00:03:11.779022+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-17T00:03:11.779022+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9897721",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9897721",
+      "tr_number": "2026-313149",
+      "license": "348NZR - OR",
+      "vin_masked": "*************8816",
+      "vin_last4": "8816",
+      "vehicle": "SILVER 2025 TOYOTA OTHER",
+      "towed_at_raw": "10/27/26, 8:58 PM",
+      "towed_by": "PPB",
+      "towed_from": "SE FOSTER RD / SE 107TH AVE",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "Elite - 5838 SE 111th",
+      "tow_company_address": "5838 SE 111th Ave, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "348NZR",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-27T20:58:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-17T00:03:11.779022+00:00",
+      "last_seen_at": "2026-12-17T00:03:11.779022+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-17T00:03:11.779022+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9897711",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9897711",
+      "tr_number": "2026-112821",
+      "license": "547DDR - OR",
+      "vin_masked": "*************1098",
+      "vin_last4": "1098",
+      "vehicle": "WHITE 2009 VOLKSWAGEN OTHER",
+      "towed_at_raw": "10/27/26, 8:55 PM",
+      "towed_by": "ODOT",
+      "towed_from": "I-84 W",
+      "reason_raw": "ODOT-PRVT PRIVATE NON-PREFERENCE",
+      "status": "Please call",
+      "tow_company": "",
+      "tow_company_address": "2111 A St, Forest Grove, OR",
+      "tow_company_phone": "",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "547DDR",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "other",
+      "towed_at": "2026-10-27T20:55:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-17T00:03:11.779022+00:00",
+      "last_seen_at": "2026-12-17T00:03:11.779022+00:00",
+      "status_history": [
+        {
+          "status": "Please call",
+          "observed_at": "2026-12-17T00:03:11.779022+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9897695",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9897695",
+      "tr_number": "2026-313138",
+      "license": "1422762 - OR",
+      "vin_masked": "*************2444",
+      "vin_last4": "2444",
+      "vehicle": "BLACK 2004 TOYOTA PRIUS",
+      "towed_at_raw": "10/27/26, 8:49 PM",
+      "towed_by": "PPB",
+      "towed_from": "NB I5 FWY AT / MP298",
+      "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "1422762",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-27T20:49:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-17T00:03:11.779022+00:00",
+      "last_seen_at": "2026-12-17T00:03:11.779022+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-17T00:03:11.779022+00:00"
         }
       ]
     }
