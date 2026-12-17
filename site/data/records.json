@@ -1,6 +1,111 @@
 {
-  "generated_at": "2026-12-17T04:35:27.833619+00:00",
+  "generated_at": "2026-12-17T13:47:19.013483+00:00",
   "records": [
+    {
+      "id": "10063199",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10063199",
+      "tr_number": "2026-361019",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************5988",
+      "vin_last4": "5988",
+      "vehicle": "BLACK 2007 FORD ESCAPE",
+      "towed_at_raw": "12/16/26, 8:38 PM",
+      "towed_by": "PPB",
+      "towed_from": "9234 SE STARK ST",
+      "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+      "status": "STORED",
+      "tow_company": "21st Century-N Kerby",
+      "tow_company_address": "8510 N Kerby, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-12-16T20:38:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-17T13:47:19.013483+00:00",
+      "last_seen_at": "2026-12-17T13:47:19.013483+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-17T13:47:19.013483+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10063164",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10063164",
+      "tr_number": "2026-58685",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************3070",
+      "vin_last4": "3070",
+      "vehicle": "WHITE 2012 FORD F250",
+      "towed_at_raw": "12/16/26, 8:23 PM",
+      "towed_by": "MCSO",
+      "towed_from": "NE 96TH AVE / NE SANDY BLVD",
+      "reason_raw": "MCSO-PRIS PROP PRISON PROPERTY",
+      "status": "STORED",
+      "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "MCSO",
+      "reason_category": "other",
+      "towed_at": "2026-12-16T20:23:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-17T13:47:19.013483+00:00",
+      "last_seen_at": "2026-12-17T13:47:19.013483+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-17T13:47:19.013483+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10063159",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10063159",
+      "tr_number": "2026-360960",
+      "license": "134KYF - OR",
+      "vin_masked": "*************7133",
+      "vin_last4": "7133",
+      "vehicle": "SILVER 2006 CHEVROLET HHR",
+      "towed_at_raw": "12/16/26, 8:22 PM",
+      "towed_by": "PPB",
+      "towed_from": "SB SE MCLOUGHLIN BLVD AT / SE HAIG ST",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "STORED",
+      "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "134KYF",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-12-16T20:22:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-17T13:47:19.013483+00:00",
+      "last_seen_at": "2026-12-17T13:47:19.013483+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-17T13:47:19.013483+00:00"
+        }
+      ]
+    },
     {
       "id": "10063138",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10063138",
