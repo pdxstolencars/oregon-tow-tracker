@@ -139436,5 +139436,40 @@
         "observed_at": "2026-12-18T15:07:56.550076+00:00"
       }
     ]
+  },
+  "10067648": {
+    "id": "10067648",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10067648",
+    "tr_number": "2026-362120",
+    "license": "258REZ - OR",
+    "vin_masked": "*************7398",
+    "vin_last4": "7398",
+    "vehicle": "BLACK 2025 KIA K4",
+    "towed_at_raw": "12/18/26, 2:11 AM",
+    "towed_by": "PPB",
+    "towed_from": "3405 SE 43rd Ave",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "STORED",
+    "tow_company": "21st Century-N Kerby",
+    "tow_company_address": "8510 N Kerby, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "258REZ",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-12-18T02:11:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-18T15:13:31.896311+00:00",
+    "last_seen_at": "2026-12-18T15:13:31.896311+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-18T15:13:31.896311+00:00"
+      }
+    ]
   }
 }
