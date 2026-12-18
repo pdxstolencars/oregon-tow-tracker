@@ -1,6 +1,76 @@
 {
-  "generated_at": "2026-12-18T01:29:50.981700+00:00",
+  "generated_at": "2026-12-18T02:36:21.277557+00:00",
   "records": [
+    {
+      "id": "10066295",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10066295",
+      "tr_number": "2026-361764",
+      "license": "191MFJ - OR",
+      "vin_masked": "*************7106",
+      "vin_last4": "7106",
+      "vehicle": "SILVER 2007 KIA SPORTAGE",
+      "towed_at_raw": "12/17/26, 6:04 PM",
+      "towed_by": "PPB",
+      "towed_from": "8101 SE Division St",
+      "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "191MFJ",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-12-17T18:04:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-18T02:36:21.277557+00:00",
+      "last_seen_at": "2026-12-18T02:36:21.277557+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-18T02:36:21.277557+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10066248",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10066248",
+      "tr_number": "2026-361766",
+      "license": "183QUY - OR",
+      "vin_masked": "*************0621",
+      "vin_last4": "0621",
+      "vehicle": "WHITE 2025 FORD MAVERICK",
+      "towed_at_raw": "12/17/26, 5:43 PM",
+      "towed_by": "PPB",
+      "towed_from": "800 NE 148TH AVE",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "STORED",
+      "tow_company": "SPEED14333 NE Whitaker Way",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "183QUY",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-12-17T17:43:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-18T02:36:21.277557+00:00",
+      "last_seen_at": "2026-12-18T02:36:21.277557+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-18T02:36:21.277557+00:00"
+        }
+      ]
+    },
     {
       "id": "10066174",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10066174",
