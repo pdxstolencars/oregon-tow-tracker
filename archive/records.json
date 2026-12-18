@@ -142866,5 +142866,110 @@
         "observed_at": "2026-12-18T23:00:01.492233+00:00"
       }
     ]
+  },
+  "10069229": {
+    "id": "10069229",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10069229",
+    "tr_number": "2026-12-1520",
+    "license": "851PRF - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "GRAY HONDA CRV",
+    "towed_at_raw": "12/18/26, 3:01 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "1622 SE 35th Ave",
+    "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+    "status": "TOW COMPLETED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "851PRF",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-12-18T15:01:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-18T23:04:03.678251+00:00",
+    "last_seen_at": "2026-12-18T23:04:03.678251+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-18T23:04:03.678251+00:00"
+      }
+    ]
+  },
+  "10069214": {
+    "id": "10069214",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10069214",
+    "tr_number": "P3925855",
+    "license": "206QWX - OR",
+    "vin_masked": "*************5690",
+    "vin_last4": "5690",
+    "vehicle": "SILVER 2000 FORD FOCUS",
+    "towed_at_raw": "12/18/26, 2:53 PM",
+    "towed_by": "PPI",
+    "towed_from": "2139 W Burnside St",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15032837788",
+    "tow_company": "21ST CENTURY TOWING",
+    "tow_company_address": "8510 N Kerby Ave , Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "206QWX",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-12-18T14:53:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-18T23:04:03.678251+00:00",
+    "last_seen_at": "2026-12-18T23:04:03.678251+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15032837788",
+        "observed_at": "2026-12-18T23:04:03.678251+00:00"
+      }
+    ]
+  },
+  "10069203": {
+    "id": "10069203",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10069203",
+    "tr_number": "2026-362567",
+    "license": "348KZD - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "GRAY TOYOTA",
+    "towed_at_raw": "12/18/26, 2:50 PM",
+    "towed_by": "PPB",
+    "towed_from": "SW 13TH AVE / SW CLAY ST",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "TOW COMPLETED",
+    "tow_company": "Sergeant's Towing Corporation",
+    "tow_company_address": "480 SE Market St, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "348KZD",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-18T14:50:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-18T23:04:03.678251+00:00",
+    "last_seen_at": "2026-12-18T23:04:03.678251+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-18T23:04:03.678251+00:00"
+      }
+    ]
   }
 }
