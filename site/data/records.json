@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T04:23:40.506836+00:00",
+  "generated_at": "2026-12-18T04:36:25.706564+00:00",
   "records": [
     {
       "id": "10066576",
@@ -138876,6 +138876,41 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-18T04:23:40.506836+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9893131",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9893131",
+      "tr_number": "2026-1026",
+      "license": "E276909 - OR",
+      "vin_masked": "*************4593",
+      "vin_last4": "4593",
+      "vehicle": "WHITE 2017 FORD FOCUS",
+      "towed_at_raw": "10/26/26, 1:20 PM",
+      "towed_by": "AGENCY TOW",
+      "towed_from": "4435 SE 80th Ave",
+      "reason_raw": "BRKDWN/RECOV/ACCDNT-MULTCO MULTCO-BRKDWN/RECOV/ACCDNT",
+      "status": "Please call +15032345555",
+      "tow_company": "Speed's Towing",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "E276909",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "other",
+      "towed_at": "2026-10-26T13:20:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-18T04:36:25.706564+00:00",
+      "last_seen_at": "2026-12-18T04:36:25.706564+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032345555",
+          "observed_at": "2026-12-18T04:36:25.706564+00:00"
         }
       ]
     }
