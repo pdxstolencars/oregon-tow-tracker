@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T00:36:34.508560+00:00",
+  "generated_at": "2026-12-18T00:47:11.417116+00:00",
   "records": [
     {
       "id": "10066012",
@@ -138106,6 +138106,76 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-18T00:36:34.508560+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9893339",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9893339",
+      "tr_number": "2026-45852",
+      "license": "YXA436 - OR",
+      "vin_masked": "*************2263",
+      "vin_last4": "2263",
+      "vehicle": "WHITE 2000 CHEVROLET PRIZM",
+      "towed_at_raw": "10/26/26, 2:35 PM",
+      "towed_by": "PBOT-ABAN",
+      "towed_from": "1900 SE 122nd Ave",
+      "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+      "status": "SOLD",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "YXA436",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "abandoned",
+      "towed_at": "2026-10-26T14:35:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-18T00:47:11.417116+00:00",
+      "last_seen_at": "2026-12-18T00:47:11.417116+00:00",
+      "status_history": [
+        {
+          "status": "SOLD",
+          "observed_at": "2026-12-18T00:47:11.417116+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9893315",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9893315",
+      "tr_number": "P3839394",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************1576",
+      "vin_last4": "1576",
+      "vehicle": "BLUE 2015 NISSAN SENTRA",
+      "towed_at_raw": "10/26/26, 2:26 PM",
+      "towed_by": "PPI",
+      "towed_from": "2133 N. Argyle St",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "8510 N Kerby Ave, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-26T14:26:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-18T00:47:11.417116+00:00",
+      "last_seen_at": "2026-12-18T00:47:11.417116+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-18T00:47:11.417116+00:00"
         }
       ]
     }
