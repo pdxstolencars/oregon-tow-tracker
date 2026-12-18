@@ -140661,5 +140661,75 @@
         "observed_at": "2026-12-18T16:40:27.507150+00:00"
       }
     ]
+  },
+  "10068319": {
+    "id": "10068319",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10068319",
+    "tr_number": "2026-SWEEPS",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************0886",
+    "vin_last4": "0886",
+    "vehicle": "GRAY 2018 KIA SOUL",
+    "towed_at_raw": "12/18/26, 8:46 AM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "On NE 27th",
+    "reason_raw": "TNPA (54) TEMP NO PARK ANYTIME (16.10.050/PE)",
+    "status": "STORED",
+    "tow_company": "SPEED14333 NE Whitaker Way",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-12-18T08:46:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-18T16:54:14.155329+00:00",
+    "last_seen_at": "2026-12-18T16:54:14.155329+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-18T16:54:14.155329+00:00"
+      }
+    ]
+  },
+  "10068318": {
+    "id": "10068318",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10068318",
+    "tr_number": "2026-SWEEPS",
+    "license": "BUS5257 - WA",
+    "vin_masked": "*************5057",
+    "vin_last4": "5057",
+    "vehicle": "SILVER 2019 SUBARU OUTBACK",
+    "towed_at_raw": "12/18/26, 8:40 AM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "NE 17TH",
+    "reason_raw": "TNPA (54) TEMP NO PARK ANYTIME (16.10.050/PE)",
+    "status": "STORED",
+    "tow_company": "Sergeants Towing, Inc.",
+    "tow_company_address": "1625 NW Raleigh, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "BUS5257",
+    "license_state": "WA",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-12-18T08:40:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-18T16:54:14.155329+00:00",
+    "last_seen_at": "2026-12-18T16:54:14.155329+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-18T16:54:14.155329+00:00"
+      }
+    ]
   }
 }
