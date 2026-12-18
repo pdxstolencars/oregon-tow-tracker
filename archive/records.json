@@ -137791,5 +137791,75 @@
         "observed_at": "2026-12-18T00:15:36.309834+00:00"
       }
     ]
+  },
+  "10065903": {
+    "id": "10065903",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10065903",
+    "tr_number": "2026-51805",
+    "license": "059LMA - OR",
+    "vin_masked": "*************3405",
+    "vin_last4": "3405",
+    "vehicle": "BLACK 2017 NISSAN FRONTIER",
+    "towed_at_raw": "12/17/26, 3:24 PM",
+    "towed_by": "PBOT-ABAN",
+    "towed_from": "3310 NE Ainsworth St",
+    "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+    "status": "STORED",
+    "tow_company": "SPEED14333 NE Whitaker Way",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "059LMA",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "abandoned",
+    "towed_at": "2026-12-17T15:24:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-18T00:20:29.881213+00:00",
+    "last_seen_at": "2026-12-18T00:20:29.881213+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-18T00:20:29.881213+00:00"
+      }
+    ]
+  },
+  "10065870": {
+    "id": "10065870",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10065870",
+    "tr_number": "2026-12-1410",
+    "license": "BPH0154 - WA",
+    "vin_masked": "*************7424",
+    "vin_last4": "7424",
+    "vehicle": "WHITE 2018 SUBARU OUTBACK",
+    "towed_at_raw": "12/17/26, 3:07 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "3706 SE Madison St",
+    "reason_raw": "FH (1) FIRE HYDRANT (16.20.130C130C/PE)",
+    "status": "STORED",
+    "tow_company": "Elite - 5838 SE 111th",
+    "tow_company_address": "5838 SE 111th Ave, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "BPH0154",
+    "license_state": "WA",
+    "agency": "PBOT",
+    "reason_category": "parking",
+    "towed_at": "2026-12-17T15:07:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-18T00:20:29.881213+00:00",
+    "last_seen_at": "2026-12-18T00:20:29.881213+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-18T00:20:29.881213+00:00"
+      }
+    ]
   }
 }
