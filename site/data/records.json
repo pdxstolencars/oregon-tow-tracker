@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T00:30:15.995922+00:00",
+  "generated_at": "2026-12-18T00:36:34.508560+00:00",
   "records": [
     {
       "id": "10066012",
@@ -137896,6 +137896,216 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-17T04:35:27.833619+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9893423",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9893423",
+      "tr_number": "2026-43398",
+      "license": "661WEP - WA",
+      "vin_masked": "*************5000",
+      "vin_last4": "5000",
+      "vehicle": "BLACK 2005 CADILLAC STS",
+      "towed_at_raw": "10/26/26, 3:11 PM",
+      "towed_by": "PBOT-ABAN",
+      "towed_from": "7515 N Brandon Ave",
+      "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+      "status": "STORED",
+      "tow_company": "SPEED14333 NE Whitaker Way",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "661WEP",
+      "license_state": "WA",
+      "agency": "PBOT",
+      "reason_category": "abandoned",
+      "towed_at": "2026-10-26T15:11:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-18T00:36:34.508560+00:00",
+      "last_seen_at": "2026-12-18T00:36:34.508560+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-18T00:36:34.508560+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9893380",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9893380",
+      "tr_number": "2026-311857",
+      "license": "351JKT - OR",
+      "vin_masked": "*************3724",
+      "vin_last4": "3724",
+      "vehicle": "BLACK 2016 CHEVROLET IMPALA",
+      "towed_at_raw": "10/26/26, 2:51 PM",
+      "towed_by": "PPB",
+      "towed_from": "NE ALAMEDA ST / NE 24TH AVE",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "351JKT",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-10-26T14:51:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-18T00:36:34.508560+00:00",
+      "last_seen_at": "2026-12-18T00:36:34.508560+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-18T00:36:34.508560+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9893367",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9893367",
+      "tr_number": "2026-10-2127",
+      "license": "323NSN - OR",
+      "vin_masked": "*************0387",
+      "vin_last4": "0387",
+      "vehicle": "BLACK 2015 SUBARU CROSSTREK",
+      "towed_at_raw": "10/26/26, 2:46 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "110 NE Monroe St",
+      "reason_raw": "NPA (35) NO PARKING ANYTIME (16.20.210/PE)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "323NSN",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-10-26T14:46:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-18T00:36:34.508560+00:00",
+      "last_seen_at": "2026-12-18T00:36:34.508560+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-18T00:36:34.508560+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9893346",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9893346",
+      "tr_number": "2026-10-2122",
+      "license": "601QKR - OR",
+      "vin_masked": "*************9903",
+      "vin_last4": "9903",
+      "vehicle": "BLACK 2011 GMC TERRAIN",
+      "towed_at_raw": "10/26/26, 2:38 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "NW Glisan St",
+      "reason_raw": "BUS (10) BUS ZONE (16.20.230/PE)",
+      "status": "RELEASED",
+      "tow_company": "Sergeant's Towing Corporation",
+      "tow_company_address": "480 SE Market St, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "601QKR",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-26T14:38:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-18T00:36:34.508560+00:00",
+      "last_seen_at": "2026-12-18T00:36:34.508560+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-18T00:36:34.508560+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9893354",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9893354",
+      "tr_number": "P3839409",
+      "license": "873MBY - OR",
+      "vin_masked": "*************3721",
+      "vin_last4": "3721",
+      "vehicle": "BLACK 2016 LAND ROVER RANGE ROVER",
+      "towed_at_raw": "10/26/26, 2:37 PM",
+      "towed_by": "PPI",
+      "towed_from": "2400 NW FRONT AVE",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032335189",
+      "tow_company": "YOUNGS TOWING",
+      "tow_company_address": "3455 SE 21ST AVE, Portland, OR",
+      "tow_company_phone": "+15032335189",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "873MBY",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-26T14:37:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-18T00:36:34.508560+00:00",
+      "last_seen_at": "2026-12-18T00:36:34.508560+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032335189",
+          "observed_at": "2026-12-18T00:36:34.508560+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9893343",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9893343",
+      "tr_number": "2026-10-2129",
+      "license": "893RBC - OR",
+      "vin_masked": "*************4279",
+      "vin_last4": "4279",
+      "vehicle": "RED 2014 FORD ESCAPE",
+      "towed_at_raw": "10/26/26, 2:36 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "110 SE 143rd Ave",
+      "reason_raw": "FH (1) FIRE HYDRANT (16.20.130C130C/PE)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "893RBC",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-10-26T14:36:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-18T00:36:34.508560+00:00",
+      "last_seen_at": "2026-12-18T00:36:34.508560+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-18T00:36:34.508560+00:00"
         }
       ]
     }
