@@ -146051,5 +146051,40 @@
         "observed_at": "2026-12-19T16:13:29.790863+00:00"
       }
     ]
+  },
+  "9891661": {
+    "id": "9891661",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9891661",
+    "tr_number": "2026-311435",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************7389",
+    "vin_last4": "7389",
+    "vehicle": "BLACK 1985 OLDSMOBILE CUTLASS",
+    "towed_at_raw": "10/26/26, 3:00 AM",
+    "towed_by": "PPB",
+    "towed_from": "SW 3RD AVE / SW PINE ST",
+    "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+    "status": "STORED",
+    "tow_company": "SGTTC-1625 NW Raleigh St",
+    "tow_company_address": "1625 NW Raleigh St, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-26T03:00:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-19T16:26:38.568922+00:00",
+    "last_seen_at": "2026-12-19T16:26:38.568922+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-19T16:26:38.568922+00:00"
+      }
+    ]
   }
 }
