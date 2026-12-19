@@ -145666,5 +145666,40 @@
         "observed_at": "2026-12-19T15:23:51.767810+00:00"
       }
     ]
+  },
+  "10071346": {
+    "id": "10071346",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10071346",
+    "tr_number": "2026-12-1561",
+    "license": "462PJP - OR",
+    "vin_masked": "*************8059",
+    "vin_last4": "8059",
+    "vehicle": "BLUE 2021 HYUNDAI ELANTRA",
+    "towed_at_raw": "12/19/26, 3:32 AM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "403 NE 74th Ave",
+    "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+    "status": "STORED",
+    "tow_company": "Elite - 5838 SE 111th",
+    "tow_company_address": "5838 SE 111th Ave, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "462PJP",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-12-19T03:32:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-19T15:29:26.967534+00:00",
+    "last_seen_at": "2026-12-19T15:29:26.967534+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-19T15:29:26.967534+00:00"
+      }
+    ]
   }
 }
