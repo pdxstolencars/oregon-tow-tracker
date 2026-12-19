@@ -143636,5 +143636,180 @@
         "observed_at": "2026-12-19T02:22:52.150334+00:00"
       }
     ]
+  },
+  "9892463": {
+    "id": "9892463",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9892463",
+    "tr_number": "2026-41215",
+    "license": "371JHB - OR",
+    "vin_masked": "*************7743",
+    "vin_last4": "7743",
+    "vehicle": "WHITE 1993 DODGE RAM VAN",
+    "towed_at_raw": "10/26/26, 9:51 AM",
+    "towed_by": "PBOT-ABAN",
+    "towed_from": "N Jessup St",
+    "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+    "status": "RELEASED",
+    "tow_company": "SGTTC-12175 N Portland Rd",
+    "tow_company_address": "12175 North Portland Rd, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "371JHB",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "abandoned",
+    "towed_at": "2026-10-26T09:51:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-19T02:46:01.090647+00:00",
+    "last_seen_at": "2026-12-19T02:46:01.090647+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-19T02:46:01.090647+00:00"
+      }
+    ]
+  },
+  "9892438": {
+    "id": "9892438",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9892438",
+    "tr_number": "2026-44622",
+    "license": "CB42694 - OR",
+    "vin_masked": "*************5990",
+    "vin_last4": "5990",
+    "vehicle": "BLUE 1991 FORD F150",
+    "towed_at_raw": "10/26/26, 9:43 AM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "NE 9th Ave",
+    "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+    "status": "STORED",
+    "tow_company": "NWNTR-10721 NE Simpson St",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CB42694",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "abandoned",
+    "towed_at": "2026-10-26T09:43:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-19T02:46:01.090647+00:00",
+    "last_seen_at": "2026-12-19T02:46:01.090647+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-19T02:46:01.090647+00:00"
+      }
+    ]
+  },
+  "9892405": {
+    "id": "9892405",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9892405",
+    "tr_number": "2026-48440",
+    "license": "858KVL - OR",
+    "vin_masked": "*************2531",
+    "vin_last4": "2531",
+    "vehicle": "BLACK 2010 BMW X5",
+    "towed_at_raw": "10/26/26, 9:35 AM",
+    "towed_by": "PBOT-ABAN",
+    "towed_from": "7558 N Gloucester Ave",
+    "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+    "status": "STORED",
+    "tow_company": "SGTTC-9537 N Columbia",
+    "tow_company_address": "9537 N Columbia Blvd, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "858KVL",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "abandoned",
+    "towed_at": "2026-10-26T09:35:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-19T02:46:01.090647+00:00",
+    "last_seen_at": "2026-12-19T02:46:01.090647+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-19T02:46:01.090647+00:00"
+      }
+    ]
+  },
+  "9892402": {
+    "id": "9892402",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9892402",
+    "tr_number": "2026-10-2091",
+    "license": "172PGR - OR",
+    "vin_masked": "*************8335",
+    "vin_last4": "8335",
+    "vehicle": "BLUE 2012 FORD ESCAPE",
+    "towed_at_raw": "10/26/26, 9:27 AM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "116 NE Morris St",
+    "reason_raw": "TNPA (54) TEMP NO PARK ANYTIME (16.10.050/PE)",
+    "status": "RELEASED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "172PGR",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-10-26T09:27:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-19T02:46:01.090647+00:00",
+    "last_seen_at": "2026-12-19T02:46:01.090647+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-19T02:46:01.090647+00:00"
+      }
+    ]
+  },
+  "9892398": {
+    "id": "9892398",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9892398",
+    "tr_number": "2026-10-2091",
+    "license": "0C8072 - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "WHITE SUBARU OUTBACK",
+    "towed_at_raw": "10/26/26, 9:33 AM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "116 NE Morris St",
+    "reason_raw": "TNPA (54) TEMP NO PARK ANYTIME (16.10.050/PE)",
+    "status": "TOW CANCELLED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "0C8072",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-10-26T09:33:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-19T02:46:01.090647+00:00",
+    "last_seen_at": "2026-12-19T02:46:01.090647+00:00",
+    "status_history": [
+      {
+        "status": "TOW CANCELLED",
+        "observed_at": "2026-12-19T02:46:01.090647+00:00"
+      }
+    ]
   }
 }
