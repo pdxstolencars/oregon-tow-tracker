@@ -144861,5 +144861,75 @@
         "observed_at": "2026-12-19T14:09:53.615152+00:00"
       }
     ]
+  },
+  "10070504": {
+    "id": "10070504",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10070504",
+    "tr_number": "2026-17397",
+    "license": "NO PLATE - --",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "OTHER 1999 TRAILER-GENERIC HOMEMADE TRAILER",
+    "towed_at_raw": "12/18/26, 9:54 PM",
+    "towed_by": "STREETCAR",
+    "towed_from": "NW 10TH AVE & NW JOHNSON ST",
+    "reason_raw": "STREETCAR STREETCAR RIGHT OF WAY",
+    "status": "STORED",
+    "tow_company": "NWNTR-10721 NE Simpson St",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "OTHER",
+    "reason_category": "other",
+    "towed_at": "2026-12-18T21:54:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-19T14:15:35.230495+00:00",
+    "last_seen_at": "2026-12-19T14:15:35.230495+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-19T14:15:35.230495+00:00"
+      }
+    ]
+  },
+  "10070455": {
+    "id": "10070455",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10070455",
+    "tr_number": "2026-58995",
+    "license": "450QMS - OR",
+    "vin_masked": "*************9750",
+    "vin_last4": "9750",
+    "vehicle": "GREEN 1997 FORD MUSTANG",
+    "towed_at_raw": "12/18/26, 10:16 PM",
+    "towed_by": "MCSO",
+    "towed_from": "20133 NE BROADWAY CT",
+    "reason_raw": "MCSO-PRVT PRIVATE",
+    "status": "STORED",
+    "tow_company": "NWNTR-10721 NE Simpson St",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "450QMS",
+    "license_state": "OR",
+    "agency": "MCSO",
+    "reason_category": "other",
+    "towed_at": "2026-12-18T22:16:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-19T14:15:35.230495+00:00",
+    "last_seen_at": "2026-12-19T14:15:35.230495+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-19T14:15:35.230495+00:00"
+      }
+    ]
   }
 }
