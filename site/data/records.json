@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:47:23.630558+00:00",
+  "generated_at": "2026-12-19T15:54:06.304749+00:00",
   "records": [
     {
       "id": "10071674",
@@ -145771,6 +145771,41 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-19T03:34:15.612917+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9891865",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9891865",
+      "tr_number": "2026-311502",
+      "license": "921PMA - OR",
+      "vin_masked": "*************5339",
+      "vin_last4": "5339",
+      "vehicle": "GRAY 2007 TOYOTA SEQUOIA",
+      "towed_at_raw": "10/26/26, 5:45 AM",
+      "towed_by": "PPB",
+      "towed_from": "NB FREMONT BRG AT / MIDSPAN",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "921PMA",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-26T05:45:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-19T15:54:06.304749+00:00",
+      "last_seen_at": "2026-12-19T15:54:06.304749+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-19T15:54:06.304749+00:00"
         }
       ]
     }
