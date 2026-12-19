@@ -144721,5 +144721,75 @@
         "observed_at": "2026-12-19T13:43:07.964809+00:00"
       }
     ]
+  },
+  "10070242": {
+    "id": "10070242",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10070242",
+    "tr_number": "P3926264",
+    "license": "243DLZ - OR",
+    "vin_masked": "*************3350",
+    "vin_last4": "3350",
+    "vehicle": "WHITE 2003 DODGE DURANGO",
+    "towed_at_raw": "12/18/26, 9:14 PM",
+    "towed_by": "PPI",
+    "towed_from": "11518 ne Glenn Widing dr",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15038193783",
+    "tow_company": "TRI COUNTY TOWING",
+    "tow_company_address": "14330 ne whitaker way, Portland, OR",
+    "tow_company_phone": "+15038193783",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "243DLZ",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-12-18T21:14:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-19T13:53:32.868775+00:00",
+    "last_seen_at": "2026-12-19T13:53:32.868775+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15038193783",
+        "observed_at": "2026-12-19T13:53:32.868775+00:00"
+      }
+    ]
+  },
+  "10070220": {
+    "id": "10070220",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10070220",
+    "tr_number": "2026-131835",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************5846",
+    "vin_last4": "5846",
+    "vehicle": "RED 2027 TOYOTA CAMRY",
+    "towed_at_raw": "12/18/26, 9:15 PM",
+    "towed_by": "ODOT",
+    "towed_from": "I-5 N",
+    "reason_raw": "ODOT-PRVT PRIVATE NON-PREFERENCE",
+    "status": "STORED",
+    "tow_company": "Elite - 1550 NW Kearney",
+    "tow_company_address": "1550 NW Kearney St, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "OTHER",
+    "reason_category": "other",
+    "towed_at": "2026-12-18T21:15:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-19T13:53:32.868775+00:00",
+    "last_seen_at": "2026-12-19T13:53:32.868775+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-19T13:53:32.868775+00:00"
+      }
+    ]
   }
 }
