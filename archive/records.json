@@ -146261,5 +146261,110 @@
         "observed_at": "2026-12-19T16:44:25.567250+00:00"
       }
     ]
+  },
+  "9891413": {
+    "id": "9891413",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9891413",
+    "tr_number": "2026-311369",
+    "license": "299MXC - OR",
+    "vin_masked": "*************9484",
+    "vin_last4": "9484",
+    "vehicle": "BLACK 2020 BMW X SERIES",
+    "towed_at_raw": "10/26/26, 12:56 AM",
+    "towed_by": "PPB",
+    "towed_from": "SB I405 FWY NO / EXIT 2B & NW GLISAN ST",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "RELEASED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "299MXC",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-26T00:56:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-19T20:05:01.992855+00:00",
+    "last_seen_at": "2026-12-19T20:05:01.992855+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-19T20:05:01.992855+00:00"
+      }
+    ]
+  },
+  "9891398": {
+    "id": "9891398",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9891398",
+    "tr_number": "2026-49808",
+    "license": "783KDV - OR",
+    "vin_masked": "*************8873",
+    "vin_last4": "8873",
+    "vehicle": "SILVER 2007 VOLKSWAGEN JETTA",
+    "towed_at_raw": "10/26/26, 12:50 AM",
+    "towed_by": "MCSO",
+    "towed_from": "SW 257TH AVE / SW CHERRY PARK RD",
+    "reason_raw": "MCSO-PRVT PRIVATE",
+    "status": "SOLD",
+    "tow_company": "Sergeant's Towing Corporation",
+    "tow_company_address": "480 SE Market St, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "783KDV",
+    "license_state": "OR",
+    "agency": "MCSO",
+    "reason_category": "other",
+    "towed_at": "2026-10-26T00:50:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-19T20:05:01.992855+00:00",
+    "last_seen_at": "2026-12-19T20:05:01.992855+00:00",
+    "status_history": [
+      {
+        "status": "SOLD",
+        "observed_at": "2026-12-19T20:05:01.992855+00:00"
+      }
+    ]
+  },
+  "9891325": {
+    "id": "9891325",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9891325",
+    "tr_number": "2026-311361",
+    "license": "CVX5174 - WA",
+    "vin_masked": "*************3034",
+    "vin_last4": "3034",
+    "vehicle": "WHITE 2010 AUDI Q5",
+    "towed_at_raw": "10/26/26, 12:21 AM",
+    "towed_by": "PPB",
+    "towed_from": "EB I84 FWY WO / NE 122ND AVE",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "RELEASED",
+    "tow_company": "Newhouse & Hutchins Towing and Recovery",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CVX5174",
+    "license_state": "WA",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-10-26T00:21:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-19T20:05:01.992855+00:00",
+    "last_seen_at": "2026-12-19T20:05:01.992855+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-19T20:05:01.992855+00:00"
+      }
+    ]
   }
 }
