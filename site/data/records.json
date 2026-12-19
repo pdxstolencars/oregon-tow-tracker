@@ -1,6 +1,76 @@
 {
-  "generated_at": "2026-12-19T13:32:27.740909+00:00",
+  "generated_at": "2026-12-19T13:43:07.964809+00:00",
   "records": [
+    {
+      "id": "10070165",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10070165",
+      "tr_number": "2026-131835",
+      "license": "CNM5369 - WA",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "BLACK CHRYSLER VOYAGER",
+      "towed_at_raw": "12/18/26, 8:58 PM",
+      "towed_by": "ODOT",
+      "towed_from": "I-5 N",
+      "reason_raw": "ODOT-PRVT PRIVATE NON-PREFERENCE",
+      "status": "TOW COMPLETED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CNM5369",
+      "license_state": "WA",
+      "agency": "OTHER",
+      "reason_category": "other",
+      "towed_at": "2026-12-18T20:58:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-19T13:43:07.964809+00:00",
+      "last_seen_at": "2026-12-19T13:43:07.964809+00:00",
+      "status_history": [
+        {
+          "status": "TOW COMPLETED",
+          "observed_at": "2026-12-19T13:43:07.964809+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10070157",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10070157",
+      "tr_number": "2026-362835",
+      "license": "CMA9591 - WA",
+      "vin_masked": "*************5367",
+      "vin_last4": "5367",
+      "vehicle": "SILVER 2015 HYUNDAI ELANTRA",
+      "towed_at_raw": "12/18/26, 8:56 PM",
+      "towed_by": "PPB",
+      "towed_from": "NB I5 FWY AT / EXIT 307 & N MARINE DR",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CMA9591",
+      "license_state": "WA",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-12-18T20:56:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-19T13:43:07.964809+00:00",
+      "last_seen_at": "2026-12-19T13:43:07.964809+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-19T13:43:07.964809+00:00"
+        }
+      ]
+    },
     {
       "id": "10070080",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10070080",
