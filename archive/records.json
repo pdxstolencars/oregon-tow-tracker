@@ -144301,5 +144301,40 @@
         "observed_at": "2026-12-19T03:04:42.033974+00:00"
       }
     ]
+  },
+  "9892089": {
+    "id": "9892089",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9892089",
+    "tr_number": "2026-10-2085",
+    "license": "XG4K4R - MO",
+    "vin_masked": "*************0874",
+    "vin_last4": "0874",
+    "vehicle": "WHITE 2014 HONDA ACCORD",
+    "towed_at_raw": "10/26/26, 7:47 AM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "1033 SW Gibbs St",
+    "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+    "status": "RELEASED",
+    "tow_company": "Sergeant's Towing Corporation",
+    "tow_company_address": "480 SE Market St, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "XG4K4R",
+    "license_state": "MO",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-10-26T07:47:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-19T03:34:15.612917+00:00",
+    "last_seen_at": "2026-12-19T03:34:15.612917+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-19T03:34:15.612917+00:00"
+      }
+    ]
   }
 }
