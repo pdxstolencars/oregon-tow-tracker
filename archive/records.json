@@ -143391,5 +143391,110 @@
         "observed_at": "2026-12-19T00:31:54.515501+00:00"
       }
     ]
+  },
+  "10069539": {
+    "id": "10069539",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10069539",
+    "tr_number": "P3925943",
+    "license": "M529306 - OR",
+    "vin_masked": "*************0375",
+    "vin_last4": "0375",
+    "vehicle": "WHITE 1989 HONDA OTHER",
+    "towed_at_raw": "12/18/26, 4:58 PM",
+    "towed_by": "PPI",
+    "towed_from": "13233 NE COUCH ST",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15039220004",
+    "tow_company": "RIVER CITY RECOVERY",
+    "tow_company_address": "5838 SE 111TH AVE, PORTLAND, OR",
+    "tow_company_phone": "+15039220004",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "M529306",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-12-18T16:58:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-19T01:16:07.342335+00:00",
+    "last_seen_at": "2026-12-19T01:16:07.342335+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15039220004",
+        "observed_at": "2026-12-19T01:16:07.342335+00:00"
+      }
+    ]
+  },
+  "10069537": {
+    "id": "10069537",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10069537",
+    "tr_number": "2026-131721",
+    "license": "039RCC - OR",
+    "vin_masked": "*************8071",
+    "vin_last4": "8071",
+    "vehicle": "WHITE 2026 KIA SELTOS",
+    "towed_at_raw": "12/18/26, 5:13 PM",
+    "towed_by": "ODOT",
+    "towed_from": "Marquam Bridge",
+    "reason_raw": "ODOT-HAZ HAZARD (ODOT)",
+    "status": "STORED",
+    "tow_company": "NWNTR-10721 NE Simpson St",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "039RCC",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "traffic",
+    "towed_at": "2026-12-18T17:13:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-19T01:16:07.342335+00:00",
+    "last_seen_at": "2026-12-19T01:16:07.342335+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-19T01:16:07.342335+00:00"
+      }
+    ]
+  },
+  "10069514": {
+    "id": "10069514",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10069514",
+    "tr_number": "2026-53419",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************6119",
+    "vin_last4": "6119",
+    "vehicle": "BLACK 2019 KIA SORENTO",
+    "towed_at_raw": "12/18/26, 5:02 PM",
+    "towed_by": "PBOT-ABAN",
+    "towed_from": "1851 NE 58th Ave",
+    "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+    "status": "STORED",
+    "tow_company": "SGTTC-9537 N Columbia",
+    "tow_company_address": "9537 N Columbia Blvd, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PBOT",
+    "reason_category": "abandoned",
+    "towed_at": "2026-12-18T17:02:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-19T01:16:07.342335+00:00",
+    "last_seen_at": "2026-12-19T01:16:07.342335+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-19T01:16:07.342335+00:00"
+      }
+    ]
   }
 }
