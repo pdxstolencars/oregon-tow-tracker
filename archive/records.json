@@ -146086,5 +146086,180 @@
         "observed_at": "2026-12-19T16:26:38.568922+00:00"
       }
     ]
+  },
+  "9891602": {
+    "id": "9891602",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9891602",
+    "tr_number": "2026-311414",
+    "license": "854QXH - OR",
+    "vin_masked": "*************2320",
+    "vin_last4": "2320",
+    "vehicle": "BLACK 2007 HONDA CIVIC",
+    "towed_at_raw": "10/26/26, 2:31 AM",
+    "towed_by": "PPB",
+    "towed_from": "SB I5 FWY AT / EXIT 297 & SW TERWILLIGER BLVD",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "SOLD",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "854QXH",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-26T02:31:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-19T16:44:25.567250+00:00",
+    "last_seen_at": "2026-12-19T16:44:25.567250+00:00",
+    "status_history": [
+      {
+        "status": "SOLD",
+        "observed_at": "2026-12-19T16:44:25.567250+00:00"
+      }
+    ]
+  },
+  "9891569": {
+    "id": "9891569",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9891569",
+    "tr_number": "2026-311406",
+    "license": "172QDX - OR",
+    "vin_masked": "*************1126",
+    "vin_last4": "1126",
+    "vehicle": "BLACK 2014 HONDA CIVIC",
+    "towed_at_raw": "10/26/26, 2:14 AM",
+    "towed_by": "PPB",
+    "towed_from": "SE 122ND AVE / SE POWELL BLVD",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "STORED",
+    "tow_company": "SPEED14333 NE Whitaker Way",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "172QDX",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-26T02:14:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-19T16:44:25.567250+00:00",
+    "last_seen_at": "2026-12-19T16:44:25.567250+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-19T16:44:25.567250+00:00"
+      }
+    ]
+  },
+  "9891532": {
+    "id": "9891532",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9891532",
+    "tr_number": "2026-311324",
+    "license": "250RGT - OR",
+    "vin_masked": "*************4315",
+    "vin_last4": "4315",
+    "vehicle": "BLUE 2016 HYUNDAI SONATA",
+    "towed_at_raw": "10/26/26, 1:55 AM",
+    "towed_by": "PPB",
+    "towed_from": "2421 SE 145TH AVE",
+    "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+    "status": "RELEASED",
+    "tow_company": "Northwestern Towing & Recovery",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "250RGT",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "stolen_recovery",
+    "towed_at": "2026-10-26T01:55:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-19T16:44:25.567250+00:00",
+    "last_seen_at": "2026-12-19T16:44:25.567250+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-19T16:44:25.567250+00:00"
+      }
+    ]
+  },
+  "9891529": {
+    "id": "9891529",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9891529",
+    "tr_number": "2026-311351",
+    "license": "CHB7818 - WA",
+    "vin_masked": "*************9418",
+    "vin_last4": "9418",
+    "vehicle": "GOLD 1997 TOYOTA CAMRY",
+    "towed_at_raw": "10/26/26, 1:52 AM",
+    "towed_by": "PPB",
+    "towed_from": "4921 S CORBETT AVE",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "SOLD",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CHB7818",
+    "license_state": "WA",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-26T01:52:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-19T16:44:25.567250+00:00",
+    "last_seen_at": "2026-12-19T16:44:25.567250+00:00",
+    "status_history": [
+      {
+        "status": "SOLD",
+        "observed_at": "2026-12-19T16:44:25.567250+00:00"
+      }
+    ]
+  },
+  "9891528": {
+    "id": "9891528",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9891528",
+    "tr_number": "2026-311350",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************7117",
+    "vin_last4": "7117",
+    "vehicle": "SILVER 2005 AUDI A6",
+    "towed_at_raw": "10/26/26, 1:51 AM",
+    "towed_by": "PPB",
+    "towed_from": "W BURNSIDE ST / SW 4TH AVE",
+    "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+    "status": "SOLD",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-26T01:51:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-19T16:44:25.567250+00:00",
+    "last_seen_at": "2026-12-19T16:44:25.567250+00:00",
+    "status_history": [
+      {
+        "status": "SOLD",
+        "observed_at": "2026-12-19T16:44:25.567250+00:00"
+      }
+    ]
   }
 }
