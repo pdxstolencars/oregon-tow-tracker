@@ -145561,5 +145561,40 @@
         "observed_at": "2026-12-19T15:10:45.063092+00:00"
       }
     ]
+  },
+  "10071217": {
+    "id": "10071217",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10071217",
+    "tr_number": "2026-363151",
+    "license": "191DBB - OR",
+    "vin_masked": "*************2816",
+    "vin_last4": "2816",
+    "vehicle": "WHITE 2007 TOYOTA 4 RUNNER",
+    "towed_at_raw": "12/19/26, 2:27 AM",
+    "towed_by": "PPB",
+    "towed_from": "1979 E Burnside St",
+    "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+    "status": "STORED",
+    "tow_company": "NWNTR-10721 NE Simpson St",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "191DBB",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-19T02:27:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-19T15:16:52.321329+00:00",
+    "last_seen_at": "2026-12-19T15:16:52.321329+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-19T15:16:52.321329+00:00"
+      }
+    ]
   }
 }
