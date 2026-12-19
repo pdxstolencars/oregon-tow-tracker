@@ -143496,5 +143496,110 @@
         "observed_at": "2026-12-19T01:16:07.342335+00:00"
       }
     ]
+  },
+  "9892558": {
+    "id": "9892558",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9892558",
+    "tr_number": "P3839071",
+    "license": "233NMZ - OR",
+    "vin_masked": "*************6049",
+    "vin_last4": "6049",
+    "vehicle": "GRAY 2016 TOYOTA CAMRY",
+    "towed_at_raw": "10/26/26, 9:01 AM",
+    "towed_by": "PPI",
+    "towed_from": "6971 NE 27th ave",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15032837788",
+    "tow_company": "21ST CENTURY TOWING",
+    "tow_company_address": "11237 ne Marx place , Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "233NMZ",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-10-26T09:01:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-19T01:24:05.926109+00:00",
+    "last_seen_at": "2026-12-19T01:24:05.926109+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15032837788",
+        "observed_at": "2026-12-19T01:24:05.926109+00:00"
+      }
+    ]
+  },
+  "9892484": {
+    "id": "9892484",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9892484",
+    "tr_number": "2026-10-2093",
+    "license": "664JVV - OR",
+    "vin_masked": "*************2873",
+    "vin_last4": "2873",
+    "vehicle": "WHITE 2010 FORD TRANSIT CONNECT",
+    "towed_at_raw": "10/26/26, 9:58 AM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "1839 SW Market St",
+    "reason_raw": "RES (50) RESERVED ZONE (16.20.280B/PE)",
+    "status": "RELEASED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "664JVV",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-10-26T09:58:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-19T01:24:05.926109+00:00",
+    "last_seen_at": "2026-12-19T01:24:05.926109+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-19T01:24:05.926109+00:00"
+      }
+    ]
+  },
+  "9892469": {
+    "id": "9892469",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9892469",
+    "tr_number": "P3839035",
+    "license": "9Y2299 - OR",
+    "vin_masked": "*************4766",
+    "vin_last4": "4766",
+    "vehicle": "BLACK 2016 LEXUS OTHER",
+    "towed_at_raw": "10/26/26, 9:52 AM",
+    "towed_by": "PPI",
+    "towed_from": "6331 SW CANYON CT",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15034548300",
+    "tow_company": "EXECUTIVE TOWING",
+    "tow_company_address": "14330 Ne Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15034548300",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "9Y2299",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-10-26T09:52:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-19T01:24:05.926109+00:00",
+    "last_seen_at": "2026-12-19T01:24:05.926109+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15034548300",
+        "observed_at": "2026-12-19T01:24:05.926109+00:00"
+      }
+    ]
   }
 }
