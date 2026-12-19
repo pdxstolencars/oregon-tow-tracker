@@ -145841,5 +145841,145 @@
         "observed_at": "2026-12-19T15:56:58.117061+00:00"
       }
     ]
+  },
+  "9891777": {
+    "id": "9891777",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9891777",
+    "tr_number": "2026-311469",
+    "license": "1413274 - OR",
+    "vin_masked": "*************3384",
+    "vin_last4": "3384",
+    "vehicle": "RED 2000 MERCEDES M CLASS",
+    "towed_at_raw": "10/26/26, 4:29 AM",
+    "towed_by": "PPB",
+    "towed_from": "SE 82ND AVE / SE CLINTON ST",
+    "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "1413274",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-26T04:29:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-19T16:10:25.254652+00:00",
+    "last_seen_at": "2026-12-19T16:10:25.254652+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-19T16:10:25.254652+00:00"
+      }
+    ]
+  },
+  "9891751": {
+    "id": "9891751",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9891751",
+    "tr_number": "2026-311461",
+    "license": "482PHA - OR",
+    "vin_masked": "*************4590",
+    "vin_last4": "4590",
+    "vehicle": "SILVER 2015 SUBARU FORESTER",
+    "towed_at_raw": "10/26/26, 4:02 AM",
+    "towed_by": "PPB",
+    "towed_from": "N MONTANA AVE / N BALDWIN ST",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "RELEASED",
+    "tow_company": "Speed's Towing",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "482PHA",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-10-26T04:02:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-19T16:10:25.254652+00:00",
+    "last_seen_at": "2026-12-19T16:10:25.254652+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-19T16:10:25.254652+00:00"
+      }
+    ]
+  },
+  "9891741": {
+    "id": "9891741",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9891741",
+    "tr_number": "2026-311454",
+    "license": "635REX - OR",
+    "vin_masked": "*************4651",
+    "vin_last4": "4651",
+    "vehicle": "BLUE 2023 HYUNDAI ELANTRA",
+    "towed_at_raw": "10/26/26, 3:52 AM",
+    "towed_by": "PPB",
+    "towed_from": "NE 33RD AVE / NE SKIDMORE ST",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "RELEASED",
+    "tow_company": "Newhouse & Hutchins Towing and Recovery",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "635REX",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-26T03:52:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-19T16:10:25.254652+00:00",
+    "last_seen_at": "2026-12-19T16:10:25.254652+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-19T16:10:25.254652+00:00"
+      }
+    ]
+  },
+  "9891736": {
+    "id": "9891736",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9891736",
+    "tr_number": "2026-311449",
+    "license": "B57300V - WA",
+    "vin_masked": "*************6899",
+    "vin_last4": "6899",
+    "vehicle": "RED 2006 FORD F250",
+    "towed_at_raw": "10/26/26, 3:48 AM",
+    "towed_by": "PPB",
+    "towed_from": "NB I5 FWY AT / MP297 & TERWILLIGER BLVD",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "B57300V",
+    "license_state": "WA",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-26T03:48:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-19T16:10:25.254652+00:00",
+    "last_seen_at": "2026-12-19T16:10:25.254652+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-19T16:10:25.254652+00:00"
+      }
+    ]
   }
 }
