@@ -145001,5 +145001,40 @@
         "observed_at": "2026-12-19T14:21:14.377008+00:00"
       }
     ]
+  },
+  "10070653": {
+    "id": "10070653",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10070653",
+    "tr_number": "2026-362994",
+    "license": "407PBW - OR",
+    "vin_masked": "*************8592",
+    "vin_last4": "8592",
+    "vehicle": "WHITE 2022 MAZDA CX-5",
+    "towed_at_raw": "12/18/26, 11:20 PM",
+    "towed_by": "PPB",
+    "towed_from": "SW 1ST AVE / SW MADISON ST",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "STORED",
+    "tow_company": "Elite - 1550 NW Kearney",
+    "tow_company_address": "1550 NW Kearney St, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "407PBW",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-18T23:20:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-19T14:26:13.680570+00:00",
+    "last_seen_at": "2026-12-19T14:26:13.680570+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-19T14:26:13.680570+00:00"
+      }
+    ]
   }
 }
