@@ -144511,5 +144511,145 @@
         "observed_at": "2026-12-19T04:20:44.490472+00:00"
       }
     ]
+  },
+  "10070080": {
+    "id": "10070080",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10070080",
+    "tr_number": "2026-362852",
+    "license": "MZAM - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "SILVER HONDA",
+    "towed_at_raw": "12/18/26, 8:32 PM",
+    "towed_by": "PPB",
+    "towed_from": "SB I5 FWY NO / EXIT 302A & NE BROADWAY",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "TOW COMPLETED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "MZAM",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-18T20:32:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-19T13:32:27.740909+00:00",
+    "last_seen_at": "2026-12-19T13:32:27.740909+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-19T13:32:27.740909+00:00"
+      }
+    ]
+  },
+  "10070060": {
+    "id": "10070060",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10070060",
+    "tr_number": "2026-362852",
+    "license": "EZA3820 - MI",
+    "vin_masked": "*************3807",
+    "vin_last4": "3807",
+    "vehicle": "GRAY 2025 FORD ESCAPE",
+    "towed_at_raw": "12/18/26, 8:26 PM",
+    "towed_by": "PPB",
+    "towed_from": "SB I5 FWY NO / EXIT 302A & NE BROADWAY",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "STORED",
+    "tow_company": "Elite - 1550 NW Kearney",
+    "tow_company_address": "1550 NW Kearney St, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "EZA3820",
+    "license_state": "MI",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-18T20:26:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-19T13:32:27.740909+00:00",
+    "last_seen_at": "2026-12-19T13:32:27.740909+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-19T13:32:27.740909+00:00"
+      }
+    ]
+  },
+  "10070047": {
+    "id": "10070047",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10070047",
+    "tr_number": "2026-362775",
+    "license": "0F4087 - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "GRAY LAND ROVER",
+    "towed_at_raw": "12/18/26, 8:23 PM",
+    "towed_by": "PPB",
+    "towed_from": "SE BARBARA WELCH RD / SE 144TH AVE",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "TOW COMPLETED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "0F4087",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-18T20:23:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-19T13:32:27.740909+00:00",
+    "last_seen_at": "2026-12-19T13:32:27.740909+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-19T13:32:27.740909+00:00"
+      }
+    ]
+  },
+  "10070043": {
+    "id": "10070043",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10070043",
+    "tr_number": "2026-362844",
+    "license": "D82479A - WA",
+    "vin_masked": "*************2284",
+    "vin_last4": "2284",
+    "vehicle": "BLUE 1992 FORD F150",
+    "towed_at_raw": "12/18/26, 8:22 PM",
+    "towed_by": "PPB",
+    "towed_from": "SB I5 FWY NO / N LOMBARD ST",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "STORED",
+    "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "D82479A",
+    "license_state": "WA",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-12-18T20:22:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-19T13:32:27.740909+00:00",
+    "last_seen_at": "2026-12-19T13:32:27.740909+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-19T13:32:27.740909+00:00"
+      }
+    ]
   }
 }
