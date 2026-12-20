@@ -148851,5 +148851,75 @@
         "observed_at": "2026-12-20T21:56:43.919105+00:00"
       }
     ]
+  },
+  "9890815": {
+    "id": "9890815",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9890815",
+    "tr_number": "2026-311163",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************6940",
+    "vin_last4": "6940",
+    "vehicle": "GREEN 1996 TOYOTA RAV4",
+    "towed_at_raw": "10/25/26, 8:45 PM",
+    "towed_by": "PPB",
+    "towed_from": "N MARINE DR / I5 FWY",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "SOLD",
+    "tow_company": "Newhouse & Hutchins Towing and Recovery",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-25T20:45:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-20T22:09:46.914969+00:00",
+    "last_seen_at": "2026-12-20T22:09:46.914969+00:00",
+    "status_history": [
+      {
+        "status": "SOLD",
+        "observed_at": "2026-12-20T22:09:46.914969+00:00"
+      }
+    ]
+  },
+  "9890787": {
+    "id": "9890787",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9890787",
+    "tr_number": "2026-267326",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************5214",
+    "vin_last4": "5214",
+    "vehicle": "RED 1998 HONDA CRV",
+    "towed_at_raw": "10/25/26, 8:34 PM",
+    "towed_by": "PPB",
+    "towed_from": "4915 NE 55th Ave",
+    "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PPB",
+    "reason_category": "stolen_recovery",
+    "towed_at": "2026-10-25T20:34:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-20T22:09:46.914969+00:00",
+    "last_seen_at": "2026-12-20T22:09:46.914969+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-20T22:09:46.914969+00:00"
+      }
+    ]
   }
 }
