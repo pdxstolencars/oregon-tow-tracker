@@ -148046,5 +148046,40 @@
         "observed_at": "2026-12-20T14:09:50.254351+00:00"
       }
     ]
+  },
+  "10074228": {
+    "id": "10074228",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10074228",
+    "tr_number": "2026-364166",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************5596",
+    "vin_last4": "5596",
+    "vehicle": "BLACK 2021 DODGE DURANGO",
+    "towed_at_raw": "12/20/26, 3:31 AM",
+    "towed_by": "PPB",
+    "towed_from": "NE MARTIN LUTHER KING JR BLVD / E BURNSIDE ST",
+    "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+    "status": "STORED",
+    "tow_company": "Elite - 1550 NW Kearney",
+    "tow_company_address": "1550 NW Kearney St, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-20T03:31:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-20T14:14:36.441396+00:00",
+    "last_seen_at": "2026-12-20T14:14:36.441396+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-20T14:14:36.441396+00:00"
+      }
+    ]
   }
 }
