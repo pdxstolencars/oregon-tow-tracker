@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T22:09:46.914969+00:00",
+  "generated_at": "2026-12-20T22:16:43.472522+00:00",
   "records": [
     {
       "id": "10074951",
@@ -148921,6 +148921,146 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-20T22:09:46.914969+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9890717",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9890717",
+      "tr_number": "2026-311133",
+      "license": "320MGS - OR",
+      "vin_masked": "*************8599",
+      "vin_last4": "8599",
+      "vehicle": "BLUE 2020 HONDA ODYSSEY",
+      "towed_at_raw": "10/25/26, 8:04 PM",
+      "towed_by": "PPB",
+      "towed_from": "SE BELMONT ST / SE 25TH AVE",
+      "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "320MGS",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "stolen_recovery",
+      "towed_at": "2026-10-25T20:04:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-20T22:16:43.472522+00:00",
+      "last_seen_at": "2026-12-20T22:16:43.472522+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-20T22:16:43.472522+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9890711",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9890711",
+      "tr_number": "2026-311133",
+      "license": "592PPN - OR",
+      "vin_masked": "*************1549",
+      "vin_last4": "1549",
+      "vehicle": "BROWN 2017 FORD EDGE",
+      "towed_at_raw": "10/25/26, 7:54 PM",
+      "towed_by": "PPB",
+      "towed_from": "SE MORRISON ST / SE 25TH AVE",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Speed's Towing",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "592PPN",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-10-25T19:54:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-20T22:16:43.472522+00:00",
+      "last_seen_at": "2026-12-20T22:16:43.472522+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-20T22:16:43.472522+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9890681",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9890681",
+      "tr_number": "2026-49756",
+      "license": "767PHA - OR",
+      "vin_masked": "*************5222",
+      "vin_last4": "5222",
+      "vehicle": "BLACK 2011 HONDA CIVIC",
+      "towed_at_raw": "10/25/26, 7:49 PM",
+      "towed_by": "MCSO",
+      "towed_from": "NW MARINE DR / NW SUNDIAL RD",
+      "reason_raw": "MCSO-PRVT PRIVATE",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "767PHA",
+      "license_state": "OR",
+      "agency": "MCSO",
+      "reason_category": "other",
+      "towed_at": "2026-10-25T19:49:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-20T22:16:43.472522+00:00",
+      "last_seen_at": "2026-12-20T22:16:43.472522+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-20T22:16:43.472522+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9890672",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9890672",
+      "tr_number": "P3838078",
+      "license": "TB01215 - OR",
+      "vin_masked": "*************8770",
+      "vin_last4": "8770",
+      "vehicle": "SILVER 2011 TOYOTA RAV4",
+      "towed_at_raw": "10/25/26, 7:47 PM",
+      "towed_by": "PPI",
+      "towed_from": "3340 NE Martin Luther King Blvd",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "8510 N Kerby Ave, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "TB01215",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-25T19:47:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-20T22:16:43.472522+00:00",
+      "last_seen_at": "2026-12-20T22:16:43.472522+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-20T22:16:43.472522+00:00"
         }
       ]
     }
