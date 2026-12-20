@@ -147661,5 +147661,40 @@
         "observed_at": "2026-12-20T12:52:28.873285+00:00"
       }
     ]
+  },
+  "10073235": {
+    "id": "10073235",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10073235",
+    "tr_number": "2026-363878",
+    "license": "NOPLT - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "BLUE JEEP",
+    "towed_at_raw": "12/19/26, 9:49 PM",
+    "towed_by": "PPB",
+    "towed_from": "EB BURNSIDE BRG AT / MIDSPAN",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "TOW COMPLETED",
+    "tow_company": "Sergeant's Towing Corporation",
+    "tow_company_address": "480 SE Market St, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NOPLT",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-12-19T21:49:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-20T12:57:35.798370+00:00",
+    "last_seen_at": "2026-12-20T12:57:35.798370+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-20T12:57:35.798370+00:00"
+      }
+    ]
   }
 }
