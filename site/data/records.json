@@ -1,6 +1,76 @@
 {
-  "generated_at": "2026-12-20T13:22:36.413016+00:00",
+  "generated_at": "2026-12-20T13:33:53.540987+00:00",
   "records": [
+    {
+      "id": "10073734",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10073734",
+      "tr_number": "2026-363988",
+      "license": "575QLD - OR",
+      "vin_masked": "*************9014",
+      "vin_last4": "9014",
+      "vehicle": "GRAY 2014 JEEP GRAND CHER",
+      "towed_at_raw": "12/20/26, 12:33 AM",
+      "towed_by": "PPB",
+      "towed_from": "SE TACOMA ST / SE 8TH AVE",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "STORED",
+      "tow_company": "Elite - 1550 NW Kearney",
+      "tow_company_address": "1550 NW Kearney St, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "575QLD",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-12-20T00:33:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-20T13:33:53.540987+00:00",
+      "last_seen_at": "2026-12-20T13:33:53.540987+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-20T13:33:53.540987+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10073697",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10073697",
+      "tr_number": "2026-363996",
+      "license": "469PUH - OR",
+      "vin_masked": "*************9312",
+      "vin_last4": "9312",
+      "vehicle": "BLUE 2006 SATURN ION",
+      "towed_at_raw": "12/20/26, 12:22 AM",
+      "towed_by": "PPB",
+      "towed_from": "9234 SE STARK ST",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "STORED",
+      "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "469PUH",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-12-20T00:22:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-20T13:33:53.540987+00:00",
+      "last_seen_at": "2026-12-20T13:33:53.540987+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-20T13:33:53.540987+00:00"
+        }
+      ]
+    },
     {
       "id": "10073575",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10073575",
