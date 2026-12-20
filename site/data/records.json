@@ -1,6 +1,111 @@
 {
-  "generated_at": "2026-12-20T13:03:30.553528+00:00",
+  "generated_at": "2026-12-20T13:17:01.688791+00:00",
   "records": [
+    {
+      "id": "10073530",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10073530",
+      "tr_number": "2026-363935",
+      "license": "227RLJ - OR",
+      "vin_masked": "*************8043",
+      "vin_last4": "8043",
+      "vehicle": "BLACK 2026 TOYOTA CAMRY",
+      "towed_at_raw": "12/19/26, 11:26 PM",
+      "towed_by": "PPB",
+      "towed_from": "SB I5 FWY NO / N AINSWORTH ST",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "STORED",
+      "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "227RLJ",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-12-19T23:26:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-20T13:17:01.688791+00:00",
+      "last_seen_at": "2026-12-20T13:17:01.688791+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-20T13:17:01.688791+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10073522",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10073522",
+      "tr_number": "2026-12-1616",
+      "license": "091RHQ - OR",
+      "vin_masked": "*************5755",
+      "vin_last4": "5755",
+      "vehicle": "YELLOW 2025 HYUNDAI KONA",
+      "towed_at_raw": "12/19/26, 11:23 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "8047 SE Woodstock Blvd",
+      "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+      "status": "STORED",
+      "tow_company": "21st Century-111th Ave",
+      "tow_company_address": "5643 SE 111th Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "091RHQ",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-12-19T23:23:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-20T13:17:01.688791+00:00",
+      "last_seen_at": "2026-12-20T13:17:01.688791+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-20T13:17:01.688791+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10073482",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10073482",
+      "tr_number": "2026-12-1625",
+      "license": "108NNK - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "SILVER TOYOTA PRIUS",
+      "towed_at_raw": "12/19/26, 11:09 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "624 NW Couch St",
+      "reason_raw": "YEL (63) YELLOW CURB (16.20.120G/PE)",
+      "status": "TOW CANCELLED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "108NNK",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-12-19T23:09:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-20T13:17:01.688791+00:00",
+      "last_seen_at": "2026-12-20T13:17:01.688791+00:00",
+      "status_history": [
+        {
+          "status": "TOW CANCELLED",
+          "observed_at": "2026-12-20T13:17:01.688791+00:00"
+        }
+      ]
+    },
     {
       "id": "10073374",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10073374",
