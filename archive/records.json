@@ -146786,5 +146786,40 @@
         "observed_at": "2026-12-20T01:46:32.851597+00:00"
       }
     ]
+  },
+  "10072497": {
+    "id": "10072497",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10072497",
+    "tr_number": "2026-12-1606",
+    "license": "HSC352 - VT",
+    "vin_masked": "*************8344",
+    "vin_last4": "8344",
+    "vehicle": "WHITE 2019 SUBARU FORESTER",
+    "towed_at_raw": "12/19/26, 5:01 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "1238 NW Davis St",
+    "reason_raw": "NPA (35) NO PARKING ANYTIME (16.20.210/PE)",
+    "status": "STORED",
+    "tow_company": "Elite - 1550 NW Kearney",
+    "tow_company_address": "1550 NW Kearney St, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "HSC352",
+    "license_state": "VT",
+    "agency": "PBOT",
+    "reason_category": "parking",
+    "towed_at": "2026-12-19T17:01:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-20T02:00:31.029787+00:00",
+    "last_seen_at": "2026-12-20T02:00:31.029787+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-20T02:00:31.029787+00:00"
+      }
+    ]
   }
 }
