@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T03:19:10.094658+00:00",
+  "generated_at": "2026-12-20T04:00:30.407538+00:00",
   "records": [
     {
       "id": "10072715",
@@ -147206,6 +147206,41 @@
         {
           "status": "Please call +15039220004",
           "observed_at": "2026-12-20T03:19:10.094658+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9891097",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9891097",
+      "tr_number": "P3838308",
+      "license": "CSG5352 - WA",
+      "vin_masked": "*************8811",
+      "vin_last4": "8811",
+      "vehicle": "WHITE 2026 CHEVROLET TAHOE",
+      "towed_at_raw": "10/25/26, 10:39 PM",
+      "towed_by": "PPI",
+      "towed_from": "1830 NW 24th Place",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15034548300",
+      "tow_company": "EXECUTIVE TOWING",
+      "tow_company_address": "14330 Ne Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15034548300",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CSG5352",
+      "license_state": "WA",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-25T22:39:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-20T04:00:30.407538+00:00",
+      "last_seen_at": "2026-12-20T04:00:30.407538+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15034548300",
+          "observed_at": "2026-12-20T04:00:30.407538+00:00"
         }
       ]
     }
