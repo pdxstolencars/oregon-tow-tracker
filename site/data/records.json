@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T14:49:43.202758+00:00",
+  "generated_at": "2026-12-20T14:56:41.798704+00:00",
   "records": [
     {
       "id": "10074465",
@@ -148291,6 +148291,111 @@
         {
           "status": "Please call +15034548300",
           "observed_at": "2026-12-20T04:00:30.407538+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9891059",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9891059",
+      "tr_number": "2026-311221",
+      "license": "890MEU - OR",
+      "vin_masked": "*************8701",
+      "vin_last4": "8701",
+      "vehicle": "WHITE 2020 HONDA PILOT",
+      "towed_at_raw": "10/25/26, 10:25 PM",
+      "towed_by": "PPB",
+      "towed_from": "SE 139TH AVE / SE STARK ST",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "890MEU",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-25T22:25:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-20T14:56:41.798704+00:00",
+      "last_seen_at": "2026-12-20T14:56:41.798704+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-20T14:56:41.798704+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9891036",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9891036",
+      "tr_number": "P3838268",
+      "license": "CUJ3881 - WA",
+      "vin_masked": "*************0918",
+      "vin_last4": "0918",
+      "vehicle": "BLACK 2012 NISSAN VERSA",
+      "towed_at_raw": "10/25/26, 10:12 PM",
+      "towed_by": "PPI",
+      "towed_from": "1811 sw river rd",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "8510 N Kerby Ave, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CUJ3881",
+      "license_state": "WA",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-25T22:12:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-20T14:56:41.798704+00:00",
+      "last_seen_at": "2026-12-20T14:56:41.798704+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-20T14:56:41.798704+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9890979",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9890979",
+      "tr_number": "2026-311221",
+      "license": "577EMG - OR",
+      "vin_masked": "*************2874",
+      "vin_last4": "2874",
+      "vehicle": "GRAY 2009 KIA SPORTAGE",
+      "towed_at_raw": "10/25/26, 9:45 PM",
+      "towed_by": "PPB",
+      "towed_from": "SE 139TH AVE / SE STARK ST",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "SOLD",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "577EMG",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-25T21:45:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-20T14:56:41.798704+00:00",
+      "last_seen_at": "2026-12-20T14:56:41.798704+00:00",
+      "status_history": [
+        {
+          "status": "SOLD",
+          "observed_at": "2026-12-20T14:56:41.798704+00:00"
         }
       ]
     }
