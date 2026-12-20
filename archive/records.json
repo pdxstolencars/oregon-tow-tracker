@@ -148781,5 +148781,75 @@
         "observed_at": "2026-12-20T21:04:25.030622+00:00"
       }
     ]
+  },
+  "10074951": {
+    "id": "10074951",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10074951",
+    "tr_number": "2026-364417",
+    "license": "UZL683 - OR",
+    "vin_masked": "*************6401",
+    "vin_last4": "6401",
+    "vehicle": "GREEN 1992 FORD EXPLORER",
+    "towed_at_raw": "12/20/26, 1:39 PM",
+    "towed_by": "PPB",
+    "towed_from": "NE SHAVER ST / NE 125TH PL",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "STORED",
+    "tow_company": "NWNTR-10721 NE Simpson St",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "UZL683",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-12-20T13:39:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-20T21:56:43.919105+00:00",
+    "last_seen_at": "2026-12-20T21:56:43.919105+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-20T21:56:43.919105+00:00"
+      }
+    ]
+  },
+  "10074922": {
+    "id": "10074922",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10074922",
+    "tr_number": "2026-364316",
+    "license": "1ABR01W - ID",
+    "vin_masked": "*************9230",
+    "vin_last4": "9230",
+    "vehicle": "WHITE 2016 DODGE DART",
+    "towed_at_raw": "12/20/26, 1:15 PM",
+    "towed_by": "PPB",
+    "towed_from": "1916 SE 87TH AVE",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "STORED",
+    "tow_company": "NWNTR-10721 NE Simpson St",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "1ABR01W",
+    "license_state": "ID",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-12-20T13:15:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-20T21:56:43.919105+00:00",
+    "last_seen_at": "2026-12-20T21:56:43.919105+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-20T21:56:43.919105+00:00"
+      }
+    ]
   }
 }
