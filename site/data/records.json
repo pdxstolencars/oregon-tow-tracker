@@ -1,6 +1,76 @@
 {
-  "generated_at": "2026-12-20T14:22:21.763268+00:00",
+  "generated_at": "2026-12-20T14:27:13.656968+00:00",
   "records": [
+    {
+      "id": "10074385",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10074385",
+      "tr_number": "2026-364041",
+      "license": "CLK1617 - WA",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "GRAY FORD",
+      "towed_at_raw": "12/20/26, 5:12 AM",
+      "towed_by": "PPB",
+      "towed_from": "S CORBETT AVE / S RICHARDSON ST",
+      "reason_raw": "POSSSTLN POSSIBLE STOLEN",
+      "status": "TOW COMPLETED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CLK1617",
+      "license_state": "WA",
+      "agency": "PPB",
+      "reason_category": "possible_stolen",
+      "towed_at": "2026-12-20T05:12:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-20T14:27:13.656968+00:00",
+      "last_seen_at": "2026-12-20T14:27:13.656968+00:00",
+      "status_history": [
+        {
+          "status": "TOW COMPLETED",
+          "observed_at": "2026-12-20T14:27:13.656968+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10074327",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10074327",
+      "tr_number": "2026-364207",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************3662",
+      "vin_last4": "3662",
+      "vehicle": "SILVER 2016 NISSAN ROGUE",
+      "towed_at_raw": "12/20/26, 4:25 AM",
+      "towed_by": "PPB",
+      "towed_from": "EB I84 FWY TO / EXIT 5 & NE 82ND AVE",
+      "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+      "status": "STORED",
+      "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-12-20T04:25:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-20T14:27:13.656968+00:00",
+      "last_seen_at": "2026-12-20T14:27:13.656968+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-20T14:27:13.656968+00:00"
+        }
+      ]
+    },
     {
       "id": "10074282",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10074282",
