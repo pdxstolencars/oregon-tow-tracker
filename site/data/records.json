@@ -1,6 +1,111 @@
 {
-  "generated_at": "2026-12-20T14:14:36.441396+00:00",
+  "generated_at": "2026-12-20T14:22:21.763268+00:00",
   "records": [
+    {
+      "id": "10074282",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10074282",
+      "tr_number": "P3928233",
+      "license": "242GYF - OR",
+      "vin_masked": "*************7599",
+      "vin_last4": "7599",
+      "vehicle": "BLUE 1997 VOLKSWAGEN JETTA",
+      "towed_at_raw": "12/20/26, 4:02 AM",
+      "towed_by": "PPI",
+      "towed_from": "618-622 se 160th ave",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "5643 se 111th ave, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "242GYF",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-12-20T04:02:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-20T14:22:21.763268+00:00",
+      "last_seen_at": "2026-12-20T14:22:21.763268+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-20T14:22:21.763268+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10074235",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10074235",
+      "tr_number": "2026-364144",
+      "license": "612QSL - OR",
+      "vin_masked": "*************3519",
+      "vin_last4": "3519",
+      "vehicle": "WHITE 2007 TOYOTA YARIS",
+      "towed_at_raw": "12/20/26, 3:34 AM",
+      "towed_by": "PPB",
+      "towed_from": "WB I84 FWY AT / NE 53RD AVE",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "STORED",
+      "tow_company": "21st Century-N Kerby",
+      "tow_company_address": "8510 N Kerby, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "612QSL",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-12-20T03:34:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-20T14:22:21.763268+00:00",
+      "last_seen_at": "2026-12-20T14:22:21.763268+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-20T14:22:21.763268+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10074234",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10074234",
+      "tr_number": "2026-364142",
+      "license": "GW44024 - OR",
+      "vin_masked": "*************4116",
+      "vin_last4": "4116",
+      "vehicle": "PURPLE 2012 HONDA CRV",
+      "towed_at_raw": "12/20/26, 3:34 AM",
+      "towed_by": "PPB",
+      "towed_from": "NE DAVIS ST / NE GRAND AVE",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "STORED",
+      "tow_company": "21st Century-N Kerby",
+      "tow_company_address": "8510 N Kerby, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "GW44024",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-12-20T03:34:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-20T14:22:21.763268+00:00",
+      "last_seen_at": "2026-12-20T14:22:21.763268+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-20T14:22:21.763268+00:00"
+        }
+      ]
+    },
     {
       "id": "10074228",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10074228",
