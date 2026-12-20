@@ -149061,5 +149061,110 @@
         "observed_at": "2026-12-20T22:16:43.472522+00:00"
       }
     ]
+  },
+  "10075040": {
+    "id": "10075040",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10075040",
+    "tr_number": "2026-12-1651",
+    "license": "021QUE - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "RED HYUNDAI SONATA",
+    "towed_at_raw": "12/20/26, 2:41 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "1920 SE 135th Ave",
+    "reason_raw": "1FT (39) ONE FOOT FROM CURB (16.20.110D/PE)",
+    "status": "TOW COMPLETED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "021QUE",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-12-20T14:41:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-20T23:06:44.585546+00:00",
+    "last_seen_at": "2026-12-20T23:06:44.585546+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-20T23:06:44.585546+00:00"
+      }
+    ]
+  },
+  "10075013": {
+    "id": "10075013",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10075013",
+    "tr_number": "2026-12-1652",
+    "license": "CHY6831 - WA",
+    "vin_masked": "*************9595",
+    "vin_last4": "9595",
+    "vehicle": "WHITE 2010 SUBARU FORESTER",
+    "towed_at_raw": "12/20/26, 2:23 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "NW 23rd Ave",
+    "reason_raw": "NPA (35) NO PARKING ANYTIME (16.20.210/PE)",
+    "status": "STORED",
+    "tow_company": "Elite - 1550 NW Kearney",
+    "tow_company_address": "1550 NW Kearney St, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CHY6831",
+    "license_state": "WA",
+    "agency": "PBOT",
+    "reason_category": "parking",
+    "towed_at": "2026-12-20T14:23:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-20T23:06:44.585546+00:00",
+    "last_seen_at": "2026-12-20T23:06:44.585546+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-20T23:06:44.585546+00:00"
+      }
+    ]
+  },
+  "10075001": {
+    "id": "10075001",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10075001",
+    "tr_number": "2026-59144",
+    "license": "NOPLT - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "MULTI-COLOR BOAT-GENERIC",
+    "towed_at_raw": "12/20/26, 2:13 PM",
+    "towed_by": "MCSO",
+    "towed_from": "4000 NE BLUE LAKE RD",
+    "reason_raw": "MCSO-HAZ HAZARD (MCSO)",
+    "status": "TOW COMPLETED",
+    "tow_company": "Northwestern Towing & Recovery",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NOPLT",
+    "license_state": "OR",
+    "agency": "MCSO",
+    "reason_category": "traffic",
+    "towed_at": "2026-12-20T14:13:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-20T23:06:44.585546+00:00",
+    "last_seen_at": "2026-12-20T23:06:44.585546+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-20T23:06:44.585546+00:00"
+      }
+    ]
   }
 }
