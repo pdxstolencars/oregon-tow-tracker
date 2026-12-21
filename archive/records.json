@@ -150041,5 +150041,75 @@
         "observed_at": "2026-12-21T14:13:15.666078+00:00"
       }
     ]
+  },
+  "9890489": {
+    "id": "9890489",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9890489",
+    "tr_number": "2026-310983",
+    "license": "T638836 - OR",
+    "vin_masked": "*************9187",
+    "vin_last4": "9187",
+    "vehicle": "BLUE 2008 FORD F450",
+    "towed_at_raw": "10/25/26, 6:22 PM",
+    "towed_by": "PPB",
+    "towed_from": "7200 SE 60TH AVE",
+    "reason_raw": "EVID EVIDENCE (PPB)",
+    "status": "RELEASED",
+    "tow_company": "Portland PB",
+    "tow_company_address": "1120 SW Fifth Ave, Suite 1331 , Portland, OR",
+    "tow_company_phone": "+19999999999",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "T638836",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-25T18:22:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-21T15:07:46.094857+00:00",
+    "last_seen_at": "2026-12-21T15:07:46.094857+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-21T15:07:46.094857+00:00"
+      }
+    ]
+  },
+  "9890461": {
+    "id": "9890461",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9890461",
+    "tr_number": "2026-311073",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************2324",
+    "vin_last4": "2324",
+    "vehicle": "BLUE 2009 CHRYSLER TOWN-COUNT",
+    "towed_at_raw": "10/25/26, 6:09 PM",
+    "towed_by": "PPB",
+    "towed_from": "1 NE COLUMBIA BLVD",
+    "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+    "status": "STORED",
+    "tow_company": "Elite - 1550 NW Kearney",
+    "tow_company_address": "1550 NW Kearney St, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-25T18:09:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-21T15:07:46.094857+00:00",
+    "last_seen_at": "2026-12-21T15:07:46.094857+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-21T15:07:46.094857+00:00"
+      }
+    ]
   }
 }
