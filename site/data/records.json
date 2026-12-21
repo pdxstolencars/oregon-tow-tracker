@@ -1,6 +1,41 @@
 {
-  "generated_at": "2026-12-21T04:48:26.837830+00:00",
+  "generated_at": "2026-12-21T05:47:08.533277+00:00",
   "records": [
+    {
+      "id": "10075743",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10075743",
+      "tr_number": "2026-364740",
+      "license": "UO17175 - OR",
+      "vin_masked": "*************5684",
+      "vin_last4": "5684",
+      "vehicle": "RED 1990 BUICK REGAL",
+      "towed_at_raw": "12/20/26, 9:15 PM",
+      "towed_by": "PPB",
+      "towed_from": "1728 N TOMAHAWK ISLAND DR",
+      "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+      "status": "STORED",
+      "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "UO17175",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-12-20T21:15:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-21T05:47:08.533277+00:00",
+      "last_seen_at": "2026-12-21T05:47:08.533277+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-21T05:47:08.533277+00:00"
+        }
+      ]
+    },
     {
       "id": "10075638",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10075638",
