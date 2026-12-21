@@ -150181,5 +150181,40 @@
         "observed_at": "2026-12-21T15:38:29.411313+00:00"
       }
     ]
+  },
+  "10077040": {
+    "id": "10077040",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10077040",
+    "tr_number": "2026-365038",
+    "license": "085QQV - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "SILVER FORD",
+    "towed_at_raw": "12/21/26, 8:17 AM",
+    "towed_by": "PPB",
+    "towed_from": "SE 127TH AVE / SE STARK ST",
+    "reason_raw": "OTHER (PPB) OTHER (PPB)",
+    "status": "TOW COMPLETED",
+    "tow_company": "Northwestern Towing & Recovery",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "085QQV",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-21T08:17:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-21T16:28:32.550371+00:00",
+    "last_seen_at": "2026-12-21T16:28:32.550371+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-21T16:28:32.550371+00:00"
+      }
+    ]
   }
 }
