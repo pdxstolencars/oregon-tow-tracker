@@ -149306,5 +149306,75 @@
         "observed_at": "2026-12-20T23:46:02.092937+00:00"
       }
     ]
+  },
+  "10075148": {
+    "id": "10075148",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10075148",
+    "tr_number": "2026-364515",
+    "license": "182PZE - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "GREEN TOYOTA",
+    "towed_at_raw": "12/20/26, 4:02 PM",
+    "towed_by": "PPB",
+    "towed_from": "SE POWELL BLVD / SE 35TH PL",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "TOW COMPLETED",
+    "tow_company": "Newhouse & Hutchins Towing and Recovery",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "182PZE",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-20T16:02:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-21T00:04:17.782696+00:00",
+    "last_seen_at": "2026-12-21T00:04:17.782696+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-21T00:04:17.782696+00:00"
+      }
+    ]
+  },
+  "10075121": {
+    "id": "10075121",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10075121",
+    "tr_number": "P3928534",
+    "license": "1A25JE - OR",
+    "vin_masked": "*************8729",
+    "vin_last4": "8729",
+    "vehicle": "WHITE 2014 TOYOTA COROLLA",
+    "towed_at_raw": "12/20/26, 1:28 PM",
+    "towed_by": "PPI",
+    "towed_from": "10506 e burnside",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15032811948",
+    "tow_company": "SERGEANTS TOWING INC",
+    "tow_company_address": "1625 nw raleigh, PORTLAND-, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "1A25JE",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-12-20T13:28:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-21T00:04:17.782696+00:00",
+    "last_seen_at": "2026-12-21T00:04:17.782696+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15032811948",
+        "observed_at": "2026-12-21T00:04:17.782696+00:00"
+      }
+    ]
   }
 }
