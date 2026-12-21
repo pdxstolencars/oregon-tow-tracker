@@ -1,6 +1,76 @@
 {
-  "generated_at": "2026-12-21T18:05:14.819953+00:00",
+  "generated_at": "2026-12-21T18:12:57.320690+00:00",
   "records": [
+    {
+      "id": "10077324",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10077324",
+      "tr_number": "2026-1272",
+      "license": "E295791 - OR",
+      "vin_masked": "*************5028",
+      "vin_last4": "5028",
+      "vehicle": "WHITE 2023 FORD F250",
+      "towed_at_raw": "12/21/26, 10:11 AM",
+      "towed_by": "AGENCY TOW",
+      "towed_from": "8931 SE Flavel St",
+      "reason_raw": "BRKDWN/RECOV/ACCDNT FLEET-BRKDWN/RECOV/ACCDNT",
+      "status": "Please call",
+      "tow_company": "",
+      "tow_company_address": "10999 SW Canyon Road, Beaverton, OR",
+      "tow_company_phone": "",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "E295791",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "other",
+      "towed_at": "2026-12-21T10:11:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-21T18:12:57.320690+00:00",
+      "last_seen_at": "2026-12-21T18:12:57.320690+00:00",
+      "status_history": [
+        {
+          "status": "Please call",
+          "observed_at": "2026-12-21T18:12:57.320690+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10077302",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10077302",
+      "tr_number": "2026-55567",
+      "license": "0218YV - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "WHITE TRAILER-GENERIC TRAVEL TRAILER",
+      "towed_at_raw": "12/21/26, 10:04 AM",
+      "towed_by": "PBOT-ABAN",
+      "towed_from": "NE 103rd Ave",
+      "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+      "status": "TOW COMPLETED",
+      "tow_company": "Speed's Towing",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "0218YV",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "abandoned",
+      "towed_at": "2026-12-21T10:04:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-21T18:12:57.320690+00:00",
+      "last_seen_at": "2026-12-21T18:12:57.320690+00:00",
+      "status_history": [
+        {
+          "status": "TOW COMPLETED",
+          "observed_at": "2026-12-21T18:12:57.320690+00:00"
+        }
+      ]
+    },
     {
       "id": "10077260",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10077260",
