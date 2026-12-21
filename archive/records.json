@@ -149621,5 +149621,40 @@
         "observed_at": "2026-12-21T03:25:07.525639+00:00"
       }
     ]
+  },
+  "10075511": {
+    "id": "10075511",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10075511",
+    "tr_number": "2026-12-1666",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************2599",
+    "vin_last4": "2599",
+    "vehicle": "BLACK 2024 LEXUS GX",
+    "towed_at_raw": "12/20/26, 7:40 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "3601 S River Pkwy",
+    "reason_raw": "NO-VIN-OR-PLATE NO VIN/No Plate (16.30.220.F)",
+    "status": "STORED",
+    "tow_company": "21st Century-N Kerby",
+    "tow_company_address": "8510 N Kerby, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-12-20T19:40:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-21T04:17:44.612022+00:00",
+    "last_seen_at": "2026-12-21T04:17:44.612022+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-21T04:17:44.612022+00:00"
+      }
+    ]
   }
 }
