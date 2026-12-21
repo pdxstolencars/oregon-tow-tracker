@@ -149446,5 +149446,75 @@
         "observed_at": "2026-12-21T00:31:24.285495+00:00"
       }
     ]
+  },
+  "9890559": {
+    "id": "9890559",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9890559",
+    "tr_number": "2026-311059",
+    "license": "CMB5137 - WA",
+    "vin_masked": "*************8474",
+    "vin_last4": "8474",
+    "vehicle": "WHITE 2010 VOLKSWAGEN PASSAT",
+    "towed_at_raw": "10/25/26, 7:00 PM",
+    "towed_by": "PPB",
+    "towed_from": "5631 SE WOODWARD ST",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "SOLD",
+    "tow_company": "Newhouse & Hutchins Towing and Recovery",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CMB5137",
+    "license_state": "WA",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-10-25T19:00:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-21T01:14:01.547146+00:00",
+    "last_seen_at": "2026-12-21T01:14:01.547146+00:00",
+    "status_history": [
+      {
+        "status": "SOLD",
+        "observed_at": "2026-12-21T01:14:01.547146+00:00"
+      }
+    ]
+  },
+  "9890537": {
+    "id": "9890537",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9890537",
+    "tr_number": "P3838016",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************8663",
+    "vin_last4": "8663",
+    "vehicle": "BLACK 2018 DODGE JOURNEY",
+    "towed_at_raw": "10/25/26, 6:48 PM",
+    "towed_by": "PPI",
+    "towed_from": "3340 NE Martin Luther King Blvd",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15032837788",
+    "tow_company": "21ST CENTURY TOWING",
+    "tow_company_address": "8510 N Kerby Ave, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-10-25T18:48:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-21T01:14:01.547146+00:00",
+    "last_seen_at": "2026-12-21T01:14:01.547146+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15032837788",
+        "observed_at": "2026-12-21T01:14:01.547146+00:00"
+      }
+    ]
   }
 }
