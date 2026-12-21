@@ -1,6 +1,41 @@
 {
-  "generated_at": "2026-12-21T00:04:17.782696+00:00",
+  "generated_at": "2026-12-21T00:31:24.285495+00:00",
   "records": [
+    {
+      "id": "10075167",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10075167",
+      "tr_number": "2026-53808",
+      "license": "ZRJ651 - OR",
+      "vin_masked": "*************6776",
+      "vin_last4": "6776",
+      "vehicle": "WHITE 2002 CHRYSLER TOWN-COUNT",
+      "towed_at_raw": "12/20/26, 4:17 PM",
+      "towed_by": "PBOT-ABAN",
+      "towed_from": "3418 NE 72nd Ave",
+      "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+      "status": "STORED",
+      "tow_company": "SPEED14333 NE Whitaker Way",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "ZRJ651",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "abandoned",
+      "towed_at": "2026-12-20T16:17:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-21T00:31:24.285495+00:00",
+      "last_seen_at": "2026-12-21T00:31:24.285495+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-21T00:31:24.285495+00:00"
+        }
+      ]
+    },
     {
       "id": "10075148",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10075148",
@@ -138,6 +173,41 @@
         {
           "status": "TOW COMPLETED",
           "observed_at": "2026-12-20T23:46:02.092937+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10075185",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10075185",
+      "tr_number": "P3928550",
+      "license": "860MWK - OR",
+      "vin_masked": "*************2784",
+      "vin_last4": "2784",
+      "vehicle": "BLUE 2007 HONDA CIVIC",
+      "towed_at_raw": "12/20/26, 3:27 PM",
+      "towed_by": "PPI",
+      "towed_from": "2135 se 122nd Ave",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "5643 se 111th ave, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "860MWK",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-12-20T15:27:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-21T00:31:24.285495+00:00",
+      "last_seen_at": "2026-12-21T00:31:24.285495+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-21T00:31:24.285495+00:00"
         }
       ]
     },
