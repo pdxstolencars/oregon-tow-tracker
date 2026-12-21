@@ -150111,5 +150111,40 @@
         "observed_at": "2026-12-21T15:07:46.094857+00:00"
       }
     ]
+  },
+  "9890324": {
+    "id": "9890324",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9890324",
+    "tr_number": "2026-49729",
+    "license": "916MDW - OR",
+    "vin_masked": "*************6615",
+    "vin_last4": "6615",
+    "vehicle": "BLUE 2011 CHEVROLET CRUZE",
+    "towed_at_raw": "10/25/26, 4:37 PM",
+    "towed_by": "MCSO",
+    "towed_from": "N VICTORY BLVD / NB I5 FWY AT",
+    "reason_raw": "MCSO-OTHER OTHER (MCSO)",
+    "status": "SOLD",
+    "tow_company": "21st Century-N Kerby",
+    "tow_company_address": "8510 N Kerby, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "916MDW",
+    "license_state": "OR",
+    "agency": "MCSO",
+    "reason_category": "other",
+    "towed_at": "2026-10-25T16:37:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-21T15:23:45.998790+00:00",
+    "last_seen_at": "2026-12-21T15:23:45.998790+00:00",
+    "status_history": [
+      {
+        "status": "SOLD",
+        "observed_at": "2026-12-21T15:23:45.998790+00:00"
+      }
+    ]
   }
 }
