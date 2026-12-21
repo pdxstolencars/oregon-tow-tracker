@@ -151511,5 +151511,145 @@
         "observed_at": "2026-12-21T19:44:28.686685+00:00"
       }
     ]
+  },
+  "10077614": {
+    "id": "10077614",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10077614",
+    "tr_number": "2026-55744",
+    "license": "BDE481 - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "BLUE FORD",
+    "towed_at_raw": "12/21/26, 12:03 PM",
+    "towed_by": "PBOT-ABAN",
+    "towed_from": "6927 SE Mall St",
+    "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+    "status": "TOW COMPLETED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "BDE481",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "abandoned",
+    "towed_at": "2026-12-21T12:03:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-21T20:10:38.092930+00:00",
+    "last_seen_at": "2026-12-21T20:10:38.092930+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-21T20:10:38.092930+00:00"
+      }
+    ]
+  },
+  "10077613": {
+    "id": "10077613",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10077613",
+    "tr_number": "2026-133539",
+    "license": "BUV5441 - WA",
+    "vin_masked": "*************6297",
+    "vin_last4": "6297",
+    "vehicle": "GRAY 2008 BMW 1 SERIES",
+    "towed_at_raw": "12/21/26, 12:03 PM",
+    "towed_by": "ODOT",
+    "towed_from": "I-5 S",
+    "reason_raw": "ODOT-HAZ HAZARD (ODOT)",
+    "status": "TOW COMPLETED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "BUV5441",
+    "license_state": "WA",
+    "agency": "OTHER",
+    "reason_category": "traffic",
+    "towed_at": "2026-12-21T12:03:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-21T20:10:38.092930+00:00",
+    "last_seen_at": "2026-12-21T20:10:38.092930+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-21T20:10:38.092930+00:00"
+      }
+    ]
+  },
+  "10077579": {
+    "id": "10077579",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10077579",
+    "tr_number": "2026-365215",
+    "license": "234JUJ - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "RED HONDA",
+    "towed_at_raw": "12/21/26, 11:53 AM",
+    "towed_by": "PPB",
+    "towed_from": "NW EVERETT ST / NW 14TH AVE",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "TOW COMPLETED",
+    "tow_company": "Sergeant's Towing Corporation",
+    "tow_company_address": "480 SE Market St, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "234JUJ",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-12-21T11:53:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-21T20:10:38.092930+00:00",
+    "last_seen_at": "2026-12-21T20:10:38.092930+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-21T20:10:38.092930+00:00"
+      }
+    ]
+  },
+  "10077559": {
+    "id": "10077559",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10077559",
+    "tr_number": "2026-365215",
+    "license": "371RGD - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "GREEN SUBARU",
+    "towed_at_raw": "12/21/26, 11:45 AM",
+    "towed_by": "PPB",
+    "towed_from": "NW EVERETT ST / NW 14TH AVE",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "TOW COMPLETED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "371RGD",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-21T11:45:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-21T20:10:38.092930+00:00",
+    "last_seen_at": "2026-12-21T20:10:38.092930+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-21T20:10:38.092930+00:00"
+      }
+    ]
   }
 }
