@@ -152141,5 +152141,145 @@
         "observed_at": "2026-12-22T01:02:33.661729+00:00"
       }
     ]
+  },
+  "10078046": {
+    "id": "10078046",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10078046",
+    "tr_number": "2026-365368",
+    "license": "735CSG - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "SILVER CHEVROLET",
+    "towed_at_raw": "12/21/26, 3:07 PM",
+    "towed_by": "PPB",
+    "towed_from": "555 NE 122ND AVE",
+    "reason_raw": "OTHER (PPB) OTHER (PPB)",
+    "status": "TOW COMPLETED",
+    "tow_company": "Northwestern Towing & Recovery",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "735CSG",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-21T15:07:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-22T01:11:19.266268+00:00",
+    "last_seen_at": "2026-12-22T01:11:19.266268+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-22T01:11:19.266268+00:00"
+      }
+    ]
+  },
+  "10078044": {
+    "id": "10078044",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10078044",
+    "tr_number": "2026-54925",
+    "license": "U427447 - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "WHITE 1990 TRAILER-GENERIC BOAT TRAILER",
+    "towed_at_raw": "12/21/26, 3:05 PM",
+    "towed_by": "PBOT-GUILDS",
+    "towed_from": "3392 SE 79th Ave",
+    "reason_raw": "ABAN-PROH PROHIBITED VEHICLE (16.20.120H/PE)",
+    "status": "STORED",
+    "tow_company": "Guilds Lake",
+    "tow_company_address": "2619 NW Industrial St, Portland, OR",
+    "tow_company_phone": "+15038230044",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "U427447",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-12-21T15:05:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-22T01:11:19.266268+00:00",
+    "last_seen_at": "2026-12-22T01:11:19.266268+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-22T01:11:19.266268+00:00"
+      }
+    ]
+  },
+  "10077982": {
+    "id": "10077982",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10077982",
+    "tr_number": "2026-52345",
+    "license": "SDL815 - OR",
+    "vin_masked": "*************4618",
+    "vin_last4": "4618",
+    "vehicle": "SILVER 1991 CHEVROLET LUMINA",
+    "towed_at_raw": "12/21/26, 2:31 PM",
+    "towed_by": "PBOT-ABAN",
+    "towed_from": "1809 SE 77th Ave",
+    "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+    "status": "STORED",
+    "tow_company": "SGTTC-1625 NW Raleigh St",
+    "tow_company_address": "1625 NW Raleigh St, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "SDL815",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "abandoned",
+    "towed_at": "2026-12-21T14:31:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-22T01:11:19.266268+00:00",
+    "last_seen_at": "2026-12-22T01:11:19.266268+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-22T01:11:19.266268+00:00"
+      }
+    ]
+  },
+  "10077980": {
+    "id": "10077980",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10077980",
+    "tr_number": "P3929884",
+    "license": "447HTP - OR",
+    "vin_masked": "*************7071",
+    "vin_last4": "7071",
+    "vehicle": "BLUE 2016 RAM 2500",
+    "towed_at_raw": "12/21/26, 2:30 PM",
+    "towed_by": "PPI",
+    "towed_from": "1505 sw 6th ave",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15032837788",
+    "tow_company": "21ST CENTURY TOWING",
+    "tow_company_address": "5643 se 111th ave, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "447HTP",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-12-21T14:30:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-22T01:11:19.266268+00:00",
+    "last_seen_at": "2026-12-22T01:11:19.266268+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15032837788",
+        "observed_at": "2026-12-22T01:11:19.266268+00:00"
+      }
+    ]
   }
 }
