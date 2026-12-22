@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T02:50:28.127967+00:00",
+  "generated_at": "2026-12-22T02:55:51.898563+00:00",
   "records": [
     {
       "id": "10078515",
@@ -152561,6 +152561,41 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-21T19:19:29.158008+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9890044",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9890044",
+      "tr_number": "2026-10-2060",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************5903",
+      "vin_last4": "5903",
+      "vehicle": "WHITE 2025 KIA SOUL",
+      "towed_at_raw": "10/25/26, 1:30 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "456 SW Columbia St",
+      "reason_raw": "BUS (10) BUS ZONE (16.20.230/PE)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-25T13:30:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-22T02:55:51.898563+00:00",
+      "last_seen_at": "2026-12-22T02:55:51.898563+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-22T02:55:51.898563+00:00"
         }
       ]
     }
