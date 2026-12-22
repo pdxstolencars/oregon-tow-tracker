@@ -154136,5 +154136,75 @@
         "observed_at": "2026-12-22T17:16:54.283723+00:00"
       }
     ]
+  },
+  "9889746": {
+    "id": "9889746",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9889746",
+    "tr_number": "2026-310734",
+    "license": "D89731 - OR",
+    "vin_masked": "*************2510",
+    "vin_last4": "2510",
+    "vehicle": "GREEN 2023 SUBARU OUTBACK",
+    "towed_at_raw": "10/25/26, 10:01 AM",
+    "towed_by": "PPB",
+    "towed_from": "NE 21ST AVE / NE WEIDLER ST",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "RELEASED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "D89731",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-25T10:01:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-22T17:35:29.077203+00:00",
+    "last_seen_at": "2026-12-22T17:35:29.077203+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-22T17:35:29.077203+00:00"
+      }
+    ]
+  },
+  "9889698": {
+    "id": "9889698",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9889698",
+    "tr_number": "2026-310686",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************3409",
+    "vin_last4": "3409",
+    "vehicle": "WHITE 2002 HONDA CIVIC",
+    "towed_at_raw": "10/25/26, 9:25 AM",
+    "towed_by": "PPB",
+    "towed_from": "SE 117TH AVE / SE STARK ST",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "SOLD",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-25T09:25:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-22T17:35:29.077203+00:00",
+    "last_seen_at": "2026-12-22T17:35:29.077203+00:00",
+    "status_history": [
+      {
+        "status": "SOLD",
+        "observed_at": "2026-12-22T17:35:29.077203+00:00"
+      }
+    ]
   }
 }
