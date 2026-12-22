@@ -1,6 +1,76 @@
 {
-  "generated_at": "2026-12-22T14:25:52.830413+00:00",
+  "generated_at": "2026-12-22T14:59:44.789272+00:00",
   "records": [
+    {
+      "id": "10079650",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10079650",
+      "tr_number": "2026-365910",
+      "license": "490QLT - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "GRAY CHEVROLET",
+      "towed_at_raw": "12/22/26, 3:00 AM",
+      "towed_by": "PPB",
+      "towed_from": "RR & UP AT / SE HAWTHORNE BLVD",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "DROPPED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "490QLT",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-12-22T03:00:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-22T14:59:44.789272+00:00",
+      "last_seen_at": "2026-12-22T14:59:44.789272+00:00",
+      "status_history": [
+        {
+          "status": "DROPPED",
+          "observed_at": "2026-12-22T14:59:44.789272+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10079571",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10079571",
+      "tr_number": "2026-365887",
+      "license": "441NHV - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "BLACK NISSAN",
+      "towed_at_raw": "12/22/26, 2:24 AM",
+      "towed_by": "PPB",
+      "towed_from": "N MASON ST / N INTERSTATE AVE",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "TOW COMPLETED",
+      "tow_company": "Sergeant's Towing Corporation",
+      "tow_company_address": "480 SE Market St, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "441NHV",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-12-22T02:24:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-22T14:59:44.789272+00:00",
+      "last_seen_at": "2026-12-22T14:59:44.789272+00:00",
+      "status_history": [
+        {
+          "status": "TOW COMPLETED",
+          "observed_at": "2026-12-22T14:59:44.789272+00:00"
+        }
+      ]
+    },
     {
       "id": "10079369",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10079369",
