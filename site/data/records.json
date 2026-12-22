@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:48:03.983954+00:00",
+  "generated_at": "2026-12-22T16:58:06.943657+00:00",
   "records": [
     {
       "id": "10080125",
@@ -153821,6 +153821,146 @@
         {
           "status": "Please call",
           "observed_at": "2026-12-22T16:48:03.983954+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9889801",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9889801",
+      "tr_number": "2026-310756",
+      "license": "344KWP - OR",
+      "vin_masked": "*************2351",
+      "vin_last4": "2351",
+      "vehicle": "WHITE 2016 SUBARU FORESTER",
+      "towed_at_raw": "10/25/26, 11:12 AM",
+      "towed_by": "PPB",
+      "towed_from": "2233 NE 108TH AVE",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "344KWP",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-25T11:12:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-22T16:58:06.943657+00:00",
+      "last_seen_at": "2026-12-22T16:58:06.943657+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-22T16:58:06.943657+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9889849",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9889849",
+      "tr_number": "2026-310751",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************8291",
+      "vin_last4": "8291",
+      "vehicle": "BLUE 2012 HYUNDAI ELANTRA",
+      "towed_at_raw": "10/25/26, 11:10 AM",
+      "towed_by": "PPB",
+      "towed_from": "3500–3546 SE Cesar E Chavez Blvd",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-10-25T11:10:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-22T16:58:06.943657+00:00",
+      "last_seen_at": "2026-12-22T16:58:06.943657+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-22T16:58:06.943657+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9889825",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9889825",
+      "tr_number": "2026-10-2044",
+      "license": "096PPE - OR",
+      "vin_masked": "*************2858",
+      "vin_last4": "2858",
+      "vehicle": "BLACK 2023 TOYOTA OTHER",
+      "towed_at_raw": "10/25/26, 10:59 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "6024 N Missouri Ave",
+      "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+      "status": "RELEASED",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "096PPE",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-25T10:59:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-22T16:58:06.943657+00:00",
+      "last_seen_at": "2026-12-22T16:58:06.943657+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-22T16:58:06.943657+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9889800",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9889800",
+      "tr_number": "2026-10-2004",
+      "license": "614GXF - OR",
+      "vin_masked": "*************0681",
+      "vin_last4": "0681",
+      "vehicle": "ORANGE 2014 SUBARU CROSSTREK",
+      "towed_at_raw": "10/25/26, 10:40 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "147 NW 19th Ave",
+      "reason_raw": "PRO (48) PROHIBITED TIME ZONE (16.20.205C/PE)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "614GXF",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-25T10:40:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-22T16:58:06.943657+00:00",
+      "last_seen_at": "2026-12-22T16:58:06.943657+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-22T16:58:06.943657+00:00"
         }
       ]
     }
