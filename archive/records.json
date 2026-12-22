@@ -155046,5 +155046,40 @@
         "observed_at": "2026-12-22T20:22:08.743463+00:00"
       }
     ]
+  },
+  "9889564": {
+    "id": "9889564",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9889564",
+    "tr_number": "2026-310656",
+    "license": "CB75209 - OR",
+    "vin_masked": "*************4682",
+    "vin_last4": "4682",
+    "vehicle": "GRAY 2011 HONDA CRV",
+    "towed_at_raw": "10/25/26, 7:36 AM",
+    "towed_by": "PPB",
+    "towed_from": "N KILLINGSWORTH ST / N COMMERCIAL AVE",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "RELEASED",
+    "tow_company": "Northwestern Towing & Recovery",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CB75209",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-25T07:36:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-22T20:32:22.534118+00:00",
+    "last_seen_at": "2026-12-22T20:32:22.534118+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-22T20:32:22.534118+00:00"
+      }
+    ]
   }
 }
