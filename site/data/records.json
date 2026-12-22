@@ -1,6 +1,76 @@
 {
-  "generated_at": "2026-12-22T15:17:31.076679+00:00",
+  "generated_at": "2026-12-22T15:40:11.930461+00:00",
   "records": [
+    {
+      "id": "10079900",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10079900",
+      "tr_number": "2026-365947",
+      "license": "UO19303 - OR",
+      "vin_masked": "*************1098",
+      "vin_last4": "1098",
+      "vehicle": "SILVER 2002 HONDA CIVIC",
+      "towed_at_raw": "12/22/26, 6:18 AM",
+      "towed_by": "PPB",
+      "towed_from": "NW SKYLINE BLVD / NW SPRINGVILLE RD",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "STORED",
+      "tow_company": "21st Century-N Kerby",
+      "tow_company_address": "8510 N Kerby, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "UO19303",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-12-22T06:18:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-22T15:40:11.930461+00:00",
+      "last_seen_at": "2026-12-22T15:40:11.930461+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-22T15:40:11.930461+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10079895",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10079895",
+      "tr_number": "2026-59371",
+      "license": "069NCF - OR",
+      "vin_masked": "*************8514",
+      "vin_last4": "8514",
+      "vehicle": "WHITE 2011 HONDA ACCORD",
+      "towed_at_raw": "12/22/26, 6:15 AM",
+      "towed_by": "MCSO",
+      "towed_from": "NE RENE AVE / NE 24TH CT",
+      "reason_raw": "MCSO-RCVD RECOVERED STOLEN (MCSO)",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "069NCF",
+      "license_state": "OR",
+      "agency": "MCSO",
+      "reason_category": "stolen_recovery",
+      "towed_at": "2026-12-22T06:15:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-22T15:40:11.930461+00:00",
+      "last_seen_at": "2026-12-22T15:40:11.930461+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-22T15:40:11.930461+00:00"
+        }
+      ]
+    },
     {
       "id": "10079834",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10079834",
