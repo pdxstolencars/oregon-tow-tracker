@@ -1,6 +1,76 @@
 {
-  "generated_at": "2026-12-22T15:47:39.643216+00:00",
+  "generated_at": "2026-12-22T16:21:33.982166+00:00",
   "records": [
+    {
+      "id": "10080125",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10080125",
+      "tr_number": "P3931062",
+      "license": "929PHH - OR",
+      "vin_masked": "*************1915",
+      "vin_last4": "1915",
+      "vehicle": "RED 2013 CHRYSLER 200",
+      "towed_at_raw": "12/22/26, 8:11 AM",
+      "towed_by": "PPI",
+      "towed_from": "220 SE 143rd ave",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15034548300",
+      "tow_company": "EXECUTIVE TOWING",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15034548300",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "929PHH",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-12-22T08:11:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-22T16:21:33.982166+00:00",
+      "last_seen_at": "2026-12-22T16:21:33.982166+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15034548300",
+          "observed_at": "2026-12-22T16:21:33.982166+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10080103",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10080103",
+      "tr_number": "2026-01078",
+      "license": "E300644 - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "BLACK 2024 FORD INTERCEPTOR",
+      "towed_at_raw": "12/22/26, 8:02 AM",
+      "towed_by": "AGENCY TOW",
+      "towed_from": "737 SE 106th Ave",
+      "reason_raw": "BRKDWN/RECOV/ACCDNT FLEET-BRKDWN/RECOV/ACCDNT",
+      "status": "Please call",
+      "tow_company": "",
+      "tow_company_address": "1999 E Powell Blvd, Gresham, OR",
+      "tow_company_phone": "",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "E300644",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "other",
+      "towed_at": "2026-12-22T08:02:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-22T16:21:33.982166+00:00",
+      "last_seen_at": "2026-12-22T16:21:33.982166+00:00",
+      "status_history": [
+        {
+          "status": "Please call",
+          "observed_at": "2026-12-22T16:21:33.982166+00:00"
+        }
+      ]
+    },
     {
       "id": "10079956",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10079956",
