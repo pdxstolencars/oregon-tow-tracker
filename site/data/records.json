@@ -1,6 +1,76 @@
 {
-  "generated_at": "2026-12-22T14:20:39.231980+00:00",
+  "generated_at": "2026-12-22T14:25:52.830413+00:00",
   "records": [
+    {
+      "id": "10079369",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10079369",
+      "tr_number": "P3930618",
+      "license": "NO PLATE - --",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "SILVER HONDA RIDGELINE",
+      "towed_at_raw": "12/22/26, 12:30 AM",
+      "towed_by": "PPI",
+      "towed_from": "20 NE 146th Ave",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15034548300",
+      "tow_company": "EXECUTIVE TOWING",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15034548300",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-12-22T00:30:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-22T14:25:52.830413+00:00",
+      "last_seen_at": "2026-12-22T14:25:52.830413+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15034548300",
+          "observed_at": "2026-12-22T14:25:52.830413+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10079322",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10079322",
+      "tr_number": "2026-365777",
+      "license": "932NXR - OR",
+      "vin_masked": "*************4572",
+      "vin_last4": "4572",
+      "vehicle": "GOLD 2021 FORD ECOSPORT",
+      "towed_at_raw": "12/22/26, 12:29 AM",
+      "towed_by": "PPB",
+      "towed_from": "E BURNSIDE ST / SE 181ST AVE",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "932NXR",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-12-22T00:29:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-22T14:25:52.830413+00:00",
+      "last_seen_at": "2026-12-22T14:25:52.830413+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-22T14:25:52.830413+00:00"
+        }
+      ]
+    },
     {
       "id": "10079276",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10079276",
