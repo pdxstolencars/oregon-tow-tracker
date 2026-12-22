@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T03:29:36.402324+00:00",
+  "generated_at": "2026-12-22T03:43:06.490354+00:00",
   "records": [
     {
       "id": "10078558",
@@ -152666,6 +152666,41 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-22T02:55:51.898563+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9890016",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9890016",
+      "tr_number": "2026-10-2055",
+      "license": "BYGONZ - AZ",
+      "vin_masked": "*************9098",
+      "vin_last4": "9098",
+      "vehicle": "BLUE 2018 MINI OTHER",
+      "towed_at_raw": "10/25/26, 1:12 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "60 NE Ivy St",
+      "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+      "status": "RELEASED",
+      "tow_company": "Speed's Towing",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "BYGONZ",
+      "license_state": "AZ",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-25T13:12:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-22T03:43:06.490354+00:00",
+      "last_seen_at": "2026-12-22T03:43:06.490354+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-22T03:43:06.490354+00:00"
         }
       ]
     }
