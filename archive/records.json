@@ -153681,5 +153681,145 @@
         "observed_at": "2026-12-22T16:21:33.982166+00:00"
       }
     ]
+  },
+  "9889940": {
+    "id": "9889940",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9889940",
+    "tr_number": "2026-310806",
+    "license": "359QXH - OR",
+    "vin_masked": "*************0655",
+    "vin_last4": "0655",
+    "vehicle": "BLACK 2026 SUBARU FORESTER",
+    "towed_at_raw": "10/25/26, 12:25 PM",
+    "towed_by": "PPB",
+    "towed_from": "EB SUNSET HWY AT / CANYON TUNNEL",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "RELEASED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "359QXH",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-25T12:25:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-22T16:48:03.983954+00:00",
+    "last_seen_at": "2026-12-22T16:48:03.983954+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-22T16:48:03.983954+00:00"
+      }
+    ]
+  },
+  "9889923": {
+    "id": "9889923",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9889923",
+    "tr_number": "2026-310815",
+    "license": "631MZN - OR",
+    "vin_masked": "*************3653",
+    "vin_last4": "3653",
+    "vehicle": "SILVER 2008 CHEVROLET TRAILBLAZER",
+    "towed_at_raw": "10/25/26, 12:13 PM",
+    "towed_by": "PPB",
+    "towed_from": "S HARBOR WAY / S MONTGOMERY ST",
+    "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "631MZN",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "stolen_recovery",
+    "towed_at": "2026-10-25T12:13:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-22T16:48:03.983954+00:00",
+    "last_seen_at": "2026-12-22T16:48:03.983954+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-22T16:48:03.983954+00:00"
+      }
+    ]
+  },
+  "9889899": {
+    "id": "9889899",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9889899",
+    "tr_number": "2026-310806",
+    "license": "371JSV - OR",
+    "vin_masked": "*************1578",
+    "vin_last4": "1578",
+    "vehicle": "GOLD 1994 GEO PRIZM",
+    "towed_at_raw": "10/25/26, 11:54 AM",
+    "towed_by": "PPB",
+    "towed_from": "EB SUNSET HWY AT / CANYON TUNNEL",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "SOLD",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "371JSV",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-25T11:54:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-22T16:48:03.983954+00:00",
+    "last_seen_at": "2026-12-22T16:48:03.983954+00:00",
+    "status_history": [
+      {
+        "status": "SOLD",
+        "observed_at": "2026-12-22T16:48:03.983954+00:00"
+      }
+    ]
+  },
+  "9889891": {
+    "id": "9889891",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9889891",
+    "tr_number": "2026-310790",
+    "license": "757QUV - OR",
+    "vin_masked": "*************1115",
+    "vin_last4": "1115",
+    "vehicle": "WHITE 2023 HYUNDAI VENUE",
+    "towed_at_raw": "10/25/26, 11:45 AM",
+    "towed_by": "PPB",
+    "towed_from": "WB I84 FWY AT / NE 53RD AVE",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "Please call",
+    "tow_company": "",
+    "tow_company_address": "1755 NW Kearney St, Portland, OR",
+    "tow_company_phone": "",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "757QUV",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-25T11:45:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-22T16:48:03.983954+00:00",
+    "last_seen_at": "2026-12-22T16:48:03.983954+00:00",
+    "status_history": [
+      {
+        "status": "Please call",
+        "observed_at": "2026-12-22T16:48:03.983954+00:00"
+      }
+    ]
   }
 }
