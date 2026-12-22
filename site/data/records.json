@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T20:12:47.276628+00:00",
+  "generated_at": "2026-12-22T20:22:08.743463+00:00",
   "records": [
     {
       "id": "10080729",
@@ -154941,6 +154941,111 @@
         {
           "status": "SOLD",
           "observed_at": "2026-12-22T17:35:29.077203+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9889651",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9889651",
+      "tr_number": "2026-20879",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************8294",
+      "vin_last4": "8294",
+      "vehicle": "GREEN 2001 FORD RANGER",
+      "towed_at_raw": "10/25/26, 8:55 AM",
+      "towed_by": "PORT POLICE",
+      "towed_from": "NE Airport Way",
+      "reason_raw": "PORT-HAZ HAZARD (PORT)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PORT_POLICE",
+      "reason_category": "traffic",
+      "towed_at": "2026-10-25T08:55:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-22T20:22:08.743463+00:00",
+      "last_seen_at": "2026-12-22T20:22:08.743463+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-22T20:22:08.743463+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9889641",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9889641",
+      "tr_number": "2026-310687",
+      "license": "678GDK - OR",
+      "vin_masked": "*************1511",
+      "vin_last4": "1511",
+      "vehicle": "RED 2011 HYUNDAI SONATA",
+      "towed_at_raw": "10/25/26, 8:46 AM",
+      "towed_by": "PPB",
+      "towed_from": "NE 22ND AVE / NE MORGAN ST",
+      "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "678GDK",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "stolen_recovery",
+      "towed_at": "2026-10-25T08:46:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-22T20:22:08.743463+00:00",
+      "last_seen_at": "2026-12-22T20:22:08.743463+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-22T20:22:08.743463+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9889612",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9889612",
+      "tr_number": "2026-310686",
+      "license": "TB37591 - OR",
+      "vin_masked": "*************9787",
+      "vin_last4": "9787",
+      "vehicle": "BLACK 2020 TOYOTA COROLLA",
+      "towed_at_raw": "10/25/26, 8:24 AM",
+      "towed_by": "PPB",
+      "towed_from": "SE 117TH AVE / SE STARK ST",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "Speed's Towing",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "TB37591",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-25T08:24:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-22T20:22:08.743463+00:00",
+      "last_seen_at": "2026-12-22T20:22:08.743463+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-22T20:22:08.743463+00:00"
         }
       ]
     }
