@@ -153016,5 +153016,145 @@
         "observed_at": "2026-12-22T06:09:11.968189+00:00"
       }
     ]
+  },
+  "10079056": {
+    "id": "10079056",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10079056",
+    "tr_number": "2026-52935",
+    "license": "934HDB - OR",
+    "vin_masked": "*************6625",
+    "vin_last4": "6625",
+    "vehicle": "GOLD 2005 PONTIAC OTHER",
+    "towed_at_raw": "12/21/26, 10:35 PM",
+    "towed_by": "PBOT-ABAN",
+    "towed_from": "4412 SE Windsor Ct",
+    "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+    "status": "STORED",
+    "tow_company": "SPEED14333 NE Whitaker Way",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "934HDB",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "abandoned",
+    "towed_at": "2026-12-21T22:35:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-22T13:46:47.822327+00:00",
+    "last_seen_at": "2026-12-22T13:46:47.822327+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-22T13:46:47.822327+00:00"
+      }
+    ]
+  },
+  "10079052": {
+    "id": "10079052",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10079052",
+    "tr_number": "2026-59335",
+    "license": "511QJQ - OR",
+    "vin_masked": "*************6918",
+    "vin_last4": "6918",
+    "vehicle": "OTHER 2011 SUBARU OUTBACK",
+    "towed_at_raw": "12/21/26, 10:34 PM",
+    "towed_by": "MCSO",
+    "towed_from": "423 NW SKYLINE BLVD",
+    "reason_raw": "MCSO-HAZ HAZARD (MCSO)",
+    "status": "STORED",
+    "tow_company": "21st Century-N Kerby",
+    "tow_company_address": "8510 N Kerby, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "511QJQ",
+    "license_state": "OR",
+    "agency": "MCSO",
+    "reason_category": "traffic",
+    "towed_at": "2026-12-21T22:34:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-22T13:46:47.822327+00:00",
+    "last_seen_at": "2026-12-22T13:46:47.822327+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-22T13:46:47.822327+00:00"
+      }
+    ]
+  },
+  "10079018": {
+    "id": "10079018",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10079018",
+    "tr_number": "2026-365686",
+    "license": "129LAL - OR",
+    "vin_masked": "*************8877",
+    "vin_last4": "8877",
+    "vehicle": "BLACK 2010 DODGE AVENGER",
+    "towed_at_raw": "12/21/26, 10:18 PM",
+    "towed_by": "PPB",
+    "towed_from": "NE AINSWORTH ST / NE 30TH AVE",
+    "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+    "status": "STORED",
+    "tow_company": "Elite - 1550 NW Kearney",
+    "tow_company_address": "1550 NW Kearney St, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "129LAL",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-21T22:18:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-22T13:46:47.822327+00:00",
+    "last_seen_at": "2026-12-22T13:46:47.822327+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-22T13:46:47.822327+00:00"
+      }
+    ]
+  },
+  "10079015": {
+    "id": "10079015",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10079015",
+    "tr_number": "2026-365686",
+    "license": "GW14839 - OR",
+    "vin_masked": "*************5338",
+    "vin_last4": "5338",
+    "vehicle": "GRAY 2012 TOYOTA PRIUS",
+    "towed_at_raw": "12/21/26, 10:17 PM",
+    "towed_by": "PPB",
+    "towed_from": "NE AINSWORTH ST / NE 30TH AVE",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "STORED",
+    "tow_company": "NWNTR-10721 NE Simpson St",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "GW14839",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-21T22:17:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-22T13:46:47.822327+00:00",
+    "last_seen_at": "2026-12-22T13:46:47.822327+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-22T13:46:47.822327+00:00"
+      }
+    ]
   }
 }
