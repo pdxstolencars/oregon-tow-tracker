@@ -1,6 +1,41 @@
 {
-  "generated_at": "2026-12-22T18:52:47.475989+00:00",
+  "generated_at": "2026-12-22T19:00:16.701103+00:00",
   "records": [
+    {
+      "id": "10080554",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10080554",
+      "tr_number": "2026-54724",
+      "license": "196VQT - WA",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "SILVER TOYOTA OTHER",
+      "towed_at_raw": "12/22/26, 10:56 AM",
+      "towed_by": "PBOT-ABAN",
+      "towed_from": "2703 NE Everett St",
+      "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+      "status": "TOW COMPLETED",
+      "tow_company": "Speed's Towing",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "196VQT",
+      "license_state": "WA",
+      "agency": "PBOT",
+      "reason_category": "abandoned",
+      "towed_at": "2026-12-22T10:56:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-22T19:00:16.701103+00:00",
+      "last_seen_at": "2026-12-22T19:00:16.701103+00:00",
+      "status_history": [
+        {
+          "status": "TOW COMPLETED",
+          "observed_at": "2026-12-22T19:00:16.701103+00:00"
+        }
+      ]
+    },
     {
       "id": "10080463",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10080463",
