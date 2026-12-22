@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T20:32:22.534118+00:00",
+  "generated_at": "2026-12-22T20:43:10.779078+00:00",
   "records": [
     {
       "id": "10080729",
@@ -155081,6 +155081,41 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-22T20:32:22.534118+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9889375",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9889375",
+      "tr_number": "2026-310609",
+      "license": "CU94868 - OR",
+      "vin_masked": "*************0881",
+      "vin_last4": "0881",
+      "vehicle": "SILVER 2002 DODGE NEON",
+      "towed_at_raw": "10/25/26, 5:00 AM",
+      "towed_by": "PPB",
+      "towed_from": "RR & UP AT / SE CLAY ST",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CU94868",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-25T05:00:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-22T20:43:10.779078+00:00",
+      "last_seen_at": "2026-12-22T20:43:10.779078+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-22T20:43:10.779078+00:00"
         }
       ]
     }
