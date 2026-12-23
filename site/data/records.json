@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T14:58:21.698560+00:00",
+  "generated_at": "2026-12-23T15:10:00.193273+00:00",
   "records": [
     {
       "id": "10082890",
@@ -157811,6 +157811,41 @@
         {
           "status": "TOW CANCELLED",
           "observed_at": "2026-12-23T14:58:21.698560+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9888284",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9888284",
+      "tr_number": "2026-310258",
+      "license": "068NPJ - OR",
+      "vin_masked": "*************1529",
+      "vin_last4": "1529",
+      "vehicle": "GRAY 2016 LEXUS ES",
+      "towed_at_raw": "10/24/26, 10:22 PM",
+      "towed_by": "PPB",
+      "towed_from": "SB I205 FWY AT / EXIT 21A & NE GLISAN ST",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "Please call",
+      "tow_company": "",
+      "tow_company_address": "7932 NE Halsey St, Portland, OR",
+      "tow_company_phone": "",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "068NPJ",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-24T22:22:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-23T15:10:00.193273+00:00",
+      "last_seen_at": "2026-12-23T15:10:00.193273+00:00",
+      "status_history": [
+        {
+          "status": "Please call",
+          "observed_at": "2026-12-23T15:10:00.193273+00:00"
         }
       ]
     }
