@@ -158966,5 +158966,110 @@
         "observed_at": "2026-12-23T17:05:45.785535+00:00"
       }
     ]
+  },
+  "9886341": {
+    "id": "9886341",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9886341",
+    "tr_number": "2026-309647",
+    "license": "XYE657 - OR",
+    "vin_masked": "*************5497",
+    "vin_last4": "5497",
+    "vehicle": "BROWN 1998 NISSAN FRONTIER",
+    "towed_at_raw": "10/24/26, 6:56 AM",
+    "towed_by": "PPB",
+    "towed_from": "3027 SW Beaverton Hillsdale Hwy",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "XYE657",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-10-24T06:56:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-23T17:40:15.337345+00:00",
+    "last_seen_at": "2026-12-23T17:40:15.337345+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-23T17:40:15.337345+00:00"
+      }
+    ]
+  },
+  "9886328": {
+    "id": "9886328",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9886328",
+    "tr_number": "2026-309622",
+    "license": "CVM1712 - WA",
+    "vin_masked": "*************1640",
+    "vin_last4": "1640",
+    "vehicle": "BLACK 2021 MITSUBISHI MIRAGE G4",
+    "towed_at_raw": "10/24/26, 6:42 AM",
+    "towed_by": "PPB",
+    "towed_from": "NE KLICKITAT ST / NE 82ND AVE",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "STORED",
+    "tow_company": "NWNTR-10721 NE Simpson St",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CVM1712",
+    "license_state": "WA",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-10-24T06:42:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-23T17:40:15.337345+00:00",
+    "last_seen_at": "2026-12-23T17:40:15.337345+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-23T17:40:15.337345+00:00"
+      }
+    ]
+  },
+  "9886233": {
+    "id": "9886233",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9886233",
+    "tr_number": "2026-309547",
+    "license": "GW42154 - OR",
+    "vin_masked": "*************5917",
+    "vin_last4": "5917",
+    "vehicle": "RED 2008 BMW 3 SERIES",
+    "towed_at_raw": "10/24/26, 5:32 AM",
+    "towed_by": "PPB",
+    "towed_from": "SE 92ND AVE / SE VELMA CT",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "GW42154",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-24T05:32:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-23T17:40:15.337345+00:00",
+    "last_seen_at": "2026-12-23T17:40:15.337345+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-23T17:40:15.337345+00:00"
+      }
+    ]
   }
 }
