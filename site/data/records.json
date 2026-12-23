@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T16:47:36.243119+00:00",
+  "generated_at": "2026-12-23T17:05:45.785535+00:00",
   "records": [
     {
       "id": "10082890",
@@ -158756,6 +158756,216 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-23T16:47:36.243119+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9886693",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9886693",
+      "tr_number": "2026-10-1958",
+      "license": "BPM1714 - WA",
+      "vin_masked": "*************1407",
+      "vin_last4": "1407",
+      "vehicle": "GRAY 2017 HONDA CIVIC",
+      "towed_at_raw": "10/24/26, 10:51 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "NW 17th Ave",
+      "reason_raw": "NPA (35) NO PARKING ANYTIME (16.20.210/PE)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "BPM1714",
+      "license_state": "WA",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-10-24T10:51:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-23T17:05:45.785535+00:00",
+      "last_seen_at": "2026-12-23T17:05:45.785535+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-23T17:05:45.785535+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9886690",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9886690",
+      "tr_number": "2026-10-1949",
+      "license": "CA81349 - OR",
+      "vin_masked": "*************0502",
+      "vin_last4": "0502",
+      "vehicle": "BROWN 2004 HONDA CRV",
+      "towed_at_raw": "10/24/26, 10:50 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "2144 N Sumner St",
+      "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CA81349",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-24T10:50:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-23T17:05:45.785535+00:00",
+      "last_seen_at": "2026-12-23T17:05:45.785535+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-23T17:05:45.785535+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9886687",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9886687",
+      "tr_number": "2026-10-1953",
+      "license": "749RBC - OR",
+      "vin_masked": "*************0747",
+      "vin_last4": "0747",
+      "vehicle": "WHITE 2016 SUBARU OUTBACK",
+      "towed_at_raw": "10/24/26, 10:49 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "3726 SE 31st Ave",
+      "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+      "status": "RELEASED",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "749RBC",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-24T10:49:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-23T17:05:45.785535+00:00",
+      "last_seen_at": "2026-12-23T17:05:45.785535+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-23T17:05:45.785535+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9886670",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9886670",
+      "tr_number": "2026-10-1956",
+      "license": "504CHR - OR",
+      "vin_masked": "*************0866",
+      "vin_last4": "0866",
+      "vehicle": "GOLD 2006 HONDA CRV",
+      "towed_at_raw": "10/24/26, 10:39 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "NW 17th Ave",
+      "reason_raw": "ILPK-HR (23) HANDICAP RAMP (16.20.130D/PE)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "504CHR",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-24T10:39:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-23T17:05:45.785535+00:00",
+      "last_seen_at": "2026-12-23T17:05:45.785535+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-23T17:05:45.785535+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9886619",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9886619",
+      "tr_number": "2026-10-1954",
+      "license": "282EZW - OR",
+      "vin_masked": "*************6841",
+      "vin_last4": "6841",
+      "vehicle": "SILVER 2011 HONDA CRV",
+      "towed_at_raw": "10/24/26, 10:05 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "2037 NW Lovejoy St",
+      "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "282EZW",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-24T10:05:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-23T17:05:45.785535+00:00",
+      "last_seen_at": "2026-12-23T17:05:45.785535+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-23T17:05:45.785535+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9886451",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9886451",
+      "tr_number": "2026-49589",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************3948",
+      "vin_last4": "3948",
+      "vehicle": "RED 2009 HYUNDAI SONATA",
+      "towed_at_raw": "10/24/26, 8:19 AM",
+      "towed_by": "MCSO",
+      "towed_from": "2211 NW ST HELENS RD",
+      "reason_raw": "MCSO-HAZ HAZARD (MCSO)",
+      "status": "SOLD",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "MCSO",
+      "reason_category": "traffic",
+      "towed_at": "2026-10-24T08:19:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-23T17:05:45.785535+00:00",
+      "last_seen_at": "2026-12-23T17:05:45.785535+00:00",
+      "status_history": [
+        {
+          "status": "SOLD",
+          "observed_at": "2026-12-23T17:05:45.785535+00:00"
         }
       ]
     }
