@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:52:00.068087+00:00",
+  "generated_at": "2026-12-23T14:15:21.624266+00:00",
   "records": [
     {
       "id": "10082890",
@@ -157006,6 +157006,216 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-22T20:43:10.779078+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9889361",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9889361",
+      "tr_number": "2026-310576",
+      "license": "BJS0872 - WA",
+      "vin_masked": "*************6022",
+      "vin_last4": "6022",
+      "vehicle": "WHITE 2018 TOYOTA CAMRY",
+      "towed_at_raw": "10/25/26, 4:48 AM",
+      "towed_by": "PPB",
+      "towed_from": "NB I5 FWY SO / MARQUAM BRG",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "BJS0872",
+      "license_state": "WA",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-25T04:48:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-23T14:15:21.624266+00:00",
+      "last_seen_at": "2026-12-23T14:15:21.624266+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-23T14:15:21.624266+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9889324",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9889324",
+      "tr_number": "2026-310548",
+      "license": "ES40277 - AZ",
+      "vin_masked": "*************4153",
+      "vin_last4": "4153",
+      "vehicle": "GRAY 2003 CADILLAC CTS",
+      "towed_at_raw": "10/25/26, 4:22 AM",
+      "towed_by": "PPB",
+      "towed_from": "SW WASHINGTON ST / SW 2ND AVE",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "ES40277",
+      "license_state": "AZ",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-25T04:22:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-23T14:15:21.624266+00:00",
+      "last_seen_at": "2026-12-23T14:15:21.624266+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-23T14:15:21.624266+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9889312",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9889312",
+      "tr_number": "2026-310560",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************5365",
+      "vin_last4": "5365",
+      "vehicle": "WHITE 2020 NISSAN ALTIMA",
+      "towed_at_raw": "10/25/26, 4:12 AM",
+      "towed_by": "PPB",
+      "towed_from": "13204 SE LONG ST",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-10-25T04:12:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-23T14:15:21.624266+00:00",
+      "last_seen_at": "2026-12-23T14:15:21.624266+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-23T14:15:21.624266+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9889308",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9889308",
+      "tr_number": "2026-310576",
+      "license": "374QZJ - OR",
+      "vin_masked": "*************6806",
+      "vin_last4": "6806",
+      "vehicle": "SILVER 2019 FORD ECOSPORT",
+      "towed_at_raw": "10/25/26, 4:10 AM",
+      "towed_by": "PPB",
+      "towed_from": "NB I5 FWY SO / MARQUAM BRG",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "374QZJ",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-25T04:10:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-23T14:15:21.624266+00:00",
+      "last_seen_at": "2026-12-23T14:15:21.624266+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-23T14:15:21.624266+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9889239",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9889239",
+      "tr_number": "2026-310548",
+      "license": "486RBR - OR",
+      "vin_masked": "*************2000",
+      "vin_last4": "2000",
+      "vehicle": "BLACK 2015 KIA OPTIMA",
+      "towed_at_raw": "10/25/26, 3:32 AM",
+      "towed_by": "PPB",
+      "towed_from": "SW WASHINGTON ST / SW 2ND AVE",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "SOLD",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "486RBR",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-25T03:32:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-23T14:15:21.624266+00:00",
+      "last_seen_at": "2026-12-23T14:15:21.624266+00:00",
+      "status_history": [
+        {
+          "status": "SOLD",
+          "observed_at": "2026-12-23T14:15:21.624266+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9889194",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9889194",
+      "tr_number": "2026-310486",
+      "license": "CTR6260 - WA",
+      "vin_masked": "*************5521",
+      "vin_last4": "5521",
+      "vehicle": "BLACK 2017 CHRYSLER 300",
+      "towed_at_raw": "10/25/26, 3:06 AM",
+      "towed_by": "PPB",
+      "towed_from": "4615 SE 34TH AVE",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "STORED",
+      "tow_company": "Elite - 5838 SE 111th",
+      "tow_company_address": "5838 SE 111th Ave, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CTR6260",
+      "license_state": "WA",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-10-25T03:06:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-23T14:15:21.624266+00:00",
+      "last_seen_at": "2026-12-23T14:15:21.624266+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-23T14:15:21.624266+00:00"
         }
       ]
     }
