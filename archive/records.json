@@ -159176,5 +159176,145 @@
         "observed_at": "2026-12-23T17:43:09.946984+00:00"
       }
     ]
+  },
+  "9886111": {
+    "id": "9886111",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9886111",
+    "tr_number": "2026-309553",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************2770",
+    "vin_last4": "2770",
+    "vehicle": "SILVER 2019 INFINITI Q50",
+    "towed_at_raw": "10/24/26, 4:20 AM",
+    "towed_by": "PPB",
+    "towed_from": "I84 FWY / NE 33RD AVE",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "RELEASED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-24T04:20:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-23T18:18:10.384638+00:00",
+    "last_seen_at": "2026-12-23T18:18:10.384638+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-23T18:18:10.384638+00:00"
+      }
+    ]
+  },
+  "9885985": {
+    "id": "9885985",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9885985",
+    "tr_number": "2026-309536",
+    "license": "CB57231 - OR",
+    "vin_masked": "*************9764",
+    "vin_last4": "9764",
+    "vehicle": "GRAY 2005 HONDA ACCORD",
+    "towed_at_raw": "10/24/26, 3:19 AM",
+    "towed_by": "PPB",
+    "towed_from": "W BURNSIDE ST / I405 FWY",
+    "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+    "status": "RELEASED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CB57231",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-24T03:19:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-23T18:18:10.384638+00:00",
+    "last_seen_at": "2026-12-23T18:18:10.384638+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-23T18:18:10.384638+00:00"
+      }
+    ]
+  },
+  "9885941": {
+    "id": "9885941",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9885941",
+    "tr_number": "2026-309466",
+    "license": "UO17943 - OR",
+    "vin_masked": "*************7692",
+    "vin_last4": "7692",
+    "vehicle": "BLACK 2017 CHRYSLER 300",
+    "towed_at_raw": "10/24/26, 3:00 AM",
+    "towed_by": "PPB",
+    "towed_from": "6598 N Interstate Ave",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "UO17943",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-24T03:00:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-23T18:18:10.384638+00:00",
+    "last_seen_at": "2026-12-23T18:18:10.384638+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-23T18:18:10.384638+00:00"
+      }
+    ]
+  },
+  "9885940": {
+    "id": "9885940",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9885940",
+    "tr_number": "2026-309511",
+    "license": "YXL397 - OR",
+    "vin_masked": "*************0078",
+    "vin_last4": "0078",
+    "vehicle": "RED 2002 BUICK CENTURY",
+    "towed_at_raw": "10/24/26, 3:00 AM",
+    "towed_by": "PPB",
+    "towed_from": "10300 BLOCK SE KNAPP ST",
+    "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+    "status": "SOLD",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "YXL397",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-24T03:00:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-23T18:18:10.384638+00:00",
+    "last_seen_at": "2026-12-23T18:18:10.384638+00:00",
+    "status_history": [
+      {
+        "status": "SOLD",
+        "observed_at": "2026-12-23T18:18:10.384638+00:00"
+      }
+    ]
   }
 }
