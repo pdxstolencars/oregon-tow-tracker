@@ -1,6 +1,41 @@
 {
-  "generated_at": "2026-12-23T13:25:39.937757+00:00",
+  "generated_at": "2026-12-23T13:36:47.224930+00:00",
   "records": [
+    {
+      "id": "10082276",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10082276",
+      "tr_number": "2026-366702",
+      "license": "VVC433 - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "GRAY FORD",
+      "towed_at_raw": "12/22/26, 10:47 PM",
+      "towed_by": "PPB",
+      "towed_from": "5000 BLOCK W BURNSIDE RD",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "TOW COMPLETED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "VVC433",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-12-22T22:47:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-23T13:36:47.224930+00:00",
+      "last_seen_at": "2026-12-23T13:36:47.224930+00:00",
+      "status_history": [
+        {
+          "status": "TOW COMPLETED",
+          "observed_at": "2026-12-23T13:36:47.224930+00:00"
+        }
+      ]
+    },
     {
       "id": "10082142",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10082142",
