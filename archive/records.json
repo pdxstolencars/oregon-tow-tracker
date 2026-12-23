@@ -156901,5 +156901,110 @@
         "observed_at": "2026-12-23T13:46:45.770399+00:00"
       }
     ]
+  },
+  "10082890": {
+    "id": "10082890",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10082890",
+    "tr_number": "2026-366830",
+    "license": "518PNT - OR",
+    "vin_masked": "*************4647",
+    "vin_last4": "4647",
+    "vehicle": "BLUE 2006 BMW 5 SERIES",
+    "towed_at_raw": "12/23/26, 3:38 AM",
+    "towed_by": "PPB",
+    "towed_from": "3100 SE 182nd Ave",
+    "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+    "status": "STORED",
+    "tow_company": "NWNTR-10721 NE Simpson St",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "518PNT",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-23T03:38:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-23T13:52:00.068087+00:00",
+    "last_seen_at": "2026-12-23T13:52:00.068087+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-23T13:52:00.068087+00:00"
+      }
+    ]
+  },
+  "10082818": {
+    "id": "10082818",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10082818",
+    "tr_number": "2026-366802",
+    "license": "CRR9080 - WA",
+    "vin_masked": "*************2013",
+    "vin_last4": "2013",
+    "vehicle": "GRAY 2015 CHEVROLET EQUINOX",
+    "towed_at_raw": "12/23/26, 2:58 AM",
+    "towed_by": "PPB",
+    "towed_from": "NE 33RD AVE / NE ROSA PARKS WAY",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "STORED",
+    "tow_company": "21st Century-N Kerby",
+    "tow_company_address": "8510 N Kerby, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CRR9080",
+    "license_state": "WA",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-12-23T02:58:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-23T13:52:00.068087+00:00",
+    "last_seen_at": "2026-12-23T13:52:00.068087+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-23T13:52:00.068087+00:00"
+      }
+    ]
+  },
+  "10082661": {
+    "id": "10082661",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10082661",
+    "tr_number": "P3932311",
+    "license": "985MFM - OR",
+    "vin_masked": "*************1122",
+    "vin_last4": "1122",
+    "vehicle": "SILVER 2005 CHEVROLET TRAILBLAZER",
+    "towed_at_raw": "12/23/26, 1:37 AM",
+    "towed_by": "PPI",
+    "towed_from": "20 NE 146th Ave",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15034548300",
+    "tow_company": "EXECUTIVE TOWING",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15034548300",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "985MFM",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-12-23T01:37:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-23T13:52:00.068087+00:00",
+    "last_seen_at": "2026-12-23T13:52:00.068087+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15034548300",
+        "observed_at": "2026-12-23T13:52:00.068087+00:00"
+      }
+    ]
   }
 }
