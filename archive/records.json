@@ -157986,5 +157986,145 @@
         "observed_at": "2026-12-23T15:50:56.813178+00:00"
       }
     ]
+  },
+  "9887731": {
+    "id": "9887731",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9887731",
+    "tr_number": "2026-49651",
+    "license": "MIAMI - OR",
+    "vin_masked": "*************3310",
+    "vin_last4": "3310",
+    "vehicle": "SILVER 2017 LAND ROVER DISCOVERY SPORT",
+    "towed_at_raw": "10/24/26, 7:36 PM",
+    "towed_by": "MCSO",
+    "towed_from": "NE MARTIN LUTHER KING JR BLVD / NE COLUMBIA BLVD",
+    "reason_raw": "MCSO-PRIS PROP PRISON PROPERTY",
+    "status": "STORED",
+    "tow_company": "SPEED14333 NE Whitaker Way",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "MIAMI",
+    "license_state": "OR",
+    "agency": "MCSO",
+    "reason_category": "other",
+    "towed_at": "2026-10-24T19:36:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-23T15:57:24.955298+00:00",
+    "last_seen_at": "2026-12-23T15:57:24.955298+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-23T15:57:24.955298+00:00"
+      }
+    ]
+  },
+  "9887649": {
+    "id": "9887649",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9887649",
+    "tr_number": "2026-10-2008",
+    "license": "RYZ298 - MN",
+    "vin_masked": "*************7281",
+    "vin_last4": "7281",
+    "vehicle": "BLACK 2013 VOLKSWAGEN JETTA",
+    "towed_at_raw": "10/24/26, 7:03 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "2067 NW Irving St",
+    "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+    "status": "RELEASED",
+    "tow_company": "Sergeant's Towing Corporation",
+    "tow_company_address": "480 SE Market St, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "RYZ298",
+    "license_state": "MN",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-10-24T19:03:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-23T15:57:24.955298+00:00",
+    "last_seen_at": "2026-12-23T15:57:24.955298+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-23T15:57:24.955298+00:00"
+      }
+    ]
+  },
+  "9887598": {
+    "id": "9887598",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9887598",
+    "tr_number": "2026-10-1996",
+    "license": "CXC3091 - WA",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "GRAY TOYOTA COROLLA",
+    "towed_at_raw": "10/24/26, 6:49 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "SW 10th Ave",
+    "reason_raw": "NPA (35) NO PARKING ANYTIME (16.20.210/PE)",
+    "status": "TOW CANCELLED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CXC3091",
+    "license_state": "WA",
+    "agency": "PBOT",
+    "reason_category": "parking",
+    "towed_at": "2026-10-24T18:49:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-23T15:57:24.955298+00:00",
+    "last_seen_at": "2026-12-23T15:57:24.955298+00:00",
+    "status_history": [
+      {
+        "status": "TOW CANCELLED",
+        "observed_at": "2026-12-23T15:57:24.955298+00:00"
+      }
+    ]
+  },
+  "9887536": {
+    "id": "9887536",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9887536",
+    "tr_number": "2026-309976",
+    "license": "832QZS - OR",
+    "vin_masked": "*************7276",
+    "vin_last4": "7276",
+    "vehicle": "RED 2016 KIA OPTIMA",
+    "towed_at_raw": "10/24/26, 6:17 PM",
+    "towed_by": "PPB",
+    "towed_from": "1241 SE 174TH AVE",
+    "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+    "status": "RELEASED",
+    "tow_company": "Northwestern Towing & Recovery",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "832QZS",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "stolen_recovery",
+    "towed_at": "2026-10-24T18:17:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-23T15:57:24.955298+00:00",
+    "last_seen_at": "2026-12-23T15:57:24.955298+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-23T15:57:24.955298+00:00"
+      }
+    ]
   }
 }
