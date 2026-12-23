@@ -158301,5 +158301,145 @@
         "observed_at": "2026-12-23T16:34:42.057081+00:00"
       }
     ]
+  },
+  "9887196": {
+    "id": "9887196",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9887196",
+    "tr_number": "2026-10-1977",
+    "license": "BZ18134 - OR",
+    "vin_masked": "*************3609",
+    "vin_last4": "3609",
+    "vehicle": "BLACK 2015 HONDA CIVIC",
+    "towed_at_raw": "10/24/26, 3:25 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "2546 SE 32nd Ave",
+    "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "BZ18134",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-10-24T15:25:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-23T16:40:36.264922+00:00",
+    "last_seen_at": "2026-12-23T16:40:36.264922+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-23T16:40:36.264922+00:00"
+      }
+    ]
+  },
+  "9887189": {
+    "id": "9887189",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9887189",
+    "tr_number": "2026-10-1936",
+    "license": "NO PLATE - --",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "BLUE GMC ACADIA",
+    "towed_at_raw": "10/24/26, 3:20 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "SW 1st Ave",
+    "reason_raw": "NMR (95) NO METER RECEIPT (16.20.430A/PE)",
+    "status": "TOW CANCELLED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-10-24T15:20:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-23T16:40:36.264922+00:00",
+    "last_seen_at": "2026-12-23T16:40:36.264922+00:00",
+    "status_history": [
+      {
+        "status": "TOW CANCELLED",
+        "observed_at": "2026-12-23T16:40:36.264922+00:00"
+      }
+    ]
+  },
+  "9887175": {
+    "id": "9887175",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9887175",
+    "tr_number": "2026-309884",
+    "license": "CJA4937 - WA",
+    "vin_masked": "*************5269",
+    "vin_last4": "5269",
+    "vehicle": "BLACK 2003 NISSAN 350Z",
+    "towed_at_raw": "10/24/26, 3:11 PM",
+    "towed_by": "PPB",
+    "towed_from": "NB I5 FWY AT / MP297 & TERWILLIGER BLVD",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "RELEASED",
+    "tow_company": "Sergeant's Towing Corporation",
+    "tow_company_address": "480 SE Market St, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CJA4937",
+    "license_state": "WA",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-24T15:11:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-23T16:40:36.264922+00:00",
+    "last_seen_at": "2026-12-23T16:40:36.264922+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-23T16:40:36.264922+00:00"
+      }
+    ]
+  },
+  "9887150": {
+    "id": "9887150",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9887150",
+    "tr_number": "2026-309916",
+    "license": "332JNZ - OR",
+    "vin_masked": "*************9964",
+    "vin_last4": "9964",
+    "vehicle": "GREEN 2015 SUBARU OUTBACK",
+    "towed_at_raw": "10/24/26, 2:57 PM",
+    "towed_by": "PPB",
+    "towed_from": "NE 102ND AVE / NE WEIDLER ST",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "RELEASED",
+    "tow_company": "Newhouse & Hutchins Towing and Recovery",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "332JNZ",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-24T14:57:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-23T16:40:36.264922+00:00",
+    "last_seen_at": "2026-12-23T16:40:36.264922+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-23T16:40:36.264922+00:00"
+      }
+    ]
   }
 }
