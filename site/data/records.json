@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T19:37:45.031995+00:00",
+  "generated_at": "2026-12-23T19:45:27.946341+00:00",
   "records": [
     {
       "id": "10083739",
@@ -159666,6 +159666,41 @@
         {
           "status": "SOLD",
           "observed_at": "2026-12-23T18:18:10.384638+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9885808",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9885808",
+      "tr_number": "P3835874",
+      "license": "316QPF - OR",
+      "vin_masked": "*************1044",
+      "vin_last4": "1044",
+      "vehicle": "BLACK 2019 HONDA CRV",
+      "towed_at_raw": "10/24/26, 2:03 AM",
+      "towed_by": "PPI",
+      "towed_from": "34-58 Se 146th Ave",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15034548300",
+      "tow_company": "EXECUTIVE TOWING",
+      "tow_company_address": "14330 Ne Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15034548300",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "316QPF",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-24T02:03:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-23T19:45:27.946341+00:00",
+      "last_seen_at": "2026-12-23T19:45:27.946341+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15034548300",
+          "observed_at": "2026-12-23T19:45:27.946341+00:00"
         }
       ]
     }
