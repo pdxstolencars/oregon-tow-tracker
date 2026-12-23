@@ -1,6 +1,41 @@
 {
-  "generated_at": "2026-12-22T23:29:19.813126+00:00",
+  "generated_at": "2026-12-23T00:46:16.231685+00:00",
   "records": [
+    {
+      "id": "10081247",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10081247",
+      "tr_number": "2026-12-1824",
+      "license": "NO PLATE -",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "BLACK KIA OPTIMA",
+      "towed_at_raw": "12/22/26, 3:42 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "933 SW 3rd Ave",
+      "reason_raw": "YEL (63) YELLOW CURB (16.20.120G/PE)",
+      "status": "TOW CANCELLED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE -",
+      "license_state": "",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-12-22T15:42:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-23T00:46:16.231685+00:00",
+      "last_seen_at": "2026-12-23T00:46:16.231685+00:00",
+      "status_history": [
+        {
+          "status": "TOW CANCELLED",
+          "observed_at": "2026-12-23T00:46:16.231685+00:00"
+        }
+      ]
+    },
     {
       "id": "10081161",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10081161",
@@ -103,6 +138,41 @@
         {
           "status": "Please call +15032811948",
           "observed_at": "2026-12-22T23:29:19.813126+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10081224",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10081224",
+      "tr_number": "P3931544",
+      "license": "241MMW - OR",
+      "vin_masked": "*************4772",
+      "vin_last4": "4772",
+      "vehicle": "PURPLE 2007 DODGE RAM",
+      "towed_at_raw": "12/22/26, 2:34 PM",
+      "towed_by": "PPI",
+      "towed_from": "11111 se bush st",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "5810 N Kerby Ave, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "241MMW",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-12-22T14:34:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-23T00:46:16.231685+00:00",
+      "last_seen_at": "2026-12-23T00:46:16.231685+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-23T00:46:16.231685+00:00"
         }
       ]
     },
