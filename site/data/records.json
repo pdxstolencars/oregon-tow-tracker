@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:57:24.955298+00:00",
+  "generated_at": "2026-12-23T16:34:42.057081+00:00",
   "records": [
     {
       "id": "10082890",
@@ -158126,6 +158126,181 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-23T15:57:24.955298+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9887468",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9887468",
+      "tr_number": "2026-10-1993",
+      "license": "147NBX - OR",
+      "vin_masked": "*************5582",
+      "vin_last4": "5582",
+      "vehicle": "GRAY 2018 TOYOTA PRIUS",
+      "towed_at_raw": "10/24/26, 5:45 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "SW 18th Ave",
+      "reason_raw": "RES (50) RESERVED ZONE (16.20.280B/PE)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "147NBX",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-24T17:45:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-23T16:34:42.057081+00:00",
+      "last_seen_at": "2026-12-23T16:34:42.057081+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-23T16:34:42.057081+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9887315",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9887315",
+      "tr_number": "2026-10-1985",
+      "license": "9ZMP568 - CA",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "WHITE BUICK",
+      "towed_at_raw": "10/24/26, 4:34 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "1024 NW Couch St",
+      "reason_raw": "RES (50) RESERVED ZONE (16.20.280B/PE)",
+      "status": "TOW CANCELLED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "9ZMP568",
+      "license_state": "CA",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-24T16:34:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-23T16:34:42.057081+00:00",
+      "last_seen_at": "2026-12-23T16:34:42.057081+00:00",
+      "status_history": [
+        {
+          "status": "TOW CANCELLED",
+          "observed_at": "2026-12-23T16:34:42.057081+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9887298",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9887298",
+      "tr_number": "2026-10-1990",
+      "license": "798ELZ - OR",
+      "vin_masked": "*************5447",
+      "vin_last4": "5447",
+      "vehicle": "RED 2007 MERCEDES C CLASS",
+      "towed_at_raw": "10/24/26, 4:25 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "2268 NW Pettygrove St",
+      "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+      "status": "RELEASED",
+      "tow_company": "Sergeant's Towing Corporation",
+      "tow_company_address": "480 SE Market St, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "798ELZ",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-24T16:25:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-23T16:34:42.057081+00:00",
+      "last_seen_at": "2026-12-23T16:34:42.057081+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-23T16:34:42.057081+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9887283",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9887283",
+      "tr_number": "2026-309905",
+      "license": "2CEHG8P - ID",
+      "vin_masked": "*************1680",
+      "vin_last4": "1680",
+      "vehicle": "RED 1999 VOLKSWAGEN JETTA",
+      "towed_at_raw": "10/24/26, 4:16 PM",
+      "towed_by": "PPB",
+      "towed_from": "SB I205 FWY TO / EB I84 FWY EXIT",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "SOLD",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "2CEHG8P",
+      "license_state": "ID",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-10-24T16:16:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-23T16:34:42.057081+00:00",
+      "last_seen_at": "2026-12-23T16:34:42.057081+00:00",
+      "status_history": [
+        {
+          "status": "SOLD",
+          "observed_at": "2026-12-23T16:34:42.057081+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9887245",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9887245",
+      "tr_number": "2026-10-1985",
+      "license": "9ZWH888 - CA",
+      "vin_masked": "*************8192",
+      "vin_last4": "8192",
+      "vehicle": "BLACK 2027 NISSAN SENTRA",
+      "towed_at_raw": "10/24/26, 3:54 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "1024 NW Couch St",
+      "reason_raw": "RES (50) RESERVED ZONE (16.20.280B/PE)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "9ZWH888",
+      "license_state": "CA",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-24T15:54:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-23T16:34:42.057081+00:00",
+      "last_seen_at": "2026-12-23T16:34:42.057081+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-23T16:34:42.057081+00:00"
         }
       ]
     }
