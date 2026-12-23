@@ -156341,5 +156341,110 @@
         "observed_at": "2026-12-23T03:02:50.556628+00:00"
       }
     ]
+  },
+  "10081721": {
+    "id": "10081721",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10081721",
+    "tr_number": "2026-366560",
+    "license": "266NHV - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "GRAY CHEVROLET",
+    "towed_at_raw": "12/22/26, 7:07 PM",
+    "towed_by": "PPB",
+    "towed_from": "SE 72ND AVE / SE MARTINS ST",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "TOW COMPLETED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "266NHV",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-22T19:07:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-23T03:09:43.575143+00:00",
+    "last_seen_at": "2026-12-23T03:09:43.575143+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-23T03:09:43.575143+00:00"
+      }
+    ]
+  },
+  "10081718": {
+    "id": "10081718",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10081718",
+    "tr_number": "2026-59470",
+    "license": "628QVZ - OR",
+    "vin_masked": "*************6495",
+    "vin_last4": "6495",
+    "vehicle": "BLUE 2018 NISSAN SENTRA",
+    "towed_at_raw": "12/22/26, 7:06 PM",
+    "towed_by": "MCSO",
+    "towed_from": "22701 NE HALSEY ST",
+    "reason_raw": "MCSO-PRVT PRIVATE",
+    "status": "STORED",
+    "tow_company": "NWNTR-10721 NE Simpson St",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "628QVZ",
+    "license_state": "OR",
+    "agency": "MCSO",
+    "reason_category": "other",
+    "towed_at": "2026-12-22T19:06:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-23T03:09:43.575143+00:00",
+    "last_seen_at": "2026-12-23T03:09:43.575143+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-23T03:09:43.575143+00:00"
+      }
+    ]
+  },
+  "10081715": {
+    "id": "10081715",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10081715",
+    "tr_number": "2026-366513",
+    "license": "127NVD - OR",
+    "vin_masked": "*************6274",
+    "vin_last4": "6274",
+    "vehicle": "SILVER 2009 HONDA PILOT",
+    "towed_at_raw": "12/22/26, 7:04 PM",
+    "towed_by": "PPB",
+    "towed_from": "NE 122ND AVE / NE HALSEY ST",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "STORED",
+    "tow_company": "NWNTR-10721 NE Simpson St",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "127NVD",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-22T19:04:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-23T03:09:43.575143+00:00",
+    "last_seen_at": "2026-12-23T03:09:43.575143+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-23T03:09:43.575143+00:00"
+      }
+    ]
   }
 }
