@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T21:49:18.517705+00:00",
+  "generated_at": "2026-12-24T21:56:30.146826+00:00",
   "records": [
     {
       "id": "10086364",
@@ -164356,6 +164356,181 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-24T21:49:18.517705+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9881455",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9881455",
+      "tr_number": "2026-10-1834",
+      "license": "946NXW - OR",
+      "vin_masked": "*************0390",
+      "vin_last4": "0390",
+      "vehicle": "WHITE 2017 NISSAN TITAN",
+      "towed_at_raw": "10/22/26, 11:41 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "4609 SE Knight St",
+      "reason_raw": "ILPK-HR (23) HANDICAP RAMP (16.20.130D/PE)",
+      "status": "RELEASED",
+      "tow_company": "Speed's Towing",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "946NXW",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-22T23:41:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-24T21:56:30.146826+00:00",
+      "last_seen_at": "2026-12-24T21:56:30.146826+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-24T21:56:30.146826+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9881374",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9881374",
+      "tr_number": "2026-308336",
+      "license": "XAV546 - OR",
+      "vin_masked": "*************0290",
+      "vin_last4": "0290",
+      "vehicle": "WHITE 1998 FORD F150",
+      "towed_at_raw": "10/22/26, 11:16 PM",
+      "towed_by": "PPB",
+      "towed_from": "SE 87TH AVE / SE CLAYBOURNE ST",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "SOLD",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "XAV546",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-10-22T23:16:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-24T21:56:30.146826+00:00",
+      "last_seen_at": "2026-12-24T21:56:30.146826+00:00",
+      "status_history": [
+        {
+          "status": "SOLD",
+          "observed_at": "2026-12-24T21:56:30.146826+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9881364",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9881364",
+      "tr_number": "2026-308359",
+      "license": "406DTN - OR",
+      "vin_masked": "*************3645",
+      "vin_last4": "3645",
+      "vehicle": "BLACK 2004 LEXUS RX",
+      "towed_at_raw": "10/22/26, 11:11 PM",
+      "towed_by": "PPB",
+      "towed_from": "NE TILLAMOOK ST / NE 82ND AVE",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "406DTN",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-10-22T23:11:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-24T21:56:30.146826+00:00",
+      "last_seen_at": "2026-12-24T21:56:30.146826+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-24T21:56:30.146826+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9881293",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9881293",
+      "tr_number": "2026-308350",
+      "license": "708QBZ - OR",
+      "vin_masked": "*************1524",
+      "vin_last4": "1524",
+      "vehicle": "GREEN 2019 TESLA MODEL 3",
+      "towed_at_raw": "10/22/26, 10:49 PM",
+      "towed_by": "PPB",
+      "towed_from": "NE FREMONT ST / NE 89TH AVE",
+      "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "708QBZ",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-22T22:49:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-24T21:56:30.146826+00:00",
+      "last_seen_at": "2026-12-24T21:56:30.146826+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-24T21:56:30.146826+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9881272",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9881272",
+      "tr_number": "2026-308336",
+      "license": "108QDQ - OR",
+      "vin_masked": "*************7869",
+      "vin_last4": "7869",
+      "vehicle": "WHITE 2015 SUBARU OUTBACK",
+      "towed_at_raw": "10/22/26, 10:42 PM",
+      "towed_by": "PPB",
+      "towed_from": "SE 87TH AVE / SE CLAYBOURNE ST",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "STORED",
+      "tow_company": "Elite - 5838 SE 111th",
+      "tow_company_address": "5838 SE 111th Ave, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "108QDQ",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-22T22:42:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-24T21:56:30.146826+00:00",
+      "last_seen_at": "2026-12-24T21:56:30.146826+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-24T21:56:30.146826+00:00"
         }
       ]
     }
