@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T23:05:32.768732+00:00",
+  "generated_at": "2026-12-24T23:17:09.098630+00:00",
   "records": [
     {
       "id": "10086462",
@@ -164986,6 +164986,286 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-24T23:05:32.768732+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9880404",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9880404",
+      "tr_number": "2026-42265",
+      "license": "215LPD - OR",
+      "vin_masked": "*************7834",
+      "vin_last4": "7834",
+      "vehicle": "RED 2004 PONTIAC GRAND AM",
+      "towed_at_raw": "10/22/26, 5:37 PM",
+      "towed_by": "PBOT-ABAN",
+      "towed_from": "9823 SW 55th Ave",
+      "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+      "status": "STORED",
+      "tow_company": "SPEED14333 NE Whitaker Way",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "215LPD",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "abandoned",
+      "towed_at": "2026-10-22T17:37:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-24T23:17:09.098630+00:00",
+      "last_seen_at": "2026-12-24T23:17:09.098630+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-24T23:17:09.098630+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9880402",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9880402",
+      "tr_number": "2026-308055",
+      "license": "CB72064 - OR",
+      "vin_masked": "*************6160",
+      "vin_last4": "6160",
+      "vehicle": "BLUE 2014 HYUNDAI ELANTRA",
+      "towed_at_raw": "10/22/26, 5:36 PM",
+      "towed_by": "PPB",
+      "towed_from": "SE 129TH AVE / SE STARK ST",
+      "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CB72064",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "stolen_recovery",
+      "towed_at": "2026-10-22T17:36:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-24T23:17:09.098630+00:00",
+      "last_seen_at": "2026-12-24T23:17:09.098630+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-24T23:17:09.098630+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9880392",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9880392",
+      "tr_number": "2026-308116",
+      "license": "424QSL - OR",
+      "vin_masked": "*************7989",
+      "vin_last4": "7989",
+      "vehicle": "GRAY 2012 HYUNDAI ELANTRA",
+      "towed_at_raw": "10/22/26, 5:32 PM",
+      "towed_by": "PPB",
+      "towed_from": "SE 143RD AVE / SE DIVISION ST",
+      "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "424QSL",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "stolen_recovery",
+      "towed_at": "2026-10-22T17:32:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-24T23:17:09.098630+00:00",
+      "last_seen_at": "2026-12-24T23:17:09.098630+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-24T23:17:09.098630+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9880323",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9880323",
+      "tr_number": "2026-10-1815",
+      "license": "543PZL - OR",
+      "vin_masked": "*************6649",
+      "vin_last4": "6649",
+      "vehicle": "RED 2018 TESLA MODEL S",
+      "towed_at_raw": "10/22/26, 5:05 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "650 SE Madison St",
+      "reason_raw": "PRO (48) PROHIBITED TIME ZONE (16.20.205C/PE)",
+      "status": "DROPPED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "543PZL",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-22T17:05:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-24T23:17:09.098630+00:00",
+      "last_seen_at": "2026-12-24T23:17:09.098630+00:00",
+      "status_history": [
+        {
+          "status": "DROPPED",
+          "observed_at": "2026-12-24T23:17:09.098630+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9880291",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9880291",
+      "tr_number": "2026-42916",
+      "license": "182NGM - OR",
+      "vin_masked": "*************8126",
+      "vin_last4": "8126",
+      "vehicle": "WHITE 2011 KIA SORENTO",
+      "towed_at_raw": "10/22/26, 4:49 PM",
+      "towed_by": "PBOT-ABAN",
+      "towed_from": "6415 SW Canyon Ct",
+      "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+      "status": "SOLD",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "182NGM",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "abandoned",
+      "towed_at": "2026-10-22T16:49:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-24T23:17:09.098630+00:00",
+      "last_seen_at": "2026-12-24T23:17:09.098630+00:00",
+      "status_history": [
+        {
+          "status": "SOLD",
+          "observed_at": "2026-12-24T23:17:09.098630+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9880242",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9880242",
+      "tr_number": "P3832917",
+      "license": "031FGL - OR",
+      "vin_masked": "*************5153",
+      "vin_last4": "5153",
+      "vehicle": "RED 2011 FORD FIESTA",
+      "towed_at_raw": "10/22/26, 4:31 PM",
+      "towed_by": "PPI",
+      "towed_from": "7943 sw 17th",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "8510 n kerby, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "031FGL",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-22T16:31:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-24T23:17:09.098630+00:00",
+      "last_seen_at": "2026-12-24T23:17:09.098630+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-24T23:17:09.098630+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9880210",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9880210",
+      "tr_number": "2026-111095",
+      "license": "732JCZ - OR",
+      "vin_masked": "*************7416",
+      "vin_last4": "7416",
+      "vehicle": "BLUE 2016 CHEVROLET SPARK",
+      "towed_at_raw": "10/22/26, 4:19 PM",
+      "towed_by": "ODOT",
+      "towed_from": "US-26 E",
+      "reason_raw": "ODOT-PRVT PRIVATE NON-PREFERENCE",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "732JCZ",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "other",
+      "towed_at": "2026-10-22T16:19:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-24T23:17:09.098630+00:00",
+      "last_seen_at": "2026-12-24T23:17:09.098630+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-24T23:17:09.098630+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9880206",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9880206",
+      "tr_number": "2026-307979",
+      "license": "CPA8BKA - AZ",
+      "vin_masked": "*************0980",
+      "vin_last4": "0980",
+      "vehicle": "GOLD 2021 CHEVROLET TRAILBLAZER",
+      "towed_at_raw": "10/22/26, 4:18 PM",
+      "towed_by": "PPB",
+      "towed_from": "NE GERTZ RD / NE VANCOUVER WAY",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CPA8BKA",
+      "license_state": "AZ",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-22T16:18:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-24T23:17:09.098630+00:00",
+      "last_seen_at": "2026-12-24T23:17:09.098630+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-24T23:17:09.098630+00:00"
         }
       ]
     }
