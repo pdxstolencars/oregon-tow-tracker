@@ -164706,5 +164706,145 @@
         "observed_at": "2026-12-24T22:41:30.402743+00:00"
       }
     ]
+  },
+  "9880948": {
+    "id": "9880948",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9880948",
+    "tr_number": "2026-308150",
+    "license": "784JZC - OR",
+    "vin_masked": "*************1385",
+    "vin_last4": "1385",
+    "vehicle": "WHITE 2008 FORD F550",
+    "towed_at_raw": "10/22/26, 8:57 PM",
+    "towed_by": "PPB",
+    "towed_from": "NE 91ST AVE / NE HASSALO ST",
+    "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+    "status": "STORED",
+    "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "784JZC",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "stolen_recovery",
+    "towed_at": "2026-10-22T20:57:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-24T22:46:44.290634+00:00",
+    "last_seen_at": "2026-12-24T22:46:44.290634+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-24T22:46:44.290634+00:00"
+      }
+    ]
+  },
+  "9880837": {
+    "id": "9880837",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9880837",
+    "tr_number": "2026-49408",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************3580",
+    "vin_last4": "3580",
+    "vehicle": "SILVER 2009 JAGUAR X-TYPE",
+    "towed_at_raw": "10/22/26, 8:23 PM",
+    "towed_by": "MCSO",
+    "towed_from": "SB I5 FWY TO / EB I84 FWY EXIT",
+    "reason_raw": "MCSO-PRIS PROP PRISON PROPERTY",
+    "status": "STORED",
+    "tow_company": "Elite - 1550 NW Kearney",
+    "tow_company_address": "1550 NW Kearney St, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "MCSO",
+    "reason_category": "other",
+    "towed_at": "2026-10-22T20:23:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-24T22:46:44.290634+00:00",
+    "last_seen_at": "2026-12-24T22:46:44.290634+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-24T22:46:44.290634+00:00"
+      }
+    ]
+  },
+  "9880744": {
+    "id": "9880744",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9880744",
+    "tr_number": "P3833141",
+    "license": "ZUU-518 - OR",
+    "vin_masked": "*************5965",
+    "vin_last4": "5965",
+    "vehicle": "WHITE 2003 NISSAN SENTRA",
+    "towed_at_raw": "10/22/26, 7:45 PM",
+    "towed_by": "PPI",
+    "towed_from": "7120 NE Lombard St",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15032837788",
+    "tow_company": "21ST CENTURY TOWING",
+    "tow_company_address": "8510 n kerby, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "ZUU-518",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-10-22T19:45:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-24T22:46:44.290634+00:00",
+    "last_seen_at": "2026-12-24T22:46:44.290634+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15032837788",
+        "observed_at": "2026-12-24T22:46:44.290634+00:00"
+      }
+    ]
+  },
+  "9880737": {
+    "id": "9880737",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9880737",
+    "tr_number": "P3833135",
+    "license": "9S5796 - OR",
+    "vin_masked": "*************6264",
+    "vin_last4": "6264",
+    "vehicle": "SILVER 2008 BMW 3 SERIES",
+    "towed_at_raw": "10/22/26, 7:46 PM",
+    "towed_by": "PPI",
+    "towed_from": "730 Se 9th Ave",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15034548300",
+    "tow_company": "EXECUTIVE TOWING",
+    "tow_company_address": "14330 Ne Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15034548300",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "9S5796",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-10-22T19:46:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-24T22:46:44.290634+00:00",
+    "last_seen_at": "2026-12-24T22:46:44.290634+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15034548300",
+        "observed_at": "2026-12-24T22:46:44.290634+00:00"
+      }
+    ]
   }
 }
