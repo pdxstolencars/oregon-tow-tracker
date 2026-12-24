@@ -163306,5 +163306,145 @@
         "observed_at": "2026-12-24T15:12:48.431581+00:00"
       }
     ]
+  },
+  "9882988": {
+    "id": "9882988",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9882988",
+    "tr_number": "2026-308662",
+    "license": "RJY781 - OR",
+    "vin_masked": "*************0675",
+    "vin_last4": "0675",
+    "vehicle": "GOLD 1998 FORD RANGER",
+    "towed_at_raw": "10/23/26, 10:30 AM",
+    "towed_by": "PPB",
+    "towed_from": "12800 BLOCK NE MARX ST",
+    "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+    "status": "SOLD",
+    "tow_company": "Newhouse & Hutchins Towing and Recovery",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "RJY781",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "stolen_recovery",
+    "towed_at": "2026-10-23T10:30:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-24T15:35:28.287224+00:00",
+    "last_seen_at": "2026-12-24T15:35:28.287224+00:00",
+    "status_history": [
+      {
+        "status": "SOLD",
+        "observed_at": "2026-12-24T15:35:28.287224+00:00"
+      }
+    ]
+  },
+  "9882935": {
+    "id": "9882935",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9882935",
+    "tr_number": "2026-308681",
+    "license": "961RDR - OR",
+    "vin_masked": "*************9643",
+    "vin_last4": "9643",
+    "vehicle": "GRAY 2009 VOLVO OTHER",
+    "towed_at_raw": "10/23/26, 10:13 AM",
+    "towed_by": "PPB",
+    "towed_from": "N OREGON ST / NE LLOYD BLVD",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "SOLD",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "961RDR",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-23T10:13:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-24T15:35:28.287224+00:00",
+    "last_seen_at": "2026-12-24T15:35:28.287224+00:00",
+    "status_history": [
+      {
+        "status": "SOLD",
+        "observed_at": "2026-12-24T15:35:28.287224+00:00"
+      }
+    ]
+  },
+  "9882845": {
+    "id": "9882845",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9882845",
+    "tr_number": "2026-10-1848",
+    "license": "775QEA - OR",
+    "vin_masked": "*************6096",
+    "vin_last4": "6096",
+    "vehicle": "WHITE 2017 FORD FOCUS",
+    "towed_at_raw": "10/23/26, 9:49 AM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "SE Alder St",
+    "reason_raw": "RES (50) RESERVED ZONE (16.20.280B/PE)",
+    "status": "RELEASED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "775QEA",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-10-23T09:49:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-24T15:35:28.287224+00:00",
+    "last_seen_at": "2026-12-24T15:35:28.287224+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-24T15:35:28.287224+00:00"
+      }
+    ]
+  },
+  "9882813": {
+    "id": "9882813",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9882813",
+    "tr_number": "2026-10-1849",
+    "license": "601MTK - OR",
+    "vin_masked": "*************5330",
+    "vin_last4": "5330",
+    "vehicle": "WHITE 1994 CHEVROLET BLAZER",
+    "towed_at_raw": "10/23/26, 9:38 AM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "SE 3rd Ave",
+    "reason_raw": "OS (40) PARKED OVER SIDEWALK (16.20.130I/PE)",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "601MTK",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "parking",
+    "towed_at": "2026-10-23T09:38:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-24T15:35:28.287224+00:00",
+    "last_seen_at": "2026-12-24T15:35:28.287224+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-24T15:35:28.287224+00:00"
+      }
+    ]
   }
 }
