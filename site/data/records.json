@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:46:44.290634+00:00",
+  "generated_at": "2026-12-24T23:05:32.768732+00:00",
   "records": [
     {
       "id": "10086462",
@@ -164846,6 +164846,146 @@
         {
           "status": "Please call +15032837788",
           "observed_at": "2026-12-24T22:46:44.290634+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9880666",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9880666",
+      "tr_number": "2026-47081",
+      "license": "GM3F9Y - MO",
+      "vin_masked": "*************7302",
+      "vin_last4": "7302",
+      "vehicle": "GREEN 2009 SUBARU OUTBACK",
+      "towed_at_raw": "10/22/26, 7:19 PM",
+      "towed_by": "PBOT-ABAN",
+      "towed_from": "1724 NW Riverscape St",
+      "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+      "status": "STORED",
+      "tow_company": "SPEED14333 NE Whitaker Way",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "GM3F9Y",
+      "license_state": "MO",
+      "agency": "PBOT",
+      "reason_category": "abandoned",
+      "towed_at": "2026-10-22T19:19:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-24T23:05:32.768732+00:00",
+      "last_seen_at": "2026-12-24T23:05:32.768732+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-24T23:05:32.768732+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9880592",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9880592",
+      "tr_number": "2026-46039",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************2827",
+      "vin_last4": "2827",
+      "vehicle": "GOLD 2002 GMC SIERRA",
+      "towed_at_raw": "10/22/26, 6:53 PM",
+      "towed_by": "PBOT-ABAN",
+      "towed_from": "5215 N Concord Ave",
+      "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+      "status": "RELEASED",
+      "tow_company": "Speed's Towing",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PBOT",
+      "reason_category": "abandoned",
+      "towed_at": "2026-10-22T18:53:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-24T23:05:32.768732+00:00",
+      "last_seen_at": "2026-12-24T23:05:32.768732+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-24T23:05:32.768732+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9880522",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9880522",
+      "tr_number": "P3833020",
+      "license": "011GNZ - OR",
+      "vin_masked": "*************4794",
+      "vin_last4": "4794",
+      "vehicle": "BLACK 2005 CHRYSLER 300",
+      "towed_at_raw": "10/22/26, 6:05 PM",
+      "towed_by": "PPI",
+      "towed_from": "12414 SE HAROLD ST",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032811948",
+      "tow_company": "SERGEANTS TOWING INC",
+      "tow_company_address": "1625 NW RALEIGH ST, PORTLAND-, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "011GNZ",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-22T18:05:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-24T23:05:32.768732+00:00",
+      "last_seen_at": "2026-12-24T23:05:32.768732+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032811948",
+          "observed_at": "2026-12-24T23:05:32.768732+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9880476",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9880476",
+      "tr_number": "2026-308072",
+      "license": "103CHZ - OR",
+      "vin_masked": "*************9441",
+      "vin_last4": "9441",
+      "vehicle": "TAN 2006 SUBARU FORESTER",
+      "towed_at_raw": "10/22/26, 6:05 PM",
+      "towed_by": "PPB",
+      "towed_from": "5906 N GREELEY AVE",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "Speed's Towing",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "103CHZ",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-22T18:05:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-24T23:05:32.768732+00:00",
+      "last_seen_at": "2026-12-24T23:05:32.768732+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-24T23:05:32.768732+00:00"
         }
       ]
     }
