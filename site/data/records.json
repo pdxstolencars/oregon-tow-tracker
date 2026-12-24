@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T22:45:26.313784+00:00",
+  "generated_at": "2026-12-24T00:05:06.903685+00:00",
   "records": [
     {
       "id": "10084178",
@@ -160086,6 +160086,216 @@
         {
           "status": "Please call +15034548300",
           "observed_at": "2026-12-23T19:45:27.946341+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9885633",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9885633",
+      "tr_number": "2026-309411",
+      "license": "324HQD - OR",
+      "vin_masked": "*************6561",
+      "vin_last4": "6561",
+      "vehicle": "SILVER 2005 HONDA ODYSSEY",
+      "towed_at_raw": "10/24/26, 1:02 AM",
+      "towed_by": "PPB",
+      "towed_from": "SE STARK ST / I205 FWY",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "Please call",
+      "tow_company": "",
+      "tow_company_address": "11211 S Forest Ridge Rd, Oregon City, OR",
+      "tow_company_phone": "",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "324HQD",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-24T01:02:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-24T00:05:06.903685+00:00",
+      "last_seen_at": "2026-12-24T00:05:06.903685+00:00",
+      "status_history": [
+        {
+          "status": "Please call",
+          "observed_at": "2026-12-24T00:05:06.903685+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9885602",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9885602",
+      "tr_number": "2026-309331",
+      "license": "998CSE - OR",
+      "vin_masked": "*************6905",
+      "vin_last4": "6905",
+      "vehicle": "WHITE 2004 CHEVROLET MALIBU",
+      "towed_at_raw": "10/24/26, 12:55 AM",
+      "towed_by": "PPB",
+      "towed_from": "NW 3rd Ave",
+      "reason_raw": "OT-NM (PPB) OVERTIME PARKING NON-METER (16.20.260/PPB)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "998CSE",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "parking",
+      "towed_at": "2026-10-24T00:55:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-24T00:05:06.903685+00:00",
+      "last_seen_at": "2026-12-24T00:05:06.903685+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-24T00:05:06.903685+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9885600",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9885600",
+      "tr_number": "2026-309316",
+      "license": "NOPLT1 - WA",
+      "vin_masked": "*************0209",
+      "vin_last4": "0209",
+      "vehicle": "RED 2006 SUZUKI OTHER",
+      "towed_at_raw": "10/24/26, 12:55 AM",
+      "towed_by": "PPB",
+      "towed_from": "SE POWELL BLVD / SE 132ND AVE",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "STORED",
+      "tow_company": "21st Century-N Kerby",
+      "tow_company_address": "8510 N Kerby, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NOPLT1",
+      "license_state": "WA",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-10-24T00:55:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-24T00:05:06.903685+00:00",
+      "last_seen_at": "2026-12-24T00:05:06.903685+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-24T00:05:06.903685+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9885561",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9885561",
+      "tr_number": "2026-309419",
+      "license": "1382729 - OR",
+      "vin_masked": "*************1206",
+      "vin_last4": "1206",
+      "vehicle": "SILVER 2005 MERCEDES E CLASS",
+      "towed_at_raw": "10/24/26, 12:44 AM",
+      "towed_by": "PPB",
+      "towed_from": "1937 SE 139TH AVE",
+      "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "1382729",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-24T00:44:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-24T00:05:06.903685+00:00",
+      "last_seen_at": "2026-12-24T00:05:06.903685+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-24T00:05:06.903685+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9885462",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9885462",
+      "tr_number": "2026-10-1946",
+      "license": "967RDB - OR",
+      "vin_masked": "*************3319",
+      "vin_last4": "3319",
+      "vehicle": "BLUE 2026 CHEVROLET EQUINOX",
+      "towed_at_raw": "10/24/26, 12:12 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "SE Grand Ave",
+      "reason_raw": "ILPK-HR (23) HANDICAP RAMP (16.20.130D/PE)",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "967RDB",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-24T00:12:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-24T00:05:06.903685+00:00",
+      "last_seen_at": "2026-12-24T00:05:06.903685+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-24T00:05:06.903685+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9885429",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9885429",
+      "tr_number": "2026-10-1945",
+      "license": "893ZKD - AR",
+      "vin_masked": "*************9303",
+      "vin_last4": "9303",
+      "vehicle": "BLUE 2020 HONDA CIVIC",
+      "towed_at_raw": "10/24/26, 12:04 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "4142 SE Milwaukie Ave",
+      "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "893ZKD",
+      "license_state": "AR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-24T00:04:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-24T00:05:06.903685+00:00",
+      "last_seen_at": "2026-12-24T00:05:06.903685+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-24T00:05:06.903685+00:00"
         }
       ]
     }
