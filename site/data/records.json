@@ -1,6 +1,76 @@
 {
-  "generated_at": "2026-12-24T19:37:45.322617+00:00",
+  "generated_at": "2026-12-24T21:11:13.851916+00:00",
   "records": [
+    {
+      "id": "10086309",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10086309",
+      "tr_number": "2026-368017",
+      "license": "9R8874 - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "BLACK FORD",
+      "towed_at_raw": "12/24/26, 12:41 PM",
+      "towed_by": "PPB",
+      "towed_from": "NE 122ND AVE / NE HALSEY ST",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "TOW COMPLETED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "9R8874",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-12-24T12:41:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-24T21:11:13.851916+00:00",
+      "last_seen_at": "2026-12-24T21:11:13.851916+00:00",
+      "status_history": [
+        {
+          "status": "TOW COMPLETED",
+          "observed_at": "2026-12-24T21:11:13.851916+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10086253",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10086253",
+      "tr_number": "P3933833",
+      "license": "598GFL - OR",
+      "vin_masked": "*************1332",
+      "vin_last4": "1332",
+      "vehicle": "YELLOW 2003 GMC SONOMA",
+      "towed_at_raw": "12/24/26, 12:04 PM",
+      "towed_by": "PPI",
+      "towed_from": "2405 N VANCOUVER AVE",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032811948",
+      "tow_company": "SERGEANTS TOWING INC",
+      "tow_company_address": "1625 NW RALEIGH ST, PORTLAND-, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "598GFL",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-12-24T12:04:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-24T21:11:13.851916+00:00",
+      "last_seen_at": "2026-12-24T21:11:13.851916+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032811948",
+          "observed_at": "2026-12-24T21:11:13.851916+00:00"
+        }
+      ]
+    },
     {
       "id": "10086203",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10086203",
