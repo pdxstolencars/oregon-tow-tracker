@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:34:22.065027+00:00",
+  "generated_at": "2026-12-24T22:41:30.402743+00:00",
   "records": [
     {
       "id": "10086462",
@@ -164601,6 +164601,111 @@
         {
           "status": "STORED",
           "observed_at": "2026-12-24T21:56:30.146826+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9881169",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9881169",
+      "tr_number": "2026-10-1833",
+      "license": "8KKE130 - CA",
+      "vin_masked": "*************4747",
+      "vin_last4": "4747",
+      "vehicle": "WHITE 2016 HONDA CIVIC",
+      "towed_at_raw": "10/22/26, 10:03 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "407 SE 15th Ave",
+      "reason_raw": "NPA (35) NO PARKING ANYTIME (16.20.210/PE)",
+      "status": "RELEASED",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "8KKE130",
+      "license_state": "CA",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-10-22T22:03:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-24T22:41:30.402743+00:00",
+      "last_seen_at": "2026-12-24T22:41:30.402743+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-24T22:41:30.402743+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9881011",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9881011",
+      "tr_number": "2026-308288",
+      "license": "311NXZ - OR",
+      "vin_masked": "*************4519",
+      "vin_last4": "4519",
+      "vehicle": "SILVER 2009 NISSAN MURANO",
+      "towed_at_raw": "10/22/26, 9:17 PM",
+      "towed_by": "PPB",
+      "towed_from": "NB I5 FWY AT / SW MULTNOMAH BLVD",
+      "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "311NXZ",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-22T21:17:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-24T22:41:30.402743+00:00",
+      "last_seen_at": "2026-12-24T22:41:30.402743+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-24T22:41:30.402743+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9881007",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9881007",
+      "tr_number": "P3833315",
+      "license": "TB40124 - OR",
+      "vin_masked": "*************9377",
+      "vin_last4": "9377",
+      "vehicle": "SILVER 2006 NISSAN ALTIMA",
+      "towed_at_raw": "10/22/26, 8:15 PM",
+      "towed_by": "PPI",
+      "towed_from": "12475 se Powell blvd",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "8510 n kerby, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "TB40124",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-22T20:15:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-24T22:41:30.402743+00:00",
+      "last_seen_at": "2026-12-24T22:41:30.402743+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-24T22:41:30.402743+00:00"
         }
       ]
     }
