@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:52:14.371175+00:00",
+  "generated_at": "2026-12-24T14:01:27.905894+00:00",
   "records": [
     {
       "id": "10085723",
@@ -162816,6 +162816,251 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-24T13:52:14.371175+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9883490",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9883490",
+      "tr_number": "2026-10-1873",
+      "license": "901RDM - OR",
+      "vin_masked": "*************8413",
+      "vin_last4": "8413",
+      "vehicle": "GRAY 2005 FORD FIVE HUNDRED",
+      "towed_at_raw": "10/23/26, 1:37 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "641 NW 24th Ave",
+      "reason_raw": "RES (50) RESERVED ZONE (16.20.280B/PE)",
+      "status": "RELEASED",
+      "tow_company": "Sergeant's Towing Corporation",
+      "tow_company_address": "480 SE Market St, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "901RDM",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-23T13:37:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-24T14:01:27.905894+00:00",
+      "last_seen_at": "2026-12-24T14:01:27.905894+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-24T14:01:27.905894+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9883488",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9883488",
+      "tr_number": "2026-10-1875",
+      "license": "0F5024 - OR",
+      "vin_masked": "*************4950",
+      "vin_last4": "4950",
+      "vehicle": "BLACK 2024 TOYOTA TUNDRA",
+      "towed_at_raw": "10/23/26, 1:36 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "1029 NW 23rd Ave",
+      "reason_raw": "TA (68) NO STOPPING OR PARKING (16.20.213/PE)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "0F5024",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-10-23T13:36:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-24T14:01:27.905894+00:00",
+      "last_seen_at": "2026-12-24T14:01:27.905894+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-24T14:01:27.905894+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9883535",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9883535",
+      "tr_number": "P3834729",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************6451",
+      "vin_last4": "6451",
+      "vehicle": "BLACK 2005 MERCEDES E500",
+      "towed_at_raw": "10/23/26, 1:32 PM",
+      "towed_by": "PPI",
+      "towed_from": "14948 se stark st",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "8510 N Kerby Ave, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-23T13:32:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-24T14:01:27.905894+00:00",
+      "last_seen_at": "2026-12-24T14:01:27.905894+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-24T14:01:27.905894+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9883398",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9883398",
+      "tr_number": "2026-308776",
+      "license": "865LCS - OR",
+      "vin_masked": "*************8637",
+      "vin_last4": "8637",
+      "vehicle": "GRAY 2017 HYUNDAI SANTA FE",
+      "towed_at_raw": "10/23/26, 12:55 PM",
+      "towed_by": "PPB",
+      "towed_from": "7415 NE MARTIN LUTHER KING JR BLVD",
+      "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "865LCS",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "stolen_recovery",
+      "towed_at": "2026-10-23T12:55:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-24T14:01:27.905894+00:00",
+      "last_seen_at": "2026-12-24T14:01:27.905894+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-24T14:01:27.905894+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9883327",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9883327",
+      "tr_number": "P3834633",
+      "license": "864NWD - OR",
+      "vin_masked": "*************9890",
+      "vin_last4": "9890",
+      "vehicle": "BLACK 2013 BMW X3",
+      "towed_at_raw": "10/23/26, 12:29 PM",
+      "towed_by": "PPI",
+      "towed_from": "1415 SE ANKENY ST",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032811948",
+      "tow_company": "SERGEANTS TOWING INC",
+      "tow_company_address": "1625 NW RALEIGH ST, PORTLAND-, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "864NWD",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-23T12:29:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-24T14:01:27.905894+00:00",
+      "last_seen_at": "2026-12-24T14:01:27.905894+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032811948",
+          "observed_at": "2026-12-24T14:01:27.905894+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9883307",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9883307",
+      "tr_number": "2026-308698",
+      "license": "550REA - OR",
+      "vin_masked": "*************7942",
+      "vin_last4": "7942",
+      "vehicle": "ORANGE 2026 JEEP COMPASS",
+      "towed_at_raw": "10/23/26, 12:23 PM",
+      "towed_by": "PPB",
+      "towed_from": "NB I205 FWY SO / EXIT 23A & NE SANDY BLVD",
+      "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "550REA",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-23T12:23:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-24T14:01:27.905894+00:00",
+      "last_seen_at": "2026-12-24T14:01:27.905894+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-24T14:01:27.905894+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9883397",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9883397",
+      "tr_number": "P3834663",
+      "license": "CTG7295 - WA",
+      "vin_masked": "*************7443",
+      "vin_last4": "7443",
+      "vehicle": "RED 2013 NISSAN ALTIMA",
+      "towed_at_raw": "10/23/26, 12:10 PM",
+      "towed_by": "PPI",
+      "towed_from": "9807 n Taft ave",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "8510 N Kerby Ave, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CTG7295",
+      "license_state": "WA",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-23T12:10:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-24T14:01:27.905894+00:00",
+      "last_seen_at": "2026-12-24T14:01:27.905894+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-24T14:01:27.905894+00:00"
         }
       ]
     }
