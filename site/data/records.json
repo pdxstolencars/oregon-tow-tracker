@@ -1,6 +1,111 @@
 {
-  "generated_at": "2026-12-24T04:17:01.074034+00:00",
+  "generated_at": "2026-12-24T05:07:31.820641+00:00",
   "records": [
+    {
+      "id": "10085007",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10085007",
+      "tr_number": "2026-367535",
+      "license": "CRE9194 - WA",
+      "vin_masked": "*************3865",
+      "vin_last4": "3865",
+      "vehicle": "WHITE 2016 KIA SORENTO",
+      "towed_at_raw": "12/23/26, 8:56 PM",
+      "towed_by": "PPB",
+      "towed_from": "14801–14901 NE Glisan St",
+      "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+      "status": "TOW COMPLETED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CRE9194",
+      "license_state": "WA",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-12-23T20:56:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-24T05:07:31.820641+00:00",
+      "last_seen_at": "2026-12-24T05:07:31.820641+00:00",
+      "status_history": [
+        {
+          "status": "TOW COMPLETED",
+          "observed_at": "2026-12-24T05:07:31.820641+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10084985",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10084985",
+      "tr_number": "2026-367535",
+      "license": "793BXX - OR",
+      "vin_masked": "*************7885",
+      "vin_last4": "7885",
+      "vehicle": "BLUE 2005 HONDA ODYSSEY",
+      "towed_at_raw": "12/23/26, 8:41 PM",
+      "towed_by": "PPB",
+      "towed_from": "14748 NE Glisan St",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "STORED",
+      "tow_company": "SPEED14333 NE Whitaker Way",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "793BXX",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-12-23T20:41:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-24T05:07:31.820641+00:00",
+      "last_seen_at": "2026-12-24T05:07:31.820641+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-24T05:07:31.820641+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10084984",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10084984",
+      "tr_number": "2026-50503",
+      "license": "964GFF - OR",
+      "vin_masked": "*************1149",
+      "vin_last4": "1149",
+      "vehicle": "SILVER 1999 HONDA ACCORD",
+      "towed_at_raw": "12/23/26, 8:41 PM",
+      "towed_by": "PBOT-ABAN",
+      "towed_from": "SE Alder Ct",
+      "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+      "status": "STORED",
+      "tow_company": "SPEED14333 NE Whitaker Way",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "964GFF",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "abandoned",
+      "towed_at": "2026-12-23T20:41:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-24T05:07:31.820641+00:00",
+      "last_seen_at": "2026-12-24T05:07:31.820641+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-24T05:07:31.820641+00:00"
+        }
+      ]
+    },
     {
       "id": "10084921",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10084921",
