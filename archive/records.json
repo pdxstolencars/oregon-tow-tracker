@@ -164531,5 +164531,75 @@
         "observed_at": "2026-12-24T21:56:30.146826+00:00"
       }
     ]
+  },
+  "10086462": {
+    "id": "10086462",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10086462",
+    "tr_number": "2026-368067",
+    "license": "CB44053 - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "BLACK VOLKSWAGEN",
+    "towed_at_raw": "12/24/26, 2:32 PM",
+    "towed_by": "PPB",
+    "towed_from": "SE 96TH AVE / SE MARKET ST",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "TOW COMPLETED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CB44053",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-24T14:32:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-24T22:34:22.065027+00:00",
+    "last_seen_at": "2026-12-24T22:34:22.065027+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-24T22:34:22.065027+00:00"
+      }
+    ]
+  },
+  "10086425": {
+    "id": "10086425",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10086425",
+    "tr_number": "2026-368067",
+    "license": "E300201 - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "BLACK OTHER-NOT FOUND",
+    "towed_at_raw": "12/24/26, 2:04 PM",
+    "towed_by": "PPB",
+    "towed_from": "SE 96TH AVE / SE MARKET ST",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "TOW COMPLETED",
+    "tow_company": "Northwestern Towing & Recovery",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "E300201",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-24T14:04:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-24T22:34:22.065027+00:00",
+    "last_seen_at": "2026-12-24T22:34:22.065027+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-24T22:34:22.065027+00:00"
+      }
+    ]
   }
 }
