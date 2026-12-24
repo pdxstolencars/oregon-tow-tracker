@@ -163796,5 +163796,75 @@
         "observed_at": "2026-12-24T18:25:20.692166+00:00"
       }
     ]
+  },
+  "9882462": {
+    "id": "9882462",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9882462",
+    "tr_number": "2026-44978",
+    "license": "CK58651 - OR",
+    "vin_masked": "*************6156",
+    "vin_last4": "6156",
+    "vehicle": "GREEN 1998 MAZDA 626",
+    "towed_at_raw": "10/23/26, 7:31 AM",
+    "towed_by": "PBOT-ABAN",
+    "towed_from": "3428 SW Huber St",
+    "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+    "status": "SOLD",
+    "tow_company": "Sergeant's Towing Corporation",
+    "tow_company_address": "480 SE Market St, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CK58651",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "abandoned",
+    "towed_at": "2026-10-23T07:31:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-24T19:05:09.797115+00:00",
+    "last_seen_at": "2026-12-24T19:05:09.797115+00:00",
+    "status_history": [
+      {
+        "status": "SOLD",
+        "observed_at": "2026-12-24T19:05:09.797115+00:00"
+      }
+    ]
+  },
+  "9882431": {
+    "id": "9882431",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9882431",
+    "tr_number": "2026-308583",
+    "license": "A2156225 - OR",
+    "vin_masked": "*************9528",
+    "vin_last4": "9528",
+    "vehicle": "OTHER 2005 CHRYSLER TOWN-COUNT",
+    "towed_at_raw": "10/23/26, 7:20 AM",
+    "towed_by": "PPB",
+    "towed_from": "2741 SE 141ST AVE",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "STORED",
+    "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "A2156225",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-10-23T07:20:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-24T19:05:09.797115+00:00",
+    "last_seen_at": "2026-12-24T19:05:09.797115+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-24T19:05:09.797115+00:00"
+      }
+    ]
   }
 }
