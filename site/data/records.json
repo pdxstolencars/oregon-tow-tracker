@@ -1,6 +1,41 @@
 {
-  "generated_at": "2026-12-24T00:05:06.903685+00:00",
+  "generated_at": "2026-12-24T00:23:24.781448+00:00",
   "records": [
+    {
+      "id": "10084402",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10084402",
+      "tr_number": "2026-367250",
+      "license": "402JMD - OR",
+      "vin_masked": "*************3305",
+      "vin_last4": "3305",
+      "vehicle": "GREEN 1996 SUBARU IMPREZA",
+      "towed_at_raw": "12/23/26, 4:15 PM",
+      "towed_by": "PPB",
+      "towed_from": "25 N BRYANT ST",
+      "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+      "status": "TOW COMPLETED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "402JMD",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "stolen_recovery",
+      "towed_at": "2026-12-23T16:15:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-24T00:23:24.781448+00:00",
+      "last_seen_at": "2026-12-24T00:23:24.781448+00:00",
+      "status_history": [
+        {
+          "status": "TOW COMPLETED",
+          "observed_at": "2026-12-24T00:23:24.781448+00:00"
+        }
+      ]
+    },
     {
       "id": "10084178",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10084178",
