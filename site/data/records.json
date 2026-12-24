@@ -1,6 +1,76 @@
 {
-  "generated_at": "2026-12-24T18:00:40.976884+00:00",
+  "generated_at": "2026-12-24T18:25:20.692166+00:00",
   "records": [
+    {
+      "id": "10086092",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10086092",
+      "tr_number": "P3933779",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************2324",
+      "vin_last4": "2324",
+      "vehicle": "RED 1998 SUBARU LEGACY",
+      "towed_at_raw": "12/24/26, 10:13 AM",
+      "towed_by": "PPI",
+      "towed_from": "14333 NE WHITAKER WAY",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15038193783",
+      "tow_company": "TRI COUNTY TOWING",
+      "tow_company_address": "14330 ne whitaker way, Portland, OR",
+      "tow_company_phone": "+15038193783",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-12-24T10:13:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-24T18:25:20.692166+00:00",
+      "last_seen_at": "2026-12-24T18:25:20.692166+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15038193783",
+          "observed_at": "2026-12-24T18:25:20.692166+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10086075",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10086075",
+      "tr_number": "2026-367858",
+      "license": "753LCF - OR",
+      "vin_masked": "*************3758",
+      "vin_last4": "3758",
+      "vehicle": "WHITE 2000 FORD OTHER",
+      "towed_at_raw": "12/24/26, 10:01 AM",
+      "towed_by": "PPB",
+      "towed_from": "SE Pardee St",
+      "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+      "status": "STORED",
+      "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "753LCF",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "stolen_recovery",
+      "towed_at": "2026-12-24T10:01:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-24T18:25:20.692166+00:00",
+      "last_seen_at": "2026-12-24T18:25:20.692166+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-24T18:25:20.692166+00:00"
+        }
+      ]
+    },
     {
       "id": "10086014",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10086014",
