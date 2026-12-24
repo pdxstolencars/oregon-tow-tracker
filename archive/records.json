@@ -164006,5 +164006,75 @@
         "observed_at": "2026-12-24T19:35:57.750289+00:00"
       }
     ]
+  },
+  "10086203": {
+    "id": "10086203",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10086203",
+    "tr_number": "2026-367954",
+    "license": "NOPLT1 - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "SILVER CHEVROLET",
+    "towed_at_raw": "12/24/26, 11:28 AM",
+    "towed_by": "PPB",
+    "towed_from": "NE 82ND AVE / NE MULTNOMAH ST",
+    "reason_raw": "OTHER (PPB) OTHER (PPB)",
+    "status": "TOW COMPLETED",
+    "tow_company": "Speed's Towing",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NOPLT1",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-24T11:28:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-24T19:37:45.322617+00:00",
+    "last_seen_at": "2026-12-24T19:37:45.322617+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-24T19:37:45.322617+00:00"
+      }
+    ]
+  },
+  "10086202": {
+    "id": "10086202",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10086202",
+    "tr_number": "2026-367938",
+    "license": "970PGR - OR",
+    "vin_masked": "*************5540",
+    "vin_last4": "5540",
+    "vehicle": "GOLD 2001 HONDA CRV",
+    "towed_at_raw": "12/24/26, 11:27 AM",
+    "towed_by": "PPB",
+    "towed_from": "5802 NE Prescott St",
+    "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+    "status": "TOW COMPLETED",
+    "tow_company": "Newhouse & Hutchins Towing and Recovery",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "970PGR",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "stolen_recovery",
+    "towed_at": "2026-12-24T11:27:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-24T19:37:45.322617+00:00",
+    "last_seen_at": "2026-12-24T19:37:45.322617+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-24T19:37:45.322617+00:00"
+      }
+    ]
   }
 }
