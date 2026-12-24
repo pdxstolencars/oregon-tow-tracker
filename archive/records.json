@@ -160366,5 +160366,180 @@
         "observed_at": "2026-12-24T01:24:32.062757+00:00"
       }
     ]
+  },
+  "9885384": {
+    "id": "9885384",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9885384",
+    "tr_number": "2026-309337",
+    "license": "678MQK - OR",
+    "vin_masked": "*************0002",
+    "vin_last4": "0002",
+    "vehicle": "GREEN 2021 TOYOTA TACOMA",
+    "towed_at_raw": "10/23/26, 11:54 PM",
+    "towed_by": "PPB",
+    "towed_from": "SE BYBEE BLVD / SE 17TH AVE",
+    "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+    "status": "RELEASED",
+    "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "678MQK",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-23T23:54:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-24T01:46:43.622065+00:00",
+    "last_seen_at": "2026-12-24T01:46:43.622065+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-24T01:46:43.622065+00:00"
+      }
+    ]
+  },
+  "9885269": {
+    "id": "9885269",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9885269",
+    "tr_number": "P3835540",
+    "license": "OZ01990 - OR",
+    "vin_masked": "*************5372",
+    "vin_last4": "5372",
+    "vehicle": "BLACK 2016 RAM 1500",
+    "towed_at_raw": "10/23/26, 11:15 PM",
+    "towed_by": "PPI",
+    "towed_from": "6141 Sw Canyon Crt",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15034548300",
+    "tow_company": "EXECUTIVE TOWING",
+    "tow_company_address": "14330 Ne Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15034548300",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "OZ01990",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-10-23T23:15:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-24T01:46:43.622065+00:00",
+    "last_seen_at": "2026-12-24T01:46:43.622065+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15034548300",
+        "observed_at": "2026-12-24T01:46:43.622065+00:00"
+      }
+    ]
+  },
+  "9885201": {
+    "id": "9885201",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9885201",
+    "tr_number": "2026-309274",
+    "license": "882QZC - OR",
+    "vin_masked": "*************0229",
+    "vin_last4": "0229",
+    "vehicle": "BLACK 2014 TOYOTA COROLLA",
+    "towed_at_raw": "10/23/26, 11:02 PM",
+    "towed_by": "PPB",
+    "towed_from": "14639 SE MAIN ST",
+    "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+    "status": "RELEASED",
+    "tow_company": "Newhouse & Hutchins Towing and Recovery",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "882QZC",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "stolen_recovery",
+    "towed_at": "2026-10-23T23:02:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-24T01:46:43.622065+00:00",
+    "last_seen_at": "2026-12-24T01:46:43.622065+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-24T01:46:43.622065+00:00"
+      }
+    ]
+  },
+  "9885191": {
+    "id": "9885191",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9885191",
+    "tr_number": "2026-309296",
+    "license": "TB39531 - OR",
+    "vin_masked": "*************9930",
+    "vin_last4": "9930",
+    "vehicle": "WHITE 2009 NISSAN ALTIMA",
+    "towed_at_raw": "10/23/26, 10:59 PM",
+    "towed_by": "PPB",
+    "towed_from": "NB I205 BRG AT / SOUTHEND",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "SOLD",
+    "tow_company": "Northwestern Towing & Recovery",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "TB39531",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-23T22:59:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-24T01:46:43.622065+00:00",
+    "last_seen_at": "2026-12-24T01:46:43.622065+00:00",
+    "status_history": [
+      {
+        "status": "SOLD",
+        "observed_at": "2026-12-24T01:46:43.622065+00:00"
+      }
+    ]
+  },
+  "9885144": {
+    "id": "9885144",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9885144",
+    "tr_number": "2026-10-1934",
+    "license": "YUMMY - OR",
+    "vin_masked": "*************0909",
+    "vin_last4": "0909",
+    "vehicle": "WHITE 2020 TOYOTA COROLLA",
+    "towed_at_raw": "10/23/26, 10:49 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "SE 14th Ave",
+    "reason_raw": "NPA (35) NO PARKING ANYTIME (16.20.210/PE)",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "YUMMY",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "parking",
+    "towed_at": "2026-10-23T22:49:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-24T01:46:43.622065+00:00",
+    "last_seen_at": "2026-12-24T01:46:43.622065+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-24T01:46:43.622065+00:00"
+      }
+    ]
   }
 }
