@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:11:01.461985+00:00",
+  "generated_at": "2026-12-25T21:13:28.321732+00:00",
   "records": [
     {
       "id": "10087307",
@@ -168665,6 +168665,41 @@
       ]
     },
     {
+      "id": "9876715",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9876715",
+      "tr_number": "2026-10-1715",
+      "license": "959PVC - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "WHITE TOYOTA COROLLA",
+      "towed_at_raw": "10/21/26, 6:15 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "5650 E Burnside St",
+      "reason_raw": "PRO (48) PROHIBITED TIME ZONE (16.20.205C/PE)",
+      "status": "TOW CANCELLED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "959PVC",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-21T18:15:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-25T21:13:28.321732+00:00",
+      "last_seen_at": "2026-12-25T21:13:28.321732+00:00",
+      "status_history": [
+        {
+          "status": "TOW CANCELLED",
+          "observed_at": "2026-12-25T21:13:28.321732+00:00"
+        }
+      ]
+    },
+    {
       "id": "9876859",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9876859",
       "tr_number": "P3831107",
@@ -168696,6 +168731,76 @@
         {
           "status": "Please call +15034548300",
           "observed_at": "2026-12-25T17:11:01.461985+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9876673",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9876673",
+      "tr_number": "2026-307048",
+      "license": "83773J3 - CA",
+      "vin_masked": "*************7930",
+      "vin_last4": "7930",
+      "vehicle": "GRAY 2006 CHEVROLET SILVERADO",
+      "towed_at_raw": "10/21/26, 5:57 PM",
+      "towed_by": "PPB",
+      "towed_from": "SE DUKE ST / SE 82ND AVE",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "SOLD",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "83773J3",
+      "license_state": "CA",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-10-21T17:57:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-25T21:13:28.321732+00:00",
+      "last_seen_at": "2026-12-25T21:13:28.321732+00:00",
+      "status_history": [
+        {
+          "status": "SOLD",
+          "observed_at": "2026-12-25T21:13:28.321732+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9876540",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9876540",
+      "tr_number": "2026-46281",
+      "license": "4NK7591 - CA",
+      "vin_masked": "*************4524",
+      "vin_last4": "4524",
+      "vehicle": "WHITE 2006 OTHER-NOT FOUND OTHER",
+      "towed_at_raw": "10/21/26, 4:58 PM",
+      "towed_by": "PBOT-ABAN",
+      "towed_from": "2900 NE Argyle St",
+      "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "4NK7591",
+      "license_state": "CA",
+      "agency": "PBOT",
+      "reason_category": "abandoned",
+      "towed_at": "2026-10-21T16:58:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-25T21:13:28.321732+00:00",
+      "last_seen_at": "2026-12-25T21:13:28.321732+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-25T21:13:28.321732+00:00"
         }
       ]
     }
