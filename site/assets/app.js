@@ -174,6 +174,19 @@
       <div class="record-data"><div><strong>Reason listed</strong>${html(r.reason_raw || 'Not provided')}</div><div><strong>Towed from</strong>${html(r.towed_from || 'Not provided')}</div><div><strong>Tow company / yard</strong>${html(r.tow_company || 'Not provided')}</div></div></article>`;
   }
   function render() {
+    // One existing team authorization gates all four views, not just the maps.
+    $('trackerPrivate').hidden=!state.mapReady;
+    $('mapLogin').hidden=state.mapReady;
+    $('mapSession').hidden=!state.mapReady;
+    $('mapPrivate').hidden=!state.mapReady;
+    $('updated').hidden=!state.mapReady;
+    if(!state.mapReady){
+      $('records').innerHTML='';
+      $('resultDescription').textContent='';
+      for(const id of ['countAll','countStolen','countMatches','stolenBreakdown']) $(id).textContent='—';
+      $('more').hidden=true;
+      return;
+    }
     const records = activeRecords();
     $('countAll').textContent = state.records.length.toLocaleString();
     const confirmed = state.records.filter(r=>r.reason_category==='stolen_recovery').length;
@@ -193,8 +206,6 @@
     $('mapMonthLegend').hidden = state.tab !== 'stolenMap'||$('mapMode').value==='density';
     if (!isMapTab()) { state.mapGeneration++; if(state.mapCleanup){state.mapCleanup();state.mapCleanup=null;} }
     if (isMapTab()) {
-      $('mapLogin').hidden=state.mapReady; $('mapSession').hidden=!state.mapReady; $('mapPrivate').hidden=!state.mapReady;
-      if(!state.mapReady){ $('countMatches').textContent='—'; return; }
       const stolenOnly = state.tab === 'stolenMap';
       $('mapTitle').textContent = stolenOnly ? 'Team-only stolen vehicle recovery map' : 'Tow pickup locations';
       $('mapDescription').textContent = (stolenOnly ? 'Includes AutoReturn, team recoveries and reviewed stolen-car database matches. Possible stolen records are unconfirmed. · ' : '') + 'Pins indicate reported recovery / pickup locations, NOT where vehicles were originally stolen. Locations may be approximate.';
@@ -211,6 +222,7 @@
     return `<p class="fine">Fee details listed at time of collection (may change): ${fees.map(f => `${html(f.label)}: ${html(f.amount)}`).join(' · ')}</p>`;
   }
   function showHistory(id) {
+    if(!state.mapReady)return;
     const r = (state.mapReady&&isMapTab()?mapArchive().concat(state.manual):state.records).find(x=>String(x.id)===String(id));
     if (!r) return;
     if(isManual(r)){
@@ -629,6 +641,8 @@
       if(epoch!==state.authEpoch)return;
       if(!user){lockMap('Sign in with your authorized PDXSC recovery-map account.');return;}
       if(state.mapReady&&!force&&state.mapUser===user.id){
+        // Revalidate team authorization on every view; refresh map data only on map views.
+        if(!isMapTab())return;
         const bridge=await recovery.readSourceBridge(db).catch(e=>({sync:null,alerts:[],error:e.message}));
         if(epoch!==state.authEpoch)return;
         // A failed refresh must not erase a previously received bridge snapshot.
@@ -651,10 +665,10 @@
       if(!bridge.error||state.mapUser!==user.id)state.bridge=bridge;
       $('bridgeMapStatus').textContent=recovery.bridgeSummary(state.bridge);
       state.overrides=overrides;state.mapReady=true;state.mapUser=user.id;
-      $('mapIdentity').textContent='Team map · '+(user.email||'authorized user');
+      $('mapIdentity').textContent='PDXSC team · '+(user.email||'authorized user');
       $('manualMapStatus').textContent=state.manual.length+' team-published manual report(s) · '+state.overrides.length+' saved tow correction(s) / review(s).';
       populateMapYears();render();
-    }catch(e){if(epoch===state.authEpoch)lockMap('Map access unavailable: '+e.message);}
+    }catch(e){if(epoch===state.authEpoch)lockMap('Team access unavailable: '+e.message);}
   }
   async function signInMap(e){
     e.preventDefault();$('mapSignIn').disabled=true;
@@ -693,10 +707,11 @@
     populateMapYears();monthLegend();updateMapHelp();render();
     // Remove V3's mixed public/private browser geocode cache on upgrade.
     try{localStorage.removeItem('pdx-stolen-recovery-geocodes-v1');}catch(_){}
-    loadGeoCache(); // Purge expired coordinates even when the user only visits the public search.
+    loadGeoCache(); // Purge expired coordinates even when the user only visits the record list.
     window.setInterval?.(loadGeoCache,60*60*1000);
-    window.addEventListener('focus',()=>{if(isMapTab())void ensureMapAccess();});
-    window.setInterval?.(()=>{if(isMapTab()&&state.mapReady)void ensureMapAccess();},60000);
+    window.addEventListener('focus',()=>{if(state.mapReady)void ensureMapAccess();});
+    window.setInterval?.(()=>{if(state.mapReady)void ensureMapAccess();},60000);
+    void ensureMapAccess();
   }
   initialize();
 })();
