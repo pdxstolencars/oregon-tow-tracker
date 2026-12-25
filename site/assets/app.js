@@ -2,7 +2,7 @@
 (() => {
   'use strict';
   const $ = id => document.getElementById(id);
-  const state = { records:[], demo:false, tab:'all', limit:30, map:null, mapsRequested:false, mapGeneration:0, manual:[], overrides:[], manualDB:null, manualLoading:false, mapCleanup:null, mapReady:false, authEpoch:0, mapUser:null, mapPeriodDefault:true, bridge:{sync:null,alerts:[],error:''} };
+  const state = { records:[], demo:false, tab:'all', limit:30, map:null, mapsRequested:false, mapGeneration:0, manual:[], overrides:[], manualDB:null, manualLoading:false, mapCleanup:null, mapReady:false, authEpoch:0, mapUser:null, mapPeriodDefault:true, mapVehicleQuery:'', bridge:{sync:null,alerts:[],error:''} };
   const recovery = window.PDXRecovery;
   const isManual = r => r.source === 'manual';
   const sourceLabel = r => isManual(r) ? (recovery.TYPES[r.recovery_type] || 'Manual recovery') : r.linked_manual_type ? 'AutoReturn + '+(recovery.TYPES[r.linked_manual_type]||'manual recovery') : r.reviewed_source ? 'AutoReturn + PDXSC review' : 'AutoReturn';
@@ -121,6 +121,15 @@
       return !(r.vin_last4 && x.vin_last4 && norm(r.vin_last4) !== norm(x.vin_last4));
     }).sort((a,b)=>+parsedDate(b)-+parsedDate(a));
   }
+  // Match the source vehicle description without inferring a make or model.
+  // Normalization makes CRV, CR-V and CR V equivalent.
+  function matchesMapVehicle(r) {
+    return !state.mapVehicleQuery || norm(r.vehicle).includes(state.mapVehicleQuery);
+  }
+  function resetMapVehicleFilter() {
+    state.mapVehicleQuery='';
+    const input=$('mapVehicleInput');if(input)input.value='';
+  }
   function activeRecords() {
     const search = $('q').value.trim(), q = norm(search);
     const from = $('from').value, to = $('to').value;
@@ -131,7 +140,7 @@
       if (reason === 'evidence_hold' && !isEvidenceTow(r)) return false;
       if (reason !== 'all' && reason !== 'stolen_related' && reason !== 'evidence_hold' && r.reason_category !== reason) return false;
       if ($('agency').value !== 'all' && r.agency !== $('agency').value) return false;
-      if (isMapTab()&&!matchesMapPeriod(r)) return false;
+      if (isMapTab()&&(!matchesMapPeriod(r)||!matchesMapVehicle(r))) return false;
       if (state.tab === 'stolenMap' && $('mapStatus').value !== 'all' && r.reason_category !== $('mapStatus').value) return false;
       if (from||to) {
         const date = r.recovery_date || recovery.datePT(r.towed_at||r.towed_at_raw);
@@ -534,7 +543,7 @@
   }
   function exportStolenCsv() {
     if(!state.mapReady||!isMapTab())return;
-    const rows = (state.tab==='stolenMap'?activeRecords():allRecoveryRecords().filter(matchesMapPeriod)).filter(r=>r.towed_from||validOregonPoint(r));
+    const rows = (state.tab==='stolenMap'?activeRecords():allRecoveryRecords().filter(r=>matchesMapPeriod(r)&&matchesMapVehicle(r))).filter(r=>r.towed_from||validOregonPoint(r));
     if (!rows.length) {
       $('csvStatus').textContent = 'No recovered or possible stolen records with pickup locations are available to export.';
       return;
@@ -558,6 +567,8 @@
     let searchTimer;
     $('q').addEventListener('input',()=>{state.limit=30;window.clearTimeout(searchTimer);searchTimer=window.setTimeout(render,250);});
     ['reason','agency','from','to','sort','mapMonth','mapYear','mapStatus','mapSource','mapMode'].forEach(id=>$(id).addEventListener('change',()=>{if(id==='mapMonth'||id==='mapYear')state.mapPeriodDefault=false;state.limit=30;updateMapHelp();render();}));
+    $('mapVehicleForm')?.addEventListener('submit',e=>{e.preventDefault();if(!state.mapReady||!isMapTab())return;const next=norm($('mapVehicleInput').value);if(next!==state.mapVehicleQuery){state.mapVehicleQuery=next;render();}});
+    $('mapVehicleClear')?.addEventListener('click',()=>{if(!state.mapReady||!isMapTab())return;const changed=!!state.mapVehicleQuery;resetMapVehicleFilter();if(changed)render();});
     $('mapCurrentMonth').addEventListener('click',()=>{setCurrentMapPeriod();render();});
     $('mapAllTime').addEventListener('click',()=>{state.mapPeriodDefault=false;$('mapMonth').value='all';$('mapYear').value='all';render();});
     $('refreshManual').addEventListener('click',async()=>{
@@ -575,7 +586,7 @@
     });
     $('mapLoginForm').addEventListener('submit',signInMap);
     $('mapSignOut').addEventListener('click',signOutMap);
-    $('clear').addEventListener('click',()=>{['q','from','to'].forEach(id=>$(id).value='');['reason','agency','sort','mapStatus','mapSource','mapMode'].forEach(id=>$(id).selectedIndex=0);setCurrentMapPeriod();state.limit=30;updateMapHelp();render();});
+    $('clear').addEventListener('click',()=>{resetMapVehicleFilter();['q','from','to'].forEach(id=>$(id).value='');['reason','agency','sort','mapStatus','mapSource','mapMode'].forEach(id=>$(id).selectedIndex=0);setCurrentMapPeriod();state.limit=30;updateMapHelp();render();});
     $('more').addEventListener('click',()=>{state.limit+=30;render();});
     $('exportStolenCsv').addEventListener('click',exportStolenCsv);
     document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>{state.tab=b.dataset.tab;state.limit=30;if(isMapTab()&&state.mapPeriodDefault)setCurrentMapPeriod();render();if(isMapTab())void ensureMapAccess();}));
