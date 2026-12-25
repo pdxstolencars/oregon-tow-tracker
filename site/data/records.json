@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T15:29:26.586011+00:00",
+  "generated_at": "2026-12-25T17:03:01.283612+00:00",
   "records": [
     {
       "id": "10087307",
@@ -168346,6 +168346,111 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-25T15:29:26.586011+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9877118",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9877118",
+      "tr_number": "2026-10-1726",
+      "license": "SM11573 - OR",
+      "vin_masked": "*************7864",
+      "vin_last4": "7864",
+      "vehicle": "BLUE 2014 SUBARU OUTBACK",
+      "towed_at_raw": "10/21/26, 8:37 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "1974 NW Lovejoy St",
+      "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "SM11573",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-21T20:37:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-25T17:03:01.283612+00:00",
+      "last_seen_at": "2026-12-25T17:03:01.283612+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-25T17:03:01.283612+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9877097",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9877097",
+      "tr_number": "2026-307197",
+      "license": "395PSL - OR",
+      "vin_masked": "*************6064",
+      "vin_last4": "6064",
+      "vehicle": "WHITE 1998 MERCURY VILLAGER",
+      "towed_at_raw": "10/21/26, 8:30 PM",
+      "towed_by": "PPB",
+      "towed_from": "N LOMBARD ST / N GLOUCESTER AVE",
+      "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Speed's Towing",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "395PSL",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-21T20:30:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-25T17:03:01.283612+00:00",
+      "last_seen_at": "2026-12-25T17:03:01.283612+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-25T17:03:01.283612+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9877059",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9877059",
+      "tr_number": "P3831219",
+      "license": "474MUL - OR",
+      "vin_masked": "*************7502",
+      "vin_last4": "7502",
+      "vehicle": "GOLD 2008 TOYOTA SIENNA",
+      "towed_at_raw": "10/21/26, 7:30 PM",
+      "towed_by": "PPI",
+      "towed_from": "3945 SE POWELL BLVD",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032811948",
+      "tow_company": "SERGEANTS TOWING INC",
+      "tow_company_address": "1625 NW RALEIGH ST, PORTLAND-, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "474MUL",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-21T19:30:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-25T17:03:01.283612+00:00",
+      "last_seen_at": "2026-12-25T17:03:01.283612+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032811948",
+          "observed_at": "2026-12-25T17:03:01.283612+00:00"
         }
       ]
     }
