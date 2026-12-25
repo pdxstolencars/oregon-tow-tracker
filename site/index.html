@@ -80,7 +80,7 @@
     #mapSignIn:disabled { opacity:.6;cursor:wait; }
     #mapSignIn:focus-visible { outline:2px solid #87c5ff;outline-offset:2px; }
     #mapSession { display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap; }
-    #mapLogin[hidden],#mapSession[hidden],#mapPrivate[hidden]{display:none!important}
+    #trackerPrivate[hidden],#mapLogin[hidden],#mapSession[hidden],#mapPrivate[hidden]{display:none!important}
     .pin-edit{margin-left:10px;font-size:12px;font-weight:650}
   </style>
 </head>
@@ -98,11 +98,18 @@
   </header>
   <main class="container">
     <div class="hero">
-      <div class="hero-tag">PUBLIC RECORDS · OREGON</div>
+      <div class="hero-tag">TEAM ACCESS · OREGON</div>
       <h1>Where was it towed?</h1>
       <p>Search tow records, review vehicle history, and explore pickup locations. Oregon records only.</p>
       <p class="project-attribution">Brought to you by <a href="https://pdxstolencars.org/" target="_blank" rel="noopener noreferrer">PDX Stolen Cars ↗</a></p>
     </div>
+    <section id="mapLogin" hidden aria-label="PDXSC team sign-in">
+      <h3>PDXSC team access only</h3><p>All tow records, stolen-related records, maps and recovery reviews require an authorized PDXSC team sign-in.</p>
+      <form id="mapLoginForm"><label>Email<input id="mapEmail" placeholder="Email address" type="email" autocomplete="username" required></label><label>Password<input id="mapPassword" placeholder="Password" type="password" autocomplete="current-password" required></label><button id="mapSignIn" type="submit">Sign in</button></form>
+      <p id="mapAuthStatus" role="status" aria-live="polite">Checking access…</p>
+    </section>
+    <div id="mapSession" hidden><span id="mapIdentity">PDXSC team</span><div class="map-controls"><a href="recovery-admin.html">Manage locations &amp; recovery reviews ↗</a><button id="mapSignOut" type="button" class="secondary">Sign out</button></div></div>
+    <div id="trackerPrivate" hidden>
     <div id="notice" class="notice" role="status">Loading available tow records…</div>
     <section class="search-panel" aria-label="Vehicle search and filters">
       <div class="search-row"><label for="q" class="visually-hidden">Search by license plate, VIN suffix, vehicle, pickup address, street name, or street number</label><div class="search-field"><span>⌕</span><input id="q" autocomplete="off" placeholder="Search plate, VIN last 4, vehicle, pickup street or address…" /></div><button id="clear" class="secondary">Clear</button></div>
@@ -118,16 +125,10 @@
       <div><span id="countStolen">0</span><small>Stolen-related records</small><small id="stolenBreakdown">0 recovered · 0 possible</small></div>
       <div><span id="countMatches">0</span><small>Matching your filters</small></div>
     </section>
-    <nav class="tabs" aria-label="Views"><button data-tab="all" class="active">All Oregon tows</button><button data-tab="stolen">Stolen / possible stolen</button><button data-tab="map">🔒 All tow map</button><button data-tab="stolenMap">🔒 Stolen-related map</button></nav>
+    <nav class="tabs" aria-label="Views"><button data-tab="all" class="active">🔒 All Oregon tows</button><button data-tab="stolen">🔒 Stolen / possible stolen</button><button data-tab="map">🔒 All tow map</button><button data-tab="stolenMap">🔒 Stolen-related map</button></nav>
     <div id="resultsView"><div class="result-heading"><h2 id="resultTitle">Recent tow records</h2><span id="resultDescription"></span></div><div id="records" class="records"></div><div class="pager"><button id="more" class="secondary" hidden>Load more records</button></div></div>
     <div id="mapView" hidden>
       <div class="result-heading"><h2 id="mapTitle">Tow pickup locations</h2><span id="mapDescription">Maps show the reported “Towed From” location—not the storage lot or original theft location.</span></div>
-      <section id="mapLogin" hidden aria-label="Team map sign-in">
-        <h3>PDXSC team access only</h3><p>Both map views, manual recoveries, corrected locations and match reviews require an authorized team sign-in. Public tow search remains available.</p>
-        <form id="mapLoginForm"><label>Email<input id="mapEmail" placeholder="Email address" type="email" autocomplete="username" required></label><label>Password<input id="mapPassword" placeholder="Password" type="password" autocomplete="current-password" required></label><button id="mapSignIn" type="submit">Sign in</button></form>
-        <p id="mapAuthStatus" role="status" aria-live="polite">Checking access…</p>
-      </section>
-      <div id="mapSession" hidden><span id="mapIdentity">Team map</span><div class="map-controls"><a href="recovery-admin.html">Manage locations &amp; recovery reviews ↗</a><button id="mapSignOut" type="button" class="secondary">Sign out</button></div></div>
       <div id="mapPrivate" hidden>
       <div id="mapFilterPanel" hidden>
         <div class="map-filter-controls">
@@ -165,6 +166,7 @@
       <p id="csvStatus" class="fine" role="status" aria-live="polite"></p>
       </div>
     </div>
+    </div><!-- trackerPrivate -->
     <footer>
       <div class="project-footer-credit">An independent project of <a href="https://pdxstolencars.org/" target="_blank" rel="noopener noreferrer">PDX Stolen Cars</a> · <a href="https://pdxstolencars.org/" target="_blank" rel="noopener noreferrer">pdxstolencars.org ↗</a></div>
       <p class="project-footer-note">Not affiliated with AutoReturn, police, or towing agencies. “Possible stolen” indicates suspected theft only, not a confirmed recovery. A tow record is not proof of theft, ownership, or criminal conduct. Not every recovered vehicle appears in AutoReturn. Manual recoveries are reported by the PDXSC team; counts reflect reported events, not total thefts or crime rates. <span id="updated"></span></p>
@@ -175,6 +177,6 @@
 <script src="config.js?v=20261213-2"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script defer src="assets/recoveries.js?v=5-sync"></script>
-<script defer src="assets/app.js?v=recovery-map-v5-vehicle-filter-20261225"></script>
+<script defer src="assets/app.js?v=recovery-map-v5-team-ui-20261225"></script>
 </body>
 </html>
