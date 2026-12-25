@@ -167681,5 +167681,145 @@
         "observed_at": "2026-12-25T14:39:14.379272+00:00"
       }
     ]
+  },
+  "9878279": {
+    "id": "9878279",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9878279",
+    "tr_number": "2026-307474",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************3793",
+    "vin_last4": "3793",
+    "vehicle": "OTHER 1992 HONDA ACCORD",
+    "towed_at_raw": "10/22/26, 3:03 AM",
+    "towed_by": "PPB",
+    "towed_from": "6601 NE 78TH CT",
+    "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+    "status": "SOLD",
+    "tow_company": "Northwestern Towing & Recovery",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PPB",
+    "reason_category": "stolen_recovery",
+    "towed_at": "2026-10-22T03:03:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-25T14:44:21.336389+00:00",
+    "last_seen_at": "2026-12-25T14:44:21.336389+00:00",
+    "status_history": [
+      {
+        "status": "SOLD",
+        "observed_at": "2026-12-25T14:44:21.336389+00:00"
+      }
+    ]
+  },
+  "9878231": {
+    "id": "9878231",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9878231",
+    "tr_number": "P3832053",
+    "license": "968MUG - OR",
+    "vin_masked": "*************2347",
+    "vin_last4": "2347",
+    "vehicle": "BLUE 2019 CHEVROLET EQUINOX",
+    "towed_at_raw": "10/22/26, 2:41 AM",
+    "towed_by": "PPI",
+    "towed_from": "230 SW Ash St",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15032811948",
+    "tow_company": "SERGEANTS TOWING INC",
+    "tow_company_address": "1625 NW RALEIGH ST, PORTLAND-, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "968MUG",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-10-22T02:41:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-25T14:44:21.336389+00:00",
+    "last_seen_at": "2026-12-25T14:44:21.336389+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15032811948",
+        "observed_at": "2026-12-25T14:44:21.336389+00:00"
+      }
+    ]
+  },
+  "9878158": {
+    "id": "9878158",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9878158",
+    "tr_number": "2026-307468",
+    "license": "528MZJ - OR",
+    "vin_masked": "*************2923",
+    "vin_last4": "2923",
+    "vehicle": "WHITE 2012 TOYOTA CAMRY",
+    "towed_at_raw": "10/22/26, 2:14 AM",
+    "towed_by": "PPB",
+    "towed_from": "NW 6TH AVE / W BURNSIDE ST",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "528MZJ",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-10-22T02:14:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-25T14:44:21.336389+00:00",
+    "last_seen_at": "2026-12-25T14:44:21.336389+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-25T14:44:21.336389+00:00"
+      }
+    ]
+  },
+  "9878133": {
+    "id": "9878133",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9878133",
+    "tr_number": "P3831988",
+    "license": "778NAU - OR",
+    "vin_masked": "*************6737",
+    "vin_last4": "6737",
+    "vehicle": "RED 2012 HYUNDAI ACCENT",
+    "towed_at_raw": "10/22/26, 1:15 AM",
+    "towed_by": "PPI",
+    "towed_from": "230 SW Ash St",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15032811948",
+    "tow_company": "SERGEANTS TOWING INC",
+    "tow_company_address": "1625 NW RALEIGH ST, PORTLAND-, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "778NAU",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-10-22T01:15:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-25T14:44:21.336389+00:00",
+    "last_seen_at": "2026-12-25T14:44:21.336389+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15032811948",
+        "observed_at": "2026-12-25T14:44:21.336389+00:00"
+      }
+    ]
   }
 }
