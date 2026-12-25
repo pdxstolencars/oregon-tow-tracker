@@ -167471,5 +167471,180 @@
         "observed_at": "2026-12-25T13:28:11.630821+00:00"
       }
     ]
+  },
+  "9878811": {
+    "id": "9878811",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9878811",
+    "tr_number": "2026-10-1748",
+    "license": "098QSA - OR",
+    "vin_masked": "*************4725",
+    "vin_last4": "4725",
+    "vehicle": "BLACK 2019 TESLA MODEL 3",
+    "towed_at_raw": "10/22/26, 8:14 AM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "NW Pettygrove St",
+    "reason_raw": "RES (50) RESERVED ZONE (16.20.280B/PE)",
+    "status": "RELEASED",
+    "tow_company": "Sergeant's Towing Corporation",
+    "tow_company_address": "480 SE Market St, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "098QSA",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-10-22T08:14:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-25T13:41:25.523864+00:00",
+    "last_seen_at": "2026-12-25T13:41:25.523864+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-25T13:41:25.523864+00:00"
+      }
+    ]
+  },
+  "9878799": {
+    "id": "9878799",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9878799",
+    "tr_number": "2026-307549",
+    "license": "033RCQ - OR",
+    "vin_masked": "*************0223",
+    "vin_last4": "0223",
+    "vehicle": "BLACK 2019 CHEVROLET TRAX",
+    "towed_at_raw": "10/22/26, 8:10 AM",
+    "towed_by": "PPB",
+    "towed_from": "NW ST HELENS RD / NW BRIDGE AVE",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "033RCQ",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-22T08:10:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-25T13:41:25.523864+00:00",
+    "last_seen_at": "2026-12-25T13:41:25.523864+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-25T13:41:25.523864+00:00"
+      }
+    ]
+  },
+  "9878753": {
+    "id": "9878753",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9878753",
+    "tr_number": "2026-307549",
+    "license": "422EYA - OR",
+    "vin_masked": "*************0781",
+    "vin_last4": "0781",
+    "vehicle": "WHITE 2011 KIA SORENTO",
+    "towed_at_raw": "10/22/26, 7:54 AM",
+    "towed_by": "PPB",
+    "towed_from": "NW ST HELENS RD / NW BRIDGE AVE",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "RELEASED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "422EYA",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-22T07:54:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-25T13:41:25.523864+00:00",
+    "last_seen_at": "2026-12-25T13:41:25.523864+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-25T13:41:25.523864+00:00"
+      }
+    ]
+  },
+  "9878730": {
+    "id": "9878730",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9878730",
+    "tr_number": "2026-10-1745",
+    "license": "276PCC - OR",
+    "vin_masked": "*************1004",
+    "vin_last4": "1004",
+    "vehicle": "BLACK 2018 MAZDA CX-5",
+    "towed_at_raw": "10/22/26, 7:49 AM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "900 NW Lovejoy St",
+    "reason_raw": "LOAD (29) LOADING ZONE (16.20.220B/PE)",
+    "status": "RELEASED",
+    "tow_company": "Sergeant's Towing Corporation",
+    "tow_company_address": "480 SE Market St, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "276PCC",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-10-22T07:49:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-25T13:41:25.523864+00:00",
+    "last_seen_at": "2026-12-25T13:41:25.523864+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-25T13:41:25.523864+00:00"
+      }
+    ]
+  },
+  "9878693": {
+    "id": "9878693",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9878693",
+    "tr_number": "2026-10-1680",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************6954",
+    "vin_last4": "6954",
+    "vehicle": "GREEN 1978 CHEVROLET CAPRICE",
+    "towed_at_raw": "10/22/26, 7:31 AM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "NE Killingsworth St",
+    "reason_raw": "NO-VIN-OR-PLATE NO VIN/No Plate (16.30.220.F)",
+    "status": "RELEASED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-10-22T07:31:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-25T13:41:25.523864+00:00",
+    "last_seen_at": "2026-12-25T13:41:25.523864+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-25T13:41:25.523864+00:00"
+      }
+    ]
   }
 }
