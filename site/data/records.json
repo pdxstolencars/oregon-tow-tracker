@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T14:44:21.336389+00:00",
+  "generated_at": "2026-12-25T14:54:02.760627+00:00",
   "records": [
     {
       "id": "10087307",
@@ -167790,6 +167790,111 @@
       ]
     },
     {
+      "id": "9878068",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9878068",
+      "tr_number": "2026-307414",
+      "license": "730LRR - OR",
+      "vin_masked": "*************8965",
+      "vin_last4": "8965",
+      "vehicle": "BLACK 2015 GMC TERRAIN",
+      "towed_at_raw": "10/22/26, 1:41 AM",
+      "towed_by": "PPB",
+      "towed_from": "NE 82ND AVE / NE LOMBARD ST",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "Speed's Towing",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "730LRR",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-22T01:41:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-25T14:54:02.760627+00:00",
+      "last_seen_at": "2026-12-25T14:54:02.760627+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-25T14:54:02.760627+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9878059",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9878059",
+      "tr_number": "2026-307414",
+      "license": "968HFP - OR",
+      "vin_masked": "*************6643",
+      "vin_last4": "6643",
+      "vehicle": "WHITE 2011 SUBARU LEGACY",
+      "towed_at_raw": "10/22/26, 1:39 AM",
+      "towed_by": "PPB",
+      "towed_from": "NE 82ND AVE / NE LOMBARD ST",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "968HFP",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-22T01:39:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-25T14:54:02.760627+00:00",
+      "last_seen_at": "2026-12-25T14:54:02.760627+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-25T14:54:02.760627+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9878017",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9878017",
+      "tr_number": "2026-307449",
+      "license": "CKN1142 - WA",
+      "vin_masked": "*************7091",
+      "vin_last4": "7091",
+      "vehicle": "SILVER 2004 GMC YUKON XL 1500",
+      "towed_at_raw": "10/22/26, 1:24 AM",
+      "towed_by": "PPB",
+      "towed_from": "NW 12TH AVE / W BURNSIDE ST",
+      "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+      "status": "STORED",
+      "tow_company": "Elite - 1550 NW Kearney",
+      "tow_company_address": "1550 NW Kearney St, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CKN1142",
+      "license_state": "WA",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-22T01:24:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-25T14:54:02.760627+00:00",
+      "last_seen_at": "2026-12-25T14:54:02.760627+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-25T14:54:02.760627+00:00"
+        }
+      ]
+    },
+    {
       "id": "9878133",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9878133",
       "tr_number": "P3831988",
@@ -167821,6 +167926,76 @@
         {
           "status": "Please call +15032811948",
           "observed_at": "2026-12-25T14:44:21.336389+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9877961",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9877961",
+      "tr_number": "2026-307229",
+      "license": "M843415 - OR",
+      "vin_masked": "*************5655",
+      "vin_last4": "5655",
+      "vehicle": "BLACK 2010 HARLEY - DAVIDSON OTHER",
+      "towed_at_raw": "10/22/26, 1:03 AM",
+      "towed_by": "PPB",
+      "towed_from": "NE 46TH AVE / NE COLUMBIA BLVD",
+      "reason_raw": "EVID EVIDENCE (PPB)",
+      "status": "STORED - Under investigative hold",
+      "tow_company": "Rivergate (RVS)",
+      "tow_company_address": "7027 NW Saint Helens Rd, Portland, OR",
+      "tow_company_phone": "+15038230044",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "M843415",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-22T01:03:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-25T14:54:02.760627+00:00",
+      "last_seen_at": "2026-12-25T14:54:02.760627+00:00",
+      "status_history": [
+        {
+          "status": "STORED - Under investigative hold",
+          "observed_at": "2026-12-25T14:54:02.760627+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9877945",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9877945",
+      "tr_number": "2026-307229",
+      "license": "289NPZ - OR",
+      "vin_masked": "*************8118",
+      "vin_last4": "8118",
+      "vehicle": "RED 2017 TOYOTA SIENNA",
+      "towed_at_raw": "10/22/26, 12:57 AM",
+      "towed_by": "PPB",
+      "towed_from": "NE 46TH AVE / NE COLUMBIA BLVD",
+      "reason_raw": "EVID EVIDENCE (PPB)",
+      "status": "STORED - Under investigative hold",
+      "tow_company": "Rivergate (RVS)",
+      "tow_company_address": "7027 NW Saint Helens Rd, Portland, OR",
+      "tow_company_phone": "+15038230044",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "289NPZ",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-22T00:57:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-25T14:54:02.760627+00:00",
+      "last_seen_at": "2026-12-25T14:54:02.760627+00:00",
+      "status_history": [
+        {
+          "status": "STORED - Under investigative hold",
+          "observed_at": "2026-12-25T14:54:02.760627+00:00"
         }
       ]
     }
