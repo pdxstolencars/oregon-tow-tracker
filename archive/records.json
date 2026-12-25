@@ -165266,5 +165266,75 @@
         "observed_at": "2026-12-24T23:17:09.098630+00:00"
       }
     ]
+  },
+  "10086543": {
+    "id": "10086543",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10086543",
+    "tr_number": "2026-9390",
+    "license": "E293339 - OR",
+    "vin_masked": "*************4588",
+    "vin_last4": "4588",
+    "vehicle": "WHITE 2023 CHEVROLET OTHER",
+    "towed_at_raw": "12/24/26, 3:40 PM",
+    "towed_by": "AGENCY TOW",
+    "towed_from": "400 W Burnside St",
+    "reason_raw": "BRKDWN/RECOV/ACCDNT FLEET-BRKDWN/RECOV/ACCDNT",
+    "status": "Please call",
+    "tow_company": "",
+    "tow_company_address": "2835 N Kerby Ave, Portland, OR",
+    "tow_company_phone": "",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "E293339",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "other",
+    "towed_at": "2026-12-24T15:40:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-25T00:10:24.826829+00:00",
+    "last_seen_at": "2026-12-25T00:10:24.826829+00:00",
+    "status_history": [
+      {
+        "status": "Please call",
+        "observed_at": "2026-12-25T00:10:24.826829+00:00"
+      }
+    ]
+  },
+  "10086467": {
+    "id": "10086467",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10086467",
+    "tr_number": "2026-12-1940",
+    "license": "CB13234 - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "RED MAZDA CX-5",
+    "towed_at_raw": "12/24/26, 2:35 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "406 SW Columbia St",
+    "reason_raw": "BUS (10) BUS ZONE (16.20.230/PE)",
+    "status": "TOW CANCELLED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CB13234",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-12-24T14:35:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-25T00:10:24.826829+00:00",
+    "last_seen_at": "2026-12-25T00:10:24.826829+00:00",
+    "status_history": [
+      {
+        "status": "TOW CANCELLED",
+        "observed_at": "2026-12-25T00:10:24.826829+00:00"
+      }
+    ]
   }
 }
