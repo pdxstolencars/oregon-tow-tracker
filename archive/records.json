@@ -168241,5 +168241,110 @@
         "observed_at": "2026-12-25T15:14:54.880887+00:00"
       }
     ]
+  },
+  "9877530": {
+    "id": "9877530",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9877530",
+    "tr_number": "2026-307314",
+    "license": "BWEG - OR",
+    "vin_masked": "*************8598",
+    "vin_last4": "8598",
+    "vehicle": "SILVER 2002 TOYOTA CAMRY",
+    "towed_at_raw": "10/21/26, 10:46 PM",
+    "towed_by": "PPB",
+    "towed_from": "SE CESAR E CHAVEZ BLVD / SE POWELL BLVD",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "SOLD",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "BWEG",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-21T22:46:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-25T15:29:26.586011+00:00",
+    "last_seen_at": "2026-12-25T15:29:26.586011+00:00",
+    "status_history": [
+      {
+        "status": "SOLD",
+        "observed_at": "2026-12-25T15:29:26.586011+00:00"
+      }
+    ]
+  },
+  "9877415": {
+    "id": "9877415",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9877415",
+    "tr_number": "2026-307254",
+    "license": "775QBA - OR",
+    "vin_masked": "*************5393",
+    "vin_last4": "5393",
+    "vehicle": "BLACK 2012 KIA SORENTO",
+    "towed_at_raw": "10/21/26, 10:12 PM",
+    "towed_by": "PPB",
+    "towed_from": "NE 148TH AVE / NE HALSEY ST",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "RELEASED",
+    "tow_company": "Northwestern Towing & Recovery",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "775QBA",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-10-21T22:12:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-25T15:29:26.586011+00:00",
+    "last_seen_at": "2026-12-25T15:29:26.586011+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-25T15:29:26.586011+00:00"
+      }
+    ]
+  },
+  "9877371": {
+    "id": "9877371",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9877371",
+    "tr_number": "2026-10-1734",
+    "license": "377MLM - OR",
+    "vin_masked": "*************8042",
+    "vin_last4": "8042",
+    "vehicle": "BLUE 2015 TOYOTA PRIUS",
+    "towed_at_raw": "10/21/26, 9:59 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "680 SW 6th Ave",
+    "reason_raw": "Mass Transit Lane Mass Transit Lane (16.20.130-H)",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "377MLM",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-10-21T21:59:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-25T15:29:26.586011+00:00",
+    "last_seen_at": "2026-12-25T15:29:26.586011+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-25T15:29:26.586011+00:00"
+      }
+    ]
   }
 }
