@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T00:10:24.826829+00:00",
+  "generated_at": "2026-12-25T00:15:40.507749+00:00",
   "records": [
     {
       "id": "10086543",
@@ -165336,6 +165336,216 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-24T23:17:09.098630+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9880074",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9880074",
+      "tr_number": "2026-307918",
+      "license": "155BVB - OR",
+      "vin_masked": "*************4802",
+      "vin_last4": "4802",
+      "vehicle": "BLUE 2005 TOYOTA PRIUS",
+      "towed_at_raw": "10/22/26, 3:36 PM",
+      "towed_by": "PPB",
+      "towed_from": "N RUSSET ST / N BURRAGE AVE",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "STORED",
+      "tow_company": "SPEED14333 NE Whitaker Way",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "155BVB",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-10-22T15:36:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-25T00:15:40.507749+00:00",
+      "last_seen_at": "2026-12-25T00:15:40.507749+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-25T00:15:40.507749+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9880062",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9880062",
+      "tr_number": "2026-307911",
+      "license": "132KPX - OR",
+      "vin_masked": "*************3730",
+      "vin_last4": "3730",
+      "vehicle": "BLUE 2018 KIA FORTE",
+      "towed_at_raw": "10/22/26, 3:27 PM",
+      "towed_by": "PPB",
+      "towed_from": "519 NE BROADWAY",
+      "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Speed's Towing",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "132KPX",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "stolen_recovery",
+      "towed_at": "2026-10-22T15:27:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-25T00:15:40.507749+00:00",
+      "last_seen_at": "2026-12-25T00:15:40.507749+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-25T00:15:40.507749+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9880053",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9880053",
+      "tr_number": "2026-2399",
+      "license": "E278656 - OR",
+      "vin_masked": "*************7288",
+      "vin_last4": "7288",
+      "vehicle": "WHITE 2018 FORD TRANSIT CONNECT",
+      "towed_at_raw": "10/22/26, 3:24 PM",
+      "towed_by": "AGENCY TOW",
+      "towed_from": "1620 SE 190th Ave",
+      "reason_raw": "BRKDWN/RECOV/ACCDNT-MULTCO MULTCO-BRKDWN/RECOV/ACCDNT",
+      "status": "Please call +15032537865",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "E278656",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "other",
+      "towed_at": "2026-10-22T15:24:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-25T00:15:40.507749+00:00",
+      "last_seen_at": "2026-12-25T00:15:40.507749+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032537865",
+          "observed_at": "2026-12-25T00:15:40.507749+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9880022",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9880022",
+      "tr_number": "2026-111079",
+      "license": "UGA334 - OR",
+      "vin_masked": "*************9445",
+      "vin_last4": "9445",
+      "vehicle": "GRAY 1994 FORD AEROSTAR",
+      "towed_at_raw": "10/22/26, 3:13 PM",
+      "towed_by": "ODOT",
+      "towed_from": "I-84 E",
+      "reason_raw": "ODOT-HAZ HAZARD (ODOT)",
+      "status": "SOLD",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "UGA334",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "traffic",
+      "towed_at": "2026-10-22T15:13:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-25T00:15:40.507749+00:00",
+      "last_seen_at": "2026-12-25T00:15:40.507749+00:00",
+      "status_history": [
+        {
+          "status": "SOLD",
+          "observed_at": "2026-12-25T00:15:40.507749+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9880011",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9880011",
+      "tr_number": "2026-10-1786",
+      "license": "QDH246 - OR",
+      "vin_masked": "*************9460",
+      "vin_last4": "9460",
+      "vehicle": "BLUE 1975 GMC PICK-UP",
+      "towed_at_raw": "10/22/26, 3:10 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "3604 N Commercial Ave",
+      "reason_raw": "1FT (39) ONE FOOT FROM CURB (16.20.110D/PE)",
+      "status": "RELEASED",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "QDH246",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-22T15:10:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-25T00:15:40.507749+00:00",
+      "last_seen_at": "2026-12-25T00:15:40.507749+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-25T00:15:40.507749+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9879956",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9879956",
+      "tr_number": "2026-111039",
+      "license": "851HRD - OR",
+      "vin_masked": "*************2606",
+      "vin_last4": "2606",
+      "vehicle": "WHITE 2015 NISSAN VERSA",
+      "towed_at_raw": "10/22/26, 2:48 PM",
+      "towed_by": "ODOT",
+      "towed_from": "NE Glisan St",
+      "reason_raw": "ODOT-PRVT PRIVATE NON-PREFERENCE",
+      "status": "SOLD",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "851HRD",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "other",
+      "towed_at": "2026-10-22T14:48:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-25T00:15:40.507749+00:00",
+      "last_seen_at": "2026-12-25T00:15:40.507749+00:00",
+      "status_history": [
+        {
+          "status": "SOLD",
+          "observed_at": "2026-12-25T00:15:40.507749+00:00"
         }
       ]
     }
