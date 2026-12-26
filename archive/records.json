@@ -171041,5 +171041,145 @@
         "observed_at": "2026-12-26T21:05:24.060644+00:00"
       }
     ]
+  },
+  "9875214": {
+    "id": "9875214",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9875214",
+    "tr_number": "2026-306613",
+    "license": "03987V2 - CA",
+    "vin_masked": "*************1266",
+    "vin_last4": "1266",
+    "vehicle": "WHITE 2019 RAM 1500",
+    "towed_at_raw": "10/21/26, 8:59 AM",
+    "towed_by": "PPB",
+    "towed_from": "NW 19TH AVE / NW FLANDERS ST",
+    "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+    "status": "RELEASED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "03987V2",
+    "license_state": "CA",
+    "agency": "PPB",
+    "reason_category": "stolen_recovery",
+    "towed_at": "2026-10-21T08:59:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-26T21:26:48.746921+00:00",
+    "last_seen_at": "2026-12-26T21:26:48.746921+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-26T21:26:48.746921+00:00"
+      }
+    ]
+  },
+  "9875165": {
+    "id": "9875165",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9875165",
+    "tr_number": "2026-10-1647",
+    "license": "174PWB - OR",
+    "vin_masked": "*************8967",
+    "vin_last4": "8967",
+    "vehicle": "BLUE 1989 FORD RANGER",
+    "towed_at_raw": "10/21/26, 8:44 AM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "4021 E Burnside St",
+    "reason_raw": "PRO (48) PROHIBITED TIME ZONE (16.20.205C/PE)",
+    "status": "RELEASED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "174PWB",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-10-21T08:44:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-26T21:26:48.746921+00:00",
+    "last_seen_at": "2026-12-26T21:26:48.746921+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-26T21:26:48.746921+00:00"
+      }
+    ]
+  },
+  "9875135": {
+    "id": "9875135",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9875135",
+    "tr_number": "2026-110514",
+    "license": "207PUT - OR",
+    "vin_masked": "*************8760",
+    "vin_last4": "8760",
+    "vehicle": "WHITE 2019 FORD EXPLORER",
+    "towed_at_raw": "10/21/26, 8:29 AM",
+    "towed_by": "ODOT",
+    "towed_from": "I-5 S",
+    "reason_raw": "ODOT-PRVT PRIVATE NON-PREFERENCE",
+    "status": "Please call",
+    "tow_company": "",
+    "tow_company_address": "571 se 3rd , Hillsboro, OR",
+    "tow_company_phone": "",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "207PUT",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "other",
+    "towed_at": "2026-10-21T08:29:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-26T21:26:48.746921+00:00",
+    "last_seen_at": "2026-12-26T21:26:48.746921+00:00",
+    "status_history": [
+      {
+        "status": "Please call",
+        "observed_at": "2026-12-26T21:26:48.746921+00:00"
+      }
+    ]
+  },
+  "9875130": {
+    "id": "9875130",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9875130",
+    "tr_number": "2026-10-1654",
+    "license": "681KMX - OR",
+    "vin_masked": "*************4846",
+    "vin_last4": "4846",
+    "vehicle": "BROWN 2017 BMW 320I",
+    "towed_at_raw": "10/21/26, 8:29 AM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "NW Everett St",
+    "reason_raw": "PRO (48) PROHIBITED TIME ZONE (16.20.205C/PE)",
+    "status": "RELEASED",
+    "tow_company": "Sergeant's Towing Corporation",
+    "tow_company_address": "480 SE Market St, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "681KMX",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-10-21T08:29:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-26T21:26:48.746921+00:00",
+    "last_seen_at": "2026-12-26T21:26:48.746921+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-26T21:26:48.746921+00:00"
+      }
+    ]
   }
 }
