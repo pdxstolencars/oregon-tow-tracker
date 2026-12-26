@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T17:45:19.143460+00:00",
+  "generated_at": "2026-12-26T17:54:27.220316+00:00",
   "records": [
     {
       "id": "10088490",
@@ -169396,6 +169396,181 @@
         {
           "status": "STORED",
           "observed_at": "2026-12-25T21:13:28.321732+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9876365",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9876365",
+      "tr_number": "2026-10-1686",
+      "license": "650CMT - OR",
+      "vin_masked": "*************2630",
+      "vin_last4": "2630",
+      "vehicle": "GRAY 1976 GMC OTHER",
+      "towed_at_raw": "10/21/26, 3:39 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "2152 SE 156th Ave",
+      "reason_raw": "FREE (88) FREE PASSAGE (16.20.120E/PE)",
+      "status": "SOLD",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "650CMT",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-21T15:39:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-26T17:54:27.220316+00:00",
+      "last_seen_at": "2026-12-26T17:54:27.220316+00:00",
+      "status_history": [
+        {
+          "status": "SOLD",
+          "observed_at": "2026-12-26T17:54:27.220316+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9876356",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9876356",
+      "tr_number": "2026-7988",
+      "license": "PERM - OR",
+      "vin_masked": "*************7366",
+      "vin_last4": "7366",
+      "vehicle": "WHITE 2020 FORD TRANSIT",
+      "towed_at_raw": "10/21/26, 3:37 PM",
+      "towed_by": "AGENCY TOW",
+      "towed_from": "600 NE 8th St",
+      "reason_raw": "BRKDWN/RECOV/ACCDNT FLEET-BRKDWN/RECOV/ACCDNT",
+      "status": "Please call",
+      "tow_company": "",
+      "tow_company_address": "636 n knott st, portland, OR",
+      "tow_company_phone": "",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "PERM",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "other",
+      "towed_at": "2026-10-21T15:37:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-26T17:54:27.220316+00:00",
+      "last_seen_at": "2026-12-26T17:54:27.220316+00:00",
+      "status_history": [
+        {
+          "status": "Please call",
+          "observed_at": "2026-12-26T17:54:27.220316+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9876354",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9876354",
+      "tr_number": "2026-10-1692",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************7537",
+      "vin_last4": "7537",
+      "vehicle": "BLACK 2008 JEEP WRANGLER",
+      "towed_at_raw": "10/21/26, 3:37 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "3159 NE Weidler St",
+      "reason_raw": "NO-VIN-OR-PLATE NO VIN/No Plate (16.30.220.F)",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-21T15:37:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-26T17:54:27.220316+00:00",
+      "last_seen_at": "2026-12-26T17:54:27.220316+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-26T17:54:27.220316+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9876351",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9876351",
+      "tr_number": "P3830889",
+      "license": "292PMV - OR",
+      "vin_masked": "*************4768",
+      "vin_last4": "4768",
+      "vehicle": "GRAY 2011 HYUNDAI SONATA",
+      "towed_at_raw": "10/21/26, 3:33 PM",
+      "towed_by": "PPI",
+      "towed_from": "5301 ne 105",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +13607022559",
+      "tow_company": "21 CENTURY",
+      "tow_company_address": "11237 ne marx, Portland , OR",
+      "tow_company_phone": "+13607022559",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "292PMV",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-21T15:33:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-26T17:54:27.220316+00:00",
+      "last_seen_at": "2026-12-26T17:54:27.220316+00:00",
+      "status_history": [
+        {
+          "status": "Please call +13607022559",
+          "observed_at": "2026-12-26T17:54:27.220316+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9876329",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9876329",
+      "tr_number": "2026-10-1591",
+      "license": "992QHN - OR",
+      "vin_masked": "*************8963",
+      "vin_last4": "8963",
+      "vehicle": "GRAY 2013 FORD FOCUS",
+      "towed_at_raw": "10/21/26, 3:26 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "1025 SW Ardmore Ave",
+      "reason_raw": "APP (6) AREA PERMIT REQUIRED (16.20.860/PE)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "992QHN",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-21T15:26:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-26T17:54:27.220316+00:00",
+      "last_seen_at": "2026-12-26T17:54:27.220316+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-26T17:54:27.220316+00:00"
         }
       ]
     }
