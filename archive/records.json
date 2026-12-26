@@ -170201,5 +170201,40 @@
         "observed_at": "2026-12-26T20:15:21.206147+00:00"
       }
     ]
+  },
+  "10088871": {
+    "id": "10088871",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10088871",
+    "tr_number": "2026-369393",
+    "license": "H956754 - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "WHITE COACHMEN",
+    "towed_at_raw": "12/26/26, 12:22 PM",
+    "towed_by": "PPB",
+    "towed_from": "10003 SE Foster Rd",
+    "reason_raw": "BLK (PPB) BLOCKING",
+    "status": "TOW COMPLETED",
+    "tow_company": "Gerlock Towing",
+    "tow_company_address": "7821 NE 33rd Dr, Portland, OR",
+    "tow_company_phone": "+15032350542",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "H956754",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-12-26T12:22:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-26T20:46:40.683827+00:00",
+    "last_seen_at": "2026-12-26T20:46:40.683827+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-26T20:46:40.683827+00:00"
+      }
+    ]
   }
 }
