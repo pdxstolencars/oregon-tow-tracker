@@ -168941,5 +168941,75 @@
         "observed_at": "2026-12-26T17:24:21.629871+00:00"
       }
     ]
+  },
+  "10087870": {
+    "id": "10087870",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10087870",
+    "tr_number": "2026-368979",
+    "license": "372RBA - OR",
+    "vin_masked": "*************8681",
+    "vin_last4": "8681",
+    "vehicle": "WHITE 2017 SUBARU OUTBACK",
+    "towed_at_raw": "12/25/26, 7:46 PM",
+    "towed_by": "PPB",
+    "towed_from": "NE 122ND AVE / NE AIRPORT WAY",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "STORED",
+    "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "372RBA",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-25T19:46:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-26T17:33:45.196849+00:00",
+    "last_seen_at": "2026-12-26T17:33:45.196849+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-26T17:33:45.196849+00:00"
+      }
+    ]
+  },
+  "10087867": {
+    "id": "10087867",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10087867",
+    "tr_number": "2026-368979",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************0932",
+    "vin_last4": "0932",
+    "vehicle": "RED 2019 GMC YUKON XL 1500",
+    "towed_at_raw": "12/25/26, 7:45 PM",
+    "towed_by": "PPB",
+    "towed_from": "NE 122ND AVE / NE AIRPORT WAY",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "STORED",
+    "tow_company": "SPEED14333 NE Whitaker Way",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-25T19:45:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-26T17:33:45.196849+00:00",
+    "last_seen_at": "2026-12-26T17:33:45.196849+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-26T17:33:45.196849+00:00"
+      }
+    ]
   }
 }
