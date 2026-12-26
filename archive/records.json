@@ -169221,5 +169221,180 @@
         "observed_at": "2026-12-26T17:38:53.706717+00:00"
       }
     ]
+  },
+  "10088490": {
+    "id": "10088490",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10088490",
+    "tr_number": "2026-369338",
+    "license": "389QEE - OR",
+    "vin_masked": "*************4034",
+    "vin_last4": "4034",
+    "vehicle": "BLACK 2016 HONDA CIVIC",
+    "towed_at_raw": "12/26/26, 7:21 AM",
+    "towed_by": "PPB",
+    "towed_from": "N WEIDLER ST / N WHEELER AVE",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "STORED",
+    "tow_company": "NWNTR-10721 NE Simpson St",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "389QEE",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-26T07:21:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-26T17:45:19.143460+00:00",
+    "last_seen_at": "2026-12-26T17:45:19.143460+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-26T17:45:19.143460+00:00"
+      }
+    ]
+  },
+  "10088385": {
+    "id": "10088385",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10088385",
+    "tr_number": "2026-369295",
+    "license": "BNU9110 - WA",
+    "vin_masked": "*************9592",
+    "vin_last4": "9592",
+    "vehicle": "BLUE 1998 BUICK REGAL",
+    "towed_at_raw": "12/26/26, 5:08 AM",
+    "towed_by": "PPB",
+    "towed_from": "NB FREMONT BRG TO / NB I5 FWY",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "STORED",
+    "tow_company": "SPEED14333 NE Whitaker Way",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "BNU9110",
+    "license_state": "WA",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-26T05:08:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-26T17:45:19.143460+00:00",
+    "last_seen_at": "2026-12-26T17:45:19.143460+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-26T17:45:19.143460+00:00"
+      }
+    ]
+  },
+  "10088383": {
+    "id": "10088383",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10088383",
+    "tr_number": "2026-369300",
+    "license": "660NSV - OR",
+    "vin_masked": "*************5999",
+    "vin_last4": "5999",
+    "vehicle": "WHITE 2013 TOYOTA CAMRY",
+    "towed_at_raw": "12/26/26, 5:05 AM",
+    "towed_by": "PPB",
+    "towed_from": "15 NW 4TH AVE",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "STORED",
+    "tow_company": "21st Century-N Kerby",
+    "tow_company_address": "8510 N Kerby, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "660NSV",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-12-26T05:05:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-26T17:45:19.143460+00:00",
+    "last_seen_at": "2026-12-26T17:45:19.143460+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-26T17:45:19.143460+00:00"
+      }
+    ]
+  },
+  "10088381": {
+    "id": "10088381",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10088381",
+    "tr_number": "2026-369312",
+    "license": "GE46204 - IL",
+    "vin_masked": "*************4229",
+    "vin_last4": "4229",
+    "vehicle": "WHITE 2019 NISSAN ALTIMA",
+    "towed_at_raw": "12/26/26, 5:02 AM",
+    "towed_by": "PPB",
+    "towed_from": "SE 122ND AVE / SE OAK ST",
+    "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+    "status": "STORED",
+    "tow_company": "21st Century-111th Ave",
+    "tow_company_address": "5643 SE 111th Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "GE46204",
+    "license_state": "IL",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-26T05:02:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-26T17:45:19.143460+00:00",
+    "last_seen_at": "2026-12-26T17:45:19.143460+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-26T17:45:19.143460+00:00"
+      }
+    ]
+  },
+  "10088364": {
+    "id": "10088364",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10088364",
+    "tr_number": "2026-369262",
+    "license": "1329161 - OR",
+    "vin_masked": "*************2069",
+    "vin_last4": "2069",
+    "vehicle": "GRAY 2013 TOYOTA COROLLA",
+    "towed_at_raw": "12/26/26, 4:29 AM",
+    "towed_by": "PPB",
+    "towed_from": "SB SE MCLOUGHLIN BLVD AT / SE INSLEY ST",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "STORED",
+    "tow_company": "NWNTR-10721 NE Simpson St",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "1329161",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-12-26T04:29:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-26T17:45:19.143460+00:00",
+    "last_seen_at": "2026-12-26T17:45:19.143460+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-26T17:45:19.143460+00:00"
+      }
+    ]
   }
 }
