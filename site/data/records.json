@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T16:45:18.726204+00:00",
+  "generated_at": "2026-12-27T16:56:13.694614+00:00",
   "records": [
     {
       "id": "10091196",
@@ -172196,6 +172196,181 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-26T21:26:48.746921+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9874886",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9874886",
+      "tr_number": "2026-306557",
+      "license": "GW20390 - OR",
+      "vin_masked": "*************1613",
+      "vin_last4": "1613",
+      "vehicle": "BLACK 2008 KIA SPECTRA",
+      "towed_at_raw": "10/21/26, 6:58 AM",
+      "towed_by": "PPB",
+      "towed_from": "NE 33RD AVE / NE KNOTT ST",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "SOLD",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "GW20390",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-21T06:58:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-27T16:56:13.694614+00:00",
+      "last_seen_at": "2026-12-27T16:56:13.694614+00:00",
+      "status_history": [
+        {
+          "status": "SOLD",
+          "observed_at": "2026-12-27T16:56:13.694614+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9874816",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9874816",
+      "tr_number": "2026-306542",
+      "license": "CB83151 - OR",
+      "vin_masked": "*************1205",
+      "vin_last4": "1205",
+      "vehicle": "GRAY 2012 TOYOTA RAV4",
+      "towed_at_raw": "10/21/26, 6:23 AM",
+      "towed_by": "PPB",
+      "towed_from": "NB I5 FWY SO / BURNSIDE BRG",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "STORED",
+      "tow_company": "SPEED14333 NE Whitaker Way",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CB83151",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-21T06:23:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-27T16:56:13.694614+00:00",
+      "last_seen_at": "2026-12-27T16:56:13.694614+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-27T16:56:13.694614+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9874732",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9874732",
+      "tr_number": "2026-20626",
+      "license": "089CVT - OR",
+      "vin_masked": "*************7507",
+      "vin_last4": "7507",
+      "vehicle": "BLACK 2007 LEXUS RX",
+      "towed_at_raw": "10/21/26, 5:24 AM",
+      "towed_by": "PORT POLICE",
+      "towed_from": "NE 82nd Ave",
+      "reason_raw": "PORT-COURTESY PORT COURTESY",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "089CVT",
+      "license_state": "OR",
+      "agency": "PORT_POLICE",
+      "reason_category": "other",
+      "towed_at": "2026-10-21T05:24:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-27T16:56:13.694614+00:00",
+      "last_seen_at": "2026-12-27T16:56:13.694614+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-27T16:56:13.694614+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9874731",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9874731",
+      "tr_number": "2026-20626",
+      "license": "9MIH356 - CA",
+      "vin_masked": "*************9637",
+      "vin_last4": "9637",
+      "vehicle": "WHITE 2017 FORD EDGE",
+      "towed_at_raw": "10/21/26, 5:24 AM",
+      "towed_by": "PORT POLICE",
+      "towed_from": "NE 82nd Ave",
+      "reason_raw": "PORT-COURTESY PORT COURTESY",
+      "status": "RELEASED",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "9MIH356",
+      "license_state": "CA",
+      "agency": "PORT_POLICE",
+      "reason_category": "other",
+      "towed_at": "2026-10-21T05:24:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-27T16:56:13.694614+00:00",
+      "last_seen_at": "2026-12-27T16:56:13.694614+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-27T16:56:13.694614+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9874717",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9874717",
+      "tr_number": "P3830192",
+      "license": "797EQN - OR",
+      "vin_masked": "*************2198",
+      "vin_last4": "2198",
+      "vehicle": "RED 2005 HONDA CIVIC",
+      "towed_at_raw": "10/21/26, 5:11 AM",
+      "towed_by": "PPI",
+      "towed_from": "13801 Se Stark",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "11237 Ne Marx Pl. , Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "797EQN",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-21T05:11:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-27T16:56:13.694614+00:00",
+      "last_seen_at": "2026-12-27T16:56:13.694614+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-27T16:56:13.694614+00:00"
         }
       ]
     }
