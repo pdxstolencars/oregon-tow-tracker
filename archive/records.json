@@ -172371,5 +172371,145 @@
         "observed_at": "2026-12-27T16:56:13.694614+00:00"
       }
     ]
+  },
+  "10091338": {
+    "id": "10091338",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10091338",
+    "tr_number": "2026-370231",
+    "license": "588RLQ - OR",
+    "vin_masked": "*************7481",
+    "vin_last4": "7481",
+    "vehicle": "WHITE 2014 GMC YUKON",
+    "towed_at_raw": "12/27/26, 9:04 AM",
+    "towed_by": "PPB",
+    "towed_from": "13738 NE GLISAN ST",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "STORED",
+    "tow_company": "NWNTR-10721 NE Simpson St",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "588RLQ",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-27T09:04:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-27T17:23:06.502022+00:00",
+    "last_seen_at": "2026-12-27T17:23:06.502022+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-27T17:23:06.502022+00:00"
+      }
+    ]
+  },
+  "10091334": {
+    "id": "10091334",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10091334",
+    "tr_number": "2026-370231",
+    "license": "943JVR - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "SILVER SCION",
+    "towed_at_raw": "12/27/26, 9:02 AM",
+    "towed_by": "PPB",
+    "towed_from": "13738 NE GLISAN ST",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "TOW COMPLETED",
+    "tow_company": "Newhouse & Hutchins Towing and Recovery",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "943JVR",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-27T09:02:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-27T17:23:06.502022+00:00",
+    "last_seen_at": "2026-12-27T17:23:06.502022+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-27T17:23:06.502022+00:00"
+      }
+    ]
+  },
+  "10091332": {
+    "id": "10091332",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10091332",
+    "tr_number": "2026-370248",
+    "license": "9AHN805 - CA",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "GRAY DODGE",
+    "towed_at_raw": "12/27/26, 9:01 AM",
+    "towed_by": "PPB",
+    "towed_from": "NB I5 FWY AT / EXIT 300B & SE WATER AVE",
+    "reason_raw": "OTHER (PPB) OTHER (PPB)",
+    "status": "TOW COMPLETED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "9AHN805",
+    "license_state": "CA",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-27T09:01:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-27T17:23:06.502022+00:00",
+    "last_seen_at": "2026-12-27T17:23:06.502022+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-27T17:23:06.502022+00:00"
+      }
+    ]
+  },
+  "10091324": {
+    "id": "10091324",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10091324",
+    "tr_number": "2026-370156",
+    "license": "134CRY - OR",
+    "vin_masked": "*************2127",
+    "vin_last4": "2127",
+    "vehicle": "GREEN 2005 TOYOTA CAMRY",
+    "towed_at_raw": "12/27/26, 8:54 AM",
+    "towed_by": "PPB",
+    "towed_from": "SE 96TH AVE / SE HOLGATE BLVD",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "STORED",
+    "tow_company": "SPEED14333 NE Whitaker Way",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "134CRY",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-12-27T08:54:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-27T17:23:06.502022+00:00",
+    "last_seen_at": "2026-12-27T17:23:06.502022+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-27T17:23:06.502022+00:00"
+      }
+    ]
   }
 }
