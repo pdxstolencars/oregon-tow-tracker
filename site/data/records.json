@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T18:08:13.527717+00:00",
+  "generated_at": "2026-12-27T18:58:36.772991+00:00",
   "records": [
     {
       "id": "10091374",
@@ -172651,6 +172651,146 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-27T17:31:14.403769+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9874381",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9874381",
+      "tr_number": "2026-306437",
+      "license": "CL51393 - OR",
+      "vin_masked": "*************4090",
+      "vin_last4": "4090",
+      "vehicle": "BLUE 2002 SUBARU IMPREZA",
+      "towed_at_raw": "10/21/26, 2:05 AM",
+      "towed_by": "PPB",
+      "towed_from": "3814 SE 98TH AVE",
+      "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CL51393",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "stolen_recovery",
+      "towed_at": "2026-10-21T02:05:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-27T18:58:36.772991+00:00",
+      "last_seen_at": "2026-12-27T18:58:36.772991+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-27T18:58:36.772991+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9874300",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9874300",
+      "tr_number": "2026-306395",
+      "license": "387KGC - OR",
+      "vin_masked": "*************3311",
+      "vin_last4": "3311",
+      "vehicle": "BLACK 2014 VOLKSWAGEN OTHER",
+      "towed_at_raw": "10/21/26, 1:34 AM",
+      "towed_by": "PPB",
+      "towed_from": "3400 SE MILWAUKIE AVE",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Speed's Towing",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "387KGC",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-10-21T01:34:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-27T18:58:36.772991+00:00",
+      "last_seen_at": "2026-12-27T18:58:36.772991+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-27T18:58:36.772991+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9874269",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9874269",
+      "tr_number": "2026-306448",
+      "license": "SB74200 - OR",
+      "vin_masked": "*************6597",
+      "vin_last4": "6597",
+      "vehicle": "GREEN 2010 JEEP COMPASS",
+      "towed_at_raw": "10/21/26, 1:22 AM",
+      "towed_by": "PPB",
+      "towed_from": "SE 105TH AVE / SE DIVISION ST",
+      "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "SB74200",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-21T01:22:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-27T18:58:36.772991+00:00",
+      "last_seen_at": "2026-12-27T18:58:36.772991+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-27T18:58:36.772991+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9874233",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9874233",
+      "tr_number": "2026-306382",
+      "license": "CFK8734 - WA",
+      "vin_masked": "*************6183",
+      "vin_last4": "6183",
+      "vehicle": "RED 2008 DODGE OTHER",
+      "towed_at_raw": "10/21/26, 1:07 AM",
+      "towed_by": "PPB",
+      "towed_from": "SB I205 FWY SO / SE DIVISION ST",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "SOLD",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CFK8734",
+      "license_state": "WA",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-10-21T01:07:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-27T18:58:36.772991+00:00",
+      "last_seen_at": "2026-12-27T18:58:36.772991+00:00",
+      "status_history": [
+        {
+          "status": "SOLD",
+          "observed_at": "2026-12-27T18:58:36.772991+00:00"
         }
       ]
     }
