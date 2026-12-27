@@ -1,6 +1,76 @@
 {
-  "generated_at": "2026-12-27T19:26:21.318452+00:00",
+  "generated_at": "2026-12-27T19:52:48.534424+00:00",
   "records": [
+    {
+      "id": "10091491",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10091491",
+      "tr_number": "P3935458",
+      "license": "433RDQ - OR",
+      "vin_masked": "*************3285",
+      "vin_last4": "3285",
+      "vehicle": "PURPLE 1999 HONDA ACCORD",
+      "towed_at_raw": "12/27/26, 10:50 AM",
+      "towed_by": "PPI",
+      "towed_from": "14948 se stark st",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "8510 N Kerby Ave, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "433RDQ",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-12-27T10:50:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-27T19:52:48.534424+00:00",
+      "last_seen_at": "2026-12-27T19:52:48.534424+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-27T19:52:48.534424+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10091486",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10091486",
+      "tr_number": "P3935456",
+      "license": "SL66565 - OR",
+      "vin_masked": "*************9102",
+      "vin_last4": "9102",
+      "vehicle": "SILVER 2004 TOYOTA CAMRY",
+      "towed_at_raw": "12/27/26, 10:23 AM",
+      "towed_by": "PPI",
+      "towed_from": "14948 se stark st",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "8510 N Kerby Ave, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "SL66565",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-12-27T10:23:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-27T19:52:48.534424+00:00",
+      "last_seen_at": "2026-12-27T19:52:48.534424+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-27T19:52:48.534424+00:00"
+        }
+      ]
+    },
     {
       "id": "10091374",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10091374",
