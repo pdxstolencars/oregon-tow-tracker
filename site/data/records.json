@@ -1,6 +1,41 @@
 {
-  "generated_at": "2026-12-27T17:31:14.403769+00:00",
+  "generated_at": "2026-12-27T18:08:13.527717+00:00",
   "records": [
+    {
+      "id": "10091374",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10091374",
+      "tr_number": "2026-370255",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************0767",
+      "vin_last4": "0767",
+      "vehicle": "SILVER 2013 HYUNDAI ELANTRA",
+      "towed_at_raw": "12/27/26, 9:38 AM",
+      "towed_by": "PPB",
+      "towed_from": "842 NE 71ST AVE",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "STORED",
+      "tow_company": "Elite - 5838 SE 111th",
+      "tow_company_address": "5838 SE 111th Ave, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-12-27T09:38:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-27T18:08:13.527717+00:00",
+      "last_seen_at": "2026-12-27T18:08:13.527717+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-27T18:08:13.527717+00:00"
+        }
+      ]
+    },
     {
       "id": "10091338",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10091338",
