@@ -173421,5 +173421,145 @@
         "observed_at": "2026-12-27T22:39:45.668659+00:00"
       }
     ]
+  },
+  "9873672": {
+    "id": "9873672",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9873672",
+    "tr_number": "2026-306276",
+    "license": "099RGZ - OR",
+    "vin_masked": "*************1654",
+    "vin_last4": "1654",
+    "vehicle": "WHITE 2026 VOLKSWAGEN TIGUAN",
+    "towed_at_raw": "10/20/26, 9:32 PM",
+    "towed_by": "PPB",
+    "towed_from": "NW 14TH AVE / NW GLISAN ST",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "RELEASED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "099RGZ",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-10-20T21:32:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-27T23:28:23.622014+00:00",
+    "last_seen_at": "2026-12-27T23:28:23.622014+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-27T23:28:23.622014+00:00"
+      }
+    ]
+  },
+  "9873619": {
+    "id": "9873619",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9873619",
+    "tr_number": "2026-306247",
+    "license": "582PZT - OR",
+    "vin_masked": "*************4879",
+    "vin_last4": "4879",
+    "vehicle": "RED 2013 NISSAN ALTIMA",
+    "towed_at_raw": "10/20/26, 9:17 PM",
+    "towed_by": "PPB",
+    "towed_from": "SW KING AVE / W BURNSIDE ST",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "582PZT",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-10-20T21:17:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-27T23:28:23.622014+00:00",
+    "last_seen_at": "2026-12-27T23:28:23.622014+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-27T23:28:23.622014+00:00"
+      }
+    ]
+  },
+  "9873541": {
+    "id": "9873541",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9873541",
+    "tr_number": "2026-306247",
+    "license": "130497M - MT",
+    "vin_masked": "*************0968",
+    "vin_last4": "0968",
+    "vehicle": "WHITE 2004 HONDA CRV",
+    "towed_at_raw": "10/20/26, 8:49 PM",
+    "towed_by": "PPB",
+    "towed_from": "NW 6TH AVE / NW COUCH ST",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "130497M",
+    "license_state": "MT",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-20T20:49:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-27T23:28:23.622014+00:00",
+    "last_seen_at": "2026-12-27T23:28:23.622014+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-27T23:28:23.622014+00:00"
+      }
+    ]
+  },
+  "9873422": {
+    "id": "9873422",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9873422",
+    "tr_number": "P3829238",
+    "license": "CB06466 - OR",
+    "vin_masked": "*************4402",
+    "vin_last4": "4402",
+    "vehicle": "GOLD 2004 DODGE DAKOTA",
+    "towed_at_raw": "10/20/26, 7:54 PM",
+    "towed_by": "PPI",
+    "towed_from": "9777 ne glisan st",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15038193783",
+    "tow_company": "TRI COUNTY TOWING",
+    "tow_company_address": "14330 ne whitaker way, Portland, OR",
+    "tow_company_phone": "+15038193783",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CB06466",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-10-20T19:54:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-27T23:28:23.622014+00:00",
+    "last_seen_at": "2026-12-27T23:28:23.622014+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15038193783",
+        "observed_at": "2026-12-27T23:28:23.622014+00:00"
+      }
+    ]
   }
 }
