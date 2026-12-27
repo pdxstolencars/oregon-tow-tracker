@@ -172896,5 +172896,40 @@
         "observed_at": "2026-12-27T19:07:15.867240+00:00"
       }
     ]
+  },
+  "9873845": {
+    "id": "9873845",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9873845",
+    "tr_number": "2026-10-1640",
+    "license": "6JWN460 - CA",
+    "vin_masked": "*************1952",
+    "vin_last4": "1952",
+    "vehicle": "BLUE 2010 SUBARU FORESTER",
+    "towed_at_raw": "10/20/26, 10:59 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "2190 SW Taylor St",
+    "reason_raw": "ILPK-HR (23) HANDICAP RAMP (16.20.130D/PE)",
+    "status": "RELEASED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "6JWN460",
+    "license_state": "CA",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-10-20T22:59:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-27T19:26:21.318452+00:00",
+    "last_seen_at": "2026-12-27T19:26:21.318452+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-27T19:26:21.318452+00:00"
+      }
+    ]
   }
 }
