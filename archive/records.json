@@ -172791,5 +172791,110 @@
         "observed_at": "2026-12-27T18:58:36.772991+00:00"
       }
     ]
+  },
+  "9874188": {
+    "id": "9874188",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9874188",
+    "tr_number": "2026-306382",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************4736",
+    "vin_last4": "4736",
+    "vehicle": "BLACK 2007 CHEVROLET IMPALA",
+    "towed_at_raw": "10/21/26, 12:52 AM",
+    "towed_by": "PPB",
+    "towed_from": "SE DIVISION ST / I205 FWY",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "SOLD",
+    "tow_company": "Newhouse & Hutchins Towing and Recovery",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-10-21T00:52:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-27T19:07:15.867240+00:00",
+    "last_seen_at": "2026-12-27T19:07:15.867240+00:00",
+    "status_history": [
+      {
+        "status": "SOLD",
+        "observed_at": "2026-12-27T19:07:15.867240+00:00"
+      }
+    ]
+  },
+  "9874142": {
+    "id": "9874142",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9874142",
+    "tr_number": "P3829766",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************0877",
+    "vin_last4": "0877",
+    "vehicle": "GRAY 2012 FORD FOCUS",
+    "towed_at_raw": "10/20/26, 11:53 PM",
+    "towed_by": "PPI",
+    "towed_from": "20 NE 146th Ave",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15034548300",
+    "tow_company": "EXECUTIVE TOWING",
+    "tow_company_address": "14330 Ne Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15034548300",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-10-20T23:53:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-27T19:07:15.867240+00:00",
+    "last_seen_at": "2026-12-27T19:07:15.867240+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15034548300",
+        "observed_at": "2026-12-27T19:07:15.867240+00:00"
+      }
+    ]
+  },
+  "9874139": {
+    "id": "9874139",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9874139",
+    "tr_number": "2026-306377",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************5367",
+    "vin_last4": "5367",
+    "vehicle": "WHITE 2015 HONDA CRV",
+    "towed_at_raw": "10/21/26, 12:30 AM",
+    "towed_by": "PPB",
+    "towed_from": "SB I5 FWY AT / NE WEIDLER ST",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-21T00:30:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-27T19:07:15.867240+00:00",
+    "last_seen_at": "2026-12-27T19:07:15.867240+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-27T19:07:15.867240+00:00"
+      }
+    ]
   }
 }
