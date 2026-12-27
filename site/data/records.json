@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T17:23:06.502022+00:00",
+  "generated_at": "2026-12-27T17:31:14.403769+00:00",
   "records": [
     {
       "id": "10091338",
@@ -172511,6 +172511,111 @@
         {
           "status": "Please call +15032837788",
           "observed_at": "2026-12-27T16:56:13.694614+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9874630",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9874630",
+      "tr_number": "2026-306447",
+      "license": "954T17 - NV",
+      "vin_masked": "*************8883",
+      "vin_last4": "8883",
+      "vehicle": "WHITE 1997 TOYOTA 4 RUNNER",
+      "towed_at_raw": "10/21/26, 4:13 AM",
+      "towed_by": "PPB",
+      "towed_from": "SE DIVISION ST / SE 28TH PL",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "STORED",
+      "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "954T17",
+      "license_state": "NV",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-10-21T04:13:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-27T17:31:14.403769+00:00",
+      "last_seen_at": "2026-12-27T17:31:14.403769+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-27T17:31:14.403769+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9874610",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9874610",
+      "tr_number": "P3830118",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************8103",
+      "vin_last4": "8103",
+      "vehicle": "BLUE 2014 NISSAN SENTRA",
+      "towed_at_raw": "10/21/26, 3:52 AM",
+      "towed_by": "PPI",
+      "towed_from": "618 Se 160th",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "11237 Ne Marx Pl. , Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-21T03:52:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-27T17:31:14.403769+00:00",
+      "last_seen_at": "2026-12-27T17:31:14.403769+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-27T17:31:14.403769+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9874523",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9874523",
+      "tr_number": "2026-306481",
+      "license": "730PKK - OR",
+      "vin_masked": "*************0326",
+      "vin_last4": "0326",
+      "vehicle": "SILVER 2003 CHEVROLET TAHOE",
+      "towed_at_raw": "10/21/26, 3:08 AM",
+      "towed_by": "PPB",
+      "towed_from": "73 NE MONROE ST",
+      "reason_raw": "ILPK-BD (PPB) BLOCKED DRIVEWAY (16.20.130V/PPB)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "730PKK",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-21T03:08:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-27T17:31:14.403769+00:00",
+      "last_seen_at": "2026-12-27T17:31:14.403769+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-27T17:31:14.403769+00:00"
         }
       ]
     }
