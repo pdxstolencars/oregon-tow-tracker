@@ -173281,5 +173281,145 @@
         "observed_at": "2026-12-27T21:09:37.864921+00:00"
       }
     ]
+  },
+  "10091764": {
+    "id": "10091764",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10091764",
+    "tr_number": "2026-12-2008",
+    "license": "820JQB - OR",
+    "vin_masked": "*************4058",
+    "vin_last4": "4058",
+    "vehicle": "BLUE 2002 TOYOTA HIGHLANDER",
+    "towed_at_raw": "12/27/26, 2:31 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "3133 NE Rodney Ave",
+    "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+    "status": "STORED",
+    "tow_company": "SPEED14333 NE Whitaker Way",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "820JQB",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-12-27T14:31:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-27T22:39:45.668659+00:00",
+    "last_seen_at": "2026-12-27T22:39:45.668659+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-27T22:39:45.668659+00:00"
+      }
+    ]
+  },
+  "10091734": {
+    "id": "10091734",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10091734",
+    "tr_number": "P3935561",
+    "license": "TB42931 - OR",
+    "vin_masked": "*************3777",
+    "vin_last4": "3777",
+    "vehicle": "WHITE 2016 KIA SORENTO",
+    "towed_at_raw": "12/27/26, 2:12 PM",
+    "towed_by": "PPI",
+    "towed_from": "3234 SE 136TH AVE",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15032837788",
+    "tow_company": "21ST CENTURY TOWING",
+    "tow_company_address": "8510 N Kerby Ave, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "TB42931",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-12-27T14:12:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-27T22:39:45.668659+00:00",
+    "last_seen_at": "2026-12-27T22:39:45.668659+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15032837788",
+        "observed_at": "2026-12-27T22:39:45.668659+00:00"
+      }
+    ]
+  },
+  "10091721": {
+    "id": "10091721",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10091721",
+    "tr_number": "P3935556",
+    "license": "SB74186 - OR",
+    "vin_masked": "*************4721",
+    "vin_last4": "4721",
+    "vehicle": "GRAY 2024 INFINITI QX50",
+    "towed_at_raw": "12/27/26, 2:07 PM",
+    "towed_by": "PPI",
+    "towed_from": "3234 SE 136TH AVE",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15032837788",
+    "tow_company": "21ST CENTURY TOWING",
+    "tow_company_address": "8510 N Kerby Ave, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "SB74186",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-12-27T14:07:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-27T22:39:45.668659+00:00",
+    "last_seen_at": "2026-12-27T22:39:45.668659+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15032837788",
+        "observed_at": "2026-12-27T22:39:45.668659+00:00"
+      }
+    ]
+  },
+  "10091715": {
+    "id": "10091715",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10091715",
+    "tr_number": "P3935552",
+    "license": "902KXZ - OR",
+    "vin_masked": "*************0444",
+    "vin_last4": "0444",
+    "vehicle": "GRAY 2014 HYUNDAI SONATA",
+    "towed_at_raw": "12/27/26, 2:03 PM",
+    "towed_by": "PPI",
+    "towed_from": "3234 SE 136TH AVE",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15032837788",
+    "tow_company": "21ST CENTURY TOWING",
+    "tow_company_address": "8510 N Kerby Ave, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "902KXZ",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-12-27T14:03:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-27T22:39:45.668659+00:00",
+    "last_seen_at": "2026-12-27T22:39:45.668659+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15032837788",
+        "observed_at": "2026-12-27T22:39:45.668659+00:00"
+      }
+    ]
   }
 }
