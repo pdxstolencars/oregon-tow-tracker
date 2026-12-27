@@ -1,6 +1,111 @@
 {
-  "generated_at": "2026-12-27T20:23:54.267668+00:00",
+  "generated_at": "2026-12-27T20:37:59.060190+00:00",
   "records": [
+    {
+      "id": "10091595",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10091595",
+      "tr_number": "P3935506",
+      "license": "689CYT - OR",
+      "vin_masked": "*************4697",
+      "vin_last4": "4697",
+      "vehicle": "BLUE 2003 MINI COOPER",
+      "towed_at_raw": "12/27/26, 12:35 PM",
+      "towed_by": "PPI",
+      "towed_from": "3234 SE 136TH AVE",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "8510 N Kerby Ave, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "689CYT",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-12-27T12:35:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-27T20:37:59.060190+00:00",
+      "last_seen_at": "2026-12-27T20:37:59.060190+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-27T20:37:59.060190+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10091588",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10091588",
+      "tr_number": "P3935504",
+      "license": "072HWP - OR",
+      "vin_masked": "*************9026",
+      "vin_last4": "9026",
+      "vehicle": "GRAY 2014 TOYOTA CAMRY",
+      "towed_at_raw": "12/27/26, 12:30 PM",
+      "towed_by": "PPI",
+      "towed_from": "3234 SE 136TH AVE",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "8510 N Kerby Ave, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "072HWP",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-12-27T12:30:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-27T20:37:59.060190+00:00",
+      "last_seen_at": "2026-12-27T20:37:59.060190+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-27T20:37:59.060190+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10091576",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10091576",
+      "tr_number": "P3935496",
+      "license": "582EER - OR",
+      "vin_masked": "*************1557",
+      "vin_last4": "1557",
+      "vehicle": "BLACK 2009 DODGE CHARGER",
+      "towed_at_raw": "12/27/26, 12:16 PM",
+      "towed_by": "PPI",
+      "towed_from": "1930 SE HAWTHORNE",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032335189",
+      "tow_company": "YOUNGS TOWING",
+      "tow_company_address": "3455 SE 21ST AVE, Portland, OR",
+      "tow_company_phone": "+15032335189",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "582EER",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-12-27T12:16:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-27T20:37:59.060190+00:00",
+      "last_seen_at": "2026-12-27T20:37:59.060190+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032335189",
+          "observed_at": "2026-12-27T20:37:59.060190+00:00"
+        }
+      ]
+    },
     {
       "id": "10091540",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10091540",
