@@ -171496,5 +171496,75 @@
         "observed_at": "2026-12-27T15:43:49.102150+00:00"
       }
     ]
+  },
+  "10090280": {
+    "id": "10090280",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10090280",
+    "tr_number": "2026-59925",
+    "license": "528HAA - OR",
+    "vin_masked": "*************1994",
+    "vin_last4": "1994",
+    "vehicle": "OTHER 2014 TOYOTA TACOMA",
+    "towed_at_raw": "12/26/26, 10:20 PM",
+    "towed_by": "MCSO",
+    "towed_from": "SE STARK ST / E BURNSIDE ST",
+    "reason_raw": "MCSO-HAZ HAZARD (MCSO)",
+    "status": "STORED",
+    "tow_company": "NWNTR-10721 NE Simpson St",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "528HAA",
+    "license_state": "OR",
+    "agency": "MCSO",
+    "reason_category": "traffic",
+    "towed_at": "2026-12-26T22:20:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-27T15:57:14.123788+00:00",
+    "last_seen_at": "2026-12-27T15:57:14.123788+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-27T15:57:14.123788+00:00"
+      }
+    ]
+  },
+  "10090208": {
+    "id": "10090208",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10090208",
+    "tr_number": "2026-369884",
+    "license": "NOPLT - CA",
+    "vin_masked": "*************2864",
+    "vin_last4": "2864",
+    "vehicle": "GRAY 2016 DODGE CHARGER",
+    "towed_at_raw": "12/26/26, 9:44 PM",
+    "towed_by": "PPB",
+    "towed_from": "NW 20TH AVE / W BURNSIDE ST",
+    "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+    "status": "STORED",
+    "tow_company": "SGTTC-1625 NW Raleigh St",
+    "tow_company_address": "1625 NW Raleigh St, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NOPLT",
+    "license_state": "CA",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-26T21:44:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-27T15:57:14.123788+00:00",
+    "last_seen_at": "2026-12-27T15:57:14.123788+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-27T15:57:14.123788+00:00"
+      }
+    ]
   }
 }
