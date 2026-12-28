@@ -174891,5 +174891,145 @@
         "observed_at": "2026-12-28T02:55:43.464828+00:00"
       }
     ]
+  },
+  "10092188": {
+    "id": "10092188",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10092188",
+    "tr_number": "2026-370652",
+    "license": "CWP0528 - WA",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "WHITE CADILLAC",
+    "towed_at_raw": "12/27/26, 7:22 PM",
+    "towed_by": "PPB",
+    "towed_from": "NE SANDY BLVD / NE 102ND AVE",
+    "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+    "status": "TOW COMPLETED",
+    "tow_company": "Northwestern Towing & Recovery",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CWP0528",
+    "license_state": "WA",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-27T19:22:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-28T03:24:33.981193+00:00",
+    "last_seen_at": "2026-12-28T03:24:33.981193+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-28T03:24:33.981193+00:00"
+      }
+    ]
+  },
+  "10092182": {
+    "id": "10092182",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10092182",
+    "tr_number": "2026-370656",
+    "license": "BSY3277 - WA",
+    "vin_masked": "*************3843",
+    "vin_last4": "3843",
+    "vehicle": "SILVER 2007 KIA SPORTAGE",
+    "towed_at_raw": "12/27/26, 7:19 PM",
+    "towed_by": "PPB",
+    "towed_from": "SB FREMONT BRG AT / MIDSPAN",
+    "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+    "status": "STORED",
+    "tow_company": "21st Century-N Kerby",
+    "tow_company_address": "8510 N Kerby, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "BSY3277",
+    "license_state": "WA",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-27T19:19:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-28T03:24:33.981193+00:00",
+    "last_seen_at": "2026-12-28T03:24:33.981193+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-28T03:24:33.981193+00:00"
+      }
+    ]
+  },
+  "10092173": {
+    "id": "10092173",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10092173",
+    "tr_number": "P3935725",
+    "license": "GW42954 - OR",
+    "vin_masked": "*************3309",
+    "vin_last4": "3309",
+    "vehicle": "BLACK 2008 NISSAN PATHFINDER",
+    "towed_at_raw": "12/27/26, 7:01 PM",
+    "towed_by": "PPI",
+    "towed_from": "450 se 127th Ave",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15032837788",
+    "tow_company": "21ST CENTURY TOWING",
+    "tow_company_address": "8510 N Kerby Ave, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "GW42954",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-12-27T19:01:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-28T03:24:33.981193+00:00",
+    "last_seen_at": "2026-12-28T03:24:33.981193+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15032837788",
+        "observed_at": "2026-12-28T03:24:33.981193+00:00"
+      }
+    ]
+  },
+  "10092168": {
+    "id": "10092168",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10092168",
+    "tr_number": "P3935721",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************2420",
+    "vin_last4": "2420",
+    "vehicle": "BLACK 2012 HONDA ACCORD",
+    "towed_at_raw": "12/27/26, 6:15 PM",
+    "towed_by": "PPI",
+    "towed_from": "2031 162nd Ave",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15032837788",
+    "tow_company": "21ST CENTURY TOWING",
+    "tow_company_address": "8510 N Kerby Ave, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-12-27T18:15:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-28T03:24:33.981193+00:00",
+    "last_seen_at": "2026-12-28T03:24:33.981193+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15032837788",
+        "observed_at": "2026-12-28T03:24:33.981193+00:00"
+      }
+    ]
   }
 }
