@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:48:48.223993+00:00",
+  "generated_at": "2026-12-28T16:45:58.546996+00:00",
   "records": [
     {
       "id": "10093385",
@@ -177586,6 +177586,181 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-28T15:48:48.223993+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9869702",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9869702",
+      "tr_number": "2026-10-1541",
+      "license": "NO PLATE - --",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "GRAY TOYOTA COROLLA",
+      "towed_at_raw": "10/19/26, 7:17 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "1966 SW 5th Ave",
+      "reason_raw": "NPA (35) NO PARKING ANYTIME (16.20.210/PE)",
+      "status": "TOW CANCELLED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-10-19T19:17:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-28T16:45:58.546996+00:00",
+      "last_seen_at": "2026-12-28T16:45:58.546996+00:00",
+      "status_history": [
+        {
+          "status": "TOW CANCELLED",
+          "observed_at": "2026-12-28T16:45:58.546996+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9869700",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9869700",
+      "tr_number": "2026-10-1541",
+      "license": "158NGN - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "WHITE HONDA CIVIC",
+      "towed_at_raw": "10/19/26, 7:16 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "1966 SW 5th Ave",
+      "reason_raw": "NPA (35) NO PARKING ANYTIME (16.20.210/PE)",
+      "status": "TOW CANCELLED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "158NGN",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-10-19T19:16:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-28T16:45:58.546996+00:00",
+      "last_seen_at": "2026-12-28T16:45:58.546996+00:00",
+      "status_history": [
+        {
+          "status": "TOW CANCELLED",
+          "observed_at": "2026-12-28T16:45:58.546996+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9869635",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9869635",
+      "tr_number": "2026-10-1532",
+      "license": "678NBM - OR",
+      "vin_masked": "*************8826",
+      "vin_last4": "8826",
+      "vehicle": "SILVER 2008 FORD TAURUS",
+      "towed_at_raw": "10/19/26, 6:52 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "4048 N Williams Ave",
+      "reason_raw": "FREE (88) FREE PASSAGE (16.20.120E/PE)",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "678NBM",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-19T18:52:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-28T16:45:58.546996+00:00",
+      "last_seen_at": "2026-12-28T16:45:58.546996+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-28T16:45:58.546996+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9869595",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9869595",
+      "tr_number": "2026-305111",
+      "license": "596QBC - OR",
+      "vin_masked": "*************6489",
+      "vin_last4": "6489",
+      "vehicle": "WHITE 2016 FORD FUSION",
+      "towed_at_raw": "10/19/26, 6:33 PM",
+      "towed_by": "PPB",
+      "towed_from": "8415 SE Washington St",
+      "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "596QBC",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-19T18:33:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-28T16:45:58.546996+00:00",
+      "last_seen_at": "2026-12-28T16:45:58.546996+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-28T16:45:58.546996+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9869591",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9869591",
+      "tr_number": "2026-305087",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************1656",
+      "vin_last4": "1656",
+      "vehicle": "SILVER 2005 CHEVROLET TRAILBLAZER",
+      "towed_at_raw": "10/19/26, 6:32 PM",
+      "towed_by": "PPB",
+      "towed_from": "SE 122ND AVE / SE DIVISION ST",
+      "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+      "status": "SOLD",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-19T18:32:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-28T16:45:58.546996+00:00",
+      "last_seen_at": "2026-12-28T16:45:58.546996+00:00",
+      "status_history": [
+        {
+          "status": "SOLD",
+          "observed_at": "2026-12-28T16:45:58.546996+00:00"
         }
       ]
     }
