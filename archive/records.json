@@ -177271,5 +177271,75 @@
         "observed_at": "2026-12-28T14:57:02.576587+00:00"
       }
     ]
+  },
+  "9870590": {
+    "id": "9870590",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9870590",
+    "tr_number": "2026-127397",
+    "license": "595PSL - OR",
+    "vin_masked": "*************1946",
+    "vin_last4": "1946",
+    "vehicle": "ORANGE 2023 CHEVROLET CAMARO",
+    "towed_at_raw": "10/20/26, 1:12 AM",
+    "towed_by": "FIRE",
+    "towed_from": "550 SW Sheridan St",
+    "reason_raw": "FIRE-HAZ HAZARD (FIRE)",
+    "status": "RELEASED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "595PSL",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "traffic",
+    "towed_at": "2026-10-20T01:12:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-28T15:21:40.340065+00:00",
+    "last_seen_at": "2026-12-28T15:21:40.340065+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-28T15:21:40.340065+00:00"
+      }
+    ]
+  },
+  "9870536": {
+    "id": "9870536",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9870536",
+    "tr_number": "2026-305382",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************9308",
+    "vin_last4": "9308",
+    "vehicle": "RED 2006 PONTIAC GRAND PRIX",
+    "towed_at_raw": "10/20/26, 12:52 AM",
+    "towed_by": "PPB",
+    "towed_from": "6838 N COLUMBIA BLVD",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "STORED",
+    "tow_company": "SPEED14333 NE Whitaker Way",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-10-20T00:52:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-28T15:21:40.340065+00:00",
+    "last_seen_at": "2026-12-28T15:21:40.340065+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-28T15:21:40.340065+00:00"
+      }
+    ]
   }
 }
