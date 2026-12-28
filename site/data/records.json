@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:29:24.150602+00:00",
+  "generated_at": "2026-12-28T15:48:48.223993+00:00",
   "records": [
     {
       "id": "10093385",
@@ -177481,6 +177481,111 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-28T15:29:24.150602+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9869949",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9869949",
+      "tr_number": "2026-305211",
+      "license": "477LYA - OR",
+      "vin_masked": "*************3554",
+      "vin_last4": "3554",
+      "vehicle": "BLACK 2012 MERCEDES GL CLASS",
+      "towed_at_raw": "10/19/26, 8:59 PM",
+      "towed_by": "PPB",
+      "towed_from": "NB I5 FWY TO / SW TERWILLIGER BLVD EXIT",
+      "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "477LYA",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-19T20:59:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-28T15:48:48.223993+00:00",
+      "last_seen_at": "2026-12-28T15:48:48.223993+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-28T15:48:48.223993+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9869985",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9869985",
+      "tr_number": "P3827503",
+      "license": "252QDK - OR",
+      "vin_masked": "*************5697",
+      "vin_last4": "5697",
+      "vehicle": "SILVER 2007 HYUNDAI SONATA",
+      "towed_at_raw": "10/19/26, 8:45 PM",
+      "towed_by": "PPI",
+      "towed_from": "4985 n Williams",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +13607022559",
+      "tow_company": "21 CENTURY",
+      "tow_company_address": "8510 n kerdy, Portland , OR",
+      "tow_company_phone": "+13607022559",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "252QDK",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-19T20:45:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-28T15:48:48.223993+00:00",
+      "last_seen_at": "2026-12-28T15:48:48.223993+00:00",
+      "status_history": [
+        {
+          "status": "Please call +13607022559",
+          "observed_at": "2026-12-28T15:48:48.223993+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9869811",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9869811",
+      "tr_number": "2026-10-1540",
+      "license": "033NNU - OR",
+      "vin_masked": "*************1603",
+      "vin_last4": "1603",
+      "vehicle": "SILVER 2017 TOYOTA CAMRY",
+      "towed_at_raw": "10/19/26, 8:02 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "2066 SW 10th Ave",
+      "reason_raw": "NPA (35) NO PARKING ANYTIME (16.20.210/PE)",
+      "status": "RELEASED",
+      "tow_company": "Sergeant's Towing Corporation",
+      "tow_company_address": "480 SE Market St, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "033NNU",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-10-19T20:02:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-28T15:48:48.223993+00:00",
+      "last_seen_at": "2026-12-28T15:48:48.223993+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-28T15:48:48.223993+00:00"
         }
       ]
     }
