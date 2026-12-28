@@ -174716,5 +174716,40 @@
         "observed_at": "2026-12-28T02:48:56.735352+00:00"
       }
     ]
+  },
+  "10092087": {
+    "id": "10092087",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10092087",
+    "tr_number": "2026-12-2023",
+    "license": "NO PLATE - --",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "GRAY HYUNDAI TUCSON",
+    "towed_at_raw": "12/27/26, 6:27 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "2947 NE Couch St",
+    "reason_raw": "FREE (88) FREE PASSAGE (16.20.120E/PE)",
+    "status": "TOW COMPLETED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-12-27T18:27:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-28T02:50:47.352386+00:00",
+    "last_seen_at": "2026-12-28T02:50:47.352386+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-28T02:50:47.352386+00:00"
+      }
+    ]
   }
 }
