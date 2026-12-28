@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T16:48:13.004060+00:00",
+  "generated_at": "2026-12-28T17:17:53.412238+00:00",
   "records": [
     {
       "id": "10093666",
@@ -177796,6 +177796,146 @@
         {
           "status": "SOLD",
           "observed_at": "2026-12-28T16:45:58.546996+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9869469",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9869469",
+      "tr_number": "2026-29904",
+      "license": "694LZP - OR",
+      "vin_masked": "*************7297",
+      "vin_last4": "7297",
+      "vehicle": "BLACK 2000 VOLVO V70",
+      "towed_at_raw": "10/19/26, 5:33 PM",
+      "towed_by": "PBOT-ABAN",
+      "towed_from": "1022 SE 37th Ave",
+      "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+      "status": "RELEASED",
+      "tow_company": "Speed's Towing",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "694LZP",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "abandoned",
+      "towed_at": "2026-10-19T17:33:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-28T17:17:53.412238+00:00",
+      "last_seen_at": "2026-12-28T17:17:53.412238+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-28T17:17:53.412238+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9869464",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9869464",
+      "tr_number": "2026-305060",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************1461",
+      "vin_last4": "1461",
+      "vehicle": "GRAY 2008 HYUNDAI ACCENT",
+      "towed_at_raw": "10/19/26, 5:30 PM",
+      "towed_by": "PPB",
+      "towed_from": "SE 82ND AVE / SE FLAVEL ST",
+      "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+      "status": "SOLD",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-19T17:30:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-28T17:17:53.412238+00:00",
+      "last_seen_at": "2026-12-28T17:17:53.412238+00:00",
+      "status_history": [
+        {
+          "status": "SOLD",
+          "observed_at": "2026-12-28T17:17:53.412238+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9869435",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9869435",
+      "tr_number": "2026-305001",
+      "license": "XTB979 - OR",
+      "vin_masked": "*************8320",
+      "vin_last4": "8320",
+      "vehicle": "SILVER 2000 HONDA CIVIC",
+      "towed_at_raw": "10/19/26, 5:15 PM",
+      "towed_by": "PPB",
+      "towed_from": "NW 14TH AVE / NW MARSHALL ST",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "SOLD",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "XTB979",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-10-19T17:15:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-28T17:17:53.412238+00:00",
+      "last_seen_at": "2026-12-28T17:17:53.412238+00:00",
+      "status_history": [
+        {
+          "status": "SOLD",
+          "observed_at": "2026-12-28T17:17:53.412238+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9869356",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9869356",
+      "tr_number": "2026-304962",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************2868",
+      "vin_last4": "2868",
+      "vehicle": "SILVER 2019 HYUNDAI ELANTRA",
+      "towed_at_raw": "10/19/26, 4:39 PM",
+      "towed_by": "PPB",
+      "towed_from": "NE FREMONT ST / NE 82ND AVE",
+      "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "stolen_recovery",
+      "towed_at": "2026-10-19T16:39:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-28T17:17:53.412238+00:00",
+      "last_seen_at": "2026-12-28T17:17:53.412238+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-28T17:17:53.412238+00:00"
         }
       ]
     }
