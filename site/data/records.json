@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T02:50:47.352386+00:00",
+  "generated_at": "2026-12-28T02:55:43.464828+00:00",
   "records": [
     {
       "id": "10092087",
@@ -174681,6 +174681,146 @@
         {
           "status": "STORED",
           "observed_at": "2026-12-28T02:48:56.735352+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9872597",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9872597",
+      "tr_number": "2026-305817",
+      "license": "KFL851 - OK",
+      "vin_masked": "*************1901",
+      "vin_last4": "1901",
+      "vehicle": "BLACK 2012 KIA OPTIMA",
+      "towed_at_raw": "10/20/26, 2:23 PM",
+      "towed_by": "PPB",
+      "towed_from": "948–998 NW Park Ave",
+      "reason_raw": "POSSSTLN POSSIBLE STOLEN",
+      "status": "SOLD",
+      "tow_company": "Sergeant's Towing Corporation",
+      "tow_company_address": "480 SE Market St, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "KFL851",
+      "license_state": "OK",
+      "agency": "PPB",
+      "reason_category": "possible_stolen",
+      "towed_at": "2026-10-20T14:23:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-28T02:55:43.464828+00:00",
+      "last_seen_at": "2026-12-28T02:55:43.464828+00:00",
+      "status_history": [
+        {
+          "status": "SOLD",
+          "observed_at": "2026-12-28T02:55:43.464828+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9872589",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9872589",
+      "tr_number": "2026-45936",
+      "license": "161YHY - WA",
+      "vin_masked": "*************6676",
+      "vin_last4": "6676",
+      "vehicle": "WHITE 1993 CHEVROLET OTHER",
+      "towed_at_raw": "10/20/26, 2:20 PM",
+      "towed_by": "PBOT-GUILDS",
+      "towed_from": "5400 NE 72nd Ave",
+      "reason_raw": "COMP (77) COMPLIANCE REQUIRED (16.10.050/PE)",
+      "status": "RELEASED",
+      "tow_company": "Speed's Towing",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "161YHY",
+      "license_state": "WA",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-20T14:20:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-28T02:55:43.464828+00:00",
+      "last_seen_at": "2026-12-28T02:55:43.464828+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-28T02:55:43.464828+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9872559",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9872559",
+      "tr_number": "2026-10-1592",
+      "license": "565QDN - OR",
+      "vin_masked": "*************3830",
+      "vin_last4": "3830",
+      "vehicle": "BLACK 2024 TESLA MODEL Y",
+      "towed_at_raw": "10/20/26, 2:10 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "1929 SE 10th Ave",
+      "reason_raw": "NPA (35) NO PARKING ANYTIME (16.20.210/PE)",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "565QDN",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-10-20T14:10:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-28T02:55:43.464828+00:00",
+      "last_seen_at": "2026-12-28T02:55:43.464828+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-28T02:55:43.464828+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9872586",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9872586",
+      "tr_number": "P3828888",
+      "license": "712FPM - OR",
+      "vin_masked": "*************5526",
+      "vin_last4": "5526",
+      "vehicle": "RED 2004 FORD F150",
+      "towed_at_raw": "10/20/26, 2:05 PM",
+      "towed_by": "PPI",
+      "towed_from": "10325 ne Hancock st",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "8510 n kerby, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "712FPM",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-20T14:05:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-28T02:55:43.464828+00:00",
+      "last_seen_at": "2026-12-28T02:55:43.464828+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-28T02:55:43.464828+00:00"
         }
       ]
     },
