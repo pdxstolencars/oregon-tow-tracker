@@ -173946,5 +173946,110 @@
         "observed_at": "2026-12-28T01:32:09.908880+00:00"
       }
     ]
+  },
+  "10092014": {
+    "id": "10092014",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10092014",
+    "tr_number": "2026-370533",
+    "license": "425QHB - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "BLACK HYUNDAI",
+    "towed_at_raw": "12/27/26, 5:34 PM",
+    "towed_by": "PPB",
+    "towed_from": "NE ALBERTA CT / NE 42ND AVE",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "TOW COMPLETED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "425QHB",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-12-27T17:34:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-28T02:01:31.463598+00:00",
+    "last_seen_at": "2026-12-28T02:01:31.463598+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-28T02:01:31.463598+00:00"
+      }
+    ]
+  },
+  "10091934": {
+    "id": "10091934",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10091934",
+    "tr_number": "2026-17434",
+    "license": "D30777F - WA",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "WHITE TOYOTA TUNDRA",
+    "towed_at_raw": "12/27/26, 4:40 PM",
+    "towed_by": "STREETCAR",
+    "towed_from": "3877 S Bond Ave",
+    "reason_raw": "STREETCAR STREETCAR RIGHT OF WAY",
+    "status": "TOW COMPLETED",
+    "tow_company": "Sergeant's Towing Corporation",
+    "tow_company_address": "480 SE Market St, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "D30777F",
+    "license_state": "WA",
+    "agency": "OTHER",
+    "reason_category": "other",
+    "towed_at": "2026-12-27T16:40:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-28T02:01:31.463598+00:00",
+    "last_seen_at": "2026-12-28T02:01:31.463598+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-28T02:01:31.463598+00:00"
+      }
+    ]
+  },
+  "10091928": {
+    "id": "10091928",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10091928",
+    "tr_number": "P3935629",
+    "license": "TB47506 - OR",
+    "vin_masked": "*************3569",
+    "vin_last4": "3569",
+    "vehicle": "BLUE 2023 MERCEDES OTHER",
+    "towed_at_raw": "12/27/26, 3:37 PM",
+    "towed_by": "PPI",
+    "towed_from": "12475 se Powell blvd",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15032837788",
+    "tow_company": "21ST CENTURY TOWING",
+    "tow_company_address": "8510 N Kerby Ave, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "TB47506",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-12-27T15:37:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-28T02:01:31.463598+00:00",
+    "last_seen_at": "2026-12-28T02:01:31.463598+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15032837788",
+        "observed_at": "2026-12-28T02:01:31.463598+00:00"
+      }
+    ]
   }
 }
