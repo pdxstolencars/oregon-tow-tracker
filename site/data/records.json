@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T18:28:07.163032+00:00",
+  "generated_at": "2026-12-28T18:37:15.854455+00:00",
   "records": [
     {
       "id": "10093897",
@@ -178286,6 +178286,251 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-28T17:17:53.412238+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9869291",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9869291",
+      "tr_number": "2026-304969",
+      "license": "105CPS - OR",
+      "vin_masked": "*************9494",
+      "vin_last4": "9494",
+      "vehicle": "GREEN 2003 SUBARU FORESTER",
+      "towed_at_raw": "10/19/26, 4:12 PM",
+      "towed_by": "PPB",
+      "towed_from": "15111 SE HAWTHORNE CT",
+      "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "105CPS",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "stolen_recovery",
+      "towed_at": "2026-10-19T16:12:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-28T18:37:15.854455+00:00",
+      "last_seen_at": "2026-12-28T18:37:15.854455+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-28T18:37:15.854455+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9869280",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9869280",
+      "tr_number": "2026-44672",
+      "license": "D36926A - WA",
+      "vin_masked": "*************8073",
+      "vin_last4": "8073",
+      "vehicle": "GOLD 1991 FORD RANGER",
+      "towed_at_raw": "10/19/26, 4:07 PM",
+      "towed_by": "PBOT-ABAN",
+      "towed_from": "SE 13th Ave",
+      "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+      "status": "STORED",
+      "tow_company": "SPEED14333 NE Whitaker Way",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "D36926A",
+      "license_state": "WA",
+      "agency": "PBOT",
+      "reason_category": "abandoned",
+      "towed_at": "2026-10-19T16:07:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-28T18:37:15.854455+00:00",
+      "last_seen_at": "2026-12-28T18:37:15.854455+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-28T18:37:15.854455+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9869250",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9869250",
+      "tr_number": "2026-304940",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************1711",
+      "vin_last4": "1711",
+      "vehicle": "TAN 2004 HONDA ODYSSEY",
+      "towed_at_raw": "10/19/26, 3:53 PM",
+      "towed_by": "PPB",
+      "towed_from": "SE 86TH AVE / SE ELLIS ST",
+      "reason_raw": "POSSSTLN POSSIBLE STOLEN",
+      "status": "STORED",
+      "tow_company": "SPEED14333 NE Whitaker Way",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "possible_stolen",
+      "towed_at": "2026-10-19T15:53:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-28T18:37:15.854455+00:00",
+      "last_seen_at": "2026-12-28T18:37:15.854455+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-28T18:37:15.854455+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9869193",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9869193",
+      "tr_number": "2026-109581",
+      "license": "CYG7602 - WA",
+      "vin_masked": "*************2407",
+      "vin_last4": "2407",
+      "vehicle": "BLUE 2010 MAZDA CX-7",
+      "towed_at_raw": "10/19/26, 3:34 PM",
+      "towed_by": "ODOT",
+      "towed_from": "I-205 N",
+      "reason_raw": "ODOT-HAZ HAZARD (ODOT)",
+      "status": "SOLD",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CYG7602",
+      "license_state": "WA",
+      "agency": "OTHER",
+      "reason_category": "traffic",
+      "towed_at": "2026-10-19T15:34:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-28T18:37:15.854455+00:00",
+      "last_seen_at": "2026-12-28T18:37:15.854455+00:00",
+      "status_history": [
+        {
+          "status": "SOLD",
+          "observed_at": "2026-12-28T18:37:15.854455+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9869192",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9869192",
+      "tr_number": "2026-10-1509",
+      "license": "181NBD - OR",
+      "vin_masked": "*************4788",
+      "vin_last4": "4788",
+      "vehicle": "BLACK 2015 CHEVROLET VOLT",
+      "towed_at_raw": "10/19/26, 3:34 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "926 SW Clifton St",
+      "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+      "status": "RELEASED",
+      "tow_company": "Sergeant's Towing Corporation",
+      "tow_company_address": "480 SE Market St, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "181NBD",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-19T15:34:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-28T18:37:15.854455+00:00",
+      "last_seen_at": "2026-12-28T18:37:15.854455+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-28T18:37:15.854455+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9869123",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9869123",
+      "tr_number": "2026-01148",
+      "license": "182311 - OR",
+      "vin_masked": "*************3433",
+      "vin_last4": "3433",
+      "vehicle": "SILVER 2018 CHEVROLET SILVERADO",
+      "towed_at_raw": "10/19/26, 3:00 PM",
+      "towed_by": "AGENCY TOW",
+      "towed_from": "6848 N Cutter Cir",
+      "reason_raw": "BRKDWN/RECOV/ACCDNT FLEET-BRKDWN/RECOV/ACCDNT",
+      "status": "Please call",
+      "tow_company": "",
+      "tow_company_address": "12832 NE Airport Way, Portland, OR",
+      "tow_company_phone": "",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "182311",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "other",
+      "towed_at": "2026-10-19T15:00:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-28T18:37:15.854455+00:00",
+      "last_seen_at": "2026-12-28T18:37:15.854455+00:00",
+      "status_history": [
+        {
+          "status": "Please call",
+          "observed_at": "2026-12-28T18:37:15.854455+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9869103",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9869103",
+      "tr_number": "2026-10-1506",
+      "license": "955MGT - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "BLACK LAND ROVER LR4",
+      "towed_at_raw": "10/19/26, 2:51 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "SW 16th Ave",
+      "reason_raw": "ILPK-HR (23) HANDICAP RAMP (16.20.130D/PE)",
+      "status": "TOW CANCELLED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "955MGT",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-19T14:51:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-28T18:37:15.854455+00:00",
+      "last_seen_at": "2026-12-28T18:37:15.854455+00:00",
+      "status_history": [
+        {
+          "status": "TOW CANCELLED",
+          "observed_at": "2026-12-28T18:37:15.854455+00:00"
         }
       ]
     }
