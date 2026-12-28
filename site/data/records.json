@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:24:05.299081+00:00",
+  "generated_at": "2026-12-28T15:29:24.150602+00:00",
   "records": [
     {
       "id": "10093385",
@@ -177376,6 +177376,111 @@
         {
           "status": "STORED",
           "observed_at": "2026-12-28T15:21:40.340065+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9870453",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9870453",
+      "tr_number": "2026-305311",
+      "license": "CK99858 - OR",
+      "vin_masked": "*************9508",
+      "vin_last4": "9508",
+      "vehicle": "BLACK 2010 SUBARU FORESTER",
+      "towed_at_raw": "10/20/26, 12:18 AM",
+      "towed_by": "PPB",
+      "towed_from": "1332 SE 148TH AVE",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CK99858",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-20T00:18:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-28T15:29:24.150602+00:00",
+      "last_seen_at": "2026-12-28T15:29:24.150602+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-28T15:29:24.150602+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9870303",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9870303",
+      "tr_number": "2026-305348",
+      "license": "353JXF - OR",
+      "vin_masked": "*************8066",
+      "vin_last4": "8066",
+      "vehicle": "SILVER 2014 MERCEDES C CLASS",
+      "towed_at_raw": "10/19/26, 11:15 PM",
+      "towed_by": "PPB",
+      "towed_from": "S RICHARDSON CT / S CORBETT AVE",
+      "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "353JXF",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-19T23:15:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-28T15:29:24.150602+00:00",
+      "last_seen_at": "2026-12-28T15:29:24.150602+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-28T15:29:24.150602+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9870292",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9870292",
+      "tr_number": "2026-305337",
+      "license": "594QZF - OR",
+      "vin_masked": "*************4615",
+      "vin_last4": "4615",
+      "vehicle": "WHITE 2021 CHEVROLET MALIBU",
+      "towed_at_raw": "10/19/26, 11:10 PM",
+      "towed_by": "PPB",
+      "towed_from": "5415 SE 85TH AVE",
+      "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "594QZF",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-19T23:10:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-28T15:29:24.150602+00:00",
+      "last_seen_at": "2026-12-28T15:29:24.150602+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-28T15:29:24.150602+00:00"
         }
       ]
     }
