@@ -1,6 +1,111 @@
 {
-  "generated_at": "2026-12-28T21:04:40.384940+00:00",
+  "generated_at": "2026-12-28T21:36:01.404890+00:00",
   "records": [
+    {
+      "id": "10094345",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10094345",
+      "tr_number": "2026-136331",
+      "license": "CZH3472 - WA",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "BLUE TOYOTA RAV4",
+      "towed_at_raw": "12/28/26, 1:34 PM",
+      "towed_by": "ODOT",
+      "towed_from": "US-26 E",
+      "reason_raw": "ODOT-PRVT PRIVATE NON-PREFERENCE",
+      "status": "TOW COMPLETED",
+      "tow_company": "Sergeant's Towing Corporation",
+      "tow_company_address": "480 SE Market St, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CZH3472",
+      "license_state": "WA",
+      "agency": "OTHER",
+      "reason_category": "other",
+      "towed_at": "2026-12-28T13:34:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-28T21:36:01.404890+00:00",
+      "last_seen_at": "2026-12-28T21:36:01.404890+00:00",
+      "status_history": [
+        {
+          "status": "TOW COMPLETED",
+          "observed_at": "2026-12-28T21:36:01.404890+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10094317",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10094317",
+      "tr_number": "2026-60113",
+      "license": "352JVY - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "YELLOW NISSAN",
+      "towed_at_raw": "12/28/26, 1:18 PM",
+      "towed_by": "MCSO",
+      "towed_from": "22855 NE PARK LN",
+      "reason_raw": "MCSO-PRVT PRIVATE",
+      "status": "TOW COMPLETED",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "352JVY",
+      "license_state": "OR",
+      "agency": "MCSO",
+      "reason_category": "other",
+      "towed_at": "2026-12-28T13:18:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-28T21:36:01.404890+00:00",
+      "last_seen_at": "2026-12-28T21:36:01.404890+00:00",
+      "status_history": [
+        {
+          "status": "TOW COMPLETED",
+          "observed_at": "2026-12-28T21:36:01.404890+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10094312",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10094312",
+      "tr_number": "2026-371238",
+      "license": "186MUH - OR",
+      "vin_masked": "*************7653",
+      "vin_last4": "7653",
+      "vehicle": "SILVER 2015 HYUNDAI ELANTRA",
+      "towed_at_raw": "12/28/26, 1:15 PM",
+      "towed_by": "PPB",
+      "towed_from": "13450 NE SANDY BLVD",
+      "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+      "status": "STORED",
+      "tow_company": "SPEED14333 NE Whitaker Way",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "186MUH",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "stolen_recovery",
+      "towed_at": "2026-12-28T13:15:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-28T21:36:01.404890+00:00",
+      "last_seen_at": "2026-12-28T21:36:01.404890+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-28T21:36:01.404890+00:00"
+        }
+      ]
+    },
     {
       "id": "10094269",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10094269",
