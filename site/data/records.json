@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:27:29.217679+00:00",
+  "generated_at": "2026-12-28T14:42:24.971028+00:00",
   "records": [
     {
       "id": "10093251",
@@ -176886,6 +176886,251 @@
         {
           "status": "STORED",
           "observed_at": "2026-12-28T14:27:29.217679+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9871704",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9871704",
+      "tr_number": "2026-48036",
+      "license": "6024 XK - WA",
+      "vin_masked": "*************6894",
+      "vin_last4": "6894",
+      "vehicle": "SILVER 1974 TRAILER-GENERIC BOAT TRAILER",
+      "towed_at_raw": "10/20/26, 9:49 AM",
+      "towed_by": "PBOT-GUILDS",
+      "towed_from": "6010 NE 105th Ave",
+      "reason_raw": "ABAN-PROH PROHIBITED VEHICLE (16.20.120H/PE)",
+      "status": "STORED",
+      "tow_company": "Guilds Lake",
+      "tow_company_address": "2619 NW Industrial St, Portland, OR",
+      "tow_company_phone": "+15038230044",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "6024 XK",
+      "license_state": "WA",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-20T09:49:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-28T14:42:24.971028+00:00",
+      "last_seen_at": "2026-12-28T14:42:24.971028+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-28T14:42:24.971028+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9871703",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9871703",
+      "tr_number": "2026-48572",
+      "license": "WN8850Z - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "WHITE 1900 BOAT-GENERIC BOAT",
+      "towed_at_raw": "10/20/26, 9:49 AM",
+      "towed_by": "PBOT-GUILDS",
+      "towed_from": "4528 NE 68th Ave",
+      "reason_raw": "ABAN-PROH PROHIBITED VEHICLE (16.20.120H/PE)",
+      "status": "STORED",
+      "tow_company": "Guilds Lake",
+      "tow_company_address": "2619 NW Industrial St, Portland, OR",
+      "tow_company_phone": "+15038230044",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "WN8850Z",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-20T09:49:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-28T14:42:24.971028+00:00",
+      "last_seen_at": "2026-12-28T14:42:24.971028+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-28T14:42:24.971028+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9871676",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9871676",
+      "tr_number": "2026-13976",
+      "license": "ADG9096 - WA",
+      "vin_masked": "*************5373",
+      "vin_last4": "5373",
+      "vehicle": "BLUE 1998 TOYOTA COROLLA",
+      "towed_at_raw": "10/20/26, 9:41 AM",
+      "towed_by": "PBOT-ABAN",
+      "towed_from": "1743 NE Couch St",
+      "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+      "status": "STORED",
+      "tow_company": "Elite - 5838 SE 111th",
+      "tow_company_address": "5838 SE 111th Ave, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "ADG9096",
+      "license_state": "WA",
+      "agency": "PBOT",
+      "reason_category": "abandoned",
+      "towed_at": "2026-10-20T09:41:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-28T14:42:24.971028+00:00",
+      "last_seen_at": "2026-12-28T14:42:24.971028+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-28T14:42:24.971028+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9871666",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9871666",
+      "tr_number": "2026-39842",
+      "license": "VAGBND - OR",
+      "vin_masked": "*************6750",
+      "vin_last4": "6750",
+      "vehicle": "WHITE 1976 VOLKSWAGEN BUS",
+      "towed_at_raw": "10/20/26, 9:37 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "SE 17th Ave",
+      "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+      "status": "SOLD",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "VAGBND",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "abandoned",
+      "towed_at": "2026-10-20T09:37:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-28T14:42:24.971028+00:00",
+      "last_seen_at": "2026-12-28T14:42:24.971028+00:00",
+      "status_history": [
+        {
+          "status": "SOLD",
+          "observed_at": "2026-12-28T14:42:24.971028+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9871665",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9871665",
+      "tr_number": "P3828488",
+      "license": "320QES - OR",
+      "vin_masked": "*************5705",
+      "vin_last4": "5705",
+      "vehicle": "BLACK 2020 CHEVROLET SUBURBAN",
+      "towed_at_raw": "10/20/26, 9:35 AM",
+      "towed_by": "PPI",
+      "towed_from": "1231 NE Martin Luther King Jr Blvd",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15034548300",
+      "tow_company": "EXECUTIVE TOWING",
+      "tow_company_address": "14330 Ne Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15034548300",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "320QES",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-20T09:35:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-28T14:42:24.971028+00:00",
+      "last_seen_at": "2026-12-28T14:42:24.971028+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15034548300",
+          "observed_at": "2026-12-28T14:42:24.971028+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9871586",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9871586",
+      "tr_number": "2026-0942",
+      "license": "VBK159 - SC",
+      "vin_masked": "*************1090",
+      "vin_last4": "1090",
+      "vehicle": "WHITE 2001 CHEVROLET EXPRESS",
+      "towed_at_raw": "10/20/26, 9:10 AM",
+      "towed_by": "PBOT-ABAN",
+      "towed_from": "284 NE 31st Ave",
+      "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+      "status": "RELEASED",
+      "tow_company": "Sergeant's Towing Corporation",
+      "tow_company_address": "480 SE Market St, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "VBK159",
+      "license_state": "SC",
+      "agency": "PBOT",
+      "reason_category": "abandoned",
+      "towed_at": "2026-10-20T09:10:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-28T14:42:24.971028+00:00",
+      "last_seen_at": "2026-12-28T14:42:24.971028+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-28T14:42:24.971028+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9871488",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9871488",
+      "tr_number": "2026-10-1551",
+      "license": "MUEN - OR",
+      "vin_masked": "*************3011",
+      "vin_last4": "3011",
+      "vehicle": "RED 2011 KIA FORTE",
+      "towed_at_raw": "10/20/26, 8:38 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "NW 17th Ave",
+      "reason_raw": "RES (50) RESERVED ZONE (16.20.280B/PE)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "MUEN",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-20T08:38:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-28T14:42:24.971028+00:00",
+      "last_seen_at": "2026-12-28T14:42:24.971028+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-28T14:42:24.971028+00:00"
         }
       ]
     }
