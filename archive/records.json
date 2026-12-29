@@ -182801,5 +182801,110 @@
         "observed_at": "2026-12-29T14:15:57.821529+00:00"
       }
     ]
+  },
+  "10096038": {
+    "id": "10096038",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10096038",
+    "tr_number": "2026-371859",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************6771",
+    "vin_last4": "6771",
+    "vehicle": "GRAY 2006 MAZDA 3",
+    "towed_at_raw": "12/29/26, 2:47 AM",
+    "towed_by": "PPB",
+    "towed_from": "SE 141st Ave",
+    "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+    "status": "STORED",
+    "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-29T02:47:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-29T14:21:13.098412+00:00",
+    "last_seen_at": "2026-12-29T14:21:13.098412+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-29T14:21:13.098412+00:00"
+      }
+    ]
+  },
+  "10095909": {
+    "id": "10095909",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10095909",
+    "tr_number": "2026-371781",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************0277",
+    "vin_last4": "0277",
+    "vehicle": "BLACK 2024 KAWASAKI OTHER",
+    "towed_at_raw": "12/29/26, 1:32 AM",
+    "towed_by": "PPB",
+    "towed_from": "NE MONROE ST / N WILLIAMS AVE",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "STORED",
+    "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-29T01:32:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-29T14:21:13.098412+00:00",
+    "last_seen_at": "2026-12-29T14:21:13.098412+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-29T14:21:13.098412+00:00"
+      }
+    ]
+  },
+  "10095887": {
+    "id": "10095887",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10095887",
+    "tr_number": "P3937624",
+    "license": "ALAYIT - OR",
+    "vin_masked": "*************4238",
+    "vin_last4": "4238",
+    "vehicle": "BLACK 2019 HONDA HR-V",
+    "towed_at_raw": "12/29/26, 1:24 AM",
+    "towed_by": "PPI",
+    "towed_from": "20 NE 146th Ave",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15034548300",
+    "tow_company": "EXECUTIVE TOWING",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15034548300",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "ALAYIT",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-12-29T01:24:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-29T14:21:13.098412+00:00",
+    "last_seen_at": "2026-12-29T14:21:13.098412+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15034548300",
+        "observed_at": "2026-12-29T14:21:13.098412+00:00"
+      }
+    ]
   }
 }
