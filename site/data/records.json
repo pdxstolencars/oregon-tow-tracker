@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T16:31:34.776858+00:00",
+  "generated_at": "2026-12-29T17:24:07.103098+00:00",
   "records": [
     {
       "id": "10096520",
@@ -183641,6 +183641,146 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-29T16:25:13.028873+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9865923",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9865923",
+      "tr_number": "P3825646",
+      "license": "771LTR - OR",
+      "vin_masked": "*************2926",
+      "vin_last4": "2926",
+      "vehicle": "SILVER 2013 NISSAN ALTIMA",
+      "towed_at_raw": "10/18/26, 1:07 PM",
+      "towed_by": "PPI",
+      "towed_from": "14212 NE Sandy BLVD",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "11237 ne Marx pl, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "771LTR",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-18T13:07:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-29T17:24:07.103098+00:00",
+      "last_seen_at": "2026-12-29T17:24:07.103098+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-29T17:24:07.103098+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9865830",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9865830",
+      "tr_number": "2026-303803",
+      "license": "457NAZ - OR",
+      "vin_masked": "*************8868",
+      "vin_last4": "8868",
+      "vehicle": "RED 2015 HYUNDAI SONATA",
+      "towed_at_raw": "10/18/26, 11:47 AM",
+      "towed_by": "PPB",
+      "towed_from": "NE BROADWAY / NE 7TH AVE",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "457NAZ",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-18T11:47:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-29T17:24:07.103098+00:00",
+      "last_seen_at": "2026-12-29T17:24:07.103098+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-29T17:24:07.103098+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9865805",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9865805",
+      "tr_number": "2026-303805",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************1668",
+      "vin_last4": "1668",
+      "vehicle": "GREEN 2004 CADILLAC CTS",
+      "towed_at_raw": "10/18/26, 11:29 AM",
+      "towed_by": "PPB",
+      "towed_from": "1973 SE 122ND AVE",
+      "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Speed's Towing",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-18T11:29:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-29T17:24:07.103098+00:00",
+      "last_seen_at": "2026-12-29T17:24:07.103098+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-29T17:24:07.103098+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9865802",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9865802",
+      "tr_number": "2026-10-1406",
+      "license": "846LGC - OR",
+      "vin_masked": "*************1825",
+      "vin_last4": "1825",
+      "vehicle": "GOLD 2005 TOYOTA CAMRY",
+      "towed_at_raw": "10/18/26, 11:28 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "4836 NE 27th Ave",
+      "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "846LGC",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-18T11:28:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-29T17:24:07.103098+00:00",
+      "last_seen_at": "2026-12-29T17:24:07.103098+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-29T17:24:07.103098+00:00"
         }
       ]
     }
