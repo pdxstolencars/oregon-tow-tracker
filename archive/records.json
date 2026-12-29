@@ -180911,5 +180911,75 @@
         "observed_at": "2026-12-29T02:55:08.318911+00:00"
       }
     ]
+  },
+  "10095035": {
+    "id": "10095035",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10095035",
+    "tr_number": "2026-371500",
+    "license": "250MNB - OR",
+    "vin_masked": "*************2933",
+    "vin_last4": "2933",
+    "vehicle": "RED 2021 ACURA RDX",
+    "towed_at_raw": "12/28/26, 7:03 PM",
+    "towed_by": "PPB",
+    "towed_from": "SW 62ND AVE / SW TAYLORS FERRY RD",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "STORED",
+    "tow_company": "21st Century-N Kerby",
+    "tow_company_address": "8510 N Kerby, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "250MNB",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-28T19:03:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-29T03:36:50.384993+00:00",
+    "last_seen_at": "2026-12-29T03:36:50.384993+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-29T03:36:50.384993+00:00"
+      }
+    ]
+  },
+  "10095026": {
+    "id": "10095026",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10095026",
+    "tr_number": "2026-371566",
+    "license": "814PRF - OR",
+    "vin_masked": "*************1243",
+    "vin_last4": "1243",
+    "vehicle": "GRAY 2024 TOYOTA COROLLA",
+    "towed_at_raw": "12/28/26, 6:59 PM",
+    "towed_by": "PPB",
+    "towed_from": "2105 SE 82nd Ave",
+    "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+    "status": "STORED",
+    "tow_company": "Elite - 5838 SE 111th",
+    "tow_company_address": "5838 SE 111th Ave, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "814PRF",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-28T18:59:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-29T03:36:50.384993+00:00",
+    "last_seen_at": "2026-12-29T03:36:50.384993+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-29T03:36:50.384993+00:00"
+      }
+    ]
   }
 }
