@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T15:34:07.334238+00:00",
+  "generated_at": "2026-12-29T16:25:13.028873+00:00",
   "records": [
     {
       "id": "10096231",
@@ -183536,6 +183536,41 @@
         {
           "status": "SOLD",
           "observed_at": "2026-12-29T15:34:07.334238+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9866128",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9866128",
+      "tr_number": "2026-48455",
+      "license": "CFH8074 - WA",
+      "vin_masked": "*************5485",
+      "vin_last4": "5485",
+      "vehicle": "GOLD 2007 TOYOTA COROLLA",
+      "towed_at_raw": "10/18/26, 3:33 PM",
+      "towed_by": "MCSO",
+      "towed_from": "NE JORDAN RD / I84 FWY",
+      "reason_raw": "MCSO-PRIS PROP PRISON PROPERTY",
+      "status": "RELEASED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CFH8074",
+      "license_state": "WA",
+      "agency": "MCSO",
+      "reason_category": "other",
+      "towed_at": "2026-10-18T15:33:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-29T16:25:13.028873+00:00",
+      "last_seen_at": "2026-12-29T16:25:13.028873+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-29T16:25:13.028873+00:00"
         }
       ]
     }
