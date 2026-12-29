@@ -181961,5 +181961,145 @@
         "observed_at": "2026-12-29T04:21:51.711626+00:00"
       }
     ]
+  },
+  "9867752": {
+    "id": "9867752",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9867752",
+    "tr_number": "2026-304532",
+    "license": "520RDP - OR",
+    "vin_masked": "*************2677",
+    "vin_last4": "2677",
+    "vehicle": "BLACK 2022 HYUNDAI IONIQ",
+    "towed_at_raw": "10/19/26, 6:49 AM",
+    "towed_by": "PPB",
+    "towed_from": "NB I205 FWY AT / NE HALSEY ST",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "RELEASED",
+    "tow_company": "Speed's Towing",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "520RDP",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-19T06:49:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-29T04:42:59.716284+00:00",
+    "last_seen_at": "2026-12-29T04:42:59.716284+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-29T04:42:59.716284+00:00"
+      }
+    ]
+  },
+  "9867745": {
+    "id": "9867745",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9867745",
+    "tr_number": "2026-304532",
+    "license": "UO19474 - OR",
+    "vin_masked": "*************8476",
+    "vin_last4": "8476",
+    "vehicle": "SILVER 2014 NISSAN VERSA",
+    "towed_at_raw": "10/19/26, 6:44 AM",
+    "towed_by": "PPB",
+    "towed_from": "NB I205 FWY AT / NE HALSEY ST",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "SOLD",
+    "tow_company": "NWNTR-10721 NE Simpson St",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "UO19474",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-19T06:44:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-29T04:42:59.716284+00:00",
+    "last_seen_at": "2026-12-29T04:42:59.716284+00:00",
+    "status_history": [
+      {
+        "status": "SOLD",
+        "observed_at": "2026-12-29T04:42:59.716284+00:00"
+      }
+    ]
+  },
+  "9867687": {
+    "id": "9867687",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9867687",
+    "tr_number": "2026-304480",
+    "license": "791PBF - OR",
+    "vin_masked": "*************0583",
+    "vin_last4": "0583",
+    "vehicle": "BLACK 2010 NISSAN SENTRA",
+    "towed_at_raw": "10/19/26, 6:06 AM",
+    "towed_by": "PPB",
+    "towed_from": "SE TENINO ST / SE TACOMA ST",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "SOLD",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "791PBF",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-10-19T06:06:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-29T04:42:59.716284+00:00",
+    "last_seen_at": "2026-12-29T04:42:59.716284+00:00",
+    "status_history": [
+      {
+        "status": "SOLD",
+        "observed_at": "2026-12-29T04:42:59.716284+00:00"
+      }
+    ]
+  },
+  "9867680": {
+    "id": "9867680",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9867680",
+    "tr_number": "2026-20463",
+    "license": "NO PLATE - --",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "OTHER 2026 HOBBY OTHER",
+    "towed_at_raw": "10/19/26, 6:03 AM",
+    "towed_by": "PORT POLICE",
+    "towed_from": "9235 NE Colfax St",
+    "reason_raw": "PORT-DUI/DWS/PRISPROP DUI/DWS/PRIS PROP",
+    "status": "STORED",
+    "tow_company": "SGTTC-9537 N Columbia",
+    "tow_company_address": "9537 N Columbia Blvd, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PORT_POLICE",
+    "reason_category": "other",
+    "towed_at": "2026-10-19T06:03:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-29T04:42:59.716284+00:00",
+    "last_seen_at": "2026-12-29T04:42:59.716284+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-29T04:42:59.716284+00:00"
+      }
+    ]
   }
 }
