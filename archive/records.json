@@ -183781,5 +183781,145 @@
         "observed_at": "2026-12-29T17:24:07.103098+00:00"
       }
     ]
+  },
+  "10096657": {
+    "id": "10096657",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10096657",
+    "tr_number": "2026-372009",
+    "license": "298PQQ - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "BLUE HYUNDAI",
+    "towed_at_raw": "12/29/26, 9:30 AM",
+    "towed_by": "PPB",
+    "towed_from": "1946 NE 122ND AVE",
+    "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+    "status": "TOW COMPLETED",
+    "tow_company": "Newhouse & Hutchins Towing and Recovery",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "298PQQ",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "stolen_recovery",
+    "towed_at": "2026-12-29T09:30:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-29T17:37:37.924921+00:00",
+    "last_seen_at": "2026-12-29T17:37:37.924921+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-29T17:37:37.924921+00:00"
+      }
+    ]
+  },
+  "10096629": {
+    "id": "10096629",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10096629",
+    "tr_number": "2026-4217",
+    "license": "065BTW - OR",
+    "vin_masked": "*************8222",
+    "vin_last4": "8222",
+    "vehicle": "GREEN 1999 FORD F250",
+    "towed_at_raw": "12/29/26, 9:18 AM",
+    "towed_by": "PBOT-ABAN",
+    "towed_from": "NE 79th Ave",
+    "reason_raw": "ABV-UNATTENDED Abandoned-Unattended",
+    "status": "TOW COMPLETED",
+    "tow_company": "Speed's Towing",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "065BTW",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "abandoned",
+    "towed_at": "2026-12-29T09:18:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-29T17:37:37.924921+00:00",
+    "last_seen_at": "2026-12-29T17:37:37.924921+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-29T17:37:37.924921+00:00"
+      }
+    ]
+  },
+  "10096615": {
+    "id": "10096615",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10096615",
+    "tr_number": "2026-12-2086",
+    "license": "838QMU - OR",
+    "vin_masked": "*************2979",
+    "vin_last4": "2979",
+    "vehicle": "RED 2004 NISSAN MAXIMA",
+    "towed_at_raw": "12/29/26, 9:11 AM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "1306 SE Salmon St",
+    "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+    "status": "STORED",
+    "tow_company": "Elite - 1550 NW Kearney",
+    "tow_company_address": "1550 NW Kearney St, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "838QMU",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-12-29T09:11:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-29T17:37:37.924921+00:00",
+    "last_seen_at": "2026-12-29T17:37:37.924921+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-29T17:37:37.924921+00:00"
+      }
+    ]
+  },
+  "10096614": {
+    "id": "10096614",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10096614",
+    "tr_number": "2026-54155",
+    "license": "NO PLATE -",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "GRAY OTHER-NOT FOUND OTHER",
+    "towed_at_raw": "12/29/26, 9:11 AM",
+    "towed_by": "PBOT-ABAN",
+    "towed_from": "347 SE 27th Ave",
+    "reason_raw": "ABV-ATTENDED Abandoned-Attended",
+    "status": "TOW COMPLETED",
+    "tow_company": "Sergeant's Towing Corporation",
+    "tow_company_address": "480 SE Market St, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE -",
+    "license_state": "",
+    "agency": "PBOT",
+    "reason_category": "abandoned",
+    "towed_at": "2026-12-29T09:11:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-29T17:37:37.924921+00:00",
+    "last_seen_at": "2026-12-29T17:37:37.924921+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-29T17:37:37.924921+00:00"
+      }
+    ]
   }
 }
