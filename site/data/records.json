@@ -1,6 +1,41 @@
 {
-  "generated_at": "2026-12-29T03:45:38.064368+00:00",
+  "generated_at": "2026-12-29T04:05:19.250900+00:00",
   "records": [
+    {
+      "id": "10095111",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10095111",
+      "tr_number": "2026-371555",
+      "license": "NA - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "SILVER TOYOTA",
+      "towed_at_raw": "12/28/26, 7:41 PM",
+      "towed_by": "PPB",
+      "towed_from": "SB I205 FWY NO / SE MARKET ST",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "TOW COMPLETED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NA",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-12-28T19:41:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-29T04:05:19.250900+00:00",
+      "last_seen_at": "2026-12-29T04:05:19.250900+00:00",
+      "status_history": [
+        {
+          "status": "TOW COMPLETED",
+          "observed_at": "2026-12-29T04:05:19.250900+00:00"
+        }
+      ]
+    },
     {
       "id": "10095035",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10095035",
