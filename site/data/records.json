@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:48:23.453624+00:00",
+  "generated_at": "2026-12-29T14:54:42.931375+00:00",
   "records": [
     {
       "id": "10096231",
@@ -182976,6 +182976,111 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-29T14:48:23.453624+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9867104",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9867104",
+      "tr_number": "2026-304285",
+      "license": "0J0682 - OR",
+      "vin_masked": "*************8343",
+      "vin_last4": "8343",
+      "vehicle": "GRAY 2022 TOYOTA 4 RUNNER",
+      "towed_at_raw": "10/19/26, 12:12 AM",
+      "towed_by": "PPB",
+      "towed_from": "SE MARTIN LUTHER KING JR BLVD / SE PINE ST",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "0J0682",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-10-19T00:12:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-29T14:54:42.931375+00:00",
+      "last_seen_at": "2026-12-29T14:54:42.931375+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-29T14:54:42.931375+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9867071",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9867071",
+      "tr_number": "2026-48509",
+      "license": "MP23468 - OR",
+      "vin_masked": "*************1673",
+      "vin_last4": "1673",
+      "vehicle": "BLACK 2009 HONDA OTHER",
+      "towed_at_raw": "10/18/26, 11:58 PM",
+      "towed_by": "MCSO",
+      "towed_from": "NE 158TH AVE / NE SANDY BLVD",
+      "reason_raw": "MCSO-RCVD RECOVERED STOLEN (MCSO)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "MP23468",
+      "license_state": "OR",
+      "agency": "MCSO",
+      "reason_category": "stolen_recovery",
+      "towed_at": "2026-10-18T23:58:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-29T14:54:42.931375+00:00",
+      "last_seen_at": "2026-12-29T14:54:42.931375+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-29T14:54:42.931375+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9867047",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9867047",
+      "tr_number": "2026-304364",
+      "license": "432PNT - OR",
+      "vin_masked": "*************2043",
+      "vin_last4": "2043",
+      "vehicle": "WHITE 2018 JEEP RENEGADE",
+      "towed_at_raw": "10/18/26, 11:50 PM",
+      "towed_by": "PPB",
+      "towed_from": "EB I84 FWY AT / NE 162ND AVE",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "432PNT",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-10-18T23:50:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-29T14:54:42.931375+00:00",
+      "last_seen_at": "2026-12-29T14:54:42.931375+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-29T14:54:42.931375+00:00"
         }
       ]
     }
