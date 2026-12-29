@@ -1,6 +1,111 @@
 {
-  "generated_at": "2026-12-29T01:22:16.628940+00:00",
+  "generated_at": "2026-12-29T02:55:08.318911+00:00",
   "records": [
+    {
+      "id": "10095016",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10095016",
+      "tr_number": "2026-371521",
+      "license": "778PWW - OR",
+      "vin_masked": "*************9728",
+      "vin_last4": "9728",
+      "vehicle": "GREEN 1996 TOYOTA COROLLA",
+      "towed_at_raw": "12/28/26, 6:50 PM",
+      "towed_by": "PPB",
+      "towed_from": "SE MARKET ST / I205 FWY",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "STORED",
+      "tow_company": "SPEED14333 NE Whitaker Way",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "778PWW",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-12-28T18:50:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-29T02:55:08.318911+00:00",
+      "last_seen_at": "2026-12-29T02:55:08.318911+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-29T02:55:08.318911+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10094937",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10094937",
+      "tr_number": "2026-371455",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************2839",
+      "vin_last4": "2839",
+      "vehicle": "WHITE 2027 RIVIAN R2",
+      "towed_at_raw": "12/28/26, 6:16 PM",
+      "towed_by": "PPB",
+      "towed_from": "5745 NE PRESCOTT ST",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "STORED",
+      "tow_company": "Elite - 5838 SE 111th",
+      "tow_company_address": "5838 SE 111th Ave, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-12-28T18:16:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-29T02:55:08.318911+00:00",
+      "last_seen_at": "2026-12-29T02:55:08.318911+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-29T02:55:08.318911+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10094882",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10094882",
+      "tr_number": "2026-371455",
+      "license": "414MXM - OR",
+      "vin_masked": "*************6034",
+      "vin_last4": "6034",
+      "vehicle": "SILVER 2015 CHEVROLET CRUZE",
+      "towed_at_raw": "12/28/26, 5:46 PM",
+      "towed_by": "PPB",
+      "towed_from": "5745 NE PRESCOTT ST",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "Please call",
+      "tow_company": "",
+      "tow_company_address": "4610 NE Alberta Ct, portland, OR",
+      "tow_company_phone": "",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "414MXM",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-12-28T17:46:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-29T02:55:08.318911+00:00",
+      "last_seen_at": "2026-12-29T02:55:08.318911+00:00",
+      "status_history": [
+        {
+          "status": "Please call",
+          "observed_at": "2026-12-29T02:55:08.318911+00:00"
+        }
+      ]
+    },
     {
       "id": "10094806",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10094806",
