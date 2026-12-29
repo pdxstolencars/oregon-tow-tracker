@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T01:02:37.146106+00:00",
+  "generated_at": "2026-12-29T01:13:24.456078+00:00",
   "records": [
     {
       "id": "10094647",
@@ -180526,6 +180526,251 @@
         {
           "status": "Please call +15034548300",
           "observed_at": "2026-12-29T01:02:37.146106+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9868590",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9868590",
+      "tr_number": "P3826891",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************3817",
+      "vin_last4": "3817",
+      "vehicle": "GRAY 2011 NISSAN LEAF",
+      "towed_at_raw": "10/19/26, 11:28 AM",
+      "towed_by": "PPI",
+      "towed_from": "7405 SE 82nd Ave",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15034548300",
+      "tow_company": "EXECUTIVE TOWING",
+      "tow_company_address": "14330 Ne Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15034548300",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-19T11:28:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-29T01:13:24.456078+00:00",
+      "last_seen_at": "2026-12-29T01:13:24.456078+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15034548300",
+          "observed_at": "2026-12-29T01:13:24.456078+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9868509",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9868509",
+      "tr_number": "2026-01422",
+      "license": "E291623 - OR",
+      "vin_masked": "*************4634",
+      "vin_last4": "4634",
+      "vehicle": "WHITE 2023 CHEVROLET BOLT EV",
+      "towed_at_raw": "10/19/26, 11:04 AM",
+      "towed_by": "AGENCY TOW",
+      "towed_from": "15005 SW Tualatin Valley Hwy",
+      "reason_raw": "BRKDWN/RECOV/ACCDNT FLEET-BRKDWN/RECOV/ACCDNT",
+      "status": "Please call",
+      "tow_company": "",
+      "tow_company_address": "1221 SW 1st Ave, Portland, OR",
+      "tow_company_phone": "",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "E291623",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "other",
+      "towed_at": "2026-10-19T11:04:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-29T01:13:24.456078+00:00",
+      "last_seen_at": "2026-12-29T01:13:24.456078+00:00",
+      "status_history": [
+        {
+          "status": "Please call",
+          "observed_at": "2026-12-29T01:13:24.456078+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9868473",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9868473",
+      "tr_number": "2026-109822",
+      "license": "228QJW - OR",
+      "vin_masked": "*************8210",
+      "vin_last4": "8210",
+      "vehicle": "GREEN 2025 RIVIAN R1",
+      "towed_at_raw": "10/19/26, 10:54 AM",
+      "towed_by": "ODOT",
+      "towed_from": "Sunset Hwy W",
+      "reason_raw": "ODOT-PRVT PRIVATE NON-PREFERENCE",
+      "status": "STORED",
+      "tow_company": "21st Century-N Kerby",
+      "tow_company_address": "8510 N Kerby, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "228QJW",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "other",
+      "towed_at": "2026-10-19T10:54:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-29T01:13:24.456078+00:00",
+      "last_seen_at": "2026-12-29T01:13:24.456078+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-29T01:13:24.456078+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9868465",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9868465",
+      "tr_number": "P3826839",
+      "license": "410LCS - OR",
+      "vin_masked": "*************6709",
+      "vin_last4": "6709",
+      "vehicle": "BLACK 2012 VOLKSWAGEN EOS",
+      "towed_at_raw": "10/19/26, 10:52 AM",
+      "towed_by": "PPI",
+      "towed_from": "12345 e burnside st",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15034548300",
+      "tow_company": "EXECUTIVE TOWING",
+      "tow_company_address": "14330 Ne Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15034548300",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "410LCS",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-19T10:52:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-29T01:13:24.456078+00:00",
+      "last_seen_at": "2026-12-29T01:13:24.456078+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15034548300",
+          "observed_at": "2026-12-29T01:13:24.456078+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9868444",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9868444",
+      "tr_number": "2026-7879",
+      "license": "E287104 - OR",
+      "vin_masked": "*************0999",
+      "vin_last4": "0999",
+      "vehicle": "WHITE 2020 FREIGHTLINER SEMI/TRACTOR",
+      "towed_at_raw": "10/19/26, 10:46 AM",
+      "towed_by": "AGENCY TOW",
+      "towed_from": "195 Foothills Rd",
+      "reason_raw": "BRKDWN/RECOV/ACCDNT FLEET-BRKDWN/RECOV/ACCDNT",
+      "status": "Please call",
+      "tow_company": "",
+      "tow_company_address": "636 N KNOTT ST, PORTLAND, OR",
+      "tow_company_phone": "",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "E287104",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "other",
+      "towed_at": "2026-10-19T10:46:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-29T01:13:24.456078+00:00",
+      "last_seen_at": "2026-12-29T01:13:24.456078+00:00",
+      "status_history": [
+        {
+          "status": "Please call",
+          "observed_at": "2026-12-29T01:13:24.456078+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9868396",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9868396",
+      "tr_number": "2026-48733",
+      "license": "R661166 - OR",
+      "vin_masked": "*************2005",
+      "vin_last4": "2005",
+      "vehicle": "WHITE 1993 TRAILER-GENERIC TRAVEL TRAILER",
+      "towed_at_raw": "10/19/26, 10:34 AM",
+      "towed_by": "PBOT-GUILDS",
+      "towed_from": "8103 N Crawford St",
+      "reason_raw": "ABAN-PROH PROHIBITED VEHICLE (16.20.120H/PE)",
+      "status": "STORED",
+      "tow_company": "Rapid Response-Johnson Creek",
+      "tow_company_address": "7600 SE Johnson Creek Blvd, Portland, OR",
+      "tow_company_phone": "",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "R661166",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-19T10:34:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-29T01:13:24.456078+00:00",
+      "last_seen_at": "2026-12-29T01:13:24.456078+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-29T01:13:24.456078+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9868377",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9868377",
+      "tr_number": "2026-10-1473",
+      "license": "032MXF - OR",
+      "vin_masked": "*************6052",
+      "vin_last4": "6052",
+      "vehicle": "WHITE 2021 TOYOTA CAMRY",
+      "towed_at_raw": "10/19/26, 10:30 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "338 NW 20th Ave",
+      "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+      "status": "RELEASED",
+      "tow_company": "Sergeant's Towing Corporation",
+      "tow_company_address": "480 SE Market St, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "032MXF",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-19T10:30:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-29T01:13:24.456078+00:00",
+      "last_seen_at": "2026-12-29T01:13:24.456078+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-29T01:13:24.456078+00:00"
         }
       ]
     }
