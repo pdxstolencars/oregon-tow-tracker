@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T03:54:22.570420+00:00",
+  "generated_at": "2026-12-30T04:01:49.972298+00:00",
   "records": [
     {
       "id": "10097990",
@@ -185461,6 +185461,111 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-30T02:51:46.569187+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9864941",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9864941",
+      "tr_number": "2026-303505",
+      "license": "820QZM - OR",
+      "vin_masked": "*************0942",
+      "vin_last4": "0942",
+      "vehicle": "WHITE 2025 VOLKSWAGEN GTI",
+      "towed_at_raw": "10/18/26, 2:21 AM",
+      "towed_by": "PPB",
+      "towed_from": "4115 NE 148th Ave",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "820QZM",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-18T02:21:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-30T04:01:49.972298+00:00",
+      "last_seen_at": "2026-12-30T04:01:49.972298+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-30T04:01:49.972298+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9864948",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9864948",
+      "tr_number": "P3825255",
+      "license": "471KBN - OR",
+      "vin_masked": "*************0728",
+      "vin_last4": "0728",
+      "vehicle": "BLACK 2017 TOYOTA YARIS IA",
+      "towed_at_raw": "10/18/26, 2:00 AM",
+      "towed_by": "PPI",
+      "towed_from": "114 se 146 th ave",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "11237 ne Marx pl, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "471KBN",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-18T02:00:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-30T04:01:49.972298+00:00",
+      "last_seen_at": "2026-12-30T04:01:49.972298+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2026-12-30T04:01:49.972298+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9864797",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9864797",
+      "tr_number": "P3825171",
+      "license": "199PFR - OR",
+      "vin_masked": "*************2872",
+      "vin_last4": "2872",
+      "vehicle": "BLACK 2015 CADILLAC ATS",
+      "towed_at_raw": "10/18/26, 1:35 AM",
+      "towed_by": "PPI",
+      "towed_from": "2160 SE 96th St",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032811948",
+      "tow_company": "SERGEANTS TOWING INC",
+      "tow_company_address": "1625 NW RALEIGH ST, PORTLAND-, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "199PFR",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-18T01:35:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-30T04:01:49.972298+00:00",
+      "last_seen_at": "2026-12-30T04:01:49.972298+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032811948",
+          "observed_at": "2026-12-30T04:01:49.972298+00:00"
         }
       ]
     }
