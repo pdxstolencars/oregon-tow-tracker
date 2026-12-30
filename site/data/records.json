@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T19:22:56.081884+00:00",
+  "generated_at": "2026-12-30T19:32:41.593740+00:00",
   "records": [
     {
       "id": "10099967",
@@ -188366,6 +188366,146 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-30T18:06:12.143502+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9862125",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9862125",
+      "tr_number": "2026-302709",
+      "license": "880QBZ - OR",
+      "vin_masked": "*************7672",
+      "vin_last4": "7672",
+      "vehicle": "BLACK 2017 DODGE CHARGER",
+      "towed_at_raw": "10/17/26, 5:28 AM",
+      "towed_by": "PPB",
+      "towed_from": "4045 SE MALL ST",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "880QBZ",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-10-17T05:28:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-30T19:32:41.593740+00:00",
+      "last_seen_at": "2026-12-30T19:32:41.593740+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-30T19:32:41.593740+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9862071",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9862071",
+      "tr_number": "2026-302723",
+      "license": "518QSF - OR",
+      "vin_masked": "*************0287",
+      "vin_last4": "0287",
+      "vehicle": "BLACK 2015 DODGE DURANGO",
+      "towed_at_raw": "10/17/26, 4:54 AM",
+      "towed_by": "PPB",
+      "towed_from": "SW HARVEY MILK ST / SW 2ND AVE",
+      "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Sergeant's Towing Corporation",
+      "tow_company_address": "480 SE Market St, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "518QSF",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-17T04:54:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-30T19:32:41.593740+00:00",
+      "last_seen_at": "2026-12-30T19:32:41.593740+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-30T19:32:41.593740+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9861966",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9861966",
+      "tr_number": "2026-302699",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************4698",
+      "vin_last4": "4698",
+      "vehicle": "BLACK 2012 HYUNDAI ELANTRA",
+      "towed_at_raw": "10/17/26, 3:48 AM",
+      "towed_by": "PPB",
+      "towed_from": "SE POWELL BLVD / SE 82ND AVE",
+      "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-17T03:48:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-30T19:32:41.593740+00:00",
+      "last_seen_at": "2026-12-30T19:32:41.593740+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-30T19:32:41.593740+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9861942",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9861942",
+      "tr_number": "2026-302687",
+      "license": "967GSD - OR",
+      "vin_masked": "*************7051",
+      "vin_last4": "7051",
+      "vehicle": "BLUE 2013 TOYOTA PRIUS",
+      "towed_at_raw": "10/17/26, 3:41 AM",
+      "towed_by": "PPB",
+      "towed_from": "125 NW 4th Ave",
+      "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "967GSD",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-17T03:41:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-30T19:32:41.593740+00:00",
+      "last_seen_at": "2026-12-30T19:32:41.593740+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-30T19:32:41.593740+00:00"
         }
       ]
     }
