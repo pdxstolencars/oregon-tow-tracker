@@ -188506,5 +188506,40 @@
         "observed_at": "2026-12-30T19:32:41.593740+00:00"
       }
     ]
+  },
+  "10100059": {
+    "id": "10100059",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10100059",
+    "tr_number": "2026-32735",
+    "license": "445HRW - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "GRAY CHEVROLET",
+    "towed_at_raw": "12/30/26, 11:52 AM",
+    "towed_by": "PBOT-ABAN",
+    "towed_from": "2540 NE Saratoga St",
+    "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+    "status": "TOW COMPLETED",
+    "tow_company": "Sergeant's Towing Corporation",
+    "tow_company_address": "480 SE Market St, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "445HRW",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "abandoned",
+    "towed_at": "2026-12-30T11:52:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-30T19:57:00.889817+00:00",
+    "last_seen_at": "2026-12-30T19:57:00.889817+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-30T19:57:00.889817+00:00"
+      }
+    ]
   }
 }
