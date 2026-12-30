@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T04:22:43.257560+00:00",
+  "generated_at": "2026-12-30T04:32:48.569468+00:00",
   "records": [
     {
       "id": "10098060",
@@ -185636,6 +185636,76 @@
         {
           "status": "Please call +15032811948",
           "observed_at": "2026-12-30T04:01:49.972298+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9864720",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9864720",
+      "tr_number": "2026-10-1398",
+      "license": "CTP7250 - WA",
+      "vin_masked": "*************8085",
+      "vin_last4": "8085",
+      "vehicle": "SILVER 2016 DODGE CHARGER",
+      "towed_at_raw": "10/18/26, 1:08 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "1224 N Anchor Way",
+      "reason_raw": "FH (1) FIRE HYDRANT (16.20.130C130C/PE)",
+      "status": "RELEASED",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CTP7250",
+      "license_state": "WA",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-10-18T01:08:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-30T04:32:48.569468+00:00",
+      "last_seen_at": "2026-12-30T04:32:48.569468+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-30T04:32:48.569468+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9864652",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9864652",
+      "tr_number": "2026-303408",
+      "license": "448NVR - OR",
+      "vin_masked": "*************6208",
+      "vin_last4": "6208",
+      "vehicle": "WHITE 2019 NISSAN ALTIMA",
+      "towed_at_raw": "10/18/26, 12:51 AM",
+      "towed_by": "PPB",
+      "towed_from": "NW 3RD AVE / NW COUCH ST",
+      "reason_raw": "OT-NM (PPB) OVERTIME PARKING NON-METER (16.20.260/PPB)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "448NVR",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "parking",
+      "towed_at": "2026-10-18T00:51:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-30T04:32:48.569468+00:00",
+      "last_seen_at": "2026-12-30T04:32:48.569468+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-30T04:32:48.569468+00:00"
         }
       ]
     }
