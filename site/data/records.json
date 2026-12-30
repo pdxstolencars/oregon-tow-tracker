@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T14:42:35.644734+00:00",
+  "generated_at": "2026-12-30T14:53:55.052225+00:00",
   "records": [
     {
       "id": "10099333",
@@ -186546,6 +186546,111 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-30T14:40:33.771180+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9864014",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9864014",
+      "tr_number": "2026-48363",
+      "license": "714HPA - OR",
+      "vin_masked": "*************3731",
+      "vin_last4": "3731",
+      "vehicle": "BLACK 2010 JEEP LIBERTY",
+      "towed_at_raw": "10/17/26, 9:39 PM",
+      "towed_by": "MCSO",
+      "towed_from": "23500 NE SANDY BLVD",
+      "reason_raw": "MCSO-PRVT PRIVATE",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "714HPA",
+      "license_state": "OR",
+      "agency": "MCSO",
+      "reason_category": "other",
+      "towed_at": "2026-10-17T21:39:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-30T14:53:55.052225+00:00",
+      "last_seen_at": "2026-12-30T14:53:55.052225+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-30T14:53:55.052225+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9863950",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9863950",
+      "tr_number": "2026-48363",
+      "license": "100LEH - OR",
+      "vin_masked": "*************6157",
+      "vin_last4": "6157",
+      "vehicle": "BLACK 2013 AUDI A4",
+      "towed_at_raw": "10/17/26, 9:21 PM",
+      "towed_by": "MCSO",
+      "towed_from": "23500 NE SANDY BLVD",
+      "reason_raw": "MCSO-PRVT PRIVATE",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "100LEH",
+      "license_state": "OR",
+      "agency": "MCSO",
+      "reason_category": "other",
+      "towed_at": "2026-10-17T21:21:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-30T14:53:55.052225+00:00",
+      "last_seen_at": "2026-12-30T14:53:55.052225+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-30T14:53:55.052225+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9863928",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9863928",
+      "tr_number": "2026-10-1395",
+      "license": "CKP0524 - WA",
+      "vin_masked": "*************1848",
+      "vin_last4": "1848",
+      "vehicle": "WHITE 2015 SCION TC",
+      "towed_at_raw": "10/17/26, 9:14 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "126 NW 19th Ave",
+      "reason_raw": "FH (1) FIRE HYDRANT (16.20.130C130C/PE)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CKP0524",
+      "license_state": "WA",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-10-17T21:14:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-30T14:53:55.052225+00:00",
+      "last_seen_at": "2026-12-30T14:53:55.052225+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-30T14:53:55.052225+00:00"
         }
       ]
     }
