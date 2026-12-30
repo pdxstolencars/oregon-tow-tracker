@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:24:17.617969+00:00",
+  "generated_at": "2026-12-30T15:34:19.568156+00:00",
   "records": [
     {
       "id": "10099414",
@@ -186826,6 +186826,251 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-30T15:24:17.617969+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9863434",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9863434",
+      "tr_number": "2026-303152",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************6077",
+      "vin_last4": "6077",
+      "vehicle": "SILVER 2004 HARLEY - DAVIDSON SPORTSTER",
+      "towed_at_raw": "10/17/26, 6:11 PM",
+      "towed_by": "PPB",
+      "towed_from": "N IDA AVE / N SMITH ST",
+      "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+      "status": "STORED",
+      "tow_company": "SPEED14333 NE Whitaker Way",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-17T18:11:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-30T15:34:19.568156+00:00",
+      "last_seen_at": "2026-12-30T15:34:19.568156+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-30T15:34:19.568156+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9863424",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9863424",
+      "tr_number": "2026-303182",
+      "license": "M698258 - OR",
+      "vin_masked": "*************7772",
+      "vin_last4": "7772",
+      "vehicle": "BLACK 2008 SUZUKI OTHER",
+      "towed_at_raw": "10/17/26, 6:05 PM",
+      "towed_by": "PPB",
+      "towed_from": "NE 22ND AVE / NE LOMBARD ST",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "M698258",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-10-17T18:05:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-30T15:34:19.568156+00:00",
+      "last_seen_at": "2026-12-30T15:34:19.568156+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-30T15:34:19.568156+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9863421",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9863421",
+      "tr_number": "2026-10-1360",
+      "license": "434MKJ - OR",
+      "vin_masked": "*************9955",
+      "vin_last4": "9955",
+      "vehicle": "GRAY 2001 CHEVROLET TAHOE",
+      "towed_at_raw": "10/17/26, 6:01 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "5111 SW Beaverton Hillsdale Hwy",
+      "reason_raw": "BIKE (67) BIKE LANE (16.20.130U/PE)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "434MKJ",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-10-17T18:01:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-30T15:34:19.568156+00:00",
+      "last_seen_at": "2026-12-30T15:34:19.568156+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-30T15:34:19.568156+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9863386",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9863386",
+      "tr_number": "2026-10-1370",
+      "license": "DPM7827 - MI",
+      "vin_masked": "*************1143",
+      "vin_last4": "1143",
+      "vehicle": "SILVER 2005 HONDA CRV",
+      "towed_at_raw": "10/17/26, 5:45 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "8054 SE Main St",
+      "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "DPM7827",
+      "license_state": "MI",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-17T17:45:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-30T15:34:19.568156+00:00",
+      "last_seen_at": "2026-12-30T15:34:19.568156+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-30T15:34:19.568156+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9863369",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9863369",
+      "tr_number": "2026-48309",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************0223",
+      "vin_last4": "0223",
+      "vehicle": "GREEN 2000 SUBARU OUTBACK",
+      "towed_at_raw": "10/17/26, 5:38 PM",
+      "towed_by": "MCSO",
+      "towed_from": "305 N BROADWAY",
+      "reason_raw": "MCSO-RCVD RECOVERED STOLEN (MCSO)",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "MCSO",
+      "reason_category": "stolen_recovery",
+      "towed_at": "2026-10-17T17:38:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-30T15:34:19.568156+00:00",
+      "last_seen_at": "2026-12-30T15:34:19.568156+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-30T15:34:19.568156+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9863361",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9863361",
+      "tr_number": "2026-303097",
+      "license": "979PBF - OR",
+      "vin_masked": "*************7786",
+      "vin_last4": "7786",
+      "vehicle": "BLUE 2018 HYUNDAI ELANTRA",
+      "towed_at_raw": "10/17/26, 5:34 PM",
+      "towed_by": "PPB",
+      "towed_from": "N JARRETT ST / N MICHIGAN AVE",
+      "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Speed's Towing",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "979PBF",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "stolen_recovery",
+      "towed_at": "2026-10-17T17:34:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-30T15:34:19.568156+00:00",
+      "last_seen_at": "2026-12-30T15:34:19.568156+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-30T15:34:19.568156+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9863358",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9863358",
+      "tr_number": "2026-303154",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************9551",
+      "vin_last4": "9551",
+      "vehicle": "SILVER 2006 MERCEDES E CLASS",
+      "towed_at_raw": "10/17/26, 5:32 PM",
+      "towed_by": "PPB",
+      "towed_from": "N COMMERCIAL AVE / N STAFFORD ST",
+      "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-17T17:32:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-30T15:34:19.568156+00:00",
+      "last_seen_at": "2026-12-30T15:34:19.568156+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-30T15:34:19.568156+00:00"
         }
       ]
     }
