@@ -186686,5 +186686,145 @@
         "observed_at": "2026-12-30T15:17:31.564383+00:00"
       }
     ]
+  },
+  "9863725": {
+    "id": "9863725",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9863725",
+    "tr_number": "2026-303219",
+    "license": "887PQK - OR",
+    "vin_masked": "*************9240",
+    "vin_last4": "9240",
+    "vehicle": "RED 2012 TOYOTA HIGHLANDER",
+    "towed_at_raw": "10/17/26, 8:05 PM",
+    "towed_by": "PPB",
+    "towed_from": "SE 160TH AVE / SE STARK ST",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "STORED",
+    "tow_company": "NWNTR-10721 NE Simpson St",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "887PQK",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-17T20:05:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-30T15:24:17.617969+00:00",
+    "last_seen_at": "2026-12-30T15:24:17.617969+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-30T15:24:17.617969+00:00"
+      }
+    ]
+  },
+  "9863671": {
+    "id": "9863671",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9863671",
+    "tr_number": "2026-303247",
+    "license": "TB46533 - OR",
+    "vin_masked": "*************6229",
+    "vin_last4": "6229",
+    "vehicle": "BLACK 2008 MERCEDES CLS-CLASS",
+    "towed_at_raw": "10/17/26, 7:47 PM",
+    "towed_by": "PPB",
+    "towed_from": "NE 146TH AVE / NE EVERETT ST",
+    "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+    "status": "SOLD",
+    "tow_company": "Newhouse & Hutchins Towing and Recovery",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "TB46533",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-17T19:47:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-30T15:24:17.617969+00:00",
+    "last_seen_at": "2026-12-30T15:24:17.617969+00:00",
+    "status_history": [
+      {
+        "status": "SOLD",
+        "observed_at": "2026-12-30T15:24:17.617969+00:00"
+      }
+    ]
+  },
+  "9863654": {
+    "id": "9863654",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9863654",
+    "tr_number": "2026-303202",
+    "license": "027DFB - OR",
+    "vin_masked": "*************4698",
+    "vin_last4": "4698",
+    "vehicle": "BLACK 2008 DODGE CHARGER",
+    "towed_at_raw": "10/17/26, 7:42 PM",
+    "towed_by": "PPB",
+    "towed_from": "SW 64TH AVE / SW BARBUR BLVD",
+    "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+    "status": "SOLD",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "027DFB",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-17T19:42:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-30T15:24:17.617969+00:00",
+    "last_seen_at": "2026-12-30T15:24:17.617969+00:00",
+    "status_history": [
+      {
+        "status": "SOLD",
+        "observed_at": "2026-12-30T15:24:17.617969+00:00"
+      }
+    ]
+  },
+  "9863622": {
+    "id": "9863622",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9863622",
+    "tr_number": "2026-303202",
+    "license": "216RHY - OR",
+    "vin_masked": "*************3320",
+    "vin_last4": "3320",
+    "vehicle": "SILVER 2021 TOYOTA CAMRY",
+    "towed_at_raw": "10/17/26, 7:30 PM",
+    "towed_by": "PPB",
+    "towed_from": "SW 64TH AVE / SW BARBUR BLVD",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "RELEASED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "216RHY",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-17T19:30:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-30T15:24:17.617969+00:00",
+    "last_seen_at": "2026-12-30T15:24:17.617969+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-30T15:24:17.617969+00:00"
+      }
+    ]
   }
 }
