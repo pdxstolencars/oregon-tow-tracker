@@ -188891,5 +188891,180 @@
         "observed_at": "2026-12-30T22:09:40.350782+00:00"
       }
     ]
+  },
+  "9861434": {
+    "id": "9861434",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9861434",
+    "tr_number": "2026-302548",
+    "license": "104LCK - OR",
+    "vin_masked": "*************6198",
+    "vin_last4": "6198",
+    "vehicle": "GOLD 2003 MERCEDES C CLASS",
+    "towed_at_raw": "10/17/26, 12:18 AM",
+    "towed_by": "PPB",
+    "towed_from": "SE 162ND AVE / SE MARKET ST",
+    "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+    "status": "SOLD",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "104LCK",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-17T00:18:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-30T22:20:51.394207+00:00",
+    "last_seen_at": "2026-12-30T22:20:51.394207+00:00",
+    "status_history": [
+      {
+        "status": "SOLD",
+        "observed_at": "2026-12-30T22:20:51.394207+00:00"
+      }
+    ]
+  },
+  "9861406": {
+    "id": "9861406",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9861406",
+    "tr_number": "2026-302469",
+    "license": "739RGC - OR",
+    "vin_masked": "*************3576",
+    "vin_last4": "3576",
+    "vehicle": "BLACK 2020 BUICK ENVISION",
+    "towed_at_raw": "10/17/26, 12:09 AM",
+    "towed_by": "PPB",
+    "towed_from": "NW ST HELENS RD / NW BRIDGE AVE",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "RELEASED",
+    "tow_company": "Newhouse & Hutchins Towing and Recovery",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "739RGC",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-17T00:09:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-30T22:20:51.394207+00:00",
+    "last_seen_at": "2026-12-30T22:20:51.394207+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-30T22:20:51.394207+00:00"
+      }
+    ]
+  },
+  "9861405": {
+    "id": "9861405",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9861405",
+    "tr_number": "2026-302469",
+    "license": "691MHC - OR",
+    "vin_masked": "*************6382",
+    "vin_last4": "6382",
+    "vehicle": "GRAY 2020 TOYOTA TACOMA",
+    "towed_at_raw": "10/17/26, 12:09 AM",
+    "towed_by": "PPB",
+    "towed_from": "NW ST HELENS RD / NW BRIDGE AVE",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "RELEASED",
+    "tow_company": "Newhouse & Hutchins Towing and Recovery",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "691MHC",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-17T00:09:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-30T22:20:51.394207+00:00",
+    "last_seen_at": "2026-12-30T22:20:51.394207+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-30T22:20:51.394207+00:00"
+      }
+    ]
+  },
+  "9861332": {
+    "id": "9861332",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9861332",
+    "tr_number": "2026-302496",
+    "license": "384PXB - OR",
+    "vin_masked": "*************9943",
+    "vin_last4": "9943",
+    "vehicle": "WHITE 2018 RAM PROMASTER 1500",
+    "towed_at_raw": "10/16/26, 11:47 PM",
+    "towed_by": "PPB",
+    "towed_from": "SE 122ND AVE / SE STARK ST",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "384PXB",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-16T23:47:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-30T22:20:51.394207+00:00",
+    "last_seen_at": "2026-12-30T22:20:51.394207+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-30T22:20:51.394207+00:00"
+      }
+    ]
+  },
+  "9861214": {
+    "id": "9861214",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9861214",
+    "tr_number": "2026-302472",
+    "license": "249QRJ - OR",
+    "vin_masked": "*************4088",
+    "vin_last4": "4088",
+    "vehicle": "BLUE 2025 FORD OTHER",
+    "towed_at_raw": "10/16/26, 11:15 PM",
+    "towed_by": "PPB",
+    "towed_from": "NE LOMBARD ST / NE MARTIN LUTHER KING JR BLVD",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "RELEASED",
+    "tow_company": "Speed's Towing",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "249QRJ",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-16T23:15:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-30T22:20:51.394207+00:00",
+    "last_seen_at": "2026-12-30T22:20:51.394207+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-30T22:20:51.394207+00:00"
+      }
+    ]
   }
 }
