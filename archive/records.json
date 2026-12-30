@@ -185426,5 +185426,40 @@
         "observed_at": "2026-12-30T03:08:19.353193+00:00"
       }
     ]
+  },
+  "10097990": {
+    "id": "10097990",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10097990",
+    "tr_number": "P3938702",
+    "license": "406QAE - OR",
+    "vin_masked": "*************1261",
+    "vin_last4": "1261",
+    "vehicle": "WHITE 2013 CHEVROLET EXPRESS",
+    "towed_at_raw": "12/29/26, 7:33 PM",
+    "towed_by": "PPI",
+    "towed_from": "1969 SW PARK AVE",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15032811948",
+    "tow_company": "SERGEANTS TOWING INC",
+    "tow_company_address": "1625 NW RALEIGH ST, PORTLAND-, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "406QAE",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-12-29T19:33:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-30T03:54:22.570420+00:00",
+    "last_seen_at": "2026-12-30T03:54:22.570420+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15032811948",
+        "observed_at": "2026-12-30T03:54:22.570420+00:00"
+      }
+    ]
   }
 }
