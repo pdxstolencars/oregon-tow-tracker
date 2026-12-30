@@ -188121,5 +188121,180 @@
         "observed_at": "2026-12-30T18:08:05.854194+00:00"
       }
     ]
+  },
+  "10099893": {
+    "id": "10099893",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10099893",
+    "tr_number": "2026-56637",
+    "license": "NO PLATE -",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "WHITE TRAILER-GENERIC TRAVEL TRAILER",
+    "towed_at_raw": "12/30/26, 10:48 AM",
+    "towed_by": "PBOT-GUILDS",
+    "towed_from": "10099 N North Portland Rd",
+    "reason_raw": "ABAN-PROH PROHIBITED VEHICLE (16.20.120H/PE)",
+    "status": "TOW COMPLETED",
+    "tow_company": "Portland PB",
+    "tow_company_address": "1120 SW Fifth Ave, Suite 1331 , Portland, OR",
+    "tow_company_phone": "+19999999999",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE -",
+    "license_state": "",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-12-30T10:48:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-30T19:01:16.903957+00:00",
+    "last_seen_at": "2026-12-30T19:01:16.903957+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-30T19:01:16.903957+00:00"
+      }
+    ]
+  },
+  "10099866": {
+    "id": "10099866",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10099866",
+    "tr_number": "2026-372997",
+    "license": "237CDW - OR",
+    "vin_masked": "*************9973",
+    "vin_last4": "9973",
+    "vehicle": "BLACK 2013 KIA SORENTO",
+    "towed_at_raw": "12/30/26, 10:37 AM",
+    "towed_by": "PPB",
+    "towed_from": "NW 20TH AVE / NW IRVING ST",
+    "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+    "status": "STORED",
+    "tow_company": "SGTTC-1625 NW Raleigh St",
+    "tow_company_address": "1625 NW Raleigh St, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "237CDW",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-12-30T10:37:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-30T19:01:16.903957+00:00",
+    "last_seen_at": "2026-12-30T19:01:16.903957+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2026-12-30T19:01:16.903957+00:00"
+      }
+    ]
+  },
+  "10099850": {
+    "id": "10099850",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10099850",
+    "tr_number": "2026-12-2162",
+    "license": "021NDJ - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "RED LEXUS RX 350",
+    "towed_at_raw": "12/30/26, 10:32 AM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "1033 NE 6th Ave",
+    "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+    "status": "TOW COMPLETED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "021NDJ",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-12-30T10:32:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-30T19:01:16.903957+00:00",
+    "last_seen_at": "2026-12-30T19:01:16.903957+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-30T19:01:16.903957+00:00"
+      }
+    ]
+  },
+  "10099849": {
+    "id": "10099849",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10099849",
+    "tr_number": "P3939861",
+    "license": "BDX9759 - WA",
+    "vin_masked": "*************5467",
+    "vin_last4": "5467",
+    "vehicle": "BLACK 1998 HONDA ACCORD",
+    "towed_at_raw": "12/30/26, 10:32 AM",
+    "towed_by": "PPI",
+    "towed_from": "5211 Ne 158th Ave",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15034548300",
+    "tow_company": "EXECUTIVE TOWING",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15034548300",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "BDX9759",
+    "license_state": "WA",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-12-30T10:32:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-30T19:01:16.903957+00:00",
+    "last_seen_at": "2026-12-30T19:01:16.903957+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15034548300",
+        "observed_at": "2026-12-30T19:01:16.903957+00:00"
+      }
+    ]
+  },
+  "10099815": {
+    "id": "10099815",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10099815",
+    "tr_number": "P3939839",
+    "license": "080QSM - OR",
+    "vin_masked": "*************5954",
+    "vin_last4": "5954",
+    "vehicle": "SILVER 2009 HYUNDAI SONATA",
+    "towed_at_raw": "12/30/26, 10:15 AM",
+    "towed_by": "PPI",
+    "towed_from": "729 E Burnside ST",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15034548300",
+    "tow_company": "EXECUTIVE TOWING",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15034548300",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "080QSM",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-12-30T10:15:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-30T19:01:16.903957+00:00",
+    "last_seen_at": "2026-12-30T19:01:16.903957+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15034548300",
+        "observed_at": "2026-12-30T19:01:16.903957+00:00"
+      }
+    ]
   }
 }
