@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T17:51:54.737572+00:00",
+  "generated_at": "2026-12-30T18:06:12.143502+00:00",
   "records": [
     {
       "id": "10099694",
@@ -187946,6 +187946,146 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-30T17:49:15.595801+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9862310",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9862310",
+      "tr_number": "2026-302756",
+      "license": "CB06951 - OR",
+      "vin_masked": "*************3948",
+      "vin_last4": "3948",
+      "vehicle": "WHITE 2006 TOYOTA CAMRY",
+      "towed_at_raw": "10/17/26, 7:32 AM",
+      "towed_by": "PPB",
+      "towed_from": "8438 NE SACRAMENTO ST",
+      "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CB06951",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-17T07:32:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-30T18:06:12.143502+00:00",
+      "last_seen_at": "2026-12-30T18:06:12.143502+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-30T18:06:12.143502+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9862252",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9862252",
+      "tr_number": "2026-302741",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************5380",
+      "vin_last4": "5380",
+      "vehicle": "RED 2018 FORD MUSTANG",
+      "towed_at_raw": "10/17/26, 6:54 AM",
+      "towed_by": "PPB",
+      "towed_from": "SB I205 FWY TO / SE POWELL BLVD EXIT",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-10-17T06:54:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-30T18:06:12.143502+00:00",
+      "last_seen_at": "2026-12-30T18:06:12.143502+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-30T18:06:12.143502+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9862215",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9862215",
+      "tr_number": "2026-48265",
+      "license": "255BLW - OR",
+      "vin_masked": "*************8578",
+      "vin_last4": "8578",
+      "vehicle": "SILVER 2004 HONDA CRV",
+      "towed_at_raw": "10/17/26, 6:26 AM",
+      "towed_by": "MCSO",
+      "towed_from": "NE 244TH AVE / SW HALSEY ST",
+      "reason_raw": "MCSO-RCVD RECOVERED STOLEN (MCSO)",
+      "status": "RELEASED",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "255BLW",
+      "license_state": "OR",
+      "agency": "MCSO",
+      "reason_category": "stolen_recovery",
+      "towed_at": "2026-10-17T06:26:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-30T18:06:12.143502+00:00",
+      "last_seen_at": "2026-12-30T18:06:12.143502+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-30T18:06:12.143502+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9862156",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9862156",
+      "tr_number": "2026-302738",
+      "license": "9ZCY724 - CA",
+      "vin_masked": "*************6315",
+      "vin_last4": "6315",
+      "vehicle": "BLACK 2026 CHEVROLET TRAILBLAZER",
+      "towed_at_raw": "10/17/26, 5:42 AM",
+      "towed_by": "PPB",
+      "towed_from": "921 SW CLAY ST",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "9ZCY724",
+      "license_state": "CA",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-10-17T05:42:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-30T18:06:12.143502+00:00",
+      "last_seen_at": "2026-12-30T18:06:12.143502+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-30T18:06:12.143502+00:00"
         }
       ]
     }
