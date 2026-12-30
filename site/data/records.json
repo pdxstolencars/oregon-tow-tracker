@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T17:28:40.710254+00:00",
+  "generated_at": "2026-12-30T17:35:38.813277+00:00",
   "records": [
     {
       "id": "10099634",
@@ -187526,6 +187526,146 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-30T17:28:40.710254+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9862763",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9862763",
+      "tr_number": "2026-302908",
+      "license": "210QWB - OR",
+      "vin_masked": "*************2779",
+      "vin_last4": "2779",
+      "vehicle": "SILVER 2008 AUDI A4",
+      "towed_at_raw": "10/17/26, 12:03 PM",
+      "towed_by": "PPB",
+      "towed_from": "SE 146TH AVE / SE STARK ST",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "SOLD",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "210QWB",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-10-17T12:03:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-30T17:35:38.813277+00:00",
+      "last_seen_at": "2026-12-30T17:35:38.813277+00:00",
+      "status_history": [
+        {
+          "status": "SOLD",
+          "observed_at": "2026-12-30T17:35:38.813277+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9862754",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9862754",
+      "tr_number": "2026-10-1340",
+      "license": "GW33901 - OR",
+      "vin_masked": "*************5890",
+      "vin_last4": "5890",
+      "vehicle": "GRAY 2024 TOYOTA COROLLA",
+      "towed_at_raw": "10/17/26, 11:58 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "209 NW 23rd Ave",
+      "reason_raw": "RES (50) RESERVED ZONE (16.20.280B/PE)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "GW33901",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-17T11:58:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-30T17:35:38.813277+00:00",
+      "last_seen_at": "2026-12-30T17:35:38.813277+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-30T17:35:38.813277+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9862717",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9862717",
+      "tr_number": "P3824098",
+      "license": "998QPF - OR",
+      "vin_masked": "*************8319",
+      "vin_last4": "8319",
+      "vehicle": "WHITE 2015 MAZDA CX-5",
+      "towed_at_raw": "10/17/26, 11:33 AM",
+      "towed_by": "PPI",
+      "towed_from": "1135 Ne Mlk Blvd",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15034548300",
+      "tow_company": "EXECUTIVE TOWING",
+      "tow_company_address": "14330 Ne Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15034548300",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "998QPF",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-17T11:33:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-30T17:35:38.813277+00:00",
+      "last_seen_at": "2026-12-30T17:35:38.813277+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15034548300",
+          "observed_at": "2026-12-30T17:35:38.813277+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9862681",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9862681",
+      "tr_number": "2026-302864",
+      "license": "AH54957 - AZ",
+      "vin_masked": "*************4010",
+      "vin_last4": "4010",
+      "vehicle": "OTHER 2017 FORD OTHER",
+      "towed_at_raw": "10/17/26, 11:17 AM",
+      "towed_by": "PPB",
+      "towed_from": "15954 NE FREMONT ST",
+      "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "AH54957",
+      "license_state": "AZ",
+      "agency": "PPB",
+      "reason_category": "stolen_recovery",
+      "towed_at": "2026-10-17T11:17:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-30T17:35:38.813277+00:00",
+      "last_seen_at": "2026-12-30T17:35:38.813277+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-30T17:35:38.813277+00:00"
         }
       ]
     }
