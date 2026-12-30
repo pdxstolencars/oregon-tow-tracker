@@ -186651,5 +186651,40 @@
         "observed_at": "2026-12-30T14:53:55.052225+00:00"
       }
     ]
+  },
+  "10099414": {
+    "id": "10099414",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10099414",
+    "tr_number": "2026-60452",
+    "license": "438HVZ - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "WHITE TOYOTA",
+    "towed_at_raw": "12/30/26, 7:11 AM",
+    "towed_by": "MCSO",
+    "towed_from": "NW ST HELENS RD / NW QUARRY RD",
+    "reason_raw": "MCSO-DUII DUII (MCSO)",
+    "status": "TOW COMPLETED",
+    "tow_company": "Newhouse & Hutchins Towing and Recovery",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "438HVZ",
+    "license_state": "OR",
+    "agency": "MCSO",
+    "reason_category": "other",
+    "towed_at": "2026-12-30T07:11:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-30T15:17:31.564383+00:00",
+    "last_seen_at": "2026-12-30T15:17:31.564383+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-30T15:17:31.564383+00:00"
+      }
+    ]
   }
 }
