@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T02:42:04.475413+00:00",
+  "generated_at": "2026-12-30T02:51:46.569187+00:00",
   "records": [
     {
       "id": "10097682",
@@ -185216,6 +185216,181 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-30T02:42:04.475413+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9865237",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9865237",
+      "tr_number": "2026-303628",
+      "license": "D74743B - WA",
+      "vin_masked": "*************2618",
+      "vin_last4": "2618",
+      "vehicle": "BLUE 2022 CHEVROLET SILVERADO",
+      "towed_at_raw": "10/18/26, 4:52 AM",
+      "towed_by": "PPB",
+      "towed_from": "SE 174TH AVE / SE GRANT ST",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "D74743B",
+      "license_state": "WA",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-18T04:52:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-30T02:51:46.569187+00:00",
+      "last_seen_at": "2026-12-30T02:51:46.569187+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-30T02:51:46.569187+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9865098",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9865098",
+      "tr_number": "2026-10-1401",
+      "license": "CGS1202 - WA",
+      "vin_masked": "*************3350",
+      "vin_last4": "3350",
+      "vehicle": "BLACK 2023 HYUNDAI VENUE",
+      "towed_at_raw": "10/18/26, 3:29 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "SW 3rd Ave",
+      "reason_raw": "FH (1) FIRE HYDRANT (16.20.130C130C/PE)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CGS1202",
+      "license_state": "WA",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-10-18T03:29:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-30T02:51:46.569187+00:00",
+      "last_seen_at": "2026-12-30T02:51:46.569187+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-30T02:51:46.569187+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9865080",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9865080",
+      "tr_number": "2026-303564",
+      "license": "870NYH - OR",
+      "vin_masked": "*************8530",
+      "vin_last4": "8530",
+      "vehicle": "WHITE 2022 TOYOTA TUNDRA",
+      "towed_at_raw": "10/18/26, 3:20 AM",
+      "towed_by": "PPB",
+      "towed_from": "NE 90TH AVE / NE GLISAN ST",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "870NYH",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-10-18T03:20:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-30T02:51:46.569187+00:00",
+      "last_seen_at": "2026-12-30T02:51:46.569187+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-30T02:51:46.569187+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9865028",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9865028",
+      "tr_number": "2026-303505",
+      "license": "140PMU - OR",
+      "vin_masked": "*************8058",
+      "vin_last4": "8058",
+      "vehicle": "BLUE 2021 SUBARU CROSSTREK",
+      "towed_at_raw": "10/18/26, 2:57 AM",
+      "towed_by": "PPB",
+      "towed_from": "4232 NE 148TH AVE",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "140PMU",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-18T02:57:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-30T02:51:46.569187+00:00",
+      "last_seen_at": "2026-12-30T02:51:46.569187+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-30T02:51:46.569187+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9865018",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9865018",
+      "tr_number": "2026-303577",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************5451",
+      "vin_last4": "5451",
+      "vehicle": "WHITE 2012 CHEVROLET MALIBU",
+      "towed_at_raw": "10/18/26, 2:52 AM",
+      "towed_by": "PPB",
+      "towed_from": "1705 SE 122ND AVE",
+      "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Speed's Towing",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-18T02:52:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-30T02:51:46.569187+00:00",
+      "last_seen_at": "2026-12-30T02:51:46.569187+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-30T02:51:46.569187+00:00"
         }
       ]
     }
