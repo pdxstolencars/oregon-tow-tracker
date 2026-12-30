@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T21:50:57.434750+00:00",
+  "generated_at": "2026-12-30T22:09:40.350782+00:00",
   "records": [
     {
       "id": "10100321",
@@ -188821,6 +188821,76 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-30T19:32:41.593740+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9861678",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9861678",
+      "tr_number": "2026-302511",
+      "license": "111MUQ - OR",
+      "vin_masked": "*************6800",
+      "vin_last4": "6800",
+      "vehicle": "GRAY 2019 JEEP CHEROKEE",
+      "towed_at_raw": "10/17/26, 1:54 AM",
+      "towed_by": "PPB",
+      "towed_from": "SB I405 FWY NO / SB I5 FWY EXIT",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "111MUQ",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-17T01:54:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-30T22:09:40.350782+00:00",
+      "last_seen_at": "2026-12-30T22:09:40.350782+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-30T22:09:40.350782+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9861492",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9861492",
+      "tr_number": "2026-10-1326",
+      "license": "E298859 - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "BLUE 1900 NISSAN LEAF",
+      "towed_at_raw": "10/17/26, 12:42 AM",
+      "towed_by": "AGENCY TOW",
+      "towed_from": "701 SE Alder St",
+      "reason_raw": "BRKDWN/RECOV/ACCDNT FLEET-BRKDWN/RECOV/ACCDNT",
+      "status": "Please call",
+      "tow_company": "",
+      "tow_company_address": "1221 SW 1st Ave, Portland, OR",
+      "tow_company_phone": "",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "E298859",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "other",
+      "towed_at": "2026-10-17T00:42:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-30T22:09:40.350782+00:00",
+      "last_seen_at": "2026-12-30T22:09:40.350782+00:00",
+      "status_history": [
+        {
+          "status": "Please call",
+          "observed_at": "2026-12-30T22:09:40.350782+00:00"
         }
       ]
     }
