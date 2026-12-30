@@ -186371,5 +186371,145 @@
         "observed_at": "2026-12-30T14:17:15.251545+00:00"
       }
     ]
+  },
+  "9864276": {
+    "id": "9864276",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9864276",
+    "tr_number": "2026-303408",
+    "license": "266LZP - OR",
+    "vin_masked": "*************3615",
+    "vin_last4": "3615",
+    "vehicle": "BLUE 2015 CHEVROLET TRAX",
+    "towed_at_raw": "10/17/26, 10:59 PM",
+    "towed_by": "PPB",
+    "towed_from": "NW 3RD AVE / NW COUCH ST",
+    "reason_raw": "NPA (PPB) NO PARKING ANYTIME (16.20.210/PPB)",
+    "status": "RELEASED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "266LZP",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "parking",
+    "towed_at": "2026-10-17T22:59:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-30T14:40:33.771180+00:00",
+    "last_seen_at": "2026-12-30T14:40:33.771180+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-30T14:40:33.771180+00:00"
+      }
+    ]
+  },
+  "9864211": {
+    "id": "9864211",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9864211",
+    "tr_number": "2026-303329",
+    "license": "449QEJ - OR",
+    "vin_masked": "*************5429",
+    "vin_last4": "5429",
+    "vehicle": "BLUE 2001 FORD F250",
+    "towed_at_raw": "10/17/26, 10:41 PM",
+    "towed_by": "PPB",
+    "towed_from": "NB I5 FWY AT / EXIT 306B & N VICTORY BLVD",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "RELEASED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "449QEJ",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-17T22:41:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-30T14:40:33.771180+00:00",
+    "last_seen_at": "2026-12-30T14:40:33.771180+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-30T14:40:33.771180+00:00"
+      }
+    ]
+  },
+  "9864198": {
+    "id": "9864198",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9864198",
+    "tr_number": "2026-303377",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************5881",
+    "vin_last4": "5881",
+    "vehicle": "GRAY 2020 AUDI OTHER",
+    "towed_at_raw": "10/17/26, 10:37 PM",
+    "towed_by": "PPB",
+    "towed_from": "SE 122ND AVE / SE STARK ST",
+    "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+    "status": "RELEASED",
+    "tow_company": "Speed's Towing",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-17T22:37:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-30T14:40:33.771180+00:00",
+    "last_seen_at": "2026-12-30T14:40:33.771180+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-30T14:40:33.771180+00:00"
+      }
+    ]
+  },
+  "9864177": {
+    "id": "9864177",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9864177",
+    "tr_number": "2026-303203",
+    "license": "OK5974 - OR",
+    "vin_masked": "*************9003",
+    "vin_last4": "9003",
+    "vehicle": "BLACK 1987 VOLVO 760",
+    "towed_at_raw": "10/17/26, 10:32 PM",
+    "towed_by": "PPB",
+    "towed_from": "4861 SW Garden Home Rd",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "OK5974",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-17T22:32:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-30T14:40:33.771180+00:00",
+    "last_seen_at": "2026-12-30T14:40:33.771180+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-30T14:40:33.771180+00:00"
+      }
+    ]
   }
 }
