@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T01:46:14.125840+00:00",
+  "generated_at": "2026-12-30T02:42:04.475413+00:00",
   "records": [
     {
       "id": "10097682",
@@ -185041,6 +185041,181 @@
         {
           "status": "RELEASED",
           "observed_at": "2026-12-29T17:24:07.103098+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9865359",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9865359",
+      "tr_number": "2026-303663",
+      "license": "AG61555 - AZ",
+      "vin_masked": "*************6588",
+      "vin_last4": "6588",
+      "vehicle": "WHITE 2015 GMC SAVANA",
+      "towed_at_raw": "10/18/26, 6:28 AM",
+      "towed_by": "PPB",
+      "towed_from": "321 SW 2ND AVE",
+      "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "AG61555",
+      "license_state": "AZ",
+      "agency": "PPB",
+      "reason_category": "stolen_recovery",
+      "towed_at": "2026-10-18T06:28:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-30T02:42:04.475413+00:00",
+      "last_seen_at": "2026-12-30T02:42:04.475413+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-30T02:42:04.475413+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9865306",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9865306",
+      "tr_number": "P3825432",
+      "license": "214LFJ - OR",
+      "vin_masked": "*************3984",
+      "vin_last4": "3984",
+      "vehicle": "GRAY 2007 HONDA PILOT",
+      "towed_at_raw": "10/18/26, 5:44 AM",
+      "towed_by": "PPI",
+      "towed_from": "730 Se 9th Ave",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15034548300",
+      "tow_company": "EXECUTIVE TOWING",
+      "tow_company_address": "14330 Ne Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15034548300",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "214LFJ",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-18T05:44:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-30T02:42:04.475413+00:00",
+      "last_seen_at": "2026-12-30T02:42:04.475413+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15034548300",
+          "observed_at": "2026-12-30T02:42:04.475413+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9865304",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9865304",
+      "tr_number": "2026-303625",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************0304",
+      "vin_last4": "0304",
+      "vehicle": "WHITE 2016 NISSAN VERSA",
+      "towed_at_raw": "10/18/26, 5:42 AM",
+      "towed_by": "PPB",
+      "towed_from": "3871 SE DIVISION ST",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-10-18T05:42:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-30T02:42:04.475413+00:00",
+      "last_seen_at": "2026-12-30T02:42:04.475413+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-30T02:42:04.475413+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9865269",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9865269",
+      "tr_number": "2026-303654",
+      "license": "662RJR - OR",
+      "vin_masked": "*************5859",
+      "vin_last4": "5859",
+      "vehicle": "BLACK 2016 DODGE CHARGER",
+      "towed_at_raw": "10/18/26, 5:13 AM",
+      "towed_by": "PPB",
+      "towed_from": "527 SE 82ND AVE",
+      "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "662RJR",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-18T05:13:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-30T02:42:04.475413+00:00",
+      "last_seen_at": "2026-12-30T02:42:04.475413+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-30T02:42:04.475413+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9865255",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9865255",
+      "tr_number": "2026-303609",
+      "license": "CWA2740 - WA",
+      "vin_masked": "*************0597",
+      "vin_last4": "0597",
+      "vehicle": "BLACK 2026 NISSAN KICKS",
+      "towed_at_raw": "10/18/26, 5:02 AM",
+      "towed_by": "PPB",
+      "towed_from": "SE PINE ST / SE GRAND AVE",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CWA2740",
+      "license_state": "WA",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-10-18T05:02:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-30T02:42:04.475413+00:00",
+      "last_seen_at": "2026-12-30T02:42:04.475413+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-30T02:42:04.475413+00:00"
         }
       ]
     }
