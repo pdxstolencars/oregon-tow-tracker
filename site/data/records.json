@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T16:28:41.475584+00:00",
+  "generated_at": "2026-12-31T16:34:57.262432+00:00",
   "records": [
     {
       "id": "10102727",
@@ -191306,6 +191306,251 @@
         {
           "status": "Please call +15034548300",
           "observed_at": "2026-12-31T16:01:11.961614+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9860253",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9860253",
+      "tr_number": "P3822704",
+      "license": "NO PLATE - --",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "BLACK POLARIS OTHER",
+      "towed_at_raw": "10/16/26, 6:01 PM",
+      "towed_by": "PPI",
+      "towed_from": "7225 N CURTIS",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15034548300",
+      "tow_company": "EXECUTIVE TOWING",
+      "tow_company_address": "14330 Ne Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15034548300",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-16T18:01:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T16:34:57.262432+00:00",
+      "last_seen_at": "2026-12-31T16:34:57.262432+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15034548300",
+          "observed_at": "2026-12-31T16:34:57.262432+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9860240",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9860240",
+      "tr_number": "P3822700",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************0213",
+      "vin_last4": "0213",
+      "vehicle": "BLACK 2012 OTHER-NOT FOUND OTHER",
+      "towed_at_raw": "10/16/26, 5:59 PM",
+      "towed_by": "PPI",
+      "towed_from": "7225 N CURTIS Ave",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15034548300",
+      "tow_company": "EXECUTIVE TOWING",
+      "tow_company_address": "14330 Ne Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15034548300",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-16T17:59:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T16:34:57.262432+00:00",
+      "last_seen_at": "2026-12-31T16:34:57.262432+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15034548300",
+          "observed_at": "2026-12-31T16:34:57.262432+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9860233",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9860233",
+      "tr_number": "P3822697",
+      "license": "NO PLATE - --",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "BLACK OTHER-NOT FOUND OTHER",
+      "towed_at_raw": "10/16/26, 5:57 PM",
+      "towed_by": "PPI",
+      "towed_from": "7225 N CURTIS",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15034548300",
+      "tow_company": "EXECUTIVE TOWING",
+      "tow_company_address": "14330 Ne Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15034548300",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-16T17:57:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T16:34:57.262432+00:00",
+      "last_seen_at": "2026-12-31T16:34:57.262432+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15034548300",
+          "observed_at": "2026-12-31T16:34:57.262432+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9860144",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9860144",
+      "tr_number": "2026-1289",
+      "license": "469QVE - OR",
+      "vin_masked": "*************6581",
+      "vin_last4": "6581",
+      "vehicle": "BLACK 2000 ACURA TL",
+      "towed_at_raw": "10/16/26, 5:13 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "SE 171st Ave",
+      "reason_raw": "FH (1) FIRE HYDRANT (16.20.130C130C/PE)",
+      "status": "RELEASED",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "469QVE",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-10-16T17:13:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T16:34:57.262432+00:00",
+      "last_seen_at": "2026-12-31T16:34:57.262432+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-31T16:34:57.262432+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9860105",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9860105",
+      "tr_number": "P3822637",
+      "license": "319JRA - OR",
+      "vin_masked": "*************6833",
+      "vin_last4": "6833",
+      "vehicle": "TAN 1994 MAZDA B-SERIES",
+      "towed_at_raw": "10/16/26, 4:54 PM",
+      "towed_by": "PPI",
+      "towed_from": "7225 n Curtis St",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15034548300",
+      "tow_company": "EXECUTIVE TOWING",
+      "tow_company_address": "14330 Ne Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15034548300",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "319JRA",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-16T16:54:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T16:34:57.262432+00:00",
+      "last_seen_at": "2026-12-31T16:34:57.262432+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15034548300",
+          "observed_at": "2026-12-31T16:34:57.262432+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9860044",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9860044",
+      "tr_number": "2026-301890",
+      "license": "226PJL - OR",
+      "vin_masked": "*************4901",
+      "vin_last4": "4901",
+      "vehicle": "SILVER 2015 KIA SOUL",
+      "towed_at_raw": "10/16/26, 4:33 PM",
+      "towed_by": "PPB",
+      "towed_from": "N PIERCE AVE / N CRAWFORD ST",
+      "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Speed's Towing",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "226PJL",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "stolen_recovery",
+      "towed_at": "2026-10-16T16:33:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T16:34:57.262432+00:00",
+      "last_seen_at": "2026-12-31T16:34:57.262432+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-31T16:34:57.262432+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9860075",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9860075",
+      "tr_number": "P3822627",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************5124",
+      "vin_last4": "5124",
+      "vehicle": "SILVER 2019 TOYOTA C-HR",
+      "towed_at_raw": "10/16/26, 4:30 PM",
+      "towed_by": "PPI",
+      "towed_from": "14141 N RIVERGATE BLVD",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032811948",
+      "tow_company": "SERGEANTS TOWING INC",
+      "tow_company_address": "1625 NW RALEIGH ST, PORTLAND-, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-16T16:30:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T16:34:57.262432+00:00",
+      "last_seen_at": "2026-12-31T16:34:57.262432+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032811948",
+          "observed_at": "2026-12-31T16:34:57.262432+00:00"
         }
       ]
     }
