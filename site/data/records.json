@@ -1,6 +1,76 @@
 {
-  "generated_at": "2026-12-31T13:47:46.554196+00:00",
+  "generated_at": "2026-12-31T13:58:27.723788+00:00",
   "records": [
+    {
+      "id": "10101983",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10101983",
+      "tr_number": "2026-373619",
+      "license": "726JBB - OR",
+      "vin_masked": "*************8310",
+      "vin_last4": "8310",
+      "vehicle": "BLUE 2014 HYUNDAI ELANTRA",
+      "towed_at_raw": "12/31/26, 12:37 AM",
+      "towed_by": "PPB",
+      "towed_from": "5636 SE ANKENY ST",
+      "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+      "status": "STORED",
+      "tow_company": "Elite - 1550 NW Kearney",
+      "tow_company_address": "1550 NW Kearney St, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "726JBB",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "stolen_recovery",
+      "towed_at": "2026-12-31T00:37:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T13:58:27.723788+00:00",
+      "last_seen_at": "2026-12-31T13:58:27.723788+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-31T13:58:27.723788+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10101883",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10101883",
+      "tr_number": "2026-373623",
+      "license": "642NLT - OR",
+      "vin_masked": "*************0489",
+      "vin_last4": "0489",
+      "vehicle": "SILVER 2013 CHRYSLER 200",
+      "towed_at_raw": "12/31/26, 12:01 AM",
+      "towed_by": "PPB",
+      "towed_from": "SE 82ND AVE / SE WOODSTOCK BLVD",
+      "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+      "status": "STORED",
+      "tow_company": "21st Century-111th Ave",
+      "tow_company_address": "5643 SE 111th Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "642NLT",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-12-31T00:01:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T13:58:27.723788+00:00",
+      "last_seen_at": "2026-12-31T13:58:27.723788+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-31T13:58:27.723788+00:00"
+        }
+      ]
+    },
     {
       "id": "10101766",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10101766",
