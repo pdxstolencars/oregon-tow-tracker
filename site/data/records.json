@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T14:44:06.117875+00:00",
+  "generated_at": "2026-12-31T14:49:30.579997+00:00",
   "records": [
     {
       "id": "10102453",
@@ -190540,6 +190540,41 @@
       ]
     },
     {
+      "id": "9860602",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9860602",
+      "tr_number": "264-06216",
+      "license": "V615KS - UT",
+      "vin_masked": "*************7900",
+      "vin_last4": "7900",
+      "vehicle": "GOLD 2006 TOYOTA SIENNA",
+      "towed_at_raw": "10/16/26, 9:04 PM",
+      "towed_by": "DPS",
+      "towed_from": "11281–11363 S Jordan Gateway",
+      "reason_raw": "UHPCRASH Crash",
+      "status": "STORED",
+      "tow_company": "Tango Auto & Towing 3",
+      "tow_company_address": "6551 W 2100 S, West Valley City, OR",
+      "tow_company_phone": "+18018796210",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "V615KS",
+      "license_state": "UT",
+      "agency": "OTHER",
+      "reason_category": "collision",
+      "towed_at": "2026-10-16T21:04:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T14:49:30.579997+00:00",
+      "last_seen_at": "2026-12-31T14:49:30.579997+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-31T14:49:30.579997+00:00"
+        }
+      ]
+    },
+    {
       "id": "9860768",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9860768",
       "tr_number": "2026-302336",
@@ -190571,6 +190606,216 @@
         {
           "status": "Please call",
           "observed_at": "2026-12-31T14:44:06.117875+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9860720",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9860720",
+      "tr_number": "2026-10-1315",
+      "license": "475QJS - OR",
+      "vin_masked": "*************9857",
+      "vin_last4": "9857",
+      "vehicle": "WHITE 2025 TOYOTA RAV4",
+      "towed_at_raw": "10/16/26, 8:39 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "801 SE Alder St",
+      "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "475QJS",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-16T20:39:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T14:49:30.579997+00:00",
+      "last_seen_at": "2026-12-31T14:49:30.579997+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-31T14:49:30.579997+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9860637",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9860637",
+      "tr_number": "2026-302277",
+      "license": "995HZN - OR",
+      "vin_masked": "*************7499",
+      "vin_last4": "7499",
+      "vehicle": "GRAY 2017 TOYOTA CAMRY",
+      "towed_at_raw": "10/16/26, 8:16 PM",
+      "towed_by": "PPB",
+      "towed_from": "N GANTENBEIN AVE / N FAILING ST",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "995HZN",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-16T20:16:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T14:49:30.579997+00:00",
+      "last_seen_at": "2026-12-31T14:49:30.579997+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-31T14:49:30.579997+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9860609",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9860609",
+      "tr_number": "P3822895",
+      "license": "961MCX - OR",
+      "vin_masked": "*************0496",
+      "vin_last4": "0496",
+      "vehicle": "WHITE 2023 TOYOTA PRIUS",
+      "towed_at_raw": "10/16/26, 8:06 PM",
+      "towed_by": "PPI",
+      "towed_from": "2010 W Burnside St",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15034548300",
+      "tow_company": "EXECUTIVE TOWING",
+      "tow_company_address": "14330 Ne Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15034548300",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "961MCX",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-16T20:06:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T14:49:30.579997+00:00",
+      "last_seen_at": "2026-12-31T14:49:30.579997+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15034548300",
+          "observed_at": "2026-12-31T14:49:30.579997+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9860582",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9860582",
+      "tr_number": "2026-302271",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************0977",
+      "vin_last4": "0977",
+      "vehicle": "BLUE 2005 FORD FREESTAR",
+      "towed_at_raw": "10/16/26, 7:55 PM",
+      "towed_by": "PPB",
+      "towed_from": "525 NE 116TH CT",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "SOLD",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-10-16T19:55:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T14:49:30.579997+00:00",
+      "last_seen_at": "2026-12-31T14:49:30.579997+00:00",
+      "status_history": [
+        {
+          "status": "SOLD",
+          "observed_at": "2026-12-31T14:49:30.579997+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9860581",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9860581",
+      "tr_number": "2026-302252",
+      "license": "274GUC - OR",
+      "vin_masked": "*************8120",
+      "vin_last4": "8120",
+      "vehicle": "BLACK 2014 LEXUS OTHER",
+      "towed_at_raw": "10/16/26, 7:55 PM",
+      "towed_by": "PPB",
+      "towed_from": "NW NORTHRUP ST / NW 20TH AVE",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "274GUC",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-16T19:55:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T14:49:30.579997+00:00",
+      "last_seen_at": "2026-12-31T14:49:30.579997+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-31T14:49:30.579997+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9860689",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9860689",
+      "tr_number": "P3822940",
+      "license": "930MUD - OR",
+      "vin_masked": "*************6032",
+      "vin_last4": "6032",
+      "vehicle": "BLUE 2012 TOYOTA PRIUS",
+      "towed_at_raw": "10/16/26, 7:30 PM",
+      "towed_by": "PPI",
+      "towed_from": "324 NE 100TH AVE",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032811948",
+      "tow_company": "SERGEANTS TOWING INC",
+      "tow_company_address": "1625 NW RALEIGH ST, PORTLAND-, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "930MUD",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-16T19:30:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T14:49:30.579997+00:00",
+      "last_seen_at": "2026-12-31T14:49:30.579997+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032811948",
+          "observed_at": "2026-12-31T14:49:30.579997+00:00"
         }
       ]
     }
