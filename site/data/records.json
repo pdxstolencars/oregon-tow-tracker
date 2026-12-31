@@ -1,6 +1,41 @@
 {
-  "generated_at": "2026-12-31T17:12:19.443521+00:00",
+  "generated_at": "2026-12-31T17:27:26.092371+00:00",
   "records": [
+    {
+      "id": "10102847",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10102847",
+      "tr_number": "2026-0432472",
+      "license": "SB 918871 - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "BLACK SUBARU FORESTER",
+      "towed_at_raw": "12/31/26, 9:12 AM",
+      "towed_by": "AGENCY TOW",
+      "towed_from": "5276 NE 15th Ave",
+      "reason_raw": "TBTH-MO MO-TOW BY THE HOUR",
+      "status": "TOW COMPLETED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "SB 918871",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "other",
+      "towed_at": "2026-12-31T09:12:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T17:27:26.092371+00:00",
+      "last_seen_at": "2026-12-31T17:27:26.092371+00:00",
+      "status_history": [
+        {
+          "status": "TOW COMPLETED",
+          "observed_at": "2026-12-31T17:27:26.092371+00:00"
+        }
+      ]
+    },
     {
       "id": "10102835",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10102835",
@@ -72,6 +107,41 @@
       ]
     },
     {
+      "id": "10102878",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10102878",
+      "tr_number": "2026-SWEEPS",
+      "license": "323PFH - OR",
+      "vin_masked": "*************7018",
+      "vin_last4": "7018",
+      "vehicle": "GRAY 2020 NISSAN KICKS",
+      "towed_at_raw": "12/31/26, 8:45 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "NW JOHNSON",
+      "reason_raw": "TNPA (54) TEMP NO PARK ANYTIME (16.10.050/PE)",
+      "status": "STORED",
+      "tow_company": "SGTTC-1625 NW Raleigh St",
+      "tow_company_address": "1625 NW Raleigh St, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "323PFH",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-12-31T08:45:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T17:27:26.092371+00:00",
+      "last_seen_at": "2026-12-31T17:27:26.092371+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-31T17:27:26.092371+00:00"
+        }
+      ]
+    },
+    {
       "id": "10102762",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10102762",
       "tr_number": "2026-SWEEPS",
@@ -107,6 +177,76 @@
       ]
     },
     {
+      "id": "10102872",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10102872",
+      "tr_number": "2026-SWEEPS",
+      "license": "BCB8194 - WI",
+      "vin_masked": "*************2389",
+      "vin_last4": "2389",
+      "vehicle": "GRAY 2022 HONDA CRV",
+      "towed_at_raw": "12/31/26, 8:35 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "NW KEARNEY",
+      "reason_raw": "TNPA (54) TEMP NO PARK ANYTIME (16.10.050/PE)",
+      "status": "STORED",
+      "tow_company": "SGTTC-1625 NW Raleigh St",
+      "tow_company_address": "1625 NW Raleigh St, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "BCB8194",
+      "license_state": "WI",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-12-31T08:35:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T17:27:26.092371+00:00",
+      "last_seen_at": "2026-12-31T17:27:26.092371+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-31T17:27:26.092371+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10102858",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10102858",
+      "tr_number": "2026-SWEEPS",
+      "license": "158RBM - OR",
+      "vin_masked": "*************1600",
+      "vin_last4": "1600",
+      "vehicle": "RED 2025 SUBARU CROSSTREK",
+      "towed_at_raw": "12/31/26, 8:35 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "NW WESTOVER",
+      "reason_raw": "TNPA (54) TEMP NO PARK ANYTIME (16.10.050/PE)",
+      "status": "STORED",
+      "tow_company": "SGTTC-1625 NW Raleigh St",
+      "tow_company_address": "1625 NW Raleigh St, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "158RBM",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-12-31T08:35:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T17:27:26.092371+00:00",
+      "last_seen_at": "2026-12-31T17:27:26.092371+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-31T17:27:26.092371+00:00"
+        }
+      ]
+    },
+    {
       "id": "10102752",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10102752",
       "tr_number": "2026-137438",
@@ -138,6 +278,41 @@
         {
           "status": "TOW COMPLETED",
           "observed_at": "2026-12-31T16:46:33.420074+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10102849",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10102849",
+      "tr_number": "2026-SWEEPS",
+      "license": "966RER - OR",
+      "vin_masked": "*************6875",
+      "vin_last4": "6875",
+      "vehicle": "WHITE 2016 VOLVO S60",
+      "towed_at_raw": "12/31/26, 8:28 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "NW 22ND",
+      "reason_raw": "TNPA (54) TEMP NO PARK ANYTIME (16.10.050/PE)",
+      "status": "STORED",
+      "tow_company": "SGTTC-1625 NW Raleigh St",
+      "tow_company_address": "1625 NW Raleigh St, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "966RER",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-12-31T08:28:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T17:27:26.092371+00:00",
+      "last_seen_at": "2026-12-31T17:27:26.092371+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-31T17:27:26.092371+00:00"
         }
       ]
     },
@@ -418,6 +593,146 @@
         {
           "status": "STORED",
           "observed_at": "2026-12-31T16:46:33.420074+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10102879",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10102879",
+      "tr_number": "2026-SWEEPS",
+      "license": "932QTR - OR",
+      "vin_masked": "*************6013",
+      "vin_last4": "6013",
+      "vehicle": "WHITE 2021 TOYOTA RAV4",
+      "towed_at_raw": "12/31/26, 8:00 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "NW JOHNSON",
+      "reason_raw": "ILPK-NPIB (59) NO PARKING IN BLOCK (16.20.205B/PE)",
+      "status": "STORED",
+      "tow_company": "21st Century-N Kerby",
+      "tow_company_address": "8510 N Kerby, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "932QTR",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-12-31T08:00:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T17:27:26.092371+00:00",
+      "last_seen_at": "2026-12-31T17:27:26.092371+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-31T17:27:26.092371+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10102873",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10102873",
+      "tr_number": "2026-SWEEPS",
+      "license": "SB80051 - OR",
+      "vin_masked": "*************0605",
+      "vin_last4": "0605",
+      "vehicle": "BROWN 2013 KIA FORTE",
+      "towed_at_raw": "12/31/26, 8:00 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "NW LOVE JOY",
+      "reason_raw": "ILPK-NPIB (59) NO PARKING IN BLOCK (16.20.205B/PE)",
+      "status": "STORED",
+      "tow_company": "21st Century-N Kerby",
+      "tow_company_address": "8510 N Kerby, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "SB80051",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-12-31T08:00:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T17:27:26.092371+00:00",
+      "last_seen_at": "2026-12-31T17:27:26.092371+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-31T17:27:26.092371+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10102861",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10102861",
+      "tr_number": "2026-SWEEPS",
+      "license": "877QZQ - OR",
+      "vin_masked": "*************0340",
+      "vin_last4": "0340",
+      "vehicle": "WHITE 2003 TOYOTA 4 RUNNER",
+      "towed_at_raw": "12/31/26, 8:00 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "NW KEARNEY",
+      "reason_raw": "ILPK-NPIB (59) NO PARKING IN BLOCK (16.20.205B/PE)",
+      "status": "STORED",
+      "tow_company": "21st Century-N Kerby",
+      "tow_company_address": "8510 N Kerby, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "877QZQ",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-12-31T08:00:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T17:27:26.092371+00:00",
+      "last_seen_at": "2026-12-31T17:27:26.092371+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-31T17:27:26.092371+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10102856",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10102856",
+      "tr_number": "2026-SWEEPS",
+      "license": "855PWX - OR",
+      "vin_masked": "*************0646",
+      "vin_last4": "0646",
+      "vehicle": "GRAY 2022 SUBARU FORESTER",
+      "towed_at_raw": "12/31/26, 8:00 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "NW KEARNEY",
+      "reason_raw": "ILPK-NPIB (59) NO PARKING IN BLOCK (16.20.205B/PE)",
+      "status": "STORED",
+      "tow_company": "21st Century-N Kerby",
+      "tow_company_address": "8510 N Kerby, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "855PWX",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-12-31T08:00:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T17:27:26.092371+00:00",
+      "last_seen_at": "2026-12-31T17:27:26.092371+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-31T17:27:26.092371+00:00"
         }
       ]
     },
