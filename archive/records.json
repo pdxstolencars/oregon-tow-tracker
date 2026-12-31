@@ -190816,5 +190816,40 @@
         "observed_at": "2026-12-31T14:49:30.579997+00:00"
       }
     ]
+  },
+  "10102636": {
+    "id": "10102636",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10102636",
+    "tr_number": "2026-137405",
+    "license": "417NYP - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "TAN HONDA ACCORD",
+    "towed_at_raw": "12/31/26, 7:32 AM",
+    "towed_by": "ODOT",
+    "towed_from": "US-26 W",
+    "reason_raw": "ODOT-HAZ HAZARD (ODOT)",
+    "status": "TOW COMPLETED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "417NYP",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "traffic",
+    "towed_at": "2026-12-31T07:32:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-31T15:38:04.753901+00:00",
+    "last_seen_at": "2026-12-31T15:38:04.753901+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-31T15:38:04.753901+00:00"
+      }
+    ]
   }
 }
