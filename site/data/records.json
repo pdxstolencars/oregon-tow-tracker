@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:38:04.753901+00:00",
+  "generated_at": "2026-12-31T16:01:11.961614+00:00",
   "records": [
     {
       "id": "10102636",
@@ -190851,6 +190851,251 @@
         {
           "status": "Please call +15032811948",
           "observed_at": "2026-12-31T14:49:30.579997+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9860388",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9860388",
+      "tr_number": "2026-10-1302",
+      "license": "032PEY - OR",
+      "vin_masked": "*************3234",
+      "vin_last4": "3234",
+      "vehicle": "GRAY 2012 BMW X3",
+      "towed_at_raw": "10/16/26, 6:52 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "SW Morrison St",
+      "reason_raw": "RES (50) RESERVED ZONE (16.20.280B/PE)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "032PEY",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-16T18:52:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T16:01:11.961614+00:00",
+      "last_seen_at": "2026-12-31T16:01:11.961614+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-31T16:01:11.961614+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9860387",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9860387",
+      "tr_number": "2026-10-1302",
+      "license": "120QTN - OR",
+      "vin_masked": "*************5356",
+      "vin_last4": "5356",
+      "vehicle": "RED 2016 HYUNDAI SONATA",
+      "towed_at_raw": "10/16/26, 6:52 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "SW Morrison St",
+      "reason_raw": "RES (50) RESERVED ZONE (16.20.280B/PE)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "120QTN",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-16T18:52:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T16:01:11.961614+00:00",
+      "last_seen_at": "2026-12-31T16:01:11.961614+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-31T16:01:11.961614+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9860380",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9860380",
+      "tr_number": "P3822778",
+      "license": "466RGG - OR",
+      "vin_masked": "*************9411",
+      "vin_last4": "9411",
+      "vehicle": "RED 2007 PONTIAC VIBE",
+      "towed_at_raw": "10/16/26, 6:49 PM",
+      "towed_by": "PPI",
+      "towed_from": "6363 Sw Canyon Crt",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15034548300",
+      "tow_company": "EXECUTIVE TOWING",
+      "tow_company_address": "14330 Ne Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15034548300",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "466RGG",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-16T18:49:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T16:01:11.961614+00:00",
+      "last_seen_at": "2026-12-31T16:01:11.961614+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15034548300",
+          "observed_at": "2026-12-31T16:01:11.961614+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9860355",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9860355",
+      "tr_number": "2026-10-1302",
+      "license": "1SH137 - RI",
+      "vin_masked": "*************3203",
+      "vin_last4": "3203",
+      "vehicle": "GRAY 2013 HYUNDAI TUCSON",
+      "towed_at_raw": "10/16/26, 6:42 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "SW Morrison St",
+      "reason_raw": "RES (50) RESERVED ZONE (16.20.280B/PE)",
+      "status": "RELEASED",
+      "tow_company": "Sergeant's Towing Corporation",
+      "tow_company_address": "480 SE Market St, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "1SH137",
+      "license_state": "RI",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-16T18:42:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T16:01:11.961614+00:00",
+      "last_seen_at": "2026-12-31T16:01:11.961614+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-31T16:01:11.961614+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9860325",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9860325",
+      "tr_number": "2026-302263",
+      "license": "KN564P - FL",
+      "vin_masked": "*************0354",
+      "vin_last4": "0354",
+      "vehicle": "WHITE 2014 FORD FUSION",
+      "towed_at_raw": "10/16/26, 6:29 PM",
+      "towed_by": "PPB",
+      "towed_from": "NE 96TH AVE / NE WYGANT ST",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "KN564P",
+      "license_state": "FL",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-10-16T18:29:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T16:01:11.961614+00:00",
+      "last_seen_at": "2026-12-31T16:01:11.961614+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-31T16:01:11.961614+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9860301",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9860301",
+      "tr_number": "2026-302119",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************0001",
+      "vin_last4": "0001",
+      "vehicle": "SILVER 1999 HONDA CRV",
+      "towed_at_raw": "10/16/26, 6:23 PM",
+      "towed_by": "PPB",
+      "towed_from": "5330 NE PRESCOTT ST",
+      "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "stolen_recovery",
+      "towed_at": "2026-10-16T18:23:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T16:01:11.961614+00:00",
+      "last_seen_at": "2026-12-31T16:01:11.961614+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2026-12-31T16:01:11.961614+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9860263",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9860263",
+      "tr_number": "P3822710",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************0245",
+      "vin_last4": "0245",
+      "vehicle": "BLACK 2007 BUELL OTHER",
+      "towed_at_raw": "10/16/26, 6:06 PM",
+      "towed_by": "PPI",
+      "towed_from": "7225 N CURTIS Ave",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15034548300",
+      "tow_company": "EXECUTIVE TOWING",
+      "tow_company_address": "14330 Ne Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15034548300",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-16T18:06:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T16:01:11.961614+00:00",
+      "last_seen_at": "2026-12-31T16:01:11.961614+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15034548300",
+          "observed_at": "2026-12-31T16:01:11.961614+00:00"
         }
       ]
     }
