@@ -189976,5 +189976,40 @@
         "observed_at": "2026-12-31T05:28:00.991967+00:00"
       }
     ]
+  },
+  "10101537": {
+    "id": "10101537",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10101537",
+    "tr_number": "2026-373542",
+    "license": "514RHU - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "BLACK DODGE",
+    "towed_at_raw": "12/30/26, 9:47 PM",
+    "towed_by": "PPB",
+    "towed_from": "SW 5TH AVE / SW HARVEY MILK ST",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "TOW COMPLETED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "514RHU",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-12-30T21:47:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-31T05:58:27.880232+00:00",
+    "last_seen_at": "2026-12-31T05:58:27.880232+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2026-12-31T05:58:27.880232+00:00"
+      }
+    ]
   }
 }
