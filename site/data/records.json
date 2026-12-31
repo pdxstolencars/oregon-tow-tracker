@@ -1,6 +1,76 @@
 {
-  "generated_at": "2026-12-31T05:25:54.959692+00:00",
+  "generated_at": "2026-12-31T05:28:00.991967+00:00",
   "records": [
+    {
+      "id": "10101379",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10101379",
+      "tr_number": "2026-373495",
+      "license": "BTU6686 - WA",
+      "vin_masked": "*************1617",
+      "vin_last4": "1617",
+      "vehicle": "SILVER 2003 CADILLAC CTS",
+      "towed_at_raw": "12/30/26, 9:17 PM",
+      "towed_by": "PPB",
+      "towed_from": "N LOMBARD ST / N BURR AVE",
+      "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+      "status": "STORED",
+      "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "BTU6686",
+      "license_state": "WA",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-12-30T21:17:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T05:28:00.991967+00:00",
+      "last_seen_at": "2026-12-31T05:28:00.991967+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-31T05:28:00.991967+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10101352",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10101352",
+      "tr_number": "2026-12-2122",
+      "license": "651RJA - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "WHITE FORD TRANSIT",
+      "towed_at_raw": "12/30/26, 9:00 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "900 SW Washington St",
+      "reason_raw": "HOTEL (24) HOTEL ZONE (16.20.280H/PE)",
+      "status": "TOW COMPLETED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "651RJA",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-12-30T21:00:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T05:28:00.991967+00:00",
+      "last_seen_at": "2026-12-31T05:28:00.991967+00:00",
+      "status_history": [
+        {
+          "status": "TOW COMPLETED",
+          "observed_at": "2026-12-31T05:28:00.991967+00:00"
+        }
+      ]
+    },
     {
       "id": "10101308",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10101308",
