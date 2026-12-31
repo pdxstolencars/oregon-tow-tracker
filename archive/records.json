@@ -189766,5 +189766,145 @@
         "observed_at": "2026-12-31T04:59:01.840407+00:00"
       }
     ]
+  },
+  "9861176": {
+    "id": "9861176",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9861176",
+    "tr_number": "2026-302464",
+    "license": "760FNV - OR",
+    "vin_masked": "*************2764",
+    "vin_last4": "2764",
+    "vehicle": "BLACK 2012 SUBARU LEGACY",
+    "towed_at_raw": "10/16/26, 11:05 PM",
+    "towed_by": "PPB",
+    "towed_from": "NW 3RD AVE / NW COUCH ST",
+    "reason_raw": "PRO (PPB) PROHIBITED TIME ZONE (16.20.205C/PPB)",
+    "status": "RELEASED",
+    "tow_company": "Sergeant's Towing Corporation",
+    "tow_company_address": "480 SE Market St, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "760FNV",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-16T23:05:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-31T05:25:54.959692+00:00",
+    "last_seen_at": "2026-12-31T05:25:54.959692+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-31T05:25:54.959692+00:00"
+      }
+    ]
+  },
+  "9861152": {
+    "id": "9861152",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9861152",
+    "tr_number": "2026-302441",
+    "license": "086LSL - OR",
+    "vin_masked": "*************5629",
+    "vin_last4": "5629",
+    "vehicle": "WHITE 2017 HYUNDAI SONATA",
+    "towed_at_raw": "10/16/26, 10:58 PM",
+    "towed_by": "PPB",
+    "towed_from": "EB MORRISON BRG TO / NB I5 FWY",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "Please call",
+    "tow_company": "",
+    "tow_company_address": "3933 SE 130TH AVE, PORTLAND, OR",
+    "tow_company_phone": "",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "086LSL",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-16T22:58:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-31T05:25:54.959692+00:00",
+    "last_seen_at": "2026-12-31T05:25:54.959692+00:00",
+    "status_history": [
+      {
+        "status": "Please call",
+        "observed_at": "2026-12-31T05:25:54.959692+00:00"
+      }
+    ]
+  },
+  "9861125": {
+    "id": "9861125",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9861125",
+    "tr_number": "2026-302409",
+    "license": "XRJ7085 - TX",
+    "vin_masked": "*************2091",
+    "vin_last4": "2091",
+    "vehicle": "GRAY 2026 KIA K5",
+    "towed_at_raw": "10/16/26, 10:50 PM",
+    "towed_by": "PPB",
+    "towed_from": "SW 5TH AVE / SW MORRISON ST",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "XRJ7085",
+    "license_state": "TX",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-16T22:50:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-31T05:25:54.959692+00:00",
+    "last_seen_at": "2026-12-31T05:25:54.959692+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2026-12-31T05:25:54.959692+00:00"
+      }
+    ]
+  },
+  "9860983": {
+    "id": "9860983",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9860983",
+    "tr_number": "P3823129",
+    "license": "876QLK - OR",
+    "vin_masked": "*************7796",
+    "vin_last4": "7796",
+    "vehicle": "BLACK 2025 NISSAN FRONTIER",
+    "towed_at_raw": "10/16/26, 9:55 PM",
+    "towed_by": "PPI",
+    "towed_from": "938 E Burnside St",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15032837788",
+    "tow_company": "21ST CENTURY TOWING",
+    "tow_company_address": "8510 N Kerby Ave , Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "876QLK",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-10-16T21:55:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2026-12-31T05:25:54.959692+00:00",
+    "last_seen_at": "2026-12-31T05:25:54.959692+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15032837788",
+        "observed_at": "2026-12-31T05:25:54.959692+00:00"
+      }
+    ]
   }
 }
