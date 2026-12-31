@@ -1,6 +1,76 @@
 {
-  "generated_at": "2026-12-31T16:55:46.656014+00:00",
+  "generated_at": "2026-12-31T17:12:19.443521+00:00",
   "records": [
+    {
+      "id": "10102835",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10102835",
+      "tr_number": "2026-SWEEPS",
+      "license": "CST4151 - WA",
+      "vin_masked": "*************2174",
+      "vin_last4": "2174",
+      "vehicle": "GOLD 2000 TOYOTA SIENNA",
+      "towed_at_raw": "12/31/26, 9:00 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "NW 21st Ave & NW Hoyt ST",
+      "reason_raw": "TNPA (54) TEMP NO PARK ANYTIME (16.10.050/PE)",
+      "status": "STORED",
+      "tow_company": "SPEED14333 NE Whitaker Way",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CST4151",
+      "license_state": "WA",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-12-31T09:00:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T17:12:19.443521+00:00",
+      "last_seen_at": "2026-12-31T17:12:19.443521+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-31T17:12:19.443521+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10102833",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10102833",
+      "tr_number": "2026-SWEEPS",
+      "license": "090QFN - OR",
+      "vin_masked": "*************5203",
+      "vin_last4": "5203",
+      "vehicle": "RED 1999 HONDA CRV",
+      "towed_at_raw": "12/31/26, 8:49 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "NW 22",
+      "reason_raw": "TNPA (54) TEMP NO PARK ANYTIME (16.10.050/PE)",
+      "status": "STORED",
+      "tow_company": "SGTTC-1625 NW Raleigh St",
+      "tow_company_address": "1625 NW Raleigh St, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "090QFN",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-12-31T08:49:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T17:12:19.443521+00:00",
+      "last_seen_at": "2026-12-31T17:12:19.443521+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-31T17:12:19.443521+00:00"
+        }
+      ]
+    },
     {
       "id": "10102762",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10102762",
@@ -72,6 +142,76 @@
       ]
     },
     {
+      "id": "10102844",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10102844",
+      "tr_number": "2026-SWEEPS",
+      "license": "837QZT - OR",
+      "vin_masked": "*************9578",
+      "vin_last4": "9578",
+      "vehicle": "GOLD 2017 VOLKSWAGEN JETTA",
+      "towed_at_raw": "12/31/26, 8:28 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "NW 22ND",
+      "reason_raw": "TNPA (54) TEMP NO PARK ANYTIME (16.10.050/PE)",
+      "status": "STORED",
+      "tow_company": "SGTTC-1625 NW Raleigh St",
+      "tow_company_address": "1625 NW Raleigh St, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "837QZT",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-12-31T08:28:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T17:12:19.443521+00:00",
+      "last_seen_at": "2026-12-31T17:12:19.443521+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-31T17:12:19.443521+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10102816",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10102816",
+      "tr_number": "2026-SWEEPS",
+      "license": "ZNN365 - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "RED 1984 TOYOTA VAN",
+      "towed_at_raw": "12/31/26, 8:27 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "NW KEARNEY",
+      "reason_raw": "TNPA (54) TEMP NO PARK ANYTIME (16.10.050/PE)",
+      "status": "STORED",
+      "tow_company": "SGTTC-1625 NW Raleigh St",
+      "tow_company_address": "1625 NW Raleigh St, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "ZNN365",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-12-31T08:27:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T17:12:19.443521+00:00",
+      "last_seen_at": "2026-12-31T17:12:19.443521+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-31T17:12:19.443521+00:00"
+        }
+      ]
+    },
+    {
       "id": "10102727",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10102727",
       "tr_number": "2026-SWEEPS",
@@ -103,6 +243,76 @@
         {
           "status": "STORED",
           "observed_at": "2026-12-31T16:28:41.475584+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10102802",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10102802",
+      "tr_number": "2026-SWEEPS",
+      "license": "480QHN - OR",
+      "vin_masked": "*************0570",
+      "vin_last4": "0570",
+      "vehicle": "GOLD 2013 HONDA CIVIC",
+      "towed_at_raw": "12/31/26, 8:12 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "NW 22ND",
+      "reason_raw": "TNPA (54) TEMP NO PARK ANYTIME (16.10.050/PE)",
+      "status": "STORED",
+      "tow_company": "SGTTC-1625 NW Raleigh St",
+      "tow_company_address": "1625 NW Raleigh St, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "480QHN",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-12-31T08:12:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T17:12:19.443521+00:00",
+      "last_seen_at": "2026-12-31T17:12:19.443521+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-31T17:12:19.443521+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10102798",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10102798",
+      "tr_number": "2026-SWEEPS",
+      "license": "891HKD - OR",
+      "vin_masked": "*************5964",
+      "vin_last4": "5964",
+      "vehicle": "RED 2015 HONDA FIT",
+      "towed_at_raw": "12/31/26, 8:12 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "NW 22ND PL",
+      "reason_raw": "TNPA (54) TEMP NO PARK ANYTIME (16.10.050/PE)",
+      "status": "STORED",
+      "tow_company": "SGTTC-1625 NW Raleigh St",
+      "tow_company_address": "1625 NW Raleigh St, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "891HKD",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-12-31T08:12:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T17:12:19.443521+00:00",
+      "last_seen_at": "2026-12-31T17:12:19.443521+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-31T17:12:19.443521+00:00"
         }
       ]
     },
@@ -212,6 +422,181 @@
       ]
     },
     {
+      "id": "10102827",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10102827",
+      "tr_number": "2026-SWEEPS",
+      "license": "041JAH - OR",
+      "vin_masked": "*************5257",
+      "vin_last4": "5257",
+      "vehicle": "RED 2011 TOYOTA COROLLA",
+      "towed_at_raw": "12/31/26, 8:00 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "NW KEARNEY",
+      "reason_raw": "ILPK-NPIB (59) NO PARKING IN BLOCK (16.20.205B/PE)",
+      "status": "STORED",
+      "tow_company": "21st Century-N Kerby",
+      "tow_company_address": "8510 N Kerby, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "041JAH",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-12-31T08:00:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T17:12:19.443521+00:00",
+      "last_seen_at": "2026-12-31T17:12:19.443521+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-31T17:12:19.443521+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10102819",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10102819",
+      "tr_number": "2026-SWEEPS",
+      "license": "532PZE - OR",
+      "vin_masked": "*************2231",
+      "vin_last4": "2231",
+      "vehicle": "GRAY 2015 NISSAN ALTIMA",
+      "towed_at_raw": "12/31/26, 8:00 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "NW KEARNEY",
+      "reason_raw": "ILPK-NPIB (59) NO PARKING IN BLOCK (16.20.205B/PE)",
+      "status": "STORED",
+      "tow_company": "21st Century-N Kerby",
+      "tow_company_address": "8510 N Kerby, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "532PZE",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-12-31T08:00:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T17:12:19.443521+00:00",
+      "last_seen_at": "2026-12-31T17:12:19.443521+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-31T17:12:19.443521+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10102812",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10102812",
+      "tr_number": "2026-SWEEPS",
+      "license": "6ZCE081 - CA",
+      "vin_masked": "*************4822",
+      "vin_last4": "4822",
+      "vehicle": "RED 2013 TOYOTA COROLLA",
+      "towed_at_raw": "12/31/26, 8:00 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "NW KEARNEY",
+      "reason_raw": "ILPK-NPIB (59) NO PARKING IN BLOCK (16.20.205B/PE)",
+      "status": "STORED",
+      "tow_company": "21st Century-N Kerby",
+      "tow_company_address": "8510 N Kerby, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "6ZCE081",
+      "license_state": "CA",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-12-31T08:00:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T17:12:19.443521+00:00",
+      "last_seen_at": "2026-12-31T17:12:19.443521+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-31T17:12:19.443521+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10102800",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10102800",
+      "tr_number": "2026-SWEEPS",
+      "license": "807LEC - OR",
+      "vin_masked": "*************0229",
+      "vin_last4": "0229",
+      "vehicle": "RED 2013 HONDA CIVIC",
+      "towed_at_raw": "12/31/26, 8:00 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "NW KEARNEY",
+      "reason_raw": "ILPK-NPIB (59) NO PARKING IN BLOCK (16.20.205B/PE)",
+      "status": "STORED",
+      "tow_company": "21st Century-N Kerby",
+      "tow_company_address": "8510 N Kerby, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "807LEC",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-12-31T08:00:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T17:12:19.443521+00:00",
+      "last_seen_at": "2026-12-31T17:12:19.443521+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-31T17:12:19.443521+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10102790",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10102790",
+      "tr_number": "2026-SWEEPS",
+      "license": "232RML - OR",
+      "vin_masked": "*************4619",
+      "vin_last4": "4619",
+      "vehicle": "GRAY 2015 VOLKSWAGEN JETTA",
+      "towed_at_raw": "12/31/26, 8:00 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "NW LOVE JOY",
+      "reason_raw": "ILPK-NPIB (59) NO PARKING IN BLOCK (16.20.205B/PE)",
+      "status": "STORED",
+      "tow_company": "21st Century-N Kerby",
+      "tow_company_address": "8510 N Kerby, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "232RML",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-12-31T08:00:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T17:12:19.443521+00:00",
+      "last_seen_at": "2026-12-31T17:12:19.443521+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-31T17:12:19.443521+00:00"
+        }
+      ]
+    },
+    {
       "id": "10102739",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10102739",
       "tr_number": "2026-sweeps",
@@ -243,6 +628,41 @@
         {
           "status": "STORED",
           "observed_at": "2026-12-31T16:46:33.420074+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10102792",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10102792",
+      "tr_number": "2026-SWEEPS",
+      "license": "BV02387 - OR",
+      "vin_masked": "*************8286",
+      "vin_last4": "8286",
+      "vehicle": "GRAY 2023 TESLA MODEL Y",
+      "towed_at_raw": "12/31/26, 7:58 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "NW 23RD",
+      "reason_raw": "TNPA (54) TEMP NO PARK ANYTIME (16.10.050/PE)",
+      "status": "STORED",
+      "tow_company": "SGTTC-1625 NW Raleigh St",
+      "tow_company_address": "1625 NW Raleigh St, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "BV02387",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-12-31T07:58:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2026-12-31T17:12:19.443521+00:00",
+      "last_seen_at": "2026-12-31T17:12:19.443521+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2026-12-31T17:12:19.443521+00:00"
         }
       ]
     },
