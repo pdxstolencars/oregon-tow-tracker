@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T21:41:12.836549+00:00",
+  "generated_at": "2027-01-01T22:26:56.707856+00:00",
   "records": [
     {
       "id": "10106112",
@@ -197851,6 +197851,216 @@
         {
           "status": "STORED",
           "observed_at": "2027-01-01T21:32:59.026292+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9857078",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9857078",
+      "tr_number": "2026-10-1220",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************3455",
+      "vin_last4": "3455",
+      "vehicle": "RED 2009 MITSUBISHI OUTLANDER",
+      "towed_at_raw": "10/15/26, 7:44 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "NE 138th Ave",
+      "reason_raw": "FREE (88) FREE PASSAGE (16.20.120E/PE)",
+      "status": "SOLD",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-15T19:44:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2027-01-01T22:26:56.707856+00:00",
+      "last_seen_at": "2027-01-01T22:26:56.707856+00:00",
+      "status_history": [
+        {
+          "status": "SOLD",
+          "observed_at": "2027-01-01T22:26:56.707856+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9857069",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9857069",
+      "tr_number": "2026-301243",
+      "license": "829QFU - OR",
+      "vin_masked": "*************2303",
+      "vin_last4": "2303",
+      "vehicle": "BLACK 2025 CHEVROLET TRAX",
+      "towed_at_raw": "10/15/26, 7:41 PM",
+      "towed_by": "PPB",
+      "towed_from": "NB I5 FWY AT / MORRISON BRG",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "829QFU",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-15T19:41:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2027-01-01T22:26:56.707856+00:00",
+      "last_seen_at": "2027-01-01T22:26:56.707856+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2027-01-01T22:26:56.707856+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9857052",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9857052",
+      "tr_number": "2026-301243",
+      "license": "CMB5263 - WA",
+      "vin_masked": "*************1281",
+      "vin_last4": "1281",
+      "vehicle": "TAN 1998 LEXUS ES",
+      "towed_at_raw": "10/15/26, 7:39 PM",
+      "towed_by": "PPB",
+      "towed_from": "NB I5 FWY AT / MORRISON BRG",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "SOLD",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CMB5263",
+      "license_state": "WA",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-10-15T19:39:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2027-01-01T22:26:56.707856+00:00",
+      "last_seen_at": "2027-01-01T22:26:56.707856+00:00",
+      "status_history": [
+        {
+          "status": "SOLD",
+          "observed_at": "2027-01-01T22:26:56.707856+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9857000",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9857000",
+      "tr_number": "2026-301243",
+      "license": "793QWT - OR",
+      "vin_masked": "*************8484",
+      "vin_last4": "8484",
+      "vehicle": "SILVER 2018 TOYOTA CAMRY",
+      "towed_at_raw": "10/15/26, 7:22 PM",
+      "towed_by": "PPB",
+      "towed_from": "NB I5 FWY AT / MORRISON BRG",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "Elite - 1550 NW Kearney",
+      "tow_company_address": "1550 NW Kearney St, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "793QWT",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-15T19:22:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2027-01-01T22:26:56.707856+00:00",
+      "last_seen_at": "2027-01-01T22:26:56.707856+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2027-01-01T22:26:56.707856+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9856998",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9856998",
+      "tr_number": "2026-43056",
+      "license": "ZRC529 - OR",
+      "vin_masked": "*************5632",
+      "vin_last4": "5632",
+      "vehicle": "BLUE 2003 FORD CROWN VICT",
+      "towed_at_raw": "10/15/26, 7:22 PM",
+      "towed_by": "PBOT-ABAN",
+      "towed_from": "2603 NE 11th Ave",
+      "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+      "status": "STORED",
+      "tow_company": "SPEED14333 NE Whitaker Way",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "ZRC529",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "abandoned",
+      "towed_at": "2026-10-15T19:22:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2027-01-01T22:26:56.707856+00:00",
+      "last_seen_at": "2027-01-01T22:26:56.707856+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2027-01-01T22:26:56.707856+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9856888",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9856888",
+      "tr_number": "2026-301230",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************4527",
+      "vin_last4": "4527",
+      "vehicle": "OTHER 2023 BMW OTHER",
+      "towed_at_raw": "10/15/26, 6:48 PM",
+      "towed_by": "AGENCY TOW",
+      "towed_from": "SW 257TH AVE / SW 28TH ST",
+      "reason_raw": "BRKDWN/RECOV/ACCDNT FLEET-BRKDWN/RECOV/ACCDNT",
+      "status": "Please call",
+      "tow_company": "",
+      "tow_company_address": "2835 N Kirby Ave, Porland, OR",
+      "tow_company_phone": "",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "OTHER",
+      "reason_category": "other",
+      "towed_at": "2026-10-15T18:48:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2027-01-01T22:26:56.707856+00:00",
+      "last_seen_at": "2027-01-01T22:26:56.707856+00:00",
+      "status_history": [
+        {
+          "status": "Please call",
+          "observed_at": "2027-01-01T22:26:56.707856+00:00"
         }
       ]
     }
