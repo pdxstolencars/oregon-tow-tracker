@@ -195121,5 +195121,145 @@
         "observed_at": "2027-01-01T01:20:39.397159+00:00"
       }
     ]
+  },
+  "9859765": {
+    "id": "9859765",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9859765",
+    "tr_number": "2026-10-1256",
+    "license": "334QKY - OR",
+    "vin_masked": "*************8954",
+    "vin_last4": "8954",
+    "vehicle": "GRAY 2018 TOYOTA C-HR",
+    "towed_at_raw": "10/16/26, 2:23 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "4237 N Albina Ave",
+    "reason_raw": "HNDC (69) DISA/WHCH ZN 1ST OFF (16.20.250/PE)",
+    "status": "RELEASED",
+    "tow_company": "Northwestern Towing & Recovery",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "334QKY",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-10-16T14:23:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2027-01-01T01:31:00.594881+00:00",
+    "last_seen_at": "2027-01-01T01:31:00.594881+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2027-01-01T01:31:00.594881+00:00"
+      }
+    ]
+  },
+  "9859762": {
+    "id": "9859762",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9859762",
+    "tr_number": "P3822526",
+    "license": "NO PLATE - --",
+    "vin_masked": "*************3917",
+    "vin_last4": "3917",
+    "vehicle": "BLACK 2003 HONDA ACCORD",
+    "towed_at_raw": "10/16/26, 2:20 PM",
+    "towed_by": "PPI",
+    "towed_from": "16400 NE Las Brisas Ct",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15032837788",
+    "tow_company": "21ST CENTURY TOWING",
+    "tow_company_address": "11237 NE Las Brisas Ct, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-10-16T14:20:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2027-01-01T01:31:00.594881+00:00",
+    "last_seen_at": "2027-01-01T01:31:00.594881+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15032837788",
+        "observed_at": "2027-01-01T01:31:00.594881+00:00"
+      }
+    ]
+  },
+  "9859740": {
+    "id": "9859740",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9859740",
+    "tr_number": "2026-10-1273",
+    "license": "921MFS - OR",
+    "vin_masked": "*************3406",
+    "vin_last4": "3406",
+    "vehicle": "GOLD 2009 TOYOTA CAMRY",
+    "towed_at_raw": "10/16/26, 2:14 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "4405 NE Killingsworth St",
+    "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "921MFS",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-10-16T14:14:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2027-01-01T01:31:00.594881+00:00",
+    "last_seen_at": "2027-01-01T01:31:00.594881+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2027-01-01T01:31:00.594881+00:00"
+      }
+    ]
+  },
+  "9859559": {
+    "id": "9859559",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9859559",
+    "tr_number": "2026-10-1255",
+    "license": "3TA71S - AZ",
+    "vin_masked": "*************7210",
+    "vin_last4": "7210",
+    "vehicle": "BLUE 2021 VOLVO XC60",
+    "towed_at_raw": "10/16/26, 12:54 PM",
+    "towed_by": "PBOT-PE",
+    "towed_from": "2720 SE 49th Ave",
+    "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+    "status": "RELEASED",
+    "tow_company": "Newhouse & Hutchins Towing and Recovery",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "3TA71S",
+    "license_state": "AZ",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-10-16T12:54:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2027-01-01T01:31:00.594881+00:00",
+    "last_seen_at": "2027-01-01T01:31:00.594881+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2027-01-01T01:31:00.594881+00:00"
+      }
+    ]
   }
 }
