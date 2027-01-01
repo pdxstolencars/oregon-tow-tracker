@@ -196836,5 +196836,40 @@
         "observed_at": "2027-01-01T15:26:18.693547+00:00"
       }
     ]
+  },
+  "10105339": {
+    "id": "10105339",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10105339",
+    "tr_number": "2027-000071",
+    "license": "253MYT - OR",
+    "vin_masked": "*************5200",
+    "vin_last4": "5200",
+    "vehicle": "WHITE 2012 BMW X5",
+    "towed_at_raw": "1/1/27, 3:42 AM",
+    "towed_by": "PPB",
+    "towed_from": "N KERBY AVE & I405 FWY RAMP / N COOK ST",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "STORED",
+    "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "253MYT",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2027-01-01T03:42:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2027-01-01T15:31:27.221313+00:00",
+    "last_seen_at": "2027-01-01T15:31:27.221313+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2027-01-01T15:31:27.221313+00:00"
+      }
+    ]
   }
 }
