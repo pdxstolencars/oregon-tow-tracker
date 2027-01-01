@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T21:11:14.916994+00:00",
+  "generated_at": "2027-01-01T21:32:59.026292+00:00",
   "records": [
     {
       "id": "10106078",
@@ -197746,6 +197746,76 @@
         {
           "status": "SOLD",
           "observed_at": "2027-01-01T19:45:49.528660+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9857138",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9857138",
+      "tr_number": "2026-108865",
+      "license": "606QDU - OR",
+      "vin_masked": "*************8544",
+      "vin_last4": "8544",
+      "vehicle": "BLUE 2010 FORD FOCUS",
+      "towed_at_raw": "10/15/26, 8:02 PM",
+      "towed_by": "ODOT",
+      "towed_from": "I-5 N",
+      "reason_raw": "ODOT-PRVT PRIVATE NON-PREFERENCE",
+      "status": "SOLD",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "606QDU",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "other",
+      "towed_at": "2026-10-15T20:02:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2027-01-01T21:32:59.026292+00:00",
+      "last_seen_at": "2027-01-01T21:32:59.026292+00:00",
+      "status_history": [
+        {
+          "status": "SOLD",
+          "observed_at": "2027-01-01T21:32:59.026292+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9857103",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9857103",
+      "tr_number": "2026-35215",
+      "license": "508NJL - OR",
+      "vin_masked": "*************3648",
+      "vin_last4": "3648",
+      "vehicle": "GREEN 2004 FORD RANGER",
+      "towed_at_raw": "10/15/26, 7:50 PM",
+      "towed_by": "PBOT-ABAN",
+      "towed_from": "4421 SE 15th Ave",
+      "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+      "status": "STORED",
+      "tow_company": "SPEED14333 NE Whitaker Way",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "508NJL",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "abandoned",
+      "towed_at": "2026-10-15T19:50:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2027-01-01T21:32:59.026292+00:00",
+      "last_seen_at": "2027-01-01T21:32:59.026292+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2027-01-01T21:32:59.026292+00:00"
         }
       ]
     }
