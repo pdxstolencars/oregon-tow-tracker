@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T01:50:19.825866+00:00",
+  "generated_at": "2027-01-01T03:15:40.255985+00:00",
   "records": [
     {
       "id": "10103810",
@@ -195576,6 +195576,181 @@
         {
           "status": "TOW CANCELLED",
           "observed_at": "2027-01-01T01:50:19.825866+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9859201",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9859201",
+      "tr_number": "2026-42699",
+      "license": "817NGV - OR",
+      "vin_masked": "*************9155",
+      "vin_last4": "9155",
+      "vehicle": "RED 2013 HYUNDAI SONATA",
+      "towed_at_raw": "10/16/26, 10:17 AM",
+      "towed_by": "PBOT-ABAN",
+      "towed_from": "11925 SE Ankeny St",
+      "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "817NGV",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "abandoned",
+      "towed_at": "2026-10-16T10:17:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2027-01-01T03:15:40.255985+00:00",
+      "last_seen_at": "2027-01-01T03:15:40.255985+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2027-01-01T03:15:40.255985+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9859177",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9859177",
+      "tr_number": "P3822255",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************7924",
+      "vin_last4": "7924",
+      "vehicle": "GRAY 2006 VOLVO S40",
+      "towed_at_raw": "10/16/26, 10:09 AM",
+      "towed_by": "PPI",
+      "towed_from": "5545 NE 148TH AVE",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15034548300",
+      "tow_company": "EXECUTIVE TOWING",
+      "tow_company_address": "14330 Ne Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15034548300",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-16T10:09:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2027-01-01T03:15:40.255985+00:00",
+      "last_seen_at": "2027-01-01T03:15:40.255985+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15034548300",
+          "observed_at": "2027-01-01T03:15:40.255985+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9859139",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9859139",
+      "tr_number": "2026-40673",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************4869",
+      "vin_last4": "4869",
+      "vehicle": "BLACK 2012 MERCEDES GLK CLASS",
+      "towed_at_raw": "10/16/26, 9:58 AM",
+      "towed_by": "PBOT-ABAN",
+      "towed_from": "12120 SE Pine St",
+      "reason_raw": "ABAN (02) ABANDONED AUTO (16.20.120P)",
+      "status": "SOLD",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PBOT",
+      "reason_category": "abandoned",
+      "towed_at": "2026-10-16T09:58:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2027-01-01T03:15:40.255985+00:00",
+      "last_seen_at": "2027-01-01T03:15:40.255985+00:00",
+      "status_history": [
+        {
+          "status": "SOLD",
+          "observed_at": "2027-01-01T03:15:40.255985+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9859170",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9859170",
+      "tr_number": "P3822250",
+      "license": "131QCU - OR",
+      "vin_masked": "*************0210",
+      "vin_last4": "0210",
+      "vehicle": "GRAY 2014 CHRYSLER 200",
+      "towed_at_raw": "10/16/26, 9:40 AM",
+      "towed_by": "PPI",
+      "towed_from": "2140 n Williams ave",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "8510 n kerby ave, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "131QCU",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-16T09:40:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2027-01-01T03:15:40.255985+00:00",
+      "last_seen_at": "2027-01-01T03:15:40.255985+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2027-01-01T03:15:40.255985+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9859126",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9859126",
+      "tr_number": "P3822231",
+      "license": "TB51816 - OR",
+      "vin_masked": "*************9934",
+      "vin_last4": "9934",
+      "vehicle": "WHITE 2019 TOYOTA COROLLA",
+      "towed_at_raw": "10/16/26, 8:38 AM",
+      "towed_by": "PPI",
+      "towed_from": "2070 NW Quimby St",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15039220004",
+      "tow_company": "RIVER CITY RECOVERY",
+      "tow_company_address": "1550 NW Kearney St, PORTLAND, OR",
+      "tow_company_phone": "+15039220004",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "TB51816",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-16T08:38:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2027-01-01T03:15:40.255985+00:00",
+      "last_seen_at": "2027-01-01T03:15:40.255985+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15039220004",
+          "observed_at": "2027-01-01T03:15:40.255985+00:00"
         }
       ]
     }
