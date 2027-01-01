@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:14:22.225716+00:00",
+  "generated_at": "2027-01-01T19:25:17.959337+00:00",
   "records": [
     {
       "id": "10105901",
@@ -197260,6 +197260,76 @@
       ]
     },
     {
+      "id": "9858098",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9858098",
+      "tr_number": "P3821673",
+      "license": "418JDH - OR",
+      "vin_masked": "*************5455",
+      "vin_last4": "5455",
+      "vehicle": "BLACK 2016 TOYOTA CAMRY",
+      "towed_at_raw": "10/16/26, 1:13 AM",
+      "towed_by": "PPI",
+      "towed_from": "450 Ne 147th Ave",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15034548300",
+      "tow_company": "EXECUTIVE TOWING",
+      "tow_company_address": "14330 Ne Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15034548300",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "418JDH",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-16T01:13:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2027-01-01T19:25:17.959337+00:00",
+      "last_seen_at": "2027-01-01T19:25:17.959337+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15034548300",
+          "observed_at": "2027-01-01T19:25:17.959337+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9858093",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9858093",
+      "tr_number": "2026-301521",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************4363",
+      "vin_last4": "4363",
+      "vehicle": "BLACK 2020 TOYOTA RAV4",
+      "towed_at_raw": "10/16/26, 1:12 AM",
+      "towed_by": "PPB",
+      "towed_from": "NE 148TH AVE / I84 FWY",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "RELEASED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-16T01:12:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2027-01-01T19:25:17.959337+00:00",
+      "last_seen_at": "2027-01-01T19:25:17.959337+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2027-01-01T19:25:17.959337+00:00"
+        }
+      ]
+    },
+    {
       "id": "9858338",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9858338",
       "tr_number": "P3821854",
@@ -197291,6 +197361,146 @@
         {
           "status": "Please call +15032837788",
           "observed_at": "2027-01-01T17:22:01.192605+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9858075",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9858075",
+      "tr_number": "2026-10-1226",
+      "license": "72159AD - WA",
+      "vin_masked": "*************0351",
+      "vin_last4": "0351",
+      "vehicle": "ORANGE 1994 OTHER-NOT FOUND OTHER",
+      "towed_at_raw": "10/16/26, 1:07 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "11432 NE Fremont St",
+      "reason_raw": "BIKE (67) BIKE LANE (16.20.130U/PE)",
+      "status": "SOLD",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "72159AD",
+      "license_state": "WA",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-10-16T01:07:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2027-01-01T19:25:17.959337+00:00",
+      "last_seen_at": "2027-01-01T19:25:17.959337+00:00",
+      "status_history": [
+        {
+          "status": "SOLD",
+          "observed_at": "2027-01-01T19:25:17.959337+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9858054",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9858054",
+      "tr_number": "2026-301519",
+      "license": "063KMK - OR",
+      "vin_masked": "*************0092",
+      "vin_last4": "0092",
+      "vehicle": "BLUE 2011 MAZDA 3",
+      "towed_at_raw": "10/16/26, 12:58 AM",
+      "towed_by": "PPB",
+      "towed_from": "NE 82ND AVE / NE SISKIYOU ST",
+      "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Speed's Towing",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032345555",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "063KMK",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-16T00:58:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2027-01-01T19:25:17.959337+00:00",
+      "last_seen_at": "2027-01-01T19:25:17.959337+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2027-01-01T19:25:17.959337+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9858031",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9858031",
+      "tr_number": "2026-301309",
+      "license": "576NPW - OR",
+      "vin_masked": "*************2941",
+      "vin_last4": "2941",
+      "vehicle": "WHITE 2020 HYUNDAI ELANTRA",
+      "towed_at_raw": "10/16/26, 12:51 AM",
+      "towed_by": "PPB",
+      "towed_from": "5410 NE CULLY BLVD",
+      "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Northwestern Towing & Recovery",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "576NPW",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "stolen_recovery",
+      "towed_at": "2026-10-16T00:51:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2027-01-01T19:25:17.959337+00:00",
+      "last_seen_at": "2027-01-01T19:25:17.959337+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2027-01-01T19:25:17.959337+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9857939",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9857939",
+      "tr_number": "2026-301503",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************2134",
+      "vin_last4": "2134",
+      "vehicle": "WHITE 2021 RAM 1500",
+      "towed_at_raw": "10/16/26, 12:22 AM",
+      "towed_by": "PPB",
+      "towed_from": "NE 82ND AVE / NE FREMONT ST",
+      "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+      "status": "RELEASED",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-16T00:22:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2027-01-01T19:25:17.959337+00:00",
+      "last_seen_at": "2027-01-01T19:25:17.959337+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2027-01-01T19:25:17.959337+00:00"
         }
       ]
     }
