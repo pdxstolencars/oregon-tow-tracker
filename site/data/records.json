@@ -1,6 +1,41 @@
 {
-  "generated_at": "2027-01-01T21:32:59.026292+00:00",
+  "generated_at": "2027-01-01T21:41:12.836549+00:00",
   "records": [
+    {
+      "id": "10106112",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10106112",
+      "tr_number": "P3942526",
+      "license": "644RET - OR",
+      "vin_masked": "*************7694",
+      "vin_last4": "7694",
+      "vehicle": "SILVER 2021 JEEP CHEROKEE",
+      "towed_at_raw": "1/1/27, 1:19 PM",
+      "towed_by": "PPI",
+      "towed_from": "5555 n channel",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032533030",
+      "tow_company": "NORTHWESTERN TOWING",
+      "tow_company_address": "10721 NE Simpson st , Portland, OR",
+      "tow_company_phone": "+15032533030",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "644RET",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2027-01-01T13:19:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2027-01-01T21:41:12.836549+00:00",
+      "last_seen_at": "2027-01-01T21:41:12.836549+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032533030",
+          "observed_at": "2027-01-01T21:41:12.836549+00:00"
+        }
+      ]
+    },
     {
       "id": "10106078",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10106078",
