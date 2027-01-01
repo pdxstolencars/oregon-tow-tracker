@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T03:51:42.277967+00:00",
+  "generated_at": "2027-01-01T04:22:33.449521+00:00",
   "records": [
     {
       "id": "10104102",
@@ -195930,6 +195930,146 @@
       ]
     },
     {
+      "id": "9859037",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9859037",
+      "tr_number": "2026-02936",
+      "license": "276GXG - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "BLUE 2015 FORD FUSION",
+      "towed_at_raw": "10/16/26, 9:22 AM",
+      "towed_by": "AGENCY TOW",
+      "towed_from": "1221 SW 1st Ave",
+      "reason_raw": "BRKDWN/RECOV/ACCDNT FLEET-BRKDWN/RECOV/ACCDNT",
+      "status": "Please call",
+      "tow_company": "",
+      "tow_company_address": "12375 SW Milikan Way, Beaverton, OR",
+      "tow_company_phone": "",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "276GXG",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "other",
+      "towed_at": "2026-10-16T09:22:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2027-01-01T04:22:33.449521+00:00",
+      "last_seen_at": "2027-01-01T04:22:33.449521+00:00",
+      "status_history": [
+        {
+          "status": "Please call",
+          "observed_at": "2027-01-01T04:22:33.449521+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9859021",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9859021",
+      "tr_number": "2026-02953",
+      "license": "E297765 - OR",
+      "vin_masked": "*************3104",
+      "vin_last4": "3104",
+      "vehicle": "WHITE 2014 FORD ESCAPE",
+      "towed_at_raw": "10/16/26, 9:17 AM",
+      "towed_by": "AGENCY TOW",
+      "towed_from": "15159 SW 107th Ter",
+      "reason_raw": "BRKDWN/RECOV/ACCDNT FLEET-BRKDWN/RECOV/ACCDNT",
+      "status": "Please call",
+      "tow_company": "",
+      "tow_company_address": "1221 SW 1st Ave, Portland, OR",
+      "tow_company_phone": "",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "E297765",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "other",
+      "towed_at": "2026-10-16T09:17:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2027-01-01T04:22:33.449521+00:00",
+      "last_seen_at": "2027-01-01T04:22:33.449521+00:00",
+      "status_history": [
+        {
+          "status": "Please call",
+          "observed_at": "2027-01-01T04:22:33.449521+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9858982",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9858982",
+      "tr_number": "2026-10-1244",
+      "license": "CNU8471 - WA",
+      "vin_masked": "*************6860",
+      "vin_last4": "6860",
+      "vehicle": "BLUE 2014 HONDA CIVIC",
+      "towed_at_raw": "10/16/26, 9:01 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "1117 SW Harvey Milk St",
+      "reason_raw": "RES (50) RESERVED ZONE (16.20.280B/PE)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CNU8471",
+      "license_state": "WA",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-16T09:01:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2027-01-01T04:22:33.449521+00:00",
+      "last_seen_at": "2027-01-01T04:22:33.449521+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2027-01-01T04:22:33.449521+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9858925",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9858925",
+      "tr_number": "P3822144",
+      "license": "539GRN - OR",
+      "vin_masked": "*************2622",
+      "vin_last4": "2622",
+      "vehicle": "WHITE 1997 TOYOTA CAMRY",
+      "towed_at_raw": "10/16/26, 8:44 AM",
+      "towed_by": "PPI",
+      "towed_from": "730 SE 9",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15034548300",
+      "tow_company": "EXECUTIVE TOWING",
+      "tow_company_address": "14330 Ne Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15034548300",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "539GRN",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-16T08:44:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2027-01-01T04:22:33.449521+00:00",
+      "last_seen_at": "2027-01-01T04:22:33.449521+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15034548300",
+          "observed_at": "2027-01-01T04:22:33.449521+00:00"
+        }
+      ]
+    },
+    {
       "id": "9859126",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9859126",
       "tr_number": "P3822231",
@@ -195961,6 +196101,111 @@
         {
           "status": "Please call +15039220004",
           "observed_at": "2027-01-01T03:15:40.255985+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9858901",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9858901",
+      "tr_number": "2026-10-1238",
+      "license": "BZ25243 - OR",
+      "vin_masked": "*************1813",
+      "vin_last4": "1813",
+      "vehicle": "BLUE 2023 FORD MUSTANG",
+      "towed_at_raw": "10/16/26, 8:35 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "5115 E Burnside St",
+      "reason_raw": "PRO (48) PROHIBITED TIME ZONE (16.20.205C/PE)",
+      "status": "RELEASED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "BZ25243",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-10-16T08:35:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2027-01-01T04:22:33.449521+00:00",
+      "last_seen_at": "2027-01-01T04:22:33.449521+00:00",
+      "status_history": [
+        {
+          "status": "RELEASED",
+          "observed_at": "2027-01-01T04:22:33.449521+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9858892",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9858892",
+      "tr_number": "P3822122",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************1828",
+      "vin_last4": "1828",
+      "vehicle": "SILVER 2022 FORD ESCAPE",
+      "towed_at_raw": "10/16/26, 8:30 AM",
+      "towed_by": "PPI",
+      "towed_from": "10535 NE Glisan St",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15039220004",
+      "tow_company": "RIVER CITY RECOVERY",
+      "tow_company_address": "5838 SE 111TH AVE , PORTLAND, OR",
+      "tow_company_phone": "+15039220004",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-16T08:30:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2027-01-01T04:22:33.449521+00:00",
+      "last_seen_at": "2027-01-01T04:22:33.449521+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15039220004",
+          "observed_at": "2027-01-01T04:22:33.449521+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9859018",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9859018",
+      "tr_number": "P3822189",
+      "license": "159LJE - OR",
+      "vin_masked": "*************1132",
+      "vin_last4": "1132",
+      "vehicle": "GRAY 2014 FORD FLEX",
+      "towed_at_raw": "10/16/26, 8:15 AM",
+      "towed_by": "PPI",
+      "towed_from": "815 nw naito parkway",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15032837788",
+      "tow_company": "21ST CENTURY TOWING",
+      "tow_company_address": "8510 n kerby ave, Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "159LJE",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-10-16T08:15:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2027-01-01T04:22:33.449521+00:00",
+      "last_seen_at": "2027-01-01T04:22:33.449521+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15032837788",
+          "observed_at": "2027-01-01T04:22:33.449521+00:00"
         }
       ]
     }
