@@ -197501,5 +197501,110 @@
         "observed_at": "2027-01-01T19:25:17.959337+00:00"
       }
     ]
+  },
+  "9857628": {
+    "id": "9857628",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9857628",
+    "tr_number": "2026-301441",
+    "license": "LH01283 - WA",
+    "vin_masked": "*************9702",
+    "vin_last4": "9702",
+    "vehicle": "RED 2014 TOYOTA TACOMA",
+    "towed_at_raw": "10/15/26, 10:45 PM",
+    "towed_by": "PPB",
+    "towed_from": "NE 122ND AVE / NE BROADWAY",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "RELEASED",
+    "tow_company": "Speed's Towing",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "LH01283",
+    "license_state": "WA",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-10-15T22:45:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2027-01-01T19:45:49.528660+00:00",
+    "last_seen_at": "2027-01-01T19:45:49.528660+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2027-01-01T19:45:49.528660+00:00"
+      }
+    ]
+  },
+  "9857575": {
+    "id": "9857575",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9857575",
+    "tr_number": "2026-301423",
+    "license": "904NAN - OR",
+    "vin_masked": "*************7938",
+    "vin_last4": "7938",
+    "vehicle": "SILVER 2004 BMW 325I",
+    "towed_at_raw": "10/15/26, 10:30 PM",
+    "towed_by": "PPB",
+    "towed_from": "NE THOMPSON ST / NE 88TH AVE",
+    "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+    "status": "STORED",
+    "tow_company": "NWNTR-10721 NE Simpson St",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "904NAN",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-15T22:30:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2027-01-01T19:45:49.528660+00:00",
+    "last_seen_at": "2027-01-01T19:45:49.528660+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2027-01-01T19:45:49.528660+00:00"
+      }
+    ]
+  },
+  "9857438": {
+    "id": "9857438",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9857438",
+    "tr_number": "2026-301341",
+    "license": "CKN4753 - WA",
+    "vin_masked": "*************8334",
+    "vin_last4": "8334",
+    "vehicle": "GRAY 2001 TOYOTA CAMRY",
+    "towed_at_raw": "10/15/26, 9:43 PM",
+    "towed_by": "PPB",
+    "towed_from": "SB I5 FWY TO / N DENVER AVE",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "SOLD",
+    "tow_company": "Newhouse & Hutchins Towing and Recovery",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CKN4753",
+    "license_state": "WA",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2026-10-15T21:43:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2027-01-01T19:45:49.528660+00:00",
+    "last_seen_at": "2027-01-01T19:45:49.528660+00:00",
+    "status_history": [
+      {
+        "status": "SOLD",
+        "observed_at": "2027-01-01T19:45:49.528660+00:00"
+      }
+    ]
   }
 }
