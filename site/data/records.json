@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:50:00.975349+00:00",
+  "generated_at": "2027-01-01T16:03:25.724145+00:00",
   "records": [
     {
       "id": "10105679",
@@ -197011,6 +197011,111 @@
         {
           "status": "RELEASED",
           "observed_at": "2027-01-01T15:50:00.975349+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9858459",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9858459",
+      "tr_number": "2026-301595",
+      "license": "CRD8840 - WA",
+      "vin_masked": "*************9769",
+      "vin_last4": "9769",
+      "vehicle": "SILVER 2012 FORD MUSTANG",
+      "towed_at_raw": "10/16/26, 4:03 AM",
+      "towed_by": "PPB",
+      "towed_from": "3531 NE Rosa Parks Way",
+      "reason_raw": "HAZ HAZARD (PPB)",
+      "status": "SOLD",
+      "tow_company": "Newhouse & Hutchins Towing and Recovery",
+      "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "CRD8840",
+      "license_state": "WA",
+      "agency": "PPB",
+      "reason_category": "traffic",
+      "towed_at": "2026-10-16T04:03:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2027-01-01T16:03:25.724145+00:00",
+      "last_seen_at": "2027-01-01T16:03:25.724145+00:00",
+      "status_history": [
+        {
+          "status": "SOLD",
+          "observed_at": "2027-01-01T16:03:25.724145+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9858422",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9858422",
+      "tr_number": "2026-301569",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************3799",
+      "vin_last4": "3799",
+      "vehicle": "GRAY 2011 TOYOTA RAV4",
+      "towed_at_raw": "10/16/26, 3:44 AM",
+      "towed_by": "PPB",
+      "towed_from": "NE COUCH ST / NE GRAND AVE",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "STORED",
+      "tow_company": "NWNTR-10721 NE Simpson St",
+      "tow_company_address": "10721 NE Simpson St, Portland, OR",
+      "tow_company_phone": "+15032537865",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-16T03:44:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2027-01-01T16:03:25.724145+00:00",
+      "last_seen_at": "2027-01-01T16:03:25.724145+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2027-01-01T16:03:25.724145+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9858383",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9858383",
+      "tr_number": "2026-301569",
+      "license": "NO PLATE - --",
+      "vin_masked": "*************2294",
+      "vin_last4": "2294",
+      "vehicle": "SILVER 2020 HYUNDAI ELANTRA",
+      "towed_at_raw": "10/16/26, 3:27 AM",
+      "towed_by": "PPB",
+      "towed_from": "NE COUCH ST / NE GRAND AVE",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "SOLD",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "NO PLATE - --",
+      "license_state": "",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2026-10-16T03:27:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2027-01-01T16:03:25.724145+00:00",
+      "last_seen_at": "2027-01-01T16:03:25.724145+00:00",
+      "status_history": [
+        {
+          "status": "SOLD",
+          "observed_at": "2027-01-01T16:03:25.724145+00:00"
         }
       ]
     }
