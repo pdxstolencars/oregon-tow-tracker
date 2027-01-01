@@ -197116,5 +197116,110 @@
         "observed_at": "2027-01-01T16:03:25.724145+00:00"
       }
     ]
+  },
+  "9858338": {
+    "id": "9858338",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9858338",
+    "tr_number": "P3821854",
+    "license": "730QVF - OR",
+    "vin_masked": "*************8674",
+    "vin_last4": "8674",
+    "vehicle": "GREEN 2003 GMC YUKON",
+    "towed_at_raw": "10/16/26, 1:10 AM",
+    "towed_by": "PPI",
+    "towed_from": "14852 Se Powell Blvrd",
+    "reason_raw": "PPI PRVT PROP IMPOUND",
+    "status": "Please call +15032837788",
+    "tow_company": "21ST CENTURY TOWING",
+    "tow_company_address": "8510 n kerby ave, Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "730QVF",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "private_property",
+    "towed_at": "2026-10-16T01:10:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2027-01-01T17:22:01.192605+00:00",
+    "last_seen_at": "2027-01-01T17:22:01.192605+00:00",
+    "status_history": [
+      {
+        "status": "Please call +15032837788",
+        "observed_at": "2027-01-01T17:22:01.192605+00:00"
+      }
+    ]
+  },
+  "9858249": {
+    "id": "9858249",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9858249",
+    "tr_number": "2026-48111",
+    "license": "465LWF - OR",
+    "vin_masked": "*************6540",
+    "vin_last4": "6540",
+    "vehicle": "SILVER 2018 JEEP COMPASS",
+    "towed_at_raw": "10/16/26, 2:17 AM",
+    "towed_by": "MCSO",
+    "towed_from": "NE 84TH AVE / NE GLISAN ST",
+    "reason_raw": "MCSO-DWS/INS DWS/INSURANCE",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "465LWF",
+    "license_state": "OR",
+    "agency": "MCSO",
+    "reason_category": "other",
+    "towed_at": "2026-10-16T02:17:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2027-01-01T17:22:01.192605+00:00",
+    "last_seen_at": "2027-01-01T17:22:01.192605+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2027-01-01T17:22:01.192605+00:00"
+      }
+    ]
+  },
+  "9858200": {
+    "id": "9858200",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9858200",
+    "tr_number": "2026-301521",
+    "license": "781CLA - OR",
+    "vin_masked": "*************1303",
+    "vin_last4": "1303",
+    "vehicle": "SILVER 2006 TOYOTA PRIUS",
+    "towed_at_raw": "10/16/26, 1:56 AM",
+    "towed_by": "PPB",
+    "towed_from": "NE 148TH AVE / I84 FWY",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "RELEASED",
+    "tow_company": "Elite Towing & Recovery",
+    "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "781CLA",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-16T01:56:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2027-01-01T17:22:01.192605+00:00",
+    "last_seen_at": "2027-01-01T17:22:01.192605+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2027-01-01T17:22:01.192605+00:00"
+      }
+    ]
   }
 }
