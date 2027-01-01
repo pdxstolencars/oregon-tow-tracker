@@ -1,6 +1,146 @@
 {
-  "generated_at": "2027-01-01T14:44:16.024686+00:00",
+  "generated_at": "2027-01-01T14:52:29.732856+00:00",
   "records": [
+    {
+      "id": "10104841",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10104841",
+      "tr_number": "2026-374501",
+      "license": "156PQA - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "BLUE TOYOTA",
+      "towed_at_raw": "1/1/27, 12:20 AM",
+      "towed_by": "PPB",
+      "towed_from": "SE WOODSTOCK BLVD / I205 FWY",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "TOW COMPLETED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "156PQA",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2027-01-01T00:20:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2027-01-01T14:52:29.732856+00:00",
+      "last_seen_at": "2027-01-01T14:52:29.732856+00:00",
+      "status_history": [
+        {
+          "status": "TOW COMPLETED",
+          "observed_at": "2027-01-01T14:52:29.732856+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10104804",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10104804",
+      "tr_number": "2026-374501",
+      "license": "419RCX - OR",
+      "vin_masked": "*************2779",
+      "vin_last4": "2779",
+      "vehicle": "SILVER 2026 TOYOTA HIGHLANDER",
+      "towed_at_raw": "1/1/27, 12:06 AM",
+      "towed_by": "PPB",
+      "towed_from": "SE WOODSTOCK BLVD / I205 FWY",
+      "reason_raw": "PRVT PRIVATE-POLICE",
+      "status": "STORED",
+      "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+      "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15032364134",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "419RCX",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "other",
+      "towed_at": "2027-01-01T00:06:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2027-01-01T14:52:29.732856+00:00",
+      "last_seen_at": "2027-01-01T14:52:29.732856+00:00",
+      "status_history": [
+        {
+          "status": "STORED",
+          "observed_at": "2027-01-01T14:52:29.732856+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10104797",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10104797",
+      "tr_number": "2026-374534",
+      "license": "227PBX - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "SILVER HONDA",
+      "towed_at_raw": "1/1/27, 12:02 AM",
+      "towed_by": "PPB",
+      "towed_from": "SW 1ST AVE / SW ANKENY ST",
+      "reason_raw": "NPA (PPB) NO PARKING ANYTIME (16.20.210/PPB)",
+      "status": "TOW COMPLETED",
+      "tow_company": "Sergeant's Towing Corporation",
+      "tow_company_address": "480 SE Market St, Portland, OR",
+      "tow_company_phone": "+15032811948",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "227PBX",
+      "license_state": "OR",
+      "agency": "PPB",
+      "reason_category": "parking",
+      "towed_at": "2027-01-01T00:02:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2027-01-01T14:52:29.732856+00:00",
+      "last_seen_at": "2027-01-01T14:52:29.732856+00:00",
+      "status_history": [
+        {
+          "status": "TOW COMPLETED",
+          "observed_at": "2027-01-01T14:52:29.732856+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10104701",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10104701",
+      "tr_number": "2026-12-2276",
+      "license": "277GHH - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "BLUE SUBARU IMPREZA",
+      "towed_at_raw": "12/31/26, 11:26 PM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "128 NE Morris St",
+      "reason_raw": "ILPK-BD (7) BLOCKED DRIVEWAY (16.20.130V/PE)",
+      "status": "TOW COMPLETED",
+      "tow_company": "21st Century Towing",
+      "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+      "tow_company_phone": "+15032837788",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "277GHH",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "other",
+      "towed_at": "2026-12-31T23:26:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2027-01-01T14:52:29.732856+00:00",
+      "last_seen_at": "2027-01-01T14:52:29.732856+00:00",
+      "status_history": [
+        {
+          "status": "TOW COMPLETED",
+          "observed_at": "2027-01-01T14:52:29.732856+00:00"
+        }
+      ]
+    },
     {
       "id": "10104599",
       "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10104599",
@@ -33,6 +173,41 @@
         {
           "status": "STORED",
           "observed_at": "2027-01-01T14:44:16.024686+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10104606",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10104606",
+      "tr_number": "P3942030",
+      "license": "855ELT - OR",
+      "vin_masked": "*************4004",
+      "vin_last4": "4004",
+      "vehicle": "TAN 2003 CHEVROLET TRAILBLAZER",
+      "towed_at_raw": "12/31/26, 10:39 PM",
+      "towed_by": "PPI",
+      "towed_from": "12636 SE ALDER ST",
+      "reason_raw": "PPI PRVT PROP IMPOUND",
+      "status": "Please call +15039220004",
+      "tow_company": "RIVER CITY RECOVERY",
+      "tow_company_address": "5838 SE 111TH AVE , PORTLAND, OR",
+      "tow_company_phone": "+15039220004",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "855ELT",
+      "license_state": "OR",
+      "agency": "OTHER",
+      "reason_category": "private_property",
+      "towed_at": "2026-12-31T22:39:00-08:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2027-01-01T14:52:29.732856+00:00",
+      "last_seen_at": "2027-01-01T14:52:29.732856+00:00",
+      "status_history": [
+        {
+          "status": "Please call +15039220004",
+          "observed_at": "2027-01-01T14:52:29.732856+00:00"
         }
       ]
     },
