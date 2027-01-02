@@ -200056,5 +200056,40 @@
         "observed_at": "2027-01-02T14:52:00.976487+00:00"
       }
     ]
+  },
+  "10107121": {
+    "id": "10107121",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10107121",
+    "tr_number": "2027-000792",
+    "license": "881RKH - OR",
+    "vin_masked": "*************2375",
+    "vin_last4": "2375",
+    "vehicle": "GRAY 2009 JAGUAR X-TYPE",
+    "towed_at_raw": "1/1/27, 10:36 PM",
+    "towed_by": "PPB",
+    "towed_from": "SE WASHINGTON ST / I205 FWY",
+    "reason_raw": "DWS/DWR/NO OP (PPB) DWS/DWR/NO OP (PPB)",
+    "status": "STORED",
+    "tow_company": "Elite - 5838 SE 111th",
+    "tow_company_address": "5838 SE 111th Ave, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "881RKH",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2027-01-01T22:36:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2027-01-02T14:57:35.748108+00:00",
+    "last_seen_at": "2027-01-02T14:57:35.748108+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2027-01-02T14:57:35.748108+00:00"
+      }
+    ]
   }
 }
