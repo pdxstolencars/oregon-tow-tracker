@@ -200091,5 +200091,110 @@
         "observed_at": "2027-01-02T14:57:35.748108+00:00"
       }
     ]
+  },
+  "10107389": {
+    "id": "10107389",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10107389",
+    "tr_number": "2027-00087",
+    "license": "594NJV - OR",
+    "vin_masked": "*************5228",
+    "vin_last4": "5228",
+    "vehicle": "GRAY 2013 HONDA ODYSSEY",
+    "towed_at_raw": "1/2/27, 12:25 AM",
+    "towed_by": "MCSO",
+    "towed_from": "20145 NE SANDY BLVD",
+    "reason_raw": "MCSO-DUII DUII (MCSO)",
+    "status": "STORED",
+    "tow_company": "SGTTC-1625 NW Raleigh St",
+    "tow_company_address": "1625 NW Raleigh St, Portland, OR",
+    "tow_company_phone": "+15032811948",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "594NJV",
+    "license_state": "OR",
+    "agency": "MCSO",
+    "reason_category": "other",
+    "towed_at": "2027-01-02T00:25:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2027-01-02T15:11:43.884316+00:00",
+    "last_seen_at": "2027-01-02T15:11:43.884316+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2027-01-02T15:11:43.884316+00:00"
+      }
+    ]
+  },
+  "10107336": {
+    "id": "10107336",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10107336",
+    "tr_number": "2027-000796",
+    "license": "217KMK - OR",
+    "vin_masked": "*************5821",
+    "vin_last4": "5821",
+    "vehicle": "RED 1997 MERCURY COUGAR",
+    "towed_at_raw": "1/2/27, 12:01 AM",
+    "towed_by": "PPB",
+    "towed_from": "7506 SE ELLIS ST",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "STORED",
+    "tow_company": "Newhouse & Hutchins-NE Whitaker Way Suite B",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032364134",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "217KMK",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2027-01-02T00:01:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2027-01-02T15:11:43.884316+00:00",
+    "last_seen_at": "2027-01-02T15:11:43.884316+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2027-01-02T15:11:43.884316+00:00"
+      }
+    ]
+  },
+  "10107323": {
+    "id": "10107323",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10107323",
+    "tr_number": "2027-000547",
+    "license": "076PZF - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "RED DODGE",
+    "towed_at_raw": "1/1/27, 11:56 PM",
+    "towed_by": "PPB",
+    "towed_from": "14308 NE SANDY BLVD",
+    "reason_raw": "EVID EVIDENCE (PPB)",
+    "status": "TOW COMPLETED - Under investigative hold",
+    "tow_company": "Portland PB",
+    "tow_company_address": "1120 SW Fifth Ave, Suite 1331 , Portland, OR",
+    "tow_company_phone": "+19999999999",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "076PZF",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2027-01-01T23:56:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2027-01-02T15:11:43.884316+00:00",
+    "last_seen_at": "2027-01-02T15:11:43.884316+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED - Under investigative hold",
+        "observed_at": "2027-01-02T15:11:43.884316+00:00"
+      }
+    ]
   }
 }
