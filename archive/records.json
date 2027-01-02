@@ -200861,5 +200861,75 @@
         "observed_at": "2027-01-02T17:00:56.371458+00:00"
       }
     ]
+  },
+  "10108172": {
+    "id": "10108172",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10108172",
+    "tr_number": "2027-0071",
+    "license": "790QST - OR",
+    "vin_masked": "*************2416",
+    "vin_last4": "2416",
+    "vehicle": "BLACK 2008 DODGE DURANGO",
+    "towed_at_raw": "1/2/27, 9:57 AM",
+    "towed_by": "PORT POLICE",
+    "towed_from": "9120 NE Sunderland Ave",
+    "reason_raw": "PORT-OTHER OTHER (PORT)",
+    "status": "TOW COMPLETED",
+    "tow_company": "Speed's Towing",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "790QST",
+    "license_state": "OR",
+    "agency": "PORT_POLICE",
+    "reason_category": "other",
+    "towed_at": "2027-01-02T09:57:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2027-01-02T18:00:06.694049+00:00",
+    "last_seen_at": "2027-01-02T18:00:06.694049+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2027-01-02T18:00:06.694049+00:00"
+      }
+    ]
+  },
+  "10108095": {
+    "id": "10108095",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10108095",
+    "tr_number": "2027-001102",
+    "license": "956DLG - OR",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "BLACK 2000 LEXUS OTHER",
+    "towed_at_raw": "1/2/27, 8:41 AM",
+    "towed_by": "PPB",
+    "towed_from": "NB I5 FWY TO / EXIT 297 & SW TERWILLIGER BLVD",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "TOW COMPLETED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "956DLG",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2027-01-02T08:41:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2027-01-02T18:00:06.694049+00:00",
+    "last_seen_at": "2027-01-02T18:00:06.694049+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2027-01-02T18:00:06.694049+00:00"
+      }
+    ]
   }
 }
