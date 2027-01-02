@@ -198866,5 +198866,180 @@
         "observed_at": "2027-01-01T23:31:34.177974+00:00"
       }
     ]
+  },
+  "9856118": {
+    "id": "9856118",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9856118",
+    "tr_number": "2026-300987",
+    "license": "551QWY - OR",
+    "vin_masked": "*************6945",
+    "vin_last4": "6945",
+    "vehicle": "SILVER 2015 KIA FORTE",
+    "towed_at_raw": "10/15/26, 1:49 PM",
+    "towed_by": "PPB",
+    "towed_from": "SE 102ND AVE / SE STARK ST",
+    "reason_raw": "NO INSURANCE (PPB) NO INSURANCE (PPB)",
+    "status": "RELEASED",
+    "tow_company": "Speed's Towing",
+    "tow_company_address": "14330 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "551QWY",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2026-10-15T13:49:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2027-01-02T00:32:44.186241+00:00",
+    "last_seen_at": "2027-01-02T00:32:44.186241+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2027-01-02T00:32:44.186241+00:00"
+      }
+    ]
+  },
+  "9856108": {
+    "id": "9856108",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9856108",
+    "tr_number": "2026-44814",
+    "license": "H956496 - OR",
+    "vin_masked": "*************1758",
+    "vin_last4": "1758",
+    "vehicle": "TAN 1983 CHEVROLET G-SERIES",
+    "towed_at_raw": "10/15/26, 1:46 PM",
+    "towed_by": "PBOT-GUILDS",
+    "towed_from": "1358 NE Weidler St",
+    "reason_raw": "ABAN-PROH PROHIBITED VEHICLE (16.20.120H/PE)",
+    "status": "SOLD",
+    "tow_company": "Portland PB",
+    "tow_company_address": "1120 SW Fifth Ave, Suite 1331 , Portland, OR",
+    "tow_company_phone": "+19999999999",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "H956496",
+    "license_state": "OR",
+    "agency": "PBOT",
+    "reason_category": "other",
+    "towed_at": "2026-10-15T13:46:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2027-01-02T00:32:44.186241+00:00",
+    "last_seen_at": "2027-01-02T00:32:44.186241+00:00",
+    "status_history": [
+      {
+        "status": "SOLD",
+        "observed_at": "2027-01-02T00:32:44.186241+00:00"
+      }
+    ]
+  },
+  "9856065": {
+    "id": "9856065",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9856065",
+    "tr_number": "2026-223622",
+    "license": "035FDQ - OR",
+    "vin_masked": "*************0491",
+    "vin_last4": "0491",
+    "vehicle": "BLACK 2011 TOYOTA HIGHLANDER",
+    "towed_at_raw": "10/15/26, 1:28 PM",
+    "towed_by": "PPB",
+    "towed_from": "8737 NE Tillamook St",
+    "reason_raw": "RCVD RECOVERED STOLEN (PPB)",
+    "status": "RELEASED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "035FDQ",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "stolen_recovery",
+    "towed_at": "2026-10-15T13:28:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2027-01-02T00:32:44.186241+00:00",
+    "last_seen_at": "2027-01-02T00:32:44.186241+00:00",
+    "status_history": [
+      {
+        "status": "RELEASED",
+        "observed_at": "2027-01-02T00:32:44.186241+00:00"
+      }
+    ]
+  },
+  "9856027": {
+    "id": "9856027",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9856027",
+    "tr_number": "2026-1054",
+    "license": "E264590 - OR",
+    "vin_masked": "*************3115",
+    "vin_last4": "3115",
+    "vehicle": "WHITE 2015 GMC SAVANA",
+    "towed_at_raw": "10/15/26, 1:11 PM",
+    "towed_by": "AGENCY TOW",
+    "towed_from": "6437 SE Division St",
+    "reason_raw": "BRKDWN/RECOV/ACCDNT FLEET-BRKDWN/RECOV/ACCDNT",
+    "status": "Please call",
+    "tow_company": "",
+    "tow_company_address": "5695 SW Western Ave, Beaverton, OR",
+    "tow_company_phone": "",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "E264590",
+    "license_state": "OR",
+    "agency": "OTHER",
+    "reason_category": "other",
+    "towed_at": "2026-10-15T13:11:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2027-01-02T00:32:44.186241+00:00",
+    "last_seen_at": "2027-01-02T00:32:44.186241+00:00",
+    "status_history": [
+      {
+        "status": "Please call",
+        "observed_at": "2027-01-02T00:32:44.186241+00:00"
+      }
+    ]
+  },
+  "9856016": {
+    "id": "9856016",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9856016",
+    "tr_number": "2026-108679",
+    "license": "ATD9538 - WA",
+    "vin_masked": "*************1944",
+    "vin_last4": "1944",
+    "vehicle": "SILVER 2006 BUICK LACROSSE",
+    "towed_at_raw": "10/15/26, 1:07 PM",
+    "towed_by": "ODOT",
+    "towed_from": "NE Lombard St",
+    "reason_raw": "ODOT-HAZ HAZARD (ODOT)",
+    "status": "STORED",
+    "tow_company": "SPEED14333 NE Whitaker Way",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "ATD9538",
+    "license_state": "WA",
+    "agency": "OTHER",
+    "reason_category": "traffic",
+    "towed_at": "2026-10-15T13:07:00-07:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2027-01-02T00:32:44.186241+00:00",
+    "last_seen_at": "2027-01-02T00:32:44.186241+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2027-01-02T00:32:44.186241+00:00"
+      }
+    ]
   }
 }
