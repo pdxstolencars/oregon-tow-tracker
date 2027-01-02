@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T16:04:38.880915+00:00",
+  "generated_at": "2027-01-02T16:20:57.107996+00:00",
   "records": [
     {
       "id": "10108006",
@@ -200756,6 +200756,76 @@
         {
           "status": "Please call +15032837788",
           "observed_at": "2027-01-02T16:04:38.880915+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9855077",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9855077",
+      "tr_number": "2026-10-1144",
+      "license": "107QYS - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "GRAY TOYOTA PRIUS",
+      "towed_at_raw": "10/15/26, 7:45 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "SE 125th Pl",
+      "reason_raw": "DPK (16) DOUBLE PARKING (16.20.120J/PE)",
+      "status": "TOW CANCELLED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "107QYS",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-10-15T07:45:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2027-01-02T16:20:57.107996+00:00",
+      "last_seen_at": "2027-01-02T16:20:57.107996+00:00",
+      "status_history": [
+        {
+          "status": "TOW CANCELLED",
+          "observed_at": "2027-01-02T16:20:57.107996+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9855059",
+      "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=9855059",
+      "tr_number": "2026-10-1144",
+      "license": "596RHY - OR",
+      "vin_masked": "",
+      "vin_last4": "",
+      "vehicle": "GRAY TOYOTA COROLLA",
+      "towed_at_raw": "10/15/26, 7:39 AM",
+      "towed_by": "PBOT-PE",
+      "towed_from": "SE 125th Pl",
+      "reason_raw": "DPK (16) DOUBLE PARKING (16.20.120J/PE)",
+      "status": "TOW CANCELLED",
+      "tow_company": "Elite Towing & Recovery",
+      "tow_company_address": "12689 NE Whitaker Way, Portland, OR",
+      "tow_company_phone": "+15037245305",
+      "record_type": "tow",
+      "repossessed_by": "",
+      "repossessed_by_phone": "",
+      "license_plate": "596RHY",
+      "license_state": "OR",
+      "agency": "PBOT",
+      "reason_category": "parking",
+      "towed_at": "2026-10-15T07:39:00-07:00",
+      "geo_scope": "include",
+      "geo_evidence": "oregon_yard_only",
+      "first_seen_at": "2027-01-02T16:20:57.107996+00:00",
+      "last_seen_at": "2027-01-02T16:20:57.107996+00:00",
+      "status_history": [
+        {
+          "status": "TOW CANCELLED",
+          "observed_at": "2027-01-02T16:20:57.107996+00:00"
         }
       ]
     }
