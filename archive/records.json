@@ -200406,5 +200406,40 @@
         "observed_at": "2027-01-02T15:30:04.822237+00:00"
       }
     ]
+  },
+  "10108006": {
+    "id": "10108006",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10108006",
+    "tr_number": "2027-001061",
+    "license": "TXSDAD - OR",
+    "vin_masked": "*************6734",
+    "vin_last4": "6734",
+    "vehicle": "SILVER 2021 MAZDA CX-5",
+    "towed_at_raw": "1/2/27, 7:33 AM",
+    "towed_by": "PPB",
+    "towed_from": "SE 50TH AVE / SE CARUTHERS ST",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "STORED",
+    "tow_company": "Elite - 5838 SE 111th",
+    "tow_company_address": "5838 SE 111th Ave, Portland, OR",
+    "tow_company_phone": "+15037245305",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "TXSDAD",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2027-01-02T07:33:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2027-01-02T15:59:25.394767+00:00",
+    "last_seen_at": "2027-01-02T15:59:25.394767+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2027-01-02T15:59:25.394767+00:00"
+      }
+    ]
   }
 }
