@@ -200196,5 +200196,110 @@
         "observed_at": "2027-01-02T15:11:43.884316+00:00"
       }
     ]
+  },
+  "10107593": {
+    "id": "10107593",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10107593",
+    "tr_number": "2027-000832",
+    "license": "129QDL - OR",
+    "vin_masked": "*************3925",
+    "vin_last4": "3925",
+    "vehicle": "WHITE 2017 VOLKSWAGEN TIGUAN",
+    "towed_at_raw": "1/2/27, 2:04 AM",
+    "towed_by": "PPB",
+    "towed_from": "SB I5 FWY NO / FREMONT BRG",
+    "reason_raw": "HAZ HAZARD (PPB)",
+    "status": "STORED",
+    "tow_company": "SPEED14333 NE Whitaker Way",
+    "tow_company_address": "14333 NE Whitaker Way, Portland, OR",
+    "tow_company_phone": "+15032345555",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "129QDL",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "traffic",
+    "towed_at": "2027-01-02T02:04:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2027-01-02T15:17:20.545624+00:00",
+    "last_seen_at": "2027-01-02T15:17:20.545624+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2027-01-02T15:17:20.545624+00:00"
+      }
+    ]
+  },
+  "10107549": {
+    "id": "10107549",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10107549",
+    "tr_number": "2027-000880",
+    "license": "CB62076 - WA",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "WHITE JEEP",
+    "towed_at_raw": "1/2/27, 1:46 AM",
+    "towed_by": "PPB",
+    "towed_from": "SE 92ND AVE / SE WASHINGTON ST",
+    "reason_raw": "OTHER (PPB) OTHER (PPB)",
+    "status": "TOW COMPLETED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "CB62076",
+    "license_state": "WA",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2027-01-02T01:46:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2027-01-02T15:17:20.545624+00:00",
+    "last_seen_at": "2027-01-02T15:17:20.545624+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2027-01-02T15:17:20.545624+00:00"
+      }
+    ]
+  },
+  "10107499": {
+    "id": "10107499",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10107499",
+    "tr_number": "2027-000880",
+    "license": "933RAP - OR",
+    "vin_masked": "*************4171",
+    "vin_last4": "4171",
+    "vehicle": "SILVER 2011 CHRYSLER 300",
+    "towed_at_raw": "1/2/27, 1:22 AM",
+    "towed_by": "PPB",
+    "towed_from": "SE 92ND AVE / SE WASHINGTON ST",
+    "reason_raw": "PRVT PRIVATE-POLICE",
+    "status": "STORED",
+    "tow_company": "NWNTR-10721 NE Simpson St",
+    "tow_company_address": "10721 NE Simpson St, Portland, OR",
+    "tow_company_phone": "+15032537865",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "933RAP",
+    "license_state": "OR",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2027-01-02T01:22:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2027-01-02T15:17:20.545624+00:00",
+    "last_seen_at": "2027-01-02T15:17:20.545624+00:00",
+    "status_history": [
+      {
+        "status": "STORED",
+        "observed_at": "2027-01-02T15:17:20.545624+00:00"
+      }
+    ]
   }
 }
