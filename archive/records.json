@@ -200966,5 +200966,40 @@
         "observed_at": "2027-01-02T18:24:09.387447+00:00"
       }
     ]
+  },
+  "10108255": {
+    "id": "10108255",
+    "source_url": "https://search.autoreturn.com/find-vehicle/details?vehicle=10108255",
+    "tr_number": "2027-001168",
+    "license": "NO PLATE - --",
+    "vin_masked": "",
+    "vin_last4": "",
+    "vehicle": "WHITE NISSAN",
+    "towed_at_raw": "1/2/27, 10:45 AM",
+    "towed_by": "PPB",
+    "towed_from": "SW 15TH AVE / SW ALDER ST",
+    "reason_raw": "OTHER (PPB) OTHER (PPB)",
+    "status": "TOW COMPLETED",
+    "tow_company": "21st Century Towing",
+    "tow_company_address": "8510 N Kerby Ave., Portland, OR",
+    "tow_company_phone": "+15032837788",
+    "record_type": "tow",
+    "repossessed_by": "",
+    "repossessed_by_phone": "",
+    "license_plate": "NO PLATE - --",
+    "license_state": "",
+    "agency": "PPB",
+    "reason_category": "other",
+    "towed_at": "2027-01-02T10:45:00-08:00",
+    "geo_scope": "include",
+    "geo_evidence": "oregon_yard_only",
+    "first_seen_at": "2027-01-02T19:07:38.446863+00:00",
+    "last_seen_at": "2027-01-02T19:07:38.446863+00:00",
+    "status_history": [
+      {
+        "status": "TOW COMPLETED",
+        "observed_at": "2027-01-02T19:07:38.446863+00:00"
+      }
+    ]
   }
 }
